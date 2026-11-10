@@ -1,0 +1,72 @@
+/* Nihongo — estilo limpo e claro (inspirado em apps de estudo).
+   Tema claro/escuro via prefers-color-scheme. Base; a Tarefa 9 refina. */
+:root {
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --fg: #1a202c;
+  --muted: #718096;
+  --brand: #2b6cb0;
+  --brand-ink: #ffffff;
+  --ok: #38a169;
+  --err: #e53e3e;
+  --line: #e2e8f0;
+  --radius: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161d;
+    --card: #1c222c;
+    --fg: #edf2f7;
+    --muted: #a0aec0;
+    --brand: #4299e1;
+    --line: #2d3748;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-tap-highlight-color: transparent;
+}
+#app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+  min-height: 100dvh;
+}
+
+h1 { font-size: 1.5rem; margin: 8px 0; }
+.sub { color: var(--muted); margin: 0 0 16px; }
+.aviso { color: var(--muted); text-align: center; margin-top: 32px; }
+
+.topo { margin-bottom: 16px; }
+.voltar, .btn, .cartao-aula, .cartao-tipo {
+  text-decoration: none; color: inherit;
+}
+.voltar { color: var(--brand); font-weight: 600; display: inline-block; margin-bottom: 8px; }
+
+.lista { display: grid; gap: 12px; }
+.cartao-aula, .cartao-tipo {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  font-size: 1.05rem; font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: transform .08s ease;
+}
+.cartao-aula:active, .cartao-tipo:active { transform: scale(0.98); }
+.cartao-seta { color: var(--muted); font-size: 1.4rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--brand); color: var(--brand-ink);
+  border: none; border-radius: 999px;
+  padding: 12px 24px; font-size: 1rem; font-weight: 700;
+  cursor: pointer;
+}
+.btn.secundario { background: transparent; color: var(--brand); border: 2px solid var(--brand); }

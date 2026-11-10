@@ -1,0 +1,15 @@
+{
+  "name": "Nihongo — Estudo de Japonês",
+  "short_name": "Nihongo",
+  "description": "Estude japonês: vocabulário, kanji, kana e escrita, a partir das aulas.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9fc",
+  "theme_color": "#2b6cb0",
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
