@@ -19,6 +19,8 @@ const CORE = [
   './src/ui/labels.js',
   './src/modes/match.js',
   './src/modes/flashcards.js',
+  './src/modes/fill-blank.js',
+  './src/modes/quiz.js',
   './content/index.json',
   './content/aula-01.json',
   './content/aula-02.json',

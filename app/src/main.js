@@ -52,6 +52,12 @@ async function renderExercise(container, params, d) {
     if (tipo === 'flashcards') {
       const { mountFlashcards } = await import('./modes/flashcards.js');
       mountFlashcards(container, { items, aulaId: aula }, d);
+    } else if (tipo === 'fill-blank') {
+      const { mountFill } = await import('./modes/fill-blank.js');
+      mountFill(container, { aulaId: aula }, d);
+    } else if (tipo === 'quiz') {
+      const { mountQuiz } = await import('./modes/quiz.js');
+      mountQuiz(container, { items, aulaId: aula }, d);
     } else if (tipo.startsWith('match-')) {
       const { mountMatch } = await import('./modes/match.js');
       const side = tipo.replace('match-', '');

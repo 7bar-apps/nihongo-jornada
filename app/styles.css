@@ -108,6 +108,24 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
 .fim { text-align: center; margin-top: 40px; display: grid; gap: 12px; }
 .fim .btn { margin: 4px; }
 
+/* Completar frase / Quiz */
+.enunciado { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 8px; }
+.frase-jp { font-size: 1.8rem; font-weight: 700; line-height: 1.4; }
+.frase-furi { color: var(--muted); font-size: 1rem; }
+.frase-pt { color: var(--muted); font-size: 1rem; font-style: italic; }
+.enunciado .pergunta { font-size: 1.3rem; font-weight: 600; }
+.opcoes-grade { display: grid; gap: 12px; }
+.opcao {
+  font-family: inherit; font-size: 1.2rem; font-weight: 600;
+  background: var(--card); color: var(--fg);
+  border: 2px solid var(--line); border-radius: 14px; padding: 16px; cursor: pointer;
+  transition: transform .06s ease, border-color .1s ease, background .1s ease;
+}
+.opcao:active { transform: scale(0.98); }
+.opcao.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 16%, var(--card)); }
+.opcao.erro { border-color: var(--err); background: color-mix(in srgb, var(--err) 16%, var(--card)); opacity: .6; }
+
 /* Flashcards */
 .flash {
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
