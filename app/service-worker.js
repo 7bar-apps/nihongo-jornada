@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v3';
+const CACHE = 'nihongo-v4';
 const CORE = [
   './',
   './index.html',

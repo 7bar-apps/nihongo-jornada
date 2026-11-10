@@ -130,9 +130,14 @@ ruby rt { font-size: 0.5em; color: var(--muted); font-weight: 600; user-select: 
   padding: 28px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 10px; justify-items: center;
 }
 .ensino-emoji { font-size: 4.5rem; line-height: 1; }
-.ensino-palavra { font-size: 3rem; font-weight: 800; line-height: 1.5; }
+.ensino-palavra {
+  font-family: inherit; color: var(--fg); background: none; border: none; cursor: pointer;
+  font-size: 3rem; font-weight: 800; line-height: 1.5; padding: 4px 8px; border-radius: 10px;
+}
+.ensino-palavra:hover { background: color-mix(in srgb, var(--brand) 10%, transparent); }
 .ensino-romaji { color: var(--muted); font-size: 1rem; }
-.ensino-pt { font-size: 1.4rem; font-weight: 600; }
+.ensino-pt { font-size: 1.4rem; font-weight: 600; color: var(--brand); }
+.ensino-instr { text-align: center; margin: 4px 0 12px; }
 .acoes-centro { display: flex; justify-content: center; }
 .acoes-centro .btn { min-width: 60%; }
 

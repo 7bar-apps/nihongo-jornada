@@ -65,6 +65,17 @@ function tiposPara(item) {
   return t;
 }
 
+// 4 opções de tradução (PT) para o card de ensino: a correta + até 3 distratores.
+export function teachOptions(item, pool, rng = Math.random) {
+  const correct = item.pt;
+  const distratores = shuffle(
+    pool.filter((o) => o.id !== item.id && o.pt && o.pt !== correct).map((o) => o.pt),
+    rng
+  );
+  const uniq = [...new Set(distratores)].slice(0, 3);
+  return shuffle([correct, ...uniq], rng);
+}
+
 // Itens nunca estudados (sem card no progresso), para a fase de ensino. Puro.
 export function selectNewItems(items, state, cap) {
   return items.filter((it) => it.pt && !state.cards[it.id]).slice(0, cap);
