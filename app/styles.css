@@ -88,3 +88,17 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
 
 .fim { text-align: center; margin-top: 40px; display: grid; gap: 12px; }
 .fim .btn { margin: 4px; }
+
+/* Flashcards */
+.flash {
+  background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  min-height: 240px; margin: 12px 0 20px; padding: 24px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; cursor: pointer; text-align: center;
+}
+.flash-frente { font-size: 3.4rem; font-weight: 700; line-height: 1.1; }
+.flash-verso { font-size: 1.4rem; color: var(--fg); }
+.dica { color: var(--muted); font-size: .9rem; margin: 0; }
+.oculto { display: none !important; }
+.acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.acoes .btn { width: 100%; }
