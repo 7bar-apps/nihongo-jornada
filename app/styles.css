@@ -70,3 +70,21 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
   cursor: pointer;
 }
 .btn.secundario { background: transparent; color: var(--brand); border: 2px solid var(--brand); }
+
+/* Exercício de parear */
+.parear { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+.coluna { display: grid; gap: 12px; align-content: start; }
+.tile {
+  font-family: inherit; font-size: 1.2rem; font-weight: 600;
+  background: var(--card); color: var(--fg);
+  border: 2px solid var(--line); border-radius: 14px;
+  padding: 18px 10px; cursor: pointer; min-height: 60px;
+  transition: transform .06s ease, border-color .1s ease, background .1s ease;
+}
+.tile:active { transform: scale(0.97); }
+.tile.sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.tile.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 16%, var(--card)); opacity: .55; cursor: default; }
+.tile.erro { border-color: var(--err); background: color-mix(in srgb, var(--err) 16%, var(--card)); }
+
+.fim { text-align: center; margin-top: 40px; display: grid; gap: 12px; }
+.fim .btn { margin: 4px; }
