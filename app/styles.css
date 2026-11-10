@@ -43,6 +43,25 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
 .aviso { color: var(--muted); text-align: center; margin-top: 32px; }
 
 .topo { margin-bottom: 16px; }
+.topo-home { display: flex; align-items: flex-start; justify-content: space-between; }
+.engrenagem { text-decoration: none; font-size: 1.6rem; color: var(--muted); padding: 4px 8px; }
+
+/* Barra de progresso */
+.cartao-corpo { display: grid; gap: 6px; flex: 1; }
+.barra { height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.barra-fill { height: 100%; background: var(--ok); border-radius: 999px; transition: width .3s ease; }
+.cartao-pct { font-size: .8rem; color: var(--muted); font-weight: 500; }
+
+/* Ajustes */
+.ajuste-linha { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.ajuste-titulo { font-weight: 600; }
+.switch { width: 52px; height: 30px; border-radius: 999px; border: none; background: var(--line);
+  position: relative; cursor: pointer; flex: none; transition: background .15s ease; }
+.switch.on { background: var(--brand); }
+.switch-bola { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+  background: #fff; transition: transform .15s ease; }
+.switch.on .switch-bola { transform: translateX(22px); }
 .voltar, .btn, .cartao-aula, .cartao-tipo {
   text-decoration: none; color: inherit;
 }
