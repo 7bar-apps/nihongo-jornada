@@ -2,42 +2,435 @@
   "id": "aula-03",
   "titulo": "Aula 3 — A família",
   "vocab": [
-    { "id": "a3-chichi", "kanji": "父", "kana": "ちち", "romaji": "chichi", "pt": "pai (humilde)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-otousan", "kanji": "お父さん", "kana": "おとうさん", "romaji": "otousan", "pt": "pai (respeitoso)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-haha", "kanji": "母", "kana": "はは", "romaji": "haha", "pt": "mãe (humilde)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-okaasan", "kanji": "お母さん", "kana": "おかあさん", "romaji": "okaasan", "pt": "mãe (respeitosa)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-ani", "kanji": "兄", "kana": "あに", "romaji": "ani", "pt": "irmão mais velho (humilde)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-oniisan", "kanji": "お兄さん", "kana": "おにいさん", "romaji": "oniisan", "pt": "irmão mais velho (respeitoso)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-ane", "kanji": "姉", "kana": "あね", "romaji": "ane", "pt": "irmã mais velha (humilde)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-oneesan", "kanji": "お姉さん", "kana": "おねえさん", "romaji": "oneesan", "pt": "irmã mais velha (respeitosa)", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-otouto", "kanji": "弟", "kana": "おとうと", "romaji": "otouto", "pt": "irmão mais novo", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-imouto", "kanji": "妹", "kana": "いもうと", "romaji": "imouto", "pt": "irmã mais nova", "nivel": "N5", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-sofu", "kanji": "祖父", "kana": "そふ", "romaji": "sofu", "pt": "avô (humilde)", "nivel": "N4", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-sobo", "kanji": "祖母", "kana": "そぼ", "romaji": "sobo", "pt": "avó (humilde)", "nivel": "N4", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-otto", "kanji": "夫", "kana": "おっと", "romaji": "otto", "pt": "marido", "nivel": "N3", "aula": 3, "tags": ["familia"] },
-    { "id": "a3-tsuma", "kanji": "妻", "kana": "つま", "romaji": "tsuma", "pt": "esposa", "nivel": "N3", "aula": 3, "tags": ["familia"] },
-
-    { "id": "a3-ie", "kanji": "家", "kana": "いえ", "romaji": "ie", "pt": "casa", "nivel": "N5", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-gakkou", "kanji": "学校", "kana": "がっこう", "romaji": "gakkou", "pt": "escola", "nivel": "N5", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-gohan", "kanji": "ご飯", "kana": "ごはん", "romaji": "gohan", "pt": "refeição / arroz", "nivel": "N5", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-mainichi", "kanji": "毎日", "kana": "まいにち", "romaji": "mainichi", "pt": "todos os dias", "nivel": "N5", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-ikimasu", "kanji": "行きます", "kana": "いきます", "romaji": "ikimasu", "pt": "ir", "nivel": "N5", "aula": 3, "tags": ["verbos"] },
-    { "id": "a3-mimasu", "kanji": "見ます", "kana": "みます", "romaji": "mimasu", "pt": "ver", "nivel": "N5", "aula": 3, "tags": ["verbos"] },
-    { "id": "a3-suki", "kanji": "好き", "kana": "すき", "romaji": "suki", "pt": "gostar", "nivel": "N5", "aula": 3, "tags": ["adjetivos"] },
-
-    { "id": "a3-isshoni", "kanji": "一緒に", "kana": "いっしょに", "romaji": "isshoni", "pt": "junto(s)", "nivel": "N4", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-niwa", "kanji": "庭", "kana": "にわ", "romaji": "niwa", "pt": "jardim", "nivel": "N4", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-hana", "kanji": "花", "kana": "はな", "romaji": "hana", "pt": "flor", "nivel": "N4", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-gogo", "kanji": "午後", "kana": "ごご", "romaji": "gogo", "pt": "tarde", "nivel": "N4", "aula": 3, "tags": ["tempo"] },
-    { "id": "a3-ryouri", "kanji": "料理", "kana": "りょうり", "romaji": "ryouri", "pt": "comida / culinária", "nivel": "N4", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-tanoshii", "kanji": "楽しい", "kana": "たのしい", "romaji": "tanoshii", "pt": "divertido", "nivel": "N4", "aula": 3, "tags": ["adjetivos"] },
-    { "id": "a3-jikan", "kanji": "時間", "kana": "じかん", "romaji": "jikan", "pt": "tempo / hora", "nivel": "N4", "aula": 3, "tags": ["tempo"] },
-
-    { "id": "a3-isogashii", "kanji": "忙しい", "kana": "いそがしい", "romaji": "isogashii", "pt": "ocupado", "nivel": "N3", "aula": 3, "tags": ["adjetivos"] },
-    { "id": "a3-shuumatsu", "kanji": "週末", "kana": "しゅうまつ", "romaji": "shuumatsu", "pt": "fim de semana", "nivel": "N3", "aula": 3, "tags": ["tempo"] },
-    { "id": "a3-shokuji", "kanji": "食事", "kana": "しょくじ", "romaji": "shokuji", "pt": "refeição", "nivel": "N3", "aula": 3, "tags": ["cotidiano"] },
-    { "id": "a3-taisetsu", "kanji": "大切", "kana": "たいせつ", "romaji": "taisetsu", "pt": "importante / precioso", "nivel": "N3", "aula": 3, "tags": ["adjetivos"] },
-    { "id": "a3-kiku", "kanji": "聞く", "kana": "きく", "romaji": "kiku", "pt": "ouvir / perguntar", "nivel": "N3", "aula": 3, "tags": ["verbos"] }
+    {
+      "id": "a3-chichi",
+      "kanji": "父",
+      "kana": "ちち",
+      "romaji": "chichi",
+      "pt": "pai (humilde)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "a3-otousan",
+      "kanji": "お父さん",
+      "kana": "おとうさん",
+      "romaji": "otousan",
+      "pt": "pai (respeitoso)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "a3-haha",
+      "kanji": "母",
+      "kana": "はは",
+      "romaji": "haha",
+      "pt": "mãe (humilde)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "a3-okaasan",
+      "kanji": "お母さん",
+      "kana": "おかあさん",
+      "romaji": "okaasan",
+      "pt": "mãe (respeitosa)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "a3-ani",
+      "kanji": "兄",
+      "kana": "あに",
+      "romaji": "ani",
+      "pt": "irmão mais velho (humilde)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "a3-oniisan",
+      "kanji": "お兄さん",
+      "kana": "おにいさん",
+      "romaji": "oniisan",
+      "pt": "irmão mais velho (respeitoso)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "a3-ane",
+      "kanji": "姉",
+      "kana": "あね",
+      "romaji": "ane",
+      "pt": "irmã mais velha (humilde)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "a3-oneesan",
+      "kanji": "お姉さん",
+      "kana": "おねえさん",
+      "romaji": "oneesan",
+      "pt": "irmã mais velha (respeitosa)",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "a3-otouto",
+      "kanji": "弟",
+      "kana": "おとうと",
+      "romaji": "otouto",
+      "pt": "irmão mais novo",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "a3-imouto",
+      "kanji": "妹",
+      "kana": "いもうと",
+      "romaji": "imouto",
+      "pt": "irmã mais nova",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "a3-sofu",
+      "kanji": "祖父",
+      "kana": "そふ",
+      "romaji": "sofu",
+      "pt": "avô (humilde)",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👴"
+    },
+    {
+      "id": "a3-sobo",
+      "kanji": "祖母",
+      "kana": "そぼ",
+      "romaji": "sobo",
+      "pt": "avó (humilde)",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👵"
+    },
+    {
+      "id": "a3-otto",
+      "kanji": "夫",
+      "kana": "おっと",
+      "romaji": "otto",
+      "pt": "marido",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🤵"
+    },
+    {
+      "id": "a3-tsuma",
+      "kanji": "妻",
+      "kana": "つま",
+      "romaji": "tsuma",
+      "pt": "esposa",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👰"
+    },
+    {
+      "id": "a3-ie",
+      "kanji": "家",
+      "kana": "いえ",
+      "romaji": "ie",
+      "pt": "casa",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "a3-gakkou",
+      "kanji": "学校",
+      "kana": "がっこう",
+      "romaji": "gakkou",
+      "pt": "escola",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "a3-gohan",
+      "kanji": "ご飯",
+      "kana": "ごはん",
+      "romaji": "gohan",
+      "pt": "refeição / arroz",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "a3-mainichi",
+      "kanji": "毎日",
+      "kana": "まいにち",
+      "romaji": "mainichi",
+      "pt": "todos os dias",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "a3-ikimasu",
+      "kanji": "行きます",
+      "kana": "いきます",
+      "romaji": "ikimasu",
+      "pt": "ir",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "verbos"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "a3-mimasu",
+      "kanji": "見ます",
+      "kana": "みます",
+      "romaji": "mimasu",
+      "pt": "ver",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "verbos"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "a3-suki",
+      "kanji": "好き",
+      "kana": "すき",
+      "romaji": "suki",
+      "pt": "gostar",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "adjetivos"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "a3-isshoni",
+      "kanji": "一緒に",
+      "kana": "いっしょに",
+      "romaji": "isshoni",
+      "pt": "junto(s)",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "a3-niwa",
+      "kanji": "庭",
+      "kana": "にわ",
+      "romaji": "niwa",
+      "pt": "jardim",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "a3-hana",
+      "kanji": "花",
+      "kana": "はな",
+      "romaji": "hana",
+      "pt": "flor",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "a3-gogo",
+      "kanji": "午後",
+      "kana": "ごご",
+      "romaji": "gogo",
+      "pt": "tarde",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "tempo"
+      ],
+      "emoji": "🕒"
+    },
+    {
+      "id": "a3-ryouri",
+      "kanji": "料理",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "comida / culinária",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "a3-tanoshii",
+      "kanji": "楽しい",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "adjetivos"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "a3-jikan",
+      "kanji": "時間",
+      "kana": "じかん",
+      "romaji": "jikan",
+      "pt": "tempo / hora",
+      "nivel": "N4",
+      "aula": 3,
+      "tags": [
+        "tempo"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "a3-isogashii",
+      "kanji": "忙しい",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "adjetivos"
+      ],
+      "emoji": "😓"
+    },
+    {
+      "id": "a3-shuumatsu",
+      "kanji": "週末",
+      "kana": "しゅうまつ",
+      "romaji": "shuumatsu",
+      "pt": "fim de semana",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "tempo"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "a3-shokuji",
+      "kanji": "食事",
+      "kana": "しょくじ",
+      "romaji": "shokuji",
+      "pt": "refeição",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "cotidiano"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "a3-taisetsu",
+      "kanji": "大切",
+      "kana": "たいせつ",
+      "romaji": "taisetsu",
+      "pt": "importante / precioso",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "adjetivos"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "a3-kiku",
+      "kanji": "聞く",
+      "kana": "きく",
+      "romaji": "kiku",
+      "pt": "ouvir / perguntar",
+      "nivel": "N3",
+      "aula": 3,
+      "tags": [
+        "verbos"
+      ],
+      "emoji": "👂"
+    }
   ],
   "frases": [
     {
@@ -45,7 +438,12 @@
       "template": "私の家族は{0}です。",
       "furigana": "わたしのかぞくは{0}です。",
       "resposta": "五人",
-      "opcoes": ["五人", "先生", "医者", "学生"],
+      "opcoes": [
+        "五人",
+        "先生",
+        "医者",
+        "学生"
+      ],
       "pt": "Minha família tem cinco pessoas.",
       "romaji": "Watashi no kazoku wa gonin desu.",
       "aula": 3
@@ -55,7 +453,12 @@
       "template": "私は友達{0}学校へ行きます。",
       "furigana": "わたしはともだち{0}がっこうへいきます。",
       "resposta": "と",
-      "opcoes": ["と", "も", "を", "は"],
+      "opcoes": [
+        "と",
+        "も",
+        "を",
+        "は"
+      ],
       "pt": "Vou à escola com um amigo.",
       "romaji": "Watashi wa tomodachi to gakkou e ikimasu.",
       "aula": 3
@@ -65,7 +468,12 @@
       "template": "私{0}学生です。",
       "furigana": "わたし{0}がくせいです。",
       "resposta": "も",
-      "opcoes": ["も", "と", "を", "か"],
+      "opcoes": [
+        "も",
+        "と",
+        "を",
+        "か"
+      ],
       "pt": "Eu também sou estudante.",
       "romaji": "Watashi mo gakusei desu.",
       "aula": 3
@@ -75,7 +483,12 @@
       "template": "本{0}読みます。",
       "furigana": "ほん{0}よみます。",
       "resposta": "を",
-      "opcoes": ["を", "と", "も", "が"],
+      "opcoes": [
+        "を",
+        "と",
+        "も",
+        "が"
+      ],
       "pt": "Leio um livro.",
       "romaji": "Hon o yomimasu.",
       "aula": 3
@@ -87,21 +500,27 @@
       "titulo": "Partícula と — companhia, ligação, citação",
       "aula": 3,
       "explicacao_pt": "と indica companhia ('com'), liga substantivos numa lista completa ('e'), marca citação (「...」と言いました) e resultado natural (…と, quando X então Y).",
-      "exemplos": ["a3-frase-to"]
+      "exemplos": [
+        "a3-frase-to"
+      ]
     },
     {
       "id": "a3-mo",
       "titulo": "Partícula も — também",
       "aula": 3,
       "explicacao_pt": "も substitui は/を para dizer 'também'. Pode combinar com に/へ/で (にも, へも, でも). Atenção: でも no início de frase é conjunção ('mas').",
-      "exemplos": ["a3-frase-mo"]
+      "exemplos": [
+        "a3-frase-mo"
+      ]
     },
     {
       "id": "a3-o",
       "titulo": "Partícula を — objeto direto",
       "aula": 3,
       "explicacao_pt": "を marca o objeto direto da ação (本を読みます). Também indica percurso (公園を歩きます) e ponto de saída (家を出ます).",
-      "exemplos": ["a3-frase-o"]
+      "exemplos": [
+        "a3-frase-o"
+      ]
     }
   ]
 }

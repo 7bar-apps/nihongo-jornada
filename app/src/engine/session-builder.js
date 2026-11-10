@@ -65,6 +65,11 @@ function tiposPara(item) {
   return t;
 }
 
+// Itens nunca estudados (sem card no progresso), para a fase de ensino. Puro.
+export function selectNewItems(items, state, cap) {
+  return items.filter((it) => it.pt && !state.cards[it.id]).slice(0, cap);
+}
+
 export function buildSession(items, frases, state, now, { length = 12, rng = Math.random } = {}) {
   const validos = items.filter((it) => it.pt && palavra(it));
   const priorizados = ordenarPorSrs(validos, state).slice(0, length);

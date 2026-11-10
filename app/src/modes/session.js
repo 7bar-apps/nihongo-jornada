@@ -1,26 +1,72 @@
-// Sessão de prática MISTURADA. Monta a sequência pelo motor puro e renderiza
-// cada desafio conforme o tipo (mcq / fill / flash).
-import { buildSession } from '../engine/session-builder.js';
+// Sessão de prática. Começa ENSINANDO as palavras novas (emoji + furigana +
+// áudio) e depois entra na prática MISTURADA. Furigana aparece em cima do kanji
+// em todas as telas, menos quando a leitura é a própria resposta.
+import { buildSession, selectNewItems } from '../engine/session-builder.js';
 import { recordResult } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
+import { ruby } from '../ui/ruby.js';
+import { speakWordAndMeaning, speakSequence } from '../ui/speak.js';
 
 const LENGTH = 12;
+const TEACH_CAP = 6;
 
 export function mountSession(container, { aulaId }, deps) {
   const aula = deps.ctx.content.aula(aulaId);
   const items = deps.ctx.content.byAula(aulaId);
   const frases = (aula && aula.frases) || [];
+  const byId = (id) => deps.ctx.content.byId(id);
+  const romajiOn = deps.ctx.progress.settings.romaji;
+
+  // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
+  const readingMap = {};
+  for (const it of items) {
+    const w = it.kanji || it.kana;
+    if (it.kana) readingMap[w] = it.kana;
+  }
+  const rubyWord = (w) => ruby(w, readingMap[w]);
+
+  const teachList = selectNewItems(items, deps.ctx.progress, TEACH_CAP);
   const desafios = buildSession(items, frases, deps.ctx.progress, Date.now(), { length: LENGTH });
 
-  if (desafios.length === 0) {
+  if (desafios.length === 0 && teachList.length === 0) {
     container.innerHTML = `<p class="aviso">Esta aula ainda não tem conteúdo para praticar.</p>
       <p><a class="btn secundario" href="#/">Início</a></p>`;
     return;
   }
 
-  let index = 0;
   let acertos = 0;
 
+  // ---------- FASE 1: ENSINO ----------
+  let teachIndex = 0;
+  function teach() {
+    if (teachIndex >= teachList.length) return praticar();
+    const it = teachList[teachIndex];
+    const frente = it.kanji || it.kana;
+    container.innerHTML = `
+      <header class="topo">
+        <a class="voltar" href="#/">‹ Sair</a>
+        <p class="sub">Aprendendo ${teachIndex + 1} de ${teachList.length}</p>
+      </header>
+      <div class="ensino">
+        <div class="ensino-emoji">${it.emoji || '📘'}</div>
+        <div class="ensino-palavra">${ruby(frente, frente !== it.kana ? it.kana : null)}</div>
+        ${romajiOn && it.romaji ? `<div class="ensino-romaji">${it.romaji}</div>` : ''}
+        <div class="ensino-pt">${it.pt}</div>
+        <button class="btn secundario" id="ouvir">🔊 Ouvir de novo</button>
+      </div>
+      <div class="acoes-centro"><button class="btn" id="continuar">Continuar →</button></div>`;
+
+    const falar = () => speakWordAndMeaning(it.kana, it.pt);
+    falar(); // fala automaticamente ao mostrar
+    container.querySelector('#ouvir').addEventListener('click', falar);
+    container.querySelector('#continuar').addEventListener('click', () => {
+      teachIndex += 1;
+      teach();
+    });
+  }
+
+  // ---------- FASE 2: PRÁTICA MISTURADA ----------
+  let index = 0;
   function cabecalho() {
     const pct = Math.round((index / desafios.length) * 100);
     return `
@@ -43,32 +89,53 @@ export function mountSession(container, { aulaId }, deps) {
     else tela();
   }
 
+  function praticar() {
+    index = 0;
+    if (desafios.length === 0) return fim();
+    tela();
+  }
+
   function tela() {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     return telaEscolha(d);
   }
 
-  // mcq e fill compartilham a grade de opções.
-  function telaEscolha(d) {
-    const promptHtml =
-      d.kind === 'fill'
-        ? `<div class="frase-jp" id="frase">${renderPrompt(d.template)}</div>
-           ${d.furigana ? `<div class="frase-furi">${renderPrompt(d.furigana)}</div>` : ''}
-           ${d.pt ? `<div class="frase-pt">${d.pt}</div>` : ''}`
-        : `<div class="pergunta">${d.enunciado}</div>
-           <div class="frase-jp">${d.prompt}</div>`;
+  // Monta o enunciado conforme o tipo, aplicando furigana onde cabe.
+  function promptHtmlDe(d) {
+    if (d.kind === 'fill') {
+      return `<div class="frase-jp" id="frase">${renderPrompt(d.template)}</div>
+        ${d.furigana ? `<div class="frase-furi">${renderPrompt(d.furigana)}</div>` : ''}
+        ${d.pt ? `<div class="frase-pt">${d.pt}</div>` : ''}`;
+    }
+    // mcq: jp-pt mostra a palavra com furigana; reading NÃO (a leitura é a resposta)
+    let promptHtml;
+    if (d.lado === 'jp-pt') {
+      const it = byId(d.itemId);
+      promptHtml = `<div class="frase-jp">${it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : d.prompt}</div>`;
+    } else if (d.lado === 'reading') {
+      promptHtml = `<div class="frase-jp">${d.prompt}</div>`; // sem furigana de propósito
+    } else {
+      promptHtml = `<div class="frase-jp">${d.prompt}</div>`; // pt-jp: prompt é português
+    }
+    return `<div class="pergunta">${d.enunciado}</div>${promptHtml}`;
+  }
 
+  function telaEscolha(d) {
     container.innerHTML = `
       ${cabecalho()}
-      <div class="enunciado">${promptHtml}</div>
+      <div class="enunciado">${promptHtmlDe(d)}</div>
       <div class="opcoes-grade" id="opcoes"></div>`;
 
     const grade = container.querySelector('#opcoes');
+    // Nas opções em japonês (pt-jp) pomos furigana; nas demais, texto simples.
+    const comFurigana = d.kind === 'mcq' && d.lado === 'pt-jp';
+
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
-      b.textContent = op;
+      if (comFurigana) b.innerHTML = rubyWord(op);
+      else b.textContent = op;
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.dataset.respondido = '1';
@@ -82,19 +149,21 @@ export function mountSession(container, { aulaId }, deps) {
           }
         } else {
           b.classList.add('erro');
-          [...grade.children].find((el) => el.textContent === d.resposta)?.classList.add('ok');
+          [...grade.children].find((el) => (el.textContent || '').trim() === d.resposta)?.classList.add('ok');
         }
-        setTimeout(proximo, correct ? 650 : 1000);
+        setTimeout(proximo, correct ? 650 : 1050);
       });
       grade.appendChild(b);
     });
   }
 
   function telaFlash(d) {
+    const it = byId(d.itemId);
+    const frenteHtml = it ? ruby(d.frente, d.frente !== it.kana ? it.kana : null) : d.frente;
     container.innerHTML = `
       ${cabecalho()}
       <div class="flash" id="flash">
-        <div class="flash-frente">${d.frente}</div>
+        <div class="flash-frente">${frenteHtml}</div>
         <div class="flash-verso oculto">${d.verso}</div>
         <p class="dica" id="dica">toque para revelar</p>
       </div>
@@ -108,6 +177,7 @@ export function mountSession(container, { aulaId }, deps) {
       container.querySelector('.flash-verso').classList.remove('oculto');
       container.querySelector('#dica').classList.add('oculto');
       container.querySelector('#acoes').classList.remove('oculto');
+      if (it) speakSequence([{ text: it.kana, lang: 'ja-JP' }]);
     });
     const responder = (correct) => { registrar(d.itemId, correct); proximo(); };
     container.querySelector('#acertei').addEventListener('click', () => responder(true));
@@ -115,7 +185,7 @@ export function mountSession(container, { aulaId }, deps) {
   }
 
   function fim() {
-    const pct = Math.round((acertos / desafios.length) * 100);
+    const pct = desafios.length ? Math.round((acertos / desafios.length) * 100) : 0;
     container.innerHTML = `
       <div class="fim">
         <h1>よくできました！</h1>
@@ -127,5 +197,6 @@ export function mountSession(container, { aulaId }, deps) {
       </div>`;
   }
 
-  tela();
+  // Começa ensinando (se houver novos) e depois pratica.
+  teach();
 }
