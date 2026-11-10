@@ -32,7 +32,10 @@ export function mountHome(container, _params, deps) {
       <h1>${index.titulo || 'Nihongo'}</h1>
       <p class="sub">Escolha uma aula para estudar</p>
     </div>
-    <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>`;
+    <div class="topo-acoes">
+      <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
+      <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
+    </div>`;
   container.appendChild(header);
 
   const list = document.createElement('div');

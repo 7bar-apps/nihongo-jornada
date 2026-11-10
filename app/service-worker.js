@@ -16,6 +16,7 @@ const CORE = [
   './src/ui/home.js',
   './src/ui/aula-menu.js',
   './src/ui/settings.js',
+  './src/ui/stats.js',
   './src/ui/labels.js',
   './src/modes/match.js',
   './src/modes/flashcards.js',
