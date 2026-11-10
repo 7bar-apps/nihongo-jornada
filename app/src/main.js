@@ -5,6 +5,7 @@ import { createRouter } from './router.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { mountHome } from './ui/home.js';
 import { mountAulaMenu } from './ui/aula-menu.js';
+import { mountSettings } from './ui/settings.js';
 
 const app = document.getElementById('app');
 
@@ -34,6 +35,7 @@ async function boot() {
   const router = createRouter(
     [
       { pattern: '/', handler: mountHome },
+      { pattern: '/ajustes', handler: mountSettings },
       { pattern: '/aula/:id', handler: mountAulaMenu },
       { pattern: '/exercicio/:aula/:tipo', handler: renderExercise },
     ],
