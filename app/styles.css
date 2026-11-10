@@ -121,6 +121,21 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
 .fim { text-align: center; margin-top: 40px; display: grid; gap: 12px; }
 .fim .btn { margin: 4px; }
 
+/* Furigana (ruby) */
+ruby rt { font-size: 0.5em; color: var(--muted); font-weight: 600; user-select: none; }
+
+/* Fase de ensino */
+.ensino {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 28px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 10px; justify-items: center;
+}
+.ensino-emoji { font-size: 4.5rem; line-height: 1; }
+.ensino-palavra { font-size: 3rem; font-weight: 800; line-height: 1.5; }
+.ensino-romaji { color: var(--muted); font-size: 1rem; }
+.ensino-pt { font-size: 1.4rem; font-weight: 600; }
+.acoes-centro { display: flex; justify-content: center; }
+.acoes-centro .btn { min-width: 60%; }
+
 /* Completar frase / Quiz */
 .enunciado { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 24px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 8px; }
