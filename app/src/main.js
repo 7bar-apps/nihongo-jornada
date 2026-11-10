@@ -6,6 +6,7 @@ import { loadProgress, saveProgress } from './storage.js';
 import { mountHome } from './ui/home.js';
 import { mountAulaMenu } from './ui/aula-menu.js';
 import { mountSettings } from './ui/settings.js';
+import { mountStats } from './ui/stats.js';
 
 const app = document.getElementById('app');
 
@@ -36,6 +37,7 @@ async function boot() {
     [
       { pattern: '/', handler: mountHome },
       { pattern: '/ajustes', handler: mountSettings },
+      { pattern: '/progresso', handler: mountStats },
       { pattern: '/aula/:id', handler: mountAulaMenu },
       { pattern: '/exercicio/:aula/:tipo', handler: renderExercise },
     ],
