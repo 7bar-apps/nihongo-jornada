@@ -1,0 +1,278 @@
+[
+  {
+    "id": "num-0",
+    "valor": 0,
+    "kana": "ぜろ",
+    "romaji": "zero"
+  },
+  {
+    "id": "num-1",
+    "valor": 1,
+    "kana": "いち",
+    "romaji": "ichi"
+  },
+  {
+    "id": "num-2",
+    "valor": 2,
+    "kana": "に",
+    "romaji": "ni"
+  },
+  {
+    "id": "num-3",
+    "valor": 3,
+    "kana": "さん",
+    "romaji": "san"
+  },
+  {
+    "id": "num-4",
+    "valor": 4,
+    "kana": "よん",
+    "romaji": "yon"
+  },
+  {
+    "id": "num-5",
+    "valor": 5,
+    "kana": "ご",
+    "romaji": "go"
+  },
+  {
+    "id": "num-6",
+    "valor": 6,
+    "kana": "ろく",
+    "romaji": "roku"
+  },
+  {
+    "id": "num-7",
+    "valor": 7,
+    "kana": "なな",
+    "romaji": "nana"
+  },
+  {
+    "id": "num-8",
+    "valor": 8,
+    "kana": "はち",
+    "romaji": "hachi"
+  },
+  {
+    "id": "num-9",
+    "valor": 9,
+    "kana": "きゅう",
+    "romaji": "kyuu"
+  },
+  {
+    "id": "num-10",
+    "valor": 10,
+    "kana": "じゅう",
+    "romaji": "juu"
+  },
+  {
+    "id": "num-20",
+    "valor": 20,
+    "kana": "にじゅう",
+    "romaji": "nijuu"
+  },
+  {
+    "id": "num-30",
+    "valor": 30,
+    "kana": "さんじゅう",
+    "romaji": "sanjuu"
+  },
+  {
+    "id": "num-40",
+    "valor": 40,
+    "kana": "よんじゅう",
+    "romaji": "yonjuu"
+  },
+  {
+    "id": "num-50",
+    "valor": 50,
+    "kana": "ごじゅう",
+    "romaji": "gojuu"
+  },
+  {
+    "id": "num-60",
+    "valor": 60,
+    "kana": "ろくじゅう",
+    "romaji": "rokujuu"
+  },
+  {
+    "id": "num-70",
+    "valor": 70,
+    "kana": "ななじゅう",
+    "romaji": "nanajuu"
+  },
+  {
+    "id": "num-80",
+    "valor": 80,
+    "kana": "はちじゅう",
+    "romaji": "hachijuu"
+  },
+  {
+    "id": "num-90",
+    "valor": 90,
+    "kana": "きゅうじゅう",
+    "romaji": "kyuujuu"
+  },
+  {
+    "id": "num-100",
+    "valor": 100,
+    "kana": "ひゃく",
+    "romaji": "hyaku"
+  },
+  {
+    "id": "num-200",
+    "valor": 200,
+    "kana": "にひゃく",
+    "romaji": "nihyaku"
+  },
+  {
+    "id": "num-300",
+    "valor": 300,
+    "kana": "さんびゃく",
+    "romaji": "sanbyaku"
+  },
+  {
+    "id": "num-400",
+    "valor": 400,
+    "kana": "よんひゃく",
+    "romaji": "yonhyaku"
+  },
+  {
+    "id": "num-500",
+    "valor": 500,
+    "kana": "ごひゃく",
+    "romaji": "gohyaku"
+  },
+  {
+    "id": "num-600",
+    "valor": 600,
+    "kana": "ろっぴゃく",
+    "romaji": "roppyaku"
+  },
+  {
+    "id": "num-700",
+    "valor": 700,
+    "kana": "ななひゃく",
+    "romaji": "nanahyaku"
+  },
+  {
+    "id": "num-800",
+    "valor": 800,
+    "kana": "はっぴゃく",
+    "romaji": "happyaku"
+  },
+  {
+    "id": "num-900",
+    "valor": 900,
+    "kana": "きゅうひゃく",
+    "romaji": "kyuuhyaku"
+  },
+  {
+    "id": "num-1000",
+    "valor": 1000,
+    "kana": "せん",
+    "romaji": "sen"
+  },
+  {
+    "id": "num-2000",
+    "valor": 2000,
+    "kana": "にせん",
+    "romaji": "nisen"
+  },
+  {
+    "id": "num-3000",
+    "valor": 3000,
+    "kana": "さんぜん",
+    "romaji": "sanzen"
+  },
+  {
+    "id": "num-4000",
+    "valor": 4000,
+    "kana": "よんせん",
+    "romaji": "yonsen"
+  },
+  {
+    "id": "num-5000",
+    "valor": 5000,
+    "kana": "ごせん",
+    "romaji": "gosen"
+  },
+  {
+    "id": "num-6000",
+    "valor": 6000,
+    "kana": "ろくせん",
+    "romaji": "rokusen"
+  },
+  {
+    "id": "num-7000",
+    "valor": 7000,
+    "kana": "ななせん",
+    "romaji": "nanasen"
+  },
+  {
+    "id": "num-8000",
+    "valor": 8000,
+    "kana": "はっせん",
+    "romaji": "hassen"
+  },
+  {
+    "id": "num-9000",
+    "valor": 9000,
+    "kana": "きゅうせん",
+    "romaji": "kyuusen"
+  },
+  {
+    "id": "num-10000",
+    "valor": 10000,
+    "kana": "いちまん",
+    "romaji": "ichiman"
+  },
+  {
+    "id": "num-20000",
+    "valor": 20000,
+    "kana": "にまん",
+    "romaji": "niman"
+  },
+  {
+    "id": "num-30000",
+    "valor": 30000,
+    "kana": "さんまん",
+    "romaji": "sanman"
+  },
+  {
+    "id": "num-40000",
+    "valor": 40000,
+    "kana": "よんまん",
+    "romaji": "yonman"
+  },
+  {
+    "id": "num-50000",
+    "valor": 50000,
+    "kana": "ごまん",
+    "romaji": "goman"
+  },
+  {
+    "id": "num-60000",
+    "valor": 60000,
+    "kana": "ろくまん",
+    "romaji": "rokuman"
+  },
+  {
+    "id": "num-70000",
+    "valor": 70000,
+    "kana": "ななまん",
+    "romaji": "nanaman"
+  },
+  {
+    "id": "num-80000",
+    "valor": 80000,
+    "kana": "はちまん",
+    "romaji": "hachiman"
+  },
+  {
+    "id": "num-90000",
+    "valor": 90000,
+    "kana": "きゅうまん",
+    "romaji": "kyuuman"
+  }
+]

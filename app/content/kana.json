@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "hira-a",
+    "char": "あ",
+    "romaji": "a",
+    "tipo": "hiragana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "kata-a",
+    "char": "ア",
+    "romaji": "a",
+    "tipo": "katakana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "hira-i",
+    "char": "い",
+    "romaji": "i",
+    "tipo": "hiragana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "kata-i",
+    "char": "イ",
+    "romaji": "i",
+    "tipo": "katakana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "hira-u",
+    "char": "う",
+    "romaji": "u",
+    "tipo": "hiragana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "kata-u",
+    "char": "ウ",
+    "romaji": "u",
+    "tipo": "katakana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "hira-e",
+    "char": "え",
+    "romaji": "e",
+    "tipo": "hiragana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "kata-e",
+    "char": "エ",
+    "romaji": "e",
+    "tipo": "katakana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "hira-o",
+    "char": "お",
+    "romaji": "o",
+    "tipo": "hiragana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "kata-o",
+    "char": "オ",
+    "romaji": "o",
+    "tipo": "katakana",
+    "grupo": "vogais"
+  },
+  {
+    "id": "hira-ka",
+    "char": "か",
+    "romaji": "ka",
+    "tipo": "hiragana",
+    "grupo": "k"
+  },
+  {
+    "id": "kata-ka",
+    "char": "カ",
+    "romaji": "ka",
+    "tipo": "katakana",
+    "grupo": "k"
+  },
+  {
+    "id": "hira-ki",
+    "char": "き",
+    "romaji": "ki",
+    "tipo": "hiragana",
+    "grupo": "k"
+  },
+  {
+    "id": "kata-ki",
+    "char": "キ",
+    "romaji": "ki",
+    "tipo": "katakana",
+    "grupo": "k"
+  },
+  {
+    "id": "hira-ku",
+    "char": "く",
+    "romaji": "ku",
+    "tipo": "hiragana",
+    "grupo": "k"
+  },
+  {
+    "id": "kata-ku",
+    "char": "ク",
+    "romaji": "ku",
+    "tipo": "katakana",
+    "grupo": "k"
+  },
+  {
+    "id": "hira-ke",
+    "char": "け",
+    "romaji": "ke",
+    "tipo": "hiragana",
+    "grupo": "k"
+  },
+  {
+    "id": "kata-ke",
+    "char": "ケ",
+    "romaji": "ke",
+    "tipo": "katakana",
+    "grupo": "k"
+  },
+  {
+    "id": "hira-ko",
+    "char": "こ",
+    "romaji": "ko",
+    "tipo": "hiragana",
+    "grupo": "k"
+  },
+  {
+    "id": "kata-ko",
+    "char": "コ",
+    "romaji": "ko",
+    "tipo": "katakana",
+    "grupo": "k"
+  },
+  {
+    "id": "hira-sa",
+    "char": "さ",
+    "romaji": "sa",
+    "tipo": "hiragana",
+    "grupo": "s"
+  },
+  {
+    "id": "kata-sa",
+    "char": "サ",
+    "romaji": "sa",
+    "tipo": "katakana",
+    "grupo": "s"
+  },
+  {
+    "id": "hira-shi",
+    "char": "し",
+    "romaji": "shi",
+    "tipo": "hiragana",
+    "grupo": "s"
+  },
+  {
+    "id": "kata-shi",
+    "char": "シ",
+    "romaji": "shi",
+    "tipo": "katakana",
+    "grupo": "s"
+  },
+  {
+    "id": "hira-su",
+    "char": "す",
+    "romaji": "su",
+    "tipo": "hiragana",
+    "grupo": "s"
+  },
+  {
+    "id": "kata-su",
+    "char": "ス",
+    "romaji": "su",
+    "tipo": "katakana",
+    "grupo": "s"
+  },
+  {
+    "id": "hira-se",
+    "char": "せ",
+    "romaji": "se",
+    "tipo": "hiragana",
+    "grupo": "s"
+  },
+  {
+    "id": "kata-se",
+    "char": "セ",
+    "romaji": "se",
+    "tipo": "katakana",
+    "grupo": "s"
+  },
+  {
+    "id": "hira-so",
+    "char": "そ",
+    "romaji": "so",
+    "tipo": "hiragana",
+    "grupo": "s"
+  },
+  {
+    "id": "kata-so",
+    "char": "ソ",
+    "romaji": "so",
+    "tipo": "katakana",
+    "grupo": "s"
+  },
+  {
+    "id": "hira-ta",
+    "char": "た",
+    "romaji": "ta",
+    "tipo": "hiragana",
+    "grupo": "t"
+  },
+  {
+    "id": "kata-ta",
+    "char": "タ",
+    "romaji": "ta",
+    "tipo": "katakana",
+    "grupo": "t"
+  },
+  {
+    "id": "hira-chi",
+    "char": "ち",
+    "romaji": "chi",
+    "tipo": "hiragana",
+    "grupo": "t"
+  },
+  {
+    "id": "kata-chi",
+    "char": "チ",
+    "romaji": "chi",
+    "tipo": "katakana",
+    "grupo": "t"
+  },
+  {
+    "id": "hira-tsu",
+    "char": "つ",
+    "romaji": "tsu",
+    "tipo": "hiragana",
+    "grupo": "t"
+  },
+  {
+    "id": "kata-tsu",
+    "char": "ツ",
+    "romaji": "tsu",
+    "tipo": "katakana",
+    "grupo": "t"
+  },
+  {
+    "id": "hira-te",
+    "char": "て",
+    "romaji": "te",
+    "tipo": "hiragana",
+    "grupo": "t"
+  },
+  {
+    "id": "kata-te",
+    "char": "テ",
+    "romaji": "te",
+    "tipo": "katakana",
+    "grupo": "t"
+  },
+  {
+    "id": "hira-to",
+    "char": "と",
+    "romaji": "to",
+    "tipo": "hiragana",
+    "grupo": "t"
+  },
+  {
+    "id": "kata-to",
+    "char": "ト",
+    "romaji": "to",
+    "tipo": "katakana",
+    "grupo": "t"
+  },
+  {
+    "id": "hira-na",
+    "char": "な",
+    "romaji": "na",
+    "tipo": "hiragana",
+    "grupo": "n"
+  },
+  {
+    "id": "kata-na",
+    "char": "ナ",
+    "romaji": "na",
+    "tipo": "katakana",
+    "grupo": "n"
+  },
+  {
+    "id": "hira-ni",
+    "char": "に",
+    "romaji": "ni",
+    "tipo": "hiragana",
+    "grupo": "n"
+  },
+  {
+    "id": "kata-ni",
+    "char": "ニ",
+    "romaji": "ni",
+    "tipo": "katakana",
+    "grupo": "n"
+  },
+  {
+    "id": "hira-nu",
+    "char": "ぬ",
+    "romaji": "nu",
+    "tipo": "hiragana",
+    "grupo": "n"
+  },
+  {
+    "id": "kata-nu",
+    "char": "ヌ",
+    "romaji": "nu",
+    "tipo": "katakana",
+    "grupo": "n"
+  },
+  {
+    "id": "hira-ne",
+    "char": "ね",
+    "romaji": "ne",
+    "tipo": "hiragana",
+    "grupo": "n"
+  },
+  {
+    "id": "kata-ne",
+    "char": "ネ",
+    "romaji": "ne",
+    "tipo": "katakana",
+    "grupo": "n"
+  },
+  {
+    "id": "hira-no",
+    "char": "の",
+    "romaji": "no",
+    "tipo": "hiragana",
+    "grupo": "n"
+  },
+  {
+    "id": "kata-no",
+    "char": "ノ",
+    "romaji": "no",
+    "tipo": "katakana",
+    "grupo": "n"
+  },
+  {
+    "id": "hira-ha",
+    "char": "は",
+    "romaji": "ha",
+    "tipo": "hiragana",
+    "grupo": "h"
+  },
+  {
+    "id": "kata-ha",
+    "char": "ハ",
+    "romaji": "ha",
+    "tipo": "katakana",
+    "grupo": "h"
+  },
+  {
+    "id": "hira-hi",
+    "char": "ひ",
+    "romaji": "hi",
+    "tipo": "hiragana",
+    "grupo": "h"
+  },
+  {
+    "id": "kata-hi",
+    "char": "ヒ",
+    "romaji": "hi",
+    "tipo": "katakana",
+    "grupo": "h"
+  },
+  {
+    "id": "hira-fu",
+    "char": "ふ",
+    "romaji": "fu",
+    "tipo": "hiragana",
+    "grupo": "h"
+  },
+  {
+    "id": "kata-fu",
+    "char": "フ",
+    "romaji": "fu",
+    "tipo": "katakana",
+    "grupo": "h"
+  },
+  {
+    "id": "hira-he",
+    "char": "へ",
+    "romaji": "he",
+    "tipo": "hiragana",
+    "grupo": "h"
+  },
+  {
+    "id": "kata-he",
+    "char": "ヘ",
+    "romaji": "he",
+    "tipo": "katakana",
+    "grupo": "h"
+  },
+  {
+    "id": "hira-ho",
+    "char": "ほ",
+    "romaji": "ho",
+    "tipo": "hiragana",
+    "grupo": "h"
+  },
+  {
+    "id": "kata-ho",
+    "char": "ホ",
+    "romaji": "ho",
+    "tipo": "katakana",
+    "grupo": "h"
+  },
+  {
+    "id": "hira-ma",
+    "char": "ま",
+    "romaji": "ma",
+    "tipo": "hiragana",
+    "grupo": "m"
+  },
+  {
+    "id": "kata-ma",
+    "char": "マ",
+    "romaji": "ma",
+    "tipo": "katakana",
+    "grupo": "m"
+  },
+  {
+    "id": "hira-mi",
+    "char": "み",
+    "romaji": "mi",
+    "tipo": "hiragana",
+    "grupo": "m"
+  },
+  {
+    "id": "kata-mi",
+    "char": "ミ",
+    "romaji": "mi",
+    "tipo": "katakana",
+    "grupo": "m"
+  },
+  {
+    "id": "hira-mu",
+    "char": "む",
+    "romaji": "mu",
+    "tipo": "hiragana",
+    "grupo": "m"
+  },
+  {
+    "id": "kata-mu",
+    "char": "ム",
+    "romaji": "mu",
+    "tipo": "katakana",
+    "grupo": "m"
+  },
+  {
+    "id": "hira-me",
+    "char": "め",
+    "romaji": "me",
+    "tipo": "hiragana",
+    "grupo": "m"
+  },
+  {
+    "id": "kata-me",
+    "char": "メ",
+    "romaji": "me",
+    "tipo": "katakana",
+    "grupo": "m"
+  },
+  {
+    "id": "hira-mo",
+    "char": "も",
+    "romaji": "mo",
+    "tipo": "hiragana",
+    "grupo": "m"
+  },
+  {
+    "id": "kata-mo",
+    "char": "モ",
+    "romaji": "mo",
+    "tipo": "katakana",
+    "grupo": "m"
+  },
+  {
+    "id": "hira-ya",
+    "char": "や",
+    "romaji": "ya",
+    "tipo": "hiragana",
+    "grupo": "y"
+  },
+  {
+    "id": "kata-ya",
+    "char": "ヤ",
+    "romaji": "ya",
+    "tipo": "katakana",
+    "grupo": "y"
+  },
+  {
+    "id": "hira-yu",
+    "char": "ゆ",
+    "romaji": "yu",
+    "tipo": "hiragana",
+    "grupo": "y"
+  },
+  {
+    "id": "kata-yu",
+    "char": "ユ",
+    "romaji": "yu",
+    "tipo": "katakana",
+    "grupo": "y"
+  },
+  {
+    "id": "hira-yo",
+    "char": "よ",
+    "romaji": "yo",
+    "tipo": "hiragana",
+    "grupo": "y"
+  },
+  {
+    "id": "kata-yo",
+    "char": "ヨ",
+    "romaji": "yo",
+    "tipo": "katakana",
+    "grupo": "y"
+  },
+  {
+    "id": "hira-ra",
+    "char": "ら",
+    "romaji": "ra",
+    "tipo": "hiragana",
+    "grupo": "r"
+  },
+  {
+    "id": "kata-ra",
+    "char": "ラ",
+    "romaji": "ra",
+    "tipo": "katakana",
+    "grupo": "r"
+  },
+  {
+    "id": "hira-ri",
+    "char": "り",
+    "romaji": "ri",
+    "tipo": "hiragana",
+    "grupo": "r"
+  },
+  {
+    "id": "kata-ri",
+    "char": "リ",
+    "romaji": "ri",
+    "tipo": "katakana",
+    "grupo": "r"
+  },
+  {
+    "id": "hira-ru",
+    "char": "る",
+    "romaji": "ru",
+    "tipo": "hiragana",
+    "grupo": "r"
+  },
+  {
+    "id": "kata-ru",
+    "char": "ル",
+    "romaji": "ru",
+    "tipo": "katakana",
+    "grupo": "r"
+  },
+  {
+    "id": "hira-re",
+    "char": "れ",
+    "romaji": "re",
+    "tipo": "hiragana",
+    "grupo": "r"
+  },
+  {
+    "id": "kata-re",
+    "char": "レ",
+    "romaji": "re",
+    "tipo": "katakana",
+    "grupo": "r"
+  },
+  {
+    "id": "hira-ro",
+    "char": "ろ",
+    "romaji": "ro",
+    "tipo": "hiragana",
+    "grupo": "r"
+  },
+  {
+    "id": "kata-ro",
+    "char": "ロ",
+    "romaji": "ro",
+    "tipo": "katakana",
+    "grupo": "r"
+  },
+  {
+    "id": "hira-wa",
+    "char": "わ",
+    "romaji": "wa",
+    "tipo": "hiragana",
+    "grupo": "w"
+  },
+  {
+    "id": "kata-wa",
+    "char": "ワ",
+    "romaji": "wa",
+    "tipo": "katakana",
+    "grupo": "w"
+  },
+  {
+    "id": "hira-wo",
+    "char": "を",
+    "romaji": "wo",
+    "tipo": "hiragana",
+    "grupo": "w"
+  },
+  {
+    "id": "kata-wo",
+    "char": "ヲ",
+    "romaji": "wo",
+    "tipo": "katakana",
+    "grupo": "w"
+  },
+  {
+    "id": "hira-n",
+    "char": "ん",
+    "romaji": "n",
+    "tipo": "hiragana",
+    "grupo": "n-final"
+  },
+  {
+    "id": "kata-n",
+    "char": "ン",
+    "romaji": "n",
+    "tipo": "katakana",
+    "grupo": "n-final"
+  },
+  {
+    "id": "hira-ga",
+    "char": "が",
+    "romaji": "ga",
+    "tipo": "hiragana",
+    "grupo": "g"
+  },
+  {
+    "id": "kata-ga",
+    "char": "ガ",
+    "romaji": "ga",
+    "tipo": "katakana",
+    "grupo": "g"
+  },
+  {
+    "id": "hira-gi",
+    "char": "ぎ",
+    "romaji": "gi",
+    "tipo": "hiragana",
+    "grupo": "g"
+  },
+  {
+    "id": "kata-gi",
+    "char": "ギ",
+    "romaji": "gi",
+    "tipo": "katakana",
+    "grupo": "g"
+  },
+  {
+    "id": "hira-gu",
+    "char": "ぐ",
+    "romaji": "gu",
+    "tipo": "hiragana",
+    "grupo": "g"
+  },
+  {
+    "id": "kata-gu",
+    "char": "グ",
+    "romaji": "gu",
+    "tipo": "katakana",
+    "grupo": "g"
+  },
+  {
+    "id": "hira-ge",
+    "char": "げ",
+    "romaji": "ge",
+    "tipo": "hiragana",
+    "grupo": "g"
+  },
+  {
+    "id": "kata-ge",
+    "char": "ゲ",
+    "romaji": "ge",
+    "tipo": "katakana",
+    "grupo": "g"
+  },
+  {
+    "id": "hira-go",
+    "char": "ご",
+    "romaji": "go",
+    "tipo": "hiragana",
+    "grupo": "g"
+  },
+  {
+    "id": "kata-go",
+    "char": "ゴ",
+    "romaji": "go",
+    "tipo": "katakana",
+    "grupo": "g"
+  },
+  {
+    "id": "hira-za",
+    "char": "ざ",
+    "romaji": "za",
+    "tipo": "hiragana",
+    "grupo": "z"
+  },
+  {
+    "id": "kata-za",
+    "char": "ザ",
+    "romaji": "za",
+    "tipo": "katakana",
+    "grupo": "z"
+  },
+  {
+    "id": "hira-ji",
+    "char": "じ",
+    "romaji": "ji",
+    "tipo": "hiragana",
+    "grupo": "z"
+  },
+  {
+    "id": "kata-ji",
+    "char": "ジ",
+    "romaji": "ji",
+    "tipo": "katakana",
+    "grupo": "z"
+  },
+  {
+    "id": "hira-zu",
+    "char": "ず",
+    "romaji": "zu",
+    "tipo": "hiragana",
+    "grupo": "z"
+  },
+  {
+    "id": "kata-zu",
+    "char": "ズ",
+    "romaji": "zu",
+    "tipo": "katakana",
+    "grupo": "z"
+  },
+  {
+    "id": "hira-ze",
+    "char": "ぜ",
+    "romaji": "ze",
+    "tipo": "hiragana",
+    "grupo": "z"
+  },
+  {
+    "id": "kata-ze",
+    "char": "ゼ",
+    "romaji": "ze",
+    "tipo": "katakana",
+    "grupo": "z"
+  },
+  {
+    "id": "hira-zo",
+    "char": "ぞ",
+    "romaji": "zo",
+    "tipo": "hiragana",
+    "grupo": "z"
+  },
+  {
+    "id": "kata-zo",
+    "char": "ゾ",
+    "romaji": "zo",
+    "tipo": "katakana",
+    "grupo": "z"
+  },
+  {
+    "id": "hira-da",
+    "char": "だ",
+    "romaji": "da",
+    "tipo": "hiragana",
+    "grupo": "d"
+  },
+  {
+    "id": "kata-da",
+    "char": "ダ",
+    "romaji": "da",
+    "tipo": "katakana",
+    "grupo": "d"
+  },
+  {
+    "id": "hira-di",
+    "char": "ぢ",
+    "romaji": "di",
+    "tipo": "hiragana",
+    "grupo": "d"
+  },
+  {
+    "id": "kata-di",
+    "char": "ヂ",
+    "romaji": "di",
+    "tipo": "katakana",
+    "grupo": "d"
+  },
+  {
+    "id": "hira-du",
+    "char": "づ",
+    "romaji": "du",
+    "tipo": "hiragana",
+    "grupo": "d"
+  },
+  {
+    "id": "kata-du",
+    "char": "ヅ",
+    "romaji": "du",
+    "tipo": "katakana",
+    "grupo": "d"
+  },
+  {
+    "id": "hira-de",
+    "char": "で",
+    "romaji": "de",
+    "tipo": "hiragana",
+    "grupo": "d"
+  },
+  {
+    "id": "kata-de",
+    "char": "デ",
+    "romaji": "de",
+    "tipo": "katakana",
+    "grupo": "d"
+  },
+  {
+    "id": "hira-do",
+    "char": "ど",
+    "romaji": "do",
+    "tipo": "hiragana",
+    "grupo": "d"
+  },
+  {
+    "id": "kata-do",
+    "char": "ド",
+    "romaji": "do",
+    "tipo": "katakana",
+    "grupo": "d"
+  },
+  {
+    "id": "hira-ba",
+    "char": "ば",
+    "romaji": "ba",
+    "tipo": "hiragana",
+    "grupo": "b"
+  },
+  {
+    "id": "kata-ba",
+    "char": "バ",
+    "romaji": "ba",
+    "tipo": "katakana",
+    "grupo": "b"
+  },
+  {
+    "id": "hira-bi",
+    "char": "び",
+    "romaji": "bi",
+    "tipo": "hiragana",
+    "grupo": "b"
+  },
+  {
+    "id": "kata-bi",
+    "char": "ビ",
+    "romaji": "bi",
+    "tipo": "katakana",
+    "grupo": "b"
+  },
+  {
+    "id": "hira-bu",
+    "char": "ぶ",
+    "romaji": "bu",
+    "tipo": "hiragana",
+    "grupo": "b"
+  },
+  {
+    "id": "kata-bu",
+    "char": "ブ",
+    "romaji": "bu",
+    "tipo": "katakana",
+    "grupo": "b"
+  },
+  {
+    "id": "hira-be",
+    "char": "べ",
+    "romaji": "be",
+    "tipo": "hiragana",
+    "grupo": "b"
+  },
+  {
+    "id": "kata-be",
+    "char": "ベ",
+    "romaji": "be",
+    "tipo": "katakana",
+    "grupo": "b"
+  },
+  {
+    "id": "hira-bo",
+    "char": "ぼ",
+    "romaji": "bo",
+    "tipo": "hiragana",
+    "grupo": "b"
+  },
+  {
+    "id": "kata-bo",
+    "char": "ボ",
+    "romaji": "bo",
+    "tipo": "katakana",
+    "grupo": "b"
+  },
+  {
+    "id": "hira-pa",
+    "char": "ぱ",
+    "romaji": "pa",
+    "tipo": "hiragana",
+    "grupo": "p"
+  },
+  {
+    "id": "kata-pa",
+    "char": "パ",
+    "romaji": "pa",
+    "tipo": "katakana",
+    "grupo": "p"
+  },
+  {
+    "id": "hira-pi",
+    "char": "ぴ",
+    "romaji": "pi",
+    "tipo": "hiragana",
+    "grupo": "p"
+  },
+  {
+    "id": "kata-pi",
+    "char": "ピ",
+    "romaji": "pi",
+    "tipo": "katakana",
+    "grupo": "p"
+  },
+  {
+    "id": "hira-pu",
+    "char": "ぷ",
+    "romaji": "pu",
+    "tipo": "hiragana",
+    "grupo": "p"
+  },
+  {
+    "id": "kata-pu",
+    "char": "プ",
+    "romaji": "pu",
+    "tipo": "katakana",
+    "grupo": "p"
+  },
+  {
+    "id": "hira-pe",
+    "char": "ぺ",
+    "romaji": "pe",
+    "tipo": "hiragana",
+    "grupo": "p"
+  },
+  {
+    "id": "kata-pe",
+    "char": "ペ",
+    "romaji": "pe",
+    "tipo": "katakana",
+    "grupo": "p"
+  },
+  {
+    "id": "hira-po",
+    "char": "ぽ",
+    "romaji": "po",
+    "tipo": "hiragana",
+    "grupo": "p"
+  },
+  {
+    "id": "kata-po",
+    "char": "ポ",
+    "romaji": "po",
+    "tipo": "katakana",
+    "grupo": "p"
+  },
+  {
+    "id": "hira-kya",
+    "char": "きゃ",
+    "romaji": "kya",
+    "tipo": "hiragana",
+    "grupo": "ky"
+  },
+  {
+    "id": "kata-kya",
+    "char": "キャ",
+    "romaji": "kya",
+    "tipo": "katakana",
+    "grupo": "ky"
+  },
+  {
+    "id": "hira-kyu",
+    "char": "きゅ",
+    "romaji": "kyu",
+    "tipo": "hiragana",
+    "grupo": "ky"
+  },
+  {
+    "id": "kata-kyu",
+    "char": "キュ",
+    "romaji": "kyu",
+    "tipo": "katakana",
+    "grupo": "ky"
+  },
+  {
+    "id": "hira-kyo",
+    "char": "きょ",
+    "romaji": "kyo",
+    "tipo": "hiragana",
+    "grupo": "ky"
+  },
+  {
+    "id": "kata-kyo",
+    "char": "キョ",
+    "romaji": "kyo",
+    "tipo": "katakana",
+    "grupo": "ky"
+  },
+  {
+    "id": "hira-sha",
+    "char": "しゃ",
+    "romaji": "sha",
+    "tipo": "hiragana",
+    "grupo": "sh"
+  },
+  {
+    "id": "kata-sha",
+    "char": "シャ",
+    "romaji": "sha",
+    "tipo": "katakana",
+    "grupo": "sh"
+  },
+  {
+    "id": "hira-shu",
+    "char": "しゅ",
+    "romaji": "shu",
+    "tipo": "hiragana",
+    "grupo": "sh"
+  },
+  {
+    "id": "kata-shu",
+    "char": "シュ",
+    "romaji": "shu",
+    "tipo": "katakana",
+    "grupo": "sh"
+  },
+  {
+    "id": "hira-sho",
+    "char": "しょ",
+    "romaji": "sho",
+    "tipo": "hiragana",
+    "grupo": "sh"
+  },
+  {
+    "id": "kata-sho",
+    "char": "ショ",
+    "romaji": "sho",
+    "tipo": "katakana",
+    "grupo": "sh"
+  },
+  {
+    "id": "hira-cha",
+    "char": "ちゃ",
+    "romaji": "cha",
+    "tipo": "hiragana",
+    "grupo": "ch"
+  },
+  {
+    "id": "kata-cha",
+    "char": "チャ",
+    "romaji": "cha",
+    "tipo": "katakana",
+    "grupo": "ch"
+  },
+  {
+    "id": "hira-chu",
+    "char": "ちゅ",
+    "romaji": "chu",
+    "tipo": "hiragana",
+    "grupo": "ch"
+  },
+  {
+    "id": "kata-chu",
+    "char": "チュ",
+    "romaji": "chu",
+    "tipo": "katakana",
+    "grupo": "ch"
+  },
+  {
+    "id": "hira-cho",
+    "char": "ちょ",
+    "romaji": "cho",
+    "tipo": "hiragana",
+    "grupo": "ch"
+  },
+  {
+    "id": "kata-cho",
+    "char": "チョ",
+    "romaji": "cho",
+    "tipo": "katakana",
+    "grupo": "ch"
+  },
+  {
+    "id": "hira-nya",
+    "char": "にゃ",
+    "romaji": "nya",
+    "tipo": "hiragana",
+    "grupo": "ny"
+  },
+  {
+    "id": "kata-nya",
+    "char": "ニャ",
+    "romaji": "nya",
+    "tipo": "katakana",
+    "grupo": "ny"
+  },
+  {
+    "id": "hira-nyu",
+    "char": "にゅ",
+    "romaji": "nyu",
+    "tipo": "hiragana",
+    "grupo": "ny"
+  },
+  {
+    "id": "kata-nyu",
+    "char": "ニュ",
+    "romaji": "nyu",
+    "tipo": "katakana",
+    "grupo": "ny"
+  },
+  {
+    "id": "hira-nyo",
+    "char": "にょ",
+    "romaji": "nyo",
+    "tipo": "hiragana",
+    "grupo": "ny"
+  },
+  {
+    "id": "kata-nyo",
+    "char": "ニョ",
+    "romaji": "nyo",
+    "tipo": "katakana",
+    "grupo": "ny"
+  },
+  {
+    "id": "hira-hya",
+    "char": "ひゃ",
+    "romaji": "hya",
+    "tipo": "hiragana",
+    "grupo": "hy"
+  },
+  {
+    "id": "kata-hya",
+    "char": "ヒャ",
+    "romaji": "hya",
+    "tipo": "katakana",
+    "grupo": "hy"
+  },
+  {
+    "id": "hira-hyu",
+    "char": "ひゅ",
+    "romaji": "hyu",
+    "tipo": "hiragana",
+    "grupo": "hy"
+  },
+  {
+    "id": "kata-hyu",
+    "char": "ヒュ",
+    "romaji": "hyu",
+    "tipo": "katakana",
+    "grupo": "hy"
+  },
+  {
+    "id": "hira-hyo",
+    "char": "ひょ",
+    "romaji": "hyo",
+    "tipo": "hiragana",
+    "grupo": "hy"
+  },
+  {
+    "id": "kata-hyo",
+    "char": "ヒョ",
+    "romaji": "hyo",
+    "tipo": "katakana",
+    "grupo": "hy"
+  },
+  {
+    "id": "hira-mya",
+    "char": "みゃ",
+    "romaji": "mya",
+    "tipo": "hiragana",
+    "grupo": "my"
+  },
+  {
+    "id": "kata-mya",
+    "char": "ミャ",
+    "romaji": "mya",
+    "tipo": "katakana",
+    "grupo": "my"
+  },
+  {
+    "id": "hira-myu",
+    "char": "みゅ",
+    "romaji": "myu",
+    "tipo": "hiragana",
+    "grupo": "my"
+  },
+  {
+    "id": "kata-myu",
+    "char": "ミュ",
+    "romaji": "myu",
+    "tipo": "katakana",
+    "grupo": "my"
+  },
+  {
+    "id": "hira-myo",
+    "char": "みょ",
+    "romaji": "myo",
+    "tipo": "hiragana",
+    "grupo": "my"
+  },
+  {
+    "id": "kata-myo",
+    "char": "ミョ",
+    "romaji": "myo",
+    "tipo": "katakana",
+    "grupo": "my"
+  },
+  {
+    "id": "hira-rya",
+    "char": "りゃ",
+    "romaji": "rya",
+    "tipo": "hiragana",
+    "grupo": "ry"
+  },
+  {
+    "id": "kata-rya",
+    "char": "リャ",
+    "romaji": "rya",
+    "tipo": "katakana",
+    "grupo": "ry"
+  },
+  {
+    "id": "hira-ryu",
+    "char": "りゅ",
+    "romaji": "ryu",
+    "tipo": "hiragana",
+    "grupo": "ry"
+  },
+  {
+    "id": "kata-ryu",
+    "char": "リュ",
+    "romaji": "ryu",
+    "tipo": "katakana",
+    "grupo": "ry"
+  },
+  {
+    "id": "hira-ryo",
+    "char": "りょ",
+    "romaji": "ryo",
+    "tipo": "hiragana",
+    "grupo": "ry"
+  },
+  {
+    "id": "kata-ryo",
+    "char": "リョ",
+    "romaji": "ryo",
+    "tipo": "katakana",
+    "grupo": "ry"
+  },
+  {
+    "id": "hira-gya",
+    "char": "ぎゃ",
+    "romaji": "gya",
+    "tipo": "hiragana",
+    "grupo": "gy"
+  },
+  {
+    "id": "kata-gya",
+    "char": "ギャ",
+    "romaji": "gya",
+    "tipo": "katakana",
+    "grupo": "gy"
+  },
+  {
+    "id": "hira-gyu",
+    "char": "ぎゅ",
+    "romaji": "gyu",
+    "tipo": "hiragana",
+    "grupo": "gy"
+  },
+  {
+    "id": "kata-gyu",
+    "char": "ギュ",
+    "romaji": "gyu",
+    "tipo": "katakana",
+    "grupo": "gy"
+  },
+  {
+    "id": "hira-gyo",
+    "char": "ぎょ",
+    "romaji": "gyo",
+    "tipo": "hiragana",
+    "grupo": "gy"
+  },
+  {
+    "id": "kata-gyo",
+    "char": "ギョ",
+    "romaji": "gyo",
+    "tipo": "katakana",
+    "grupo": "gy"
+  },
+  {
+    "id": "hira-ja",
+    "char": "じゃ",
+    "romaji": "ja",
+    "tipo": "hiragana",
+    "grupo": "j"
+  },
+  {
+    "id": "kata-ja",
+    "char": "ジャ",
+    "romaji": "ja",
+    "tipo": "katakana",
+    "grupo": "j"
+  },
+  {
+    "id": "hira-ju",
+    "char": "じゅ",
+    "romaji": "ju",
+    "tipo": "hiragana",
+    "grupo": "j"
+  },
+  {
+    "id": "kata-ju",
+    "char": "ジュ",
+    "romaji": "ju",
+    "tipo": "katakana",
+    "grupo": "j"
+  },
+  {
+    "id": "hira-jo",
+    "char": "じょ",
+    "romaji": "jo",
+    "tipo": "hiragana",
+    "grupo": "j"
+  },
+  {
+    "id": "kata-jo",
+    "char": "ジョ",
+    "romaji": "jo",
+    "tipo": "katakana",
+    "grupo": "j"
+  },
+  {
+    "id": "hira-bya",
+    "char": "びゃ",
+    "romaji": "bya",
+    "tipo": "hiragana",
+    "grupo": "by"
+  },
+  {
+    "id": "kata-bya",
+    "char": "ビャ",
+    "romaji": "bya",
+    "tipo": "katakana",
+    "grupo": "by"
+  },
+  {
+    "id": "hira-byu",
+    "char": "びゅ",
+    "romaji": "byu",
+    "tipo": "hiragana",
+    "grupo": "by"
+  },
+  {
+    "id": "kata-byu",
+    "char": "ビュ",
+    "romaji": "byu",
+    "tipo": "katakana",
+    "grupo": "by"
+  },
+  {
+    "id": "hira-byo",
+    "char": "びょ",
+    "romaji": "byo",
+    "tipo": "hiragana",
+    "grupo": "by"
+  },
+  {
+    "id": "kata-byo",
+    "char": "ビョ",
+    "romaji": "byo",
+    "tipo": "katakana",
+    "grupo": "by"
+  },
+  {
+    "id": "hira-pya",
+    "char": "ぴゃ",
+    "romaji": "pya",
+    "tipo": "hiragana",
+    "grupo": "py"
+  },
+  {
+    "id": "kata-pya",
+    "char": "ピャ",
+    "romaji": "pya",
+    "tipo": "katakana",
+    "grupo": "py"
+  },
+  {
+    "id": "hira-pyu",
+    "char": "ぴゅ",
+    "romaji": "pyu",
+    "tipo": "hiragana",
+    "grupo": "py"
+  },
+  {
+    "id": "kata-pyu",
+    "char": "ピュ",
+    "romaji": "pyu",
+    "tipo": "katakana",
+    "grupo": "py"
+  },
+  {
+    "id": "hira-pyo",
+    "char": "ぴょ",
+    "romaji": "pyo",
+    "tipo": "hiragana",
+    "grupo": "py"
+  },
+  {
+    "id": "kata-pyo",
+    "char": "ピョ",
+    "romaji": "pyo",
+    "tipo": "katakana",
+    "grupo": "py"
+  }
+]
