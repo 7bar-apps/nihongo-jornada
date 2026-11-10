@@ -1,11 +1,13 @@
 // Sessão de prática. Começa ENSINANDO as palavras novas (emoji + furigana +
 // áudio) e depois entra na prática MISTURADA. Furigana aparece em cima do kanji
 // em todas as telas, menos quando a leitura é a própria resposta.
-import { buildSession, selectNewItems } from '../engine/session-builder.js';
+import { buildSession, selectNewItems, teachOptions } from '../engine/session-builder.js';
 import { recordResult } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
 import { ruby } from '../ui/ruby.js';
-import { speakWordAndMeaning, speakSequence } from '../ui/speak.js';
+import { speakSequence } from '../ui/speak.js';
+
+const falarJa = (texto) => speakSequence([{ text: texto, lang: 'ja-JP' }]);
 
 const LENGTH = 12;
 const TEACH_CAP = 6;
@@ -42,6 +44,8 @@ export function mountSession(container, { aulaId }, deps) {
     if (teachIndex >= teachList.length) return praticar();
     const it = teachList[teachIndex];
     const frente = it.kanji || it.kana;
+    const opcoes = teachOptions(it, items);
+
     container.innerHTML = `
       <header class="topo">
         <a class="voltar" href="#/">‹ Sair</a>
@@ -49,16 +53,61 @@ export function mountSession(container, { aulaId }, deps) {
       </header>
       <div class="ensino">
         <div class="ensino-emoji">${it.emoji || '📘'}</div>
-        <div class="ensino-palavra">${ruby(frente, frente !== it.kana ? it.kana : null)}</div>
+        <button class="ensino-palavra" id="palavra" title="Ver a tradução">
+          ${ruby(frente, frente !== it.kana ? it.kana : null)}
+        </button>
         ${romajiOn && it.romaji ? `<div class="ensino-romaji">${it.romaji}</div>` : ''}
-        <div class="ensino-pt">${it.pt}</div>
-        <button class="btn secundario" id="ouvir">🔊 Ouvir de novo</button>
+        <div class="ensino-pt oculto" id="pt">${it.pt}</div>
+        <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
-      <div class="acoes-centro"><button class="btn" id="continuar">Continuar →</button></div>`;
+      <p class="sub ensino-instr">Qual é a tradução? (toque no kanji para espiar)</p>
+      <div class="opcoes-grade" id="opcoes"></div>
+      <div class="acoes-centro oculto" id="cont">
+        <button class="btn" id="continuar">Continuar →</button>
+      </div>`;
 
-    const falar = () => speakWordAndMeaning(it.kana, it.pt);
-    falar(); // fala automaticamente ao mostrar
-    container.querySelector('#ouvir').addEventListener('click', falar);
+    falarJa(it.kana); // fala só em japonês, automaticamente
+    container.querySelector('#ouvir').addEventListener('click', () => falarJa(it.kana));
+
+    // Tradução só aparece ao passar por cima / tocar no kanji (furigana).
+    const pt = container.querySelector('#pt');
+    const palavra = container.querySelector('#palavra');
+    palavra.addEventListener('mouseenter', () => pt.classList.remove('oculto'));
+    palavra.addEventListener('mouseleave', () => {
+      if (!pt.dataset.fixo) pt.classList.add('oculto');
+    });
+    palavra.addEventListener('click', () => {
+      pt.dataset.fixo = '1';
+      pt.classList.remove('oculto');
+    });
+
+    // 4 quadros de opção.
+    const grade = container.querySelector('#opcoes');
+    const cont = container.querySelector('#cont');
+    opcoes.forEach((op) => {
+      const b = document.createElement('button');
+      b.className = 'opcao';
+      b.textContent = op;
+      b.addEventListener('click', () => {
+        if (grade.dataset.respondido) return;
+        grade.dataset.respondido = '1';
+        const correct = op === it.pt;
+        // grava o progresso (sem mexer no placar da prática)
+        deps.ctx.progress = recordResult(deps.ctx.progress, it.id, correct, Date.now());
+        deps.ctx.save();
+        pt.dataset.fixo = '1';
+        pt.classList.remove('oculto');
+        if (correct) {
+          b.classList.add('ok');
+        } else {
+          b.classList.add('erro');
+          [...grade.children].find((el) => el.textContent === it.pt)?.classList.add('ok');
+        }
+        cont.classList.remove('oculto');
+      });
+      grade.appendChild(b);
+    });
+
     container.querySelector('#continuar').addEventListener('click', () => {
       teachIndex += 1;
       teach();
