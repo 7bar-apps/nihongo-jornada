@@ -53,6 +53,7 @@ h1 { font-size: 1.5rem; margin: 8px 0; }
 .stat-numero { font-size: 2.6rem; font-weight: 800; color: var(--brand); }
 .stat-numero span { font-size: 1.4rem; color: var(--muted); font-weight: 600; }
 .barra-grande { height: 12px; margin-top: 12px; }
+.barra-sessao { height: 10px; margin: 8px 0; }
 .stat-sub { font-size: 1.05rem; margin: 20px 0 10px; }
 .stat-linha { display: grid; grid-template-columns: 90px 1fr auto; align-items: center; gap: 10px;
   padding: 8px 0; }
