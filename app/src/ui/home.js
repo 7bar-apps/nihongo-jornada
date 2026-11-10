@@ -44,7 +44,7 @@ export function mountHome(container, _params, deps) {
     const pct = Math.round(aula.pct * 100);
     const a = document.createElement('a');
     a.className = 'cartao-aula';
-    a.href = `#/aula/${aula.id}`;
+    a.href = `#/sessao/${aula.id}`;
     a.innerHTML = `
       <div class="cartao-corpo">
         <span class="cartao-titulo">${aula.titulo}</span>

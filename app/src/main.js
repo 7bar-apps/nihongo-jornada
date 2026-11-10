@@ -4,7 +4,7 @@ import { loadBundle, indexContent } from './content.js';
 import { createRouter } from './router.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { mountHome } from './ui/home.js';
-import { mountAulaMenu } from './ui/aula-menu.js';
+import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 
@@ -38,39 +38,11 @@ async function boot() {
       { pattern: '/', handler: mountHome },
       { pattern: '/ajustes', handler: mountSettings },
       { pattern: '/progresso', handler: mountStats },
-      { pattern: '/aula/:id', handler: mountAulaMenu },
-      { pattern: '/exercicio/:aula/:tipo', handler: renderExercise },
+      { pattern: '/sessao/:id', handler: (c, p, d) => mountSession(c, { aulaId: p.id }, d) },
     ],
     { render }
   );
   router.start();
-}
-
-// Despacha para o modo de exercício certo (carregado sob demanda).
-async function renderExercise(container, params, d) {
-  const { aula, tipo } = params;
-  const items = d.ctx.content.byAula(aula);
-  try {
-    if (tipo === 'flashcards') {
-      const { mountFlashcards } = await import('./modes/flashcards.js');
-      mountFlashcards(container, { items, aulaId: aula }, d);
-    } else if (tipo === 'fill-blank') {
-      const { mountFill } = await import('./modes/fill-blank.js');
-      mountFill(container, { aulaId: aula }, d);
-    } else if (tipo === 'quiz') {
-      const { mountQuiz } = await import('./modes/quiz.js');
-      mountQuiz(container, { items, aulaId: aula }, d);
-    } else if (tipo.startsWith('match-')) {
-      const { mountMatch } = await import('./modes/match.js');
-      const side = tipo.replace('match-', '');
-      mountMatch(container, { items, side, aulaId: aula }, d);
-    } else {
-      container.innerHTML = `<p class="aviso">Tipo desconhecido: ${tipo}</p>`;
-    }
-  } catch (e) {
-    container.innerHTML = `<p class="aviso">Este exercício ainda está em construção.</p>
-      <p><a class="btn" href="#/aula/${aula}">Voltar</a></p>`;
-  }
 }
 
 if ('serviceWorker' in navigator) {
