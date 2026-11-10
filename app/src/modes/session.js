@@ -56,8 +56,8 @@ export function mountSession(container, { aulaId }, deps) {
         <button class="ensino-palavra" id="palavra" title="Ver a tradução">
           ${ruby(frente, frente !== it.kana ? it.kana : null)}
         </button>
-        ${romajiOn && it.romaji ? `<div class="ensino-romaji">${it.romaji}</div>` : ''}
-        <div class="ensino-pt oculto" id="pt">${it.pt}</div>
+        ${romajiOn && it.romaji ? `<div class="ensino-romaji espiar oculto">${it.romaji}</div>` : ''}
+        <div class="ensino-pt espiar oculto" id="pt">${it.pt}</div>
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
       <p class="sub ensino-instr">Qual é a tradução? (toque no kanji para espiar)</p>
@@ -69,17 +69,15 @@ export function mountSession(container, { aulaId }, deps) {
     falarJa(it.kana); // fala só em japonês, automaticamente
     container.querySelector('#ouvir').addEventListener('click', () => falarJa(it.kana));
 
-    // Tradução só aparece ao passar por cima / tocar no kanji (furigana).
-    const pt = container.querySelector('#pt');
+    // Romaji e tradução só aparecem ao passar por cima / tocar no kanji (furigana).
     const palavra = container.querySelector('#palavra');
-    palavra.addEventListener('mouseenter', () => pt.classList.remove('oculto'));
-    palavra.addEventListener('mouseleave', () => {
-      if (!pt.dataset.fixo) pt.classList.add('oculto');
-    });
-    palavra.addEventListener('click', () => {
-      pt.dataset.fixo = '1';
-      pt.classList.remove('oculto');
-    });
+    const espiaveis = [...container.querySelectorAll('.espiar')];
+    const mostrar = () => espiaveis.forEach((el) => el.classList.remove('oculto'));
+    const esconder = () => espiaveis.forEach((el) => { if (!el.dataset.fixo) el.classList.add('oculto'); });
+    const fixar = () => espiaveis.forEach((el) => { el.dataset.fixo = '1'; el.classList.remove('oculto'); });
+    palavra.addEventListener('mouseenter', mostrar);
+    palavra.addEventListener('mouseleave', esconder);
+    palavra.addEventListener('click', fixar);
 
     // 4 quadros de opção.
     const grade = container.querySelector('#opcoes');
@@ -95,8 +93,7 @@ export function mountSession(container, { aulaId }, deps) {
         // grava o progresso (sem mexer no placar da prática)
         deps.ctx.progress = recordResult(deps.ctx.progress, it.id, correct, Date.now());
         deps.ctx.save();
-        pt.dataset.fixo = '1';
-        pt.classList.remove('oculto');
+        fixar(); // revela romaji + tradução
         if (correct) {
           b.classList.add('ok');
         } else {
