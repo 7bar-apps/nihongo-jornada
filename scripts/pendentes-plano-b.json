@@ -1,0 +1,93 @@
+[
+  {
+    "id": "a3-niwa",
+    "kanji": "庭",
+    "kana": "にわ",
+    "romaji": "niwa",
+    "pt": "jardim",
+    "nivel": "N4",
+    "aula": 3,
+    "tags": [
+      "cotidiano"
+    ],
+    "emoji": "🌳"
+  },
+  {
+    "id": "a3-hana",
+    "kanji": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "pt": "flor",
+    "nivel": "N4",
+    "aula": 3,
+    "tags": [
+      "cotidiano"
+    ],
+    "emoji": "🌸"
+  },
+  {
+    "id": "a3-gogo",
+    "kanji": "午後",
+    "kana": "ごご",
+    "romaji": "gogo",
+    "pt": "tarde",
+    "nivel": "N4",
+    "aula": 3,
+    "tags": [
+      "tempo"
+    ],
+    "emoji": "🕒"
+  },
+  {
+    "id": "a3-ryouri",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryouri",
+    "pt": "comida / culinária",
+    "nivel": "N4",
+    "aula": 3,
+    "tags": [
+      "cotidiano"
+    ],
+    "emoji": "🍳"
+  },
+  {
+    "id": "a3-isogashii",
+    "kanji": "忙しい",
+    "kana": "いそがしい",
+    "romaji": "isogashii",
+    "pt": "ocupado",
+    "nivel": "N3",
+    "aula": 3,
+    "tags": [
+      "adjetivos"
+    ],
+    "emoji": "😓"
+  },
+  {
+    "id": "a3-shokuji",
+    "kanji": "食事",
+    "kana": "しょくじ",
+    "romaji": "shokuji",
+    "pt": "refeição",
+    "nivel": "N3",
+    "aula": 3,
+    "tags": [
+      "cotidiano"
+    ],
+    "emoji": "🍱"
+  },
+  {
+    "id": "a3-kiku",
+    "kanji": "聞く",
+    "kana": "きく",
+    "romaji": "kiku",
+    "pt": "ouvir / perguntar",
+    "nivel": "N3",
+    "aula": 3,
+    "tags": [
+      "verbos"
+    ],
+    "emoji": "👂"
+  }
+]

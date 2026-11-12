@@ -1,97 +1,140 @@
-// Validador de conteúdo — lógica pura, sem dependências.
-// Recebe um "bundle" já carregado e devolve { ok, errors }.
+// Validador de conteúdo do currículo — lógica pura, sem dependências.
 //
 //   bundle = {
-//     index:   { aulas: [{ id, titulo, tipos }] },
-//     aulas:   { "<id>": { id, titulo, vocab:[], frases:[], gramatica:[] } },
-//     kana:    [{ id, char, romaji, tipo, grupo }],
-//     numeros: [{ id, valor, kana, romaji }],
+//     curriculo: { modulos: [{ id, titulo, tipo, requer?, lado?, cenario, arquivo }] },
+//     modulos:   { "<id>": modulo },   // temático ou de kana
+//     kana:      [{ id, char, romaji, tipo, grupo }],
 //   }
+//
+// Módulo temático: { id, gramatica?, licoes: [{ id, titulo, vocab: [ids], frases: [ids] }], vocab: [], frases: [] }
+// Módulo de kana:  { id, fonte: "kana", tipoKana, licoes: [{ id, titulo, grupos: [] }] }
 
-// Hiragana (U+3040–309F) + Katakana (U+30A0–30FF, inclui ー prolongado e ・).
-// Permite também espaço, que aparece em leituras compostas.
+// Hiragana (U+3040–309F) + Katakana (U+30A0–30FF, inclui ー e ・) + espaço.
 const KANA_RE = /^[぀-ヿ\s]+$/;
+const texto = (v) => typeof v === 'string' && v.trim().length > 0;
 
-function isNonEmptyString(v) {
-  return typeof v === 'string' && v.trim().length > 0;
+// Cadeia de pré-requisitos de um módulo (ele mesmo incluído). Devolve null se houver ciclo.
+function cadeia(id, porId) {
+  const vistos = [];
+  let atual = id;
+  while (atual) {
+    if (vistos.includes(atual)) return null;
+    vistos.push(atual);
+    atual = porId[atual] && porId[atual].requer;
+  }
+  return vistos;
 }
 
 export function validateContent(bundle) {
   const errors = [];
-  const seenIds = new Set();
+  const lista = (bundle.curriculo && bundle.curriculo.modulos) || [];
+  const modulos = bundle.modulos || {};
+  const kana = bundle.kana || [];
+  const porId = Object.fromEntries(lista.map((m) => [m.id, m]));
 
-  const registerId = (id, origem) => {
-    if (!isNonEmptyString(id)) {
-      errors.push(`${origem}: item sem "id"`);
-      return;
-    }
-    if (seenIds.has(id)) {
-      errors.push(`id duplicado: "${id}" (em ${origem})`);
-    }
-    seenIds.add(id);
-  };
-
-  const aulas = bundle.aulas || {};
-
-  // 1ª passada: registra todos os ids (vocab, frases, gramática, kana, números)
-  // para poder checar referências cruzadas depois.
-  for (const [aulaId, aula] of Object.entries(aulas)) {
-    for (const v of aula.vocab || []) registerId(v.id, `${aulaId}.vocab`);
-    for (const f of aula.frases || []) registerId(f.id, `${aulaId}.frases`);
-    for (const g of aula.gramatica || []) registerId(g.id, `${aulaId}.gramatica`);
-  }
-  for (const k of bundle.kana || []) registerId(k.id, 'kana');
-  for (const n of bundle.numeros || []) registerId(n.id, 'numeros');
-
-  // 2ª passada: valida cada tipo.
-  for (const [aulaId, aula] of Object.entries(aulas)) {
-    for (const v of aula.vocab || []) {
-      const ctx = `vocab "${v.id}"`;
-      if (!isNonEmptyString(v.kana)) errors.push(`${ctx}: "kana" obrigatório`);
-      else if (!KANA_RE.test(v.kana)) errors.push(`${ctx}: "kana" contém caractere fora do silabário: "${v.kana}"`);
-      if (!isNonEmptyString(v.pt)) errors.push(`${ctx}: "pt" obrigatório`);
-      if (typeof v.aula !== 'number') errors.push(`${ctx}: "aula" deve ser número`);
-    }
-
-    for (const f of aula.frases || []) {
-      const ctx = `frase "${f.id}"`;
-      const temLacuna = typeof f.template === 'string' && f.template.includes('{0}');
-      if (temLacuna && !isNonEmptyString(f.resposta)) {
-        errors.push(`${ctx}: template tem lacuna {0} mas falta "resposta"`);
-      }
-      if (Array.isArray(f.opcoes)) {
-        if (!f.opcoes.includes(f.resposta)) {
-          errors.push(`${ctx}: "resposta" (${f.resposta}) não está em "opcoes"`);
-        }
-      }
-    }
-
-    for (const g of aula.gramatica || []) {
-      const ctx = `gramatica "${g.id}"`;
-      for (const ref of g.exemplos || []) {
-        if (!seenIds.has(ref)) {
-          errors.push(`${ctx}: referencia id inexistente "${ref}"`);
-        }
-      }
-    }
-  }
-
-  for (const k of bundle.kana || []) {
+  // ---- kana ----
+  for (const k of kana) {
     const ctx = `kana "${k.id}"`;
-    if (!isNonEmptyString(k.char) || !KANA_RE.test(k.char)) {
-      errors.push(`${ctx}: "char" não é kana válido`);
-    }
-    if (!isNonEmptyString(k.romaji)) errors.push(`${ctx}: "romaji" obrigatório`);
-    if (k.tipo !== 'hiragana' && k.tipo !== 'katakana') {
-      errors.push(`${ctx}: "tipo" deve ser hiragana ou katakana`);
-    }
+    if (!texto(k.char) || !KANA_RE.test(k.char)) errors.push(`${ctx}: "char" não é kana válido`);
+    if (!texto(k.romaji)) errors.push(`${ctx}: "romaji" obrigatório`);
+    if (k.tipo !== 'hiragana' && k.tipo !== 'katakana') errors.push(`${ctx}: "tipo" inválido`);
   }
 
-  for (const n of bundle.numeros || []) {
-    const ctx = `numero "${n.id}"`;
-    if (typeof n.valor !== 'number') errors.push(`${ctx}: "valor" deve ser número`);
-    if (!isNonEmptyString(n.kana) || !KANA_RE.test(n.kana)) {
-      errors.push(`${ctx}: "kana" não é kana válido`);
+  // ---- currículo ----
+  for (const m of lista) {
+    const ctx = `módulo "${m.id}"`;
+    if (!texto(m.id) || !texto(m.titulo)) errors.push(`${ctx}: "id" e "titulo" obrigatórios`);
+    if (m.tipo !== 'tronco' && m.tipo !== 'ramo') errors.push(`${ctx}: "tipo" deve ser tronco ou ramo`);
+    if (m.requer && !porId[m.requer]) errors.push(`${ctx}: "requer" aponta para módulo inexistente "${m.requer}"`);
+    if (m.tipo === 'ramo') {
+      if (!m.requer) errors.push(`${ctx}: ramo precisa de "requer"`);
+      if (m.lado !== 'esquerda' && m.lado !== 'direita') errors.push(`${ctx}: ramo precisa de "lado" (esquerda|direita)`);
+    }
+    if (cadeia(m.id, porId) === null) errors.push(`${ctx}: ciclo em "requer"`);
+    if (!modulos[m.id]) errors.push(`${ctx}: arquivo do módulo não foi carregado`);
+  }
+
+  // ---- ids únicos no conteúdo inteiro ----
+  const donoDoId = {}; // id -> módulo
+  const registrar = (id, moduloId, origem) => {
+    if (!texto(id)) return errors.push(`${origem}: item sem "id"`);
+    if (donoDoId[id]) errors.push(`id duplicado: "${id}" (em ${origem})`);
+    donoDoId[id] = moduloId;
+  };
+  for (const [mid, mod] of Object.entries(modulos)) {
+    for (const v of mod.vocab || []) registrar(v.id, mid, `${mid}.vocab`);
+    for (const f of mod.frases || []) registrar(f.id, mid, `${mid}.frases`);
+  }
+  for (const k of kana) registrar(k.id, '__kana__', 'kana');
+
+  // ---- cada módulo ----
+  for (const [mid, mod] of Object.entries(modulos)) {
+    const ctx = `módulo "${mid}"`;
+    const licoes = mod.licoes || [];
+
+    if (mod.fonte === 'kana') {
+      if (mod.tipoKana !== 'hiragana' && mod.tipoKana !== 'katakana') errors.push(`${ctx}: "tipoKana" inválido`);
+      if (licoes.length < 3) errors.push(`${ctx}: precisa de ao menos 3 lições`);
+      const grupos = new Set(kana.filter((k) => k.tipo === mod.tipoKana).map((k) => k.grupo));
+      licoes.forEach((l, i) => {
+        if (l.id !== `${mid}-${i + 1}`) errors.push(`${ctx}: lição ${i + 1} deve ter id "${mid}-${i + 1}"`);
+        for (const g of l.grupos || []) {
+          if (!grupos.has(g)) errors.push(`${ctx}: lição "${l.id}" cita grupo de kana inexistente "${g}"`);
+        }
+        if (!(l.grupos || []).length) errors.push(`${ctx}: lição "${l.id}" sem grupos`);
+      });
+      continue;
+    }
+
+    if (licoes.length !== 3) errors.push(`${ctx}: precisa de exatamente 3 lições (tem ${licoes.length})`);
+    const vocabIds = new Set((mod.vocab || []).map((v) => v.id));
+    const fraseIds = new Set((mod.frases || []).map((f) => f.id));
+
+    for (const v of mod.vocab || []) {
+      const c = `vocab "${v.id}"`;
+      if (!texto(v.kana)) errors.push(`${c}: "kana" obrigatório`);
+      else if (!KANA_RE.test(v.kana)) errors.push(`${c}: "kana" contém caractere fora do silabário: "${v.kana}"`);
+      if (!texto(v.pt)) errors.push(`${c}: "pt" obrigatório`);
+    }
+
+    const permitidos = cadeia(mid, porId) || [mid];
+    for (const f of mod.frases || []) {
+      const c = `frase "${f.id}"`;
+      if (!texto(f.template) || !f.template.includes('{0}')) errors.push(`${c}: "template" precisa da lacuna {0}`);
+      if (!Array.isArray(f.opcoes) || !f.opcoes.includes(f.resposta)) {
+        errors.push(`${c}: "resposta" (${f.resposta}) não está em "opcoes"`);
+      }
+      // Regra de progressão: vocabulário declarado em "usa" só do módulo ou de pré-requisitos.
+      for (const id of f.usa || []) {
+        if (!permitidos.includes(donoDoId[id])) {
+          errors.push(`${c}: usa "${id}", que não pertence ao módulo nem a um pré-requisito`);
+        }
+      }
+    }
+
+    licoes.forEach((l, i) => {
+      if (l.id !== `${mid}-${i + 1}`) errors.push(`${ctx}: lição ${i + 1} deve ter id "${mid}-${i + 1}"`);
+      if (!(l.vocab || []).length) errors.push(`${ctx}: lição "${l.id}" sem vocabulário`);
+      for (const id of l.vocab || []) {
+        if (!vocabIds.has(id)) errors.push(`${ctx}: lição "${l.id}" cita vocab fora do módulo: "${id}"`);
+      }
+      for (const id of l.frases || []) {
+        if (!fraseIds.has(id)) errors.push(`${ctx}: lição "${l.id}" cita frase fora do módulo: "${id}"`);
+      }
+    });
+
+    const emLicao = new Set(licoes.flatMap((l) => l.vocab || []));
+    for (const id of vocabIds) {
+      if (!emLicao.has(id)) errors.push(`${ctx}: vocab "${id}" não está em nenhuma lição`);
+    }
+
+    if (mod.gramatica) {
+      if (!texto(mod.gramatica.titulo) || !texto(mod.gramatica.explicacao_pt)) {
+        errors.push(`${ctx}: gramática precisa de "titulo" e "explicacao_pt"`);
+      }
+      for (const id of mod.gramatica.exemplos || []) {
+        if (!fraseIds.has(id)) errors.push(`${ctx}: gramática cita frase inexistente "${id}"`);
+      }
     }
   }
 
@@ -99,26 +142,22 @@ export function validateContent(bundle) {
 }
 
 // ---- CLI: `node scripts/validate-content.mjs app/content` ----
-// Carrega os JSON de uma pasta e valida. Sai com código 1 se houver erros.
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, basename } from 'node:path';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-function loadBundleFromDir(dir) {
-  const readJson = (name) => JSON.parse(readFileSync(join(dir, name), 'utf8'));
-  const aulas = {};
-  for (const file of readdirSync(dir)) {
-    if (/^aula-\d+\.json$/.test(file)) {
-      const data = readJson(file);
-      aulas[data.id || basename(file, '.json')] = data;
+export function loadBundleFromDir(dir) {
+  const ler = (nome) => JSON.parse(readFileSync(join(dir, nome), 'utf8'));
+  const curriculo = ler('curriculo.json');
+  const modulos = {};
+  for (const m of curriculo.modulos) {
+    try {
+      modulos[m.id] = ler(m.arquivo);
+    } catch {
+      /* ausência é reportada pelo validador */
     }
   }
-  return {
-    index: existsSync(join(dir, 'index.json')) ? readJson('index.json') : { aulas: [] },
-    aulas,
-    kana: existsSync(join(dir, 'kana.json')) ? readJson('kana.json') : [],
-    numeros: existsSync(join(dir, 'numeros.json')) ? readJson('numeros.json') : [],
-  };
+  return { curriculo, modulos, kana: ler('kana.json') };
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];

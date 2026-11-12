@@ -1,0 +1,52 @@
+{
+  "id": "katakana",
+  "fonte": "kana",
+  "tipoKana": "katakana",
+  "licoes": [
+    {
+      "id": "katakana-1",
+      "titulo": "Vogais e linhas K, S, T",
+      "grupos": [
+        "vogais",
+        "k",
+        "s",
+        "t"
+      ]
+    },
+    {
+      "id": "katakana-2",
+      "titulo": "Linhas N, H, M, Y, R, W e ん",
+      "grupos": [
+        "n",
+        "h",
+        "m",
+        "y",
+        "r",
+        "w",
+        "n-final"
+      ]
+    },
+    {
+      "id": "katakana-3",
+      "titulo": "Sons sonoros e combinações",
+      "grupos": [
+        "g",
+        "z",
+        "d",
+        "b",
+        "p",
+        "ky",
+        "sh",
+        "ch",
+        "ny",
+        "hy",
+        "my",
+        "ry",
+        "gy",
+        "j",
+        "by",
+        "py"
+      ]
+    }
+  ]
+}

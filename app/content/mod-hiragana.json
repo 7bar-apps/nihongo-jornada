@@ -1,0 +1,52 @@
+{
+  "id": "hiragana",
+  "fonte": "kana",
+  "tipoKana": "hiragana",
+  "licoes": [
+    {
+      "id": "hiragana-1",
+      "titulo": "Vogais e linhas K, S, T",
+      "grupos": [
+        "vogais",
+        "k",
+        "s",
+        "t"
+      ]
+    },
+    {
+      "id": "hiragana-2",
+      "titulo": "Linhas N, H, M, Y, R, W e ん",
+      "grupos": [
+        "n",
+        "h",
+        "m",
+        "y",
+        "r",
+        "w",
+        "n-final"
+      ]
+    },
+    {
+      "id": "hiragana-3",
+      "titulo": "Sons sonoros e combinações",
+      "grupos": [
+        "g",
+        "z",
+        "d",
+        "b",
+        "p",
+        "ky",
+        "sh",
+        "ch",
+        "ny",
+        "hy",
+        "my",
+        "ry",
+        "gy",
+        "j",
+        "by",
+        "py"
+      ]
+    }
+  ]
+}
