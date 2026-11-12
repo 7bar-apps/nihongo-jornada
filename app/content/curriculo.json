@@ -1,0 +1,59 @@
+{
+  "titulo": "Nihongo — a jornada do samurai",
+  "modulos": [
+    {
+      "id": "hiragana",
+      "titulo": "Hiragana",
+      "tema": "Os sons do japonês",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-hiragana.json"
+    },
+    {
+      "id": "katakana",
+      "titulo": "Katakana",
+      "tema": "Palavras estrangeiras",
+      "tipo": "tronco",
+      "requer": "hiragana",
+      "cenario": "vila",
+      "arquivo": "mod-katakana.json"
+    },
+    {
+      "id": "apresentacoes",
+      "titulo": "Apresentações",
+      "tema": "は e です",
+      "tipo": "tronco",
+      "requer": "katakana",
+      "cenario": "vila",
+      "arquivo": "mod-apresentacoes.json"
+    },
+    {
+      "id": "profissoes",
+      "titulo": "Profissões",
+      "tema": "ですか e じゃない",
+      "tipo": "ramo",
+      "requer": "apresentacoes",
+      "lado": "direita",
+      "cenario": "vila",
+      "arquivo": "mod-profissoes.json"
+    },
+    {
+      "id": "pessoas",
+      "titulo": "Pessoas",
+      "tema": "Pronomes, ではありません, か",
+      "tipo": "tronco",
+      "requer": "apresentacoes",
+      "cenario": "arrozal",
+      "arquivo": "mod-pessoas.json"
+    },
+    {
+      "id": "familia",
+      "titulo": "Família",
+      "tema": "と, も e を",
+      "tipo": "tronco",
+      "requer": "pessoas",
+      "cenario": "arrozal",
+      "arquivo": "mod-familia.json"
+    }
+  ]
+}

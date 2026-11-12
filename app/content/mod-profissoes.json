@@ -1,0 +1,345 @@
+{
+  "id": "profissoes",
+  "gramatica": {
+    "titulo": "Perguntas com ですか e a negativa じゃない",
+    "explicacao_pt": "Colocar か no fim transforma a frase em pergunta: A は B ですか. Para negar de forma informal usa-se じゃない no lugar de です (a forma educada é ではありません).",
+    "exemplos": [
+      "pf-f1",
+      "pf-f2"
+    ]
+  },
+  "licoes": [
+    {
+      "id": "profissoes-1",
+      "titulo": "Saúde e ensino",
+      "vocab": [
+        "a1-sensei",
+        "a1-isha",
+        "a1-kangoshi",
+        "a1-yakuzaishi",
+        "a1-haisha",
+        "a1-bengoshi"
+      ],
+      "frases": [
+        "pf-f1"
+      ]
+    },
+    {
+      "id": "profissoes-2",
+      "titulo": "Serviço público e lojas",
+      "vocab": [
+        "a1-keisatsukan",
+        "a1-shouboushi",
+        "a1-koumuin",
+        "a1-ginkouin",
+        "a1-tenin",
+        "a1-ryourinin"
+      ],
+      "frases": [
+        "pf-f2"
+      ]
+    },
+    {
+      "id": "profissoes-3",
+      "titulo": "Ofícios e tecnologia",
+      "vocab": [
+        "a1-biyoushi",
+        "a1-untenshu",
+        "a1-kenchikuka",
+        "a1-enjinia",
+        "a1-puroguramaa",
+        "a1-nouka"
+      ],
+      "frases": [
+        "pf-f3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "a1-sensei",
+      "kanji": "先生",
+      "kana": "せんせい",
+      "romaji": "sensei",
+      "pt": "professor(a)",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "👩‍🏫"
+    },
+    {
+      "id": "a1-isha",
+      "kanji": "医者",
+      "kana": "いしゃ",
+      "romaji": "isha",
+      "pt": "médico(a)",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "id": "a1-kangoshi",
+      "kanji": "看護師",
+      "kana": "かんごし",
+      "romaji": "kangoshi",
+      "pt": "enfermeiro(a)",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "id": "a1-yakuzaishi",
+      "kanji": "薬剤師",
+      "kana": "やくざいし",
+      "romaji": "yakuzaishi",
+      "pt": "farmacêutico(a)",
+      "nivel": "N2",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "💊"
+    },
+    {
+      "id": "a1-haisha",
+      "kanji": "歯医者",
+      "kana": "はいしゃ",
+      "romaji": "haisha",
+      "pt": "dentista",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🦷"
+    },
+    {
+      "id": "a1-bengoshi",
+      "kanji": "弁護士",
+      "kana": "べんごし",
+      "romaji": "bengoshi",
+      "pt": "advogado(a)",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "a1-keisatsukan",
+      "kanji": "警察官",
+      "kana": "けいさつかん",
+      "romaji": "keisatsukan",
+      "pt": "policial",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "👮"
+    },
+    {
+      "id": "a1-shouboushi",
+      "kanji": "消防士",
+      "kana": "しょうぼうし",
+      "romaji": "shouboushi",
+      "pt": "bombeiro(a)",
+      "nivel": "N2",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🧑‍🚒"
+    },
+    {
+      "id": "a1-koumuin",
+      "kanji": "公務員",
+      "kana": "こうむいん",
+      "romaji": "koumuin",
+      "pt": "funcionário(a) público(a)",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🏛️"
+    },
+    {
+      "id": "a1-ginkouin",
+      "kanji": "銀行員",
+      "kana": "ぎんこういん",
+      "romaji": "ginkouin",
+      "pt": "funcionário(a) de banco",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🏦"
+    },
+    {
+      "id": "a1-tenin",
+      "kanji": "店員",
+      "kana": "てんいん",
+      "romaji": "tenin",
+      "pt": "funcionário(a) de loja",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "id": "a1-ryourinin",
+      "kanji": "料理人",
+      "kana": "りょうりにん",
+      "romaji": "ryourinin",
+      "pt": "cozinheiro(a)",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "👨‍🍳"
+    },
+    {
+      "id": "a1-biyoushi",
+      "kanji": "美容師",
+      "kana": "びようし",
+      "romaji": "biyoushi",
+      "pt": "cabeleireiro(a)",
+      "nivel": "N2",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "a1-untenshu",
+      "kanji": "運転手",
+      "kana": "うんてんしゅ",
+      "romaji": "untenshu",
+      "pt": "motorista",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "a1-kenchikuka",
+      "kanji": "建築家",
+      "kana": "けんちくか",
+      "romaji": "kenchikuka",
+      "pt": "arquiteto(a)",
+      "nivel": "N2",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🏗️"
+    },
+    {
+      "id": "a1-enjinia",
+      "kana": "エンジニア",
+      "romaji": "enjinia",
+      "pt": "engenheiro(a)",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "a1-puroguramaa",
+      "kana": "プログラマー",
+      "romaji": "puroguramaa",
+      "pt": "programador(a)",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "💻"
+    },
+    {
+      "id": "a1-nouka",
+      "kanji": "農家",
+      "kana": "のうか",
+      "romaji": "nouka",
+      "pt": "agricultor(a)",
+      "nivel": "N2",
+      "aula": 1,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🌾"
+    }
+  ],
+  "frases": [
+    {
+      "id": "pf-f1",
+      "template": "田中さんは{0}ですか。",
+      "furigana": "たなかさんは{0}ですか。",
+      "resposta": "先生",
+      "opcoes": [
+        "先生",
+        "本",
+        "音楽",
+        "映画"
+      ],
+      "pt": "O Sr. Tanaka é professor?",
+      "romaji": "Tanaka-san wa sensei desu ka.",
+      "usa": [
+        "a1-sensei"
+      ]
+    },
+    {
+      "id": "pf-f2",
+      "template": "私は店員{0}。",
+      "furigana": "わたしはてんいん{0}。",
+      "resposta": "じゃない",
+      "opcoes": [
+        "じゃない",
+        "ですか",
+        "が好き",
+        "は"
+      ],
+      "pt": "Eu não sou funcionário de loja.",
+      "romaji": "Watashi wa ten'in janai.",
+      "usa": [
+        "a2-watashi",
+        "a1-tenin"
+      ]
+    },
+    {
+      "id": "pf-f3",
+      "template": "私は{0}です。",
+      "furigana": "わたしは{0}です。",
+      "resposta": "プログラマー",
+      "opcoes": [
+        "プログラマー",
+        "コーヒー",
+        "サッカー",
+        "アニメ"
+      ],
+      "pt": "Eu sou programador.",
+      "romaji": "Watashi wa puroguramaa desu.",
+      "usa": [
+        "a2-watashi",
+        "a1-puroguramaa"
+      ]
+    }
+  ]
+}
