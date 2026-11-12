@@ -1,44 +1,75 @@
-// Conteúdo: indexação (pura) + carregamento via fetch (navegador).
+// Conteúdo do currículo: indexação (pura) + carregamento via fetch (navegador).
 
-// Indexa um bundle já carregado. Devolve acessores:
-//   byAula(id) -> lista de itens da aula ('kana' e 'numeros' também)
-//   byId(id)   -> item por id (vocab, frase, gramática, kana, número) | undefined
-//   all()      -> todos os itens indexados por id
-//   aula(id)   -> objeto da aula cru (com vocab/frases/gramatica) | undefined
+// Indexa um bundle { curriculo, modulos, kana } já carregado.
+//   modulo(id)            -> módulo cru | undefined
+//   stopItems(stop)       -> { novos, revisao, frases } da parada
+//   moduleItems(moduloId) -> todos os itens estudáveis do módulo
+//   byId(id)              -> vocab, frase ou kana | undefined
+//   gramatica(moduloId)   -> gramática do módulo | undefined
 export function indexContent(bundle) {
-  const byAulaMap = {};
-  const byIdMap = {};
-  const aulaMap = {};
+  const modulos = bundle.modulos || {};
+  const kana = bundle.kana || [];
 
-  for (const aula of bundle.aulas || []) {
-    aulaMap[aula.id] = aula;
-    byAulaMap[aula.id] = aula.vocab || [];
-    for (const v of aula.vocab || []) byIdMap[v.id] = v;
-    for (const f of aula.frases || []) byIdMap[f.id] = f;
-    for (const g of aula.gramatica || []) byIdMap[g.id] = g;
+  const porId = {};
+  for (const k of kana) porId[k.id] = k;
+  for (const mod of Object.values(modulos)) {
+    for (const v of mod.vocab || []) porId[v.id] = v;
+    for (const f of mod.frases || []) porId[f.id] = f;
   }
 
-  byAulaMap['kana'] = bundle.kana || [];
-  for (const k of bundle.kana || []) byIdMap[k.id] = k;
-  byAulaMap['numeros'] = bundle.numeros || [];
-  for (const n of bundle.numeros || []) byIdMap[n.id] = n;
+  // Itens de uma lição (lista de vocabulário, ou kana filtrado por grupo).
+  function itensDaLicao(mod, licao) {
+    if (mod.fonte === 'kana') {
+      const grupos = licao.grupos || [];
+      return kana.filter((k) => k.tipo === mod.tipoKana && grupos.includes(k.grupo));
+    }
+    return (licao.vocab || []).map((id) => porId[id]).filter(Boolean);
+  }
+  const frasesDaLicao = (licao) => (licao.frases || []).map((id) => porId[id]).filter(Boolean);
+
+  function stopItems(stop) {
+    const mod = modulos[stop.moduloId];
+    if (!mod) return { novos: [], revisao: [], frases: [] };
+    const licoes = mod.licoes || [];
+
+    if (stop.tipo === 'desafio') {
+      return {
+        novos: [],
+        revisao: licoes.flatMap((l) => itensDaLicao(mod, l)),
+        frases: mod.frases || [],
+      };
+    }
+    const licao = licoes[stop.indice];
+    if (!licao) return { novos: [], revisao: [], frases: [] };
+    return {
+      novos: itensDaLicao(mod, licao),
+      revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
+      frases: frasesDaLicao(licao),
+    };
+  }
+
+  function moduleItems(moduloId) {
+    const mod = modulos[moduloId];
+    if (!mod) return [];
+    return (mod.licoes || []).flatMap((l) => itensDaLicao(mod, l));
+  }
 
   return {
-    byAula: (id) => byAulaMap[id] || [],
-    byId: (id) => byIdMap[id],
-    all: () => Object.values(byIdMap),
-    aula: (id) => aulaMap[id],
+    curriculo: bundle.curriculo,
+    modulos,
+    modulo: (id) => modulos[id],
+    stopItems,
+    moduleItems,
+    byId: (id) => porId[id],
+    gramatica: (moduloId) => modulos[moduloId] && modulos[moduloId].gramatica,
   };
 }
 
-// Carrega todos os JSON de conteúdo a partir de /content. Só no navegador.
+// Carrega o currículo, os módulos e o kana a partir de /content. Só no navegador.
 export async function loadBundle(base = 'content') {
-  const index = await fetch(`${base}/index.json`).then((r) => r.json());
-  const aulaEntries = index.aulas.filter((a) => /^aula-/.test(a.id));
-  const aulas = await Promise.all(
-    aulaEntries.map((a) => fetch(`${base}/${a.arquivo}`).then((r) => r.json()))
-  );
-  const kana = await fetch(`${base}/kana.json`).then((r) => r.json());
-  const numeros = await fetch(`${base}/numeros.json`).then((r) => r.json());
-  return { index, aulas, kana, numeros };
+  const ler = (nome) => fetch(`${base}/${nome}`).then((r) => r.json());
+  const curriculo = await ler('curriculo.json');
+  const arquivos = await Promise.all(curriculo.modulos.map((m) => ler(m.arquivo)));
+  const modulos = Object.fromEntries(curriculo.modulos.map((m, i) => [m.id, arquivos[i]]));
+  return { curriculo, modulos, kana: await ler('kana.json') };
 }
