@@ -28,6 +28,9 @@ function render(handler, params) {
   app.className = '';
   app.innerHTML = '';
   window.scrollTo(0, 0);
+  // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
+  const rota = location.hash.replace(/^#/, '');
+  document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
 }
 

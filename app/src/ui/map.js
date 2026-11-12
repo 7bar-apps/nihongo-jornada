@@ -61,9 +61,11 @@ export function mountMap(container, _params, deps) {
     .map((t) => {
       const a = noDe[t.de], b = noDe[t.para];
       const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
-      return `<line class="trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
-    })
-    .join('');
+      const linha = (cls) => `<line class="${cls}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
+      return { borda: t.tipo === 'tronco' ? linha('trilha-borda') : '', leito: linha(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
+    });
+  // Primeiro todas as bordas, depois os leitos: o caminho fica contínuo nas curvas.
+  const trilhasHtml = trilhas.map((t) => t.borda).join('') + trilhas.map((t) => t.leito).join('');
 
   const nos = mapa.nodes
     .map((n) => {
@@ -108,7 +110,7 @@ export function mountMap(container, _params, deps) {
       ${faixas}
       ${sceneryHtml(mapa.faixas, mapa.nodes, mapa.width)}
       ${portalHtml(primeiro.x, Math.min(mapa.height - 8, primeiro.y + 62))}
-      ${trilhas}
+      ${trilhasHtml}
       ${rotulos}
       ${nos}
       <g class="samurai" id="samurai">${samuraiSvg()}</g>

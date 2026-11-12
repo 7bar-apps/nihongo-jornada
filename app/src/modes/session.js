@@ -36,6 +36,27 @@ export function mountSession(container, { stopId }, deps) {
   }
   const rubyWord = (w) => ruby(w, readingMap[w]);
 
+  // Opções viram cartões com desenho quando correspondem a uma palavra com emoji.
+  // tipo: 'pt' (traduções), 'jp' (palavras em japonês) ou 'texto' (sem desenho).
+  const porPt = {};
+  const porPalavra = {};
+  for (const it of pool) {
+    if (ehKana(it)) continue;
+    porPt[it.pt] = it;
+    porPalavra[it.kanji || it.kana] = it;
+  }
+  function preencherOpcao(botao, op, tipo) {
+    const it = tipo === 'pt' ? porPt[op] : tipo === 'jp' ? porPalavra[op] : null;
+    const rotulo = tipo === 'jp' ? rubyWord(op) : escapeHtml(op);
+    botao.dataset.valor = op;
+    if (it && it.emoji) {
+      botao.classList.add('com-figura');
+      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="opcao-rotulo">${rotulo}</span>`;
+    } else {
+      botao.innerHTML = `<span class="opcao-rotulo">${rotulo}</span>`;
+    }
+  }
+
   const salvar = (novoEstado) => {
     deps.ctx.progress = novoEstado;
     deps.ctx.save();
@@ -51,7 +72,7 @@ export function mountSession(container, { stopId }, deps) {
     const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), byId) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
-      <div class="acoes-centro"><button class="btn" id="continuar">Começar a lição →</button></div>`;
+      <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;
     container.querySelector('#continuar').addEventListener('click', ensinar);
   }
 
@@ -71,7 +92,7 @@ export function mountSession(container, { stopId }, deps) {
     container.innerHTML = `
       ${topo(`Aprendendo ${iEnsino + 1} de ${aEnsinar.length}`)}
       <div class="ensino">
-        ${kana ? '' : `<div class="ensino-emoji">${it.emoji || '📘'}</div>`}
+        <p class="ensino-rotulo">${kana ? 'Caractere novo' : 'Palavra nova'}</p>
         <button class="ensino-palavra${kana ? ' ensino-kana' : ''}" id="palavra" title="Ver a resposta">
           ${kana ? escapeHtml(frente) : ruby(frente, frente !== it.kana ? it.kana : null)}
         </button>
@@ -80,8 +101,8 @@ export function mountSession(container, { stopId }, deps) {
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
       <p class="sub ensino-instr">${kana ? 'Que som é este?' : 'Qual é a tradução?'} (toque no ${kana ? 'caractere' : 'kanji'} para espiar)</p>
-      <div class="opcoes-grade" id="opcoes"></div>
-      <div class="acoes-centro oculto" id="cont"><button class="btn" id="continuar">Continuar →</button></div>`;
+      <div class="opcoes-grade duas" id="opcoes"></div>
+      <div class="rodape-fixo oculto" id="cont"><button class="btn" id="continuar">Continuar →</button></div>`;
 
     falarJa(som);
     container.querySelector('#ouvir').addEventListener('click', () => falarJa(som));
@@ -100,7 +121,7 @@ export function mountSession(container, { stopId }, deps) {
     opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
-      b.textContent = op;
+      preencherOpcao(b, op, kana ? 'texto' : 'pt');
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.dataset.respondido = '1';
@@ -111,7 +132,7 @@ export function mountSession(container, { stopId }, deps) {
         if (correct) b.classList.add('ok');
         else {
           b.classList.add('erro');
-          [...grade.children].find((el) => el.textContent === correta)?.classList.add('ok');
+          [...grade.children].find((el) => el.dataset.valor === correta)?.classList.add('ok');
         }
         container.querySelector('#cont').classList.remove('oculto');
       });
@@ -188,17 +209,15 @@ export function mountSession(container, { stopId }, deps) {
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
-      <div class="opcoes-grade${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
+      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
 
     const grade = container.querySelector('#opcoes');
-    const comFurigana = d.kind === 'mcq' && d.lado === 'pt-jp';
+    const tipoOpcao = d.kind !== 'mcq' ? 'texto' : d.lado === 'pt-jp' ? 'jp' : d.lado === 'jp-pt' ? 'pt' : 'texto';
 
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
-      b.dataset.valor = op;
-      if (comFurigana) b.innerHTML = rubyWord(op);
-      else b.textContent = op;
+      preencherOpcao(b, op, tipoOpcao);
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.dataset.respondido = '1';

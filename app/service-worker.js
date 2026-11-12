@@ -1,11 +1,14 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v6';
+const CACHE = 'nihongo-v7';
 const CORE = [
   './',
   './index.html',
   './styles.css',
   './manifest.webmanifest',
   './assets/icons/icon.svg',
+  './assets/bg/seigaiha.svg',
+  './assets/bg/sakura.svg',
+  './assets/bg/kumo.svg',
   './src/main.js',
   './src/router.js',
   './src/content.js',
