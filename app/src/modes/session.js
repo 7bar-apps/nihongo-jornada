@@ -1,75 +1,92 @@
-// Sessão de prática. Começa ENSINANDO as palavras novas (emoji + furigana +
-// áudio) e depois entra na prática MISTURADA. Furigana aparece em cima do kanji
-// em todas as telas, menos quando a leitura é a própria resposta.
-import { buildSession, selectNewItems, teachOptions } from '../engine/session-builder.js';
-import { recordResult } from '../progress.js';
+// Sessão de uma PARADA da jornada. Fluxo: card de gramática (na 1ª lição do
+// módulo) → ensino dos itens novos → prática misturada → resultado gravado na
+// parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
+import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
+import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
-import { ruby } from '../ui/ruby.js';
+import { ruby, escapeHtml } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
-
-const falarJa = (texto) => speakSequence([{ text: texto, lang: 'ja-JP' }]);
+import { grammarCardHtml } from '../ui/grammar-card.js';
 
 const LENGTH = 12;
-const TEACH_CAP = 6;
+const TEACH_CAP = 8;
+const falarJa = (texto) => speakSequence([{ text: texto, lang: 'ja-JP' }]);
+const ehKana = (it) => typeof it.char === 'string';
 
-export function mountSession(container, { aulaId }, deps) {
-  const aula = deps.ctx.content.aula(aulaId);
-  const items = deps.ctx.content.byAula(aulaId);
-  const frases = (aula && aula.frases) || [];
-  const byId = (id) => deps.ctx.content.byId(id);
-  const romajiOn = deps.ctx.progress.settings.romaji;
-
-  // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
-  const readingMap = {};
-  for (const it of items) {
-    const w = it.kanji || it.kana;
-    if (it.kana) readingMap[w] = it.kana;
-  }
-  const rubyWord = (w) => ruby(w, readingMap[w]);
-
-  const teachList = selectNewItems(items, deps.ctx.progress, TEACH_CAP);
-  const desafios = buildSession(items, frases, deps.ctx.progress, Date.now(), { length: LENGTH });
-
-  if (desafios.length === 0 && teachList.length === 0) {
-    container.innerHTML = `<p class="aviso">Esta aula ainda não tem conteúdo para praticar.</p>
-      <p><a class="btn secundario" href="#/">Início</a></p>`;
+export function mountSession(container, { stopId }, deps) {
+  const { content, stops } = deps.ctx;
+  const stop = stops.find((s) => s.id === stopId);
+  if (!stop) {
+    container.innerHTML = `<p class="aviso">Parada não encontrada.</p>
+      <p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>`;
     return;
   }
 
-  let acertos = 0;
+  const modulo = content.curriculo.modulos.find((m) => m.id === stop.moduloId);
+  const itens = content.stopItems(stop);
+  const pool = [...itens.novos, ...itens.revisao];
+  const byId = content.byId;
+  const romajiOn = deps.ctx.progress.settings.romaji;
+  const tituloParada = `${modulo.titulo} · ${stop.tipo === 'desafio' ? 'Desafio' : `Lição ${stop.indice + 1}`}`;
 
-  // ---------- FASE 1: ENSINO ----------
-  let teachIndex = 0;
-  function teach() {
-    if (teachIndex >= teachList.length) return praticar();
-    const it = teachList[teachIndex];
-    const frente = it.kanji || it.kana;
-    const opcoes = teachOptions(it, items);
+  // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
+  const readingMap = {};
+  for (const it of pool) {
+    if (!ehKana(it) && it.kana) readingMap[it.kanji || it.kana] = it.kana;
+  }
+  const rubyWord = (w) => ruby(w, readingMap[w]);
+
+  const salvar = (novoEstado) => {
+    deps.ctx.progress = novoEstado;
+    deps.ctx.save();
+  };
+  const topo = (sub) => `
+    <header class="topo">
+      <a class="voltar" href="#/">‹ Mapa</a>
+      <p class="sub">${escapeHtml(tituloParada)}${sub ? ` · ${sub}` : ''}</p>
+    </header>`;
+
+  // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
+  function gramatica() {
+    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), byId) : '';
+    if (!html) return ensinar();
+    container.innerHTML = `${topo('')}${html}
+      <div class="acoes-centro"><button class="btn" id="continuar">Começar a lição →</button></div>`;
+    container.querySelector('#continuar').addEventListener('click', ensinar);
+  }
+
+  // ---------- FASE 1: ENSINO dos itens novos ----------
+  const aEnsinar = selectNewItems(itens.novos, deps.ctx.progress, TEACH_CAP);
+  let iEnsino = 0;
+
+  function ensinar() {
+    if (iEnsino >= aEnsinar.length) return praticar();
+    const it = aEnsinar[iEnsino];
+    const kana = ehKana(it);
+    const frente = kana ? it.char : it.kanji || it.kana;
+    const som = kana ? it.char : it.kana;
+    const correta = kana ? it.romaji : it.pt;
+    const opcoes = teachOptions(it, pool);
 
     container.innerHTML = `
-      <header class="topo">
-        <a class="voltar" href="#/">‹ Sair</a>
-        <p class="sub">Aprendendo ${teachIndex + 1} de ${teachList.length}</p>
-      </header>
+      ${topo(`Aprendendo ${iEnsino + 1} de ${aEnsinar.length}`)}
       <div class="ensino">
-        <div class="ensino-emoji">${it.emoji || '📘'}</div>
-        <button class="ensino-palavra" id="palavra" title="Ver a tradução">
-          ${ruby(frente, frente !== it.kana ? it.kana : null)}
+        ${kana ? '' : `<div class="ensino-emoji">${it.emoji || '📘'}</div>`}
+        <button class="ensino-palavra${kana ? ' ensino-kana' : ''}" id="palavra" title="Ver a resposta">
+          ${kana ? escapeHtml(frente) : ruby(frente, frente !== it.kana ? it.kana : null)}
         </button>
-        ${romajiOn && it.romaji ? `<div class="ensino-romaji espiar oculto">${it.romaji}</div>` : ''}
-        <div class="ensino-pt espiar oculto" id="pt">${it.pt}</div>
+        ${!kana && romajiOn && it.romaji ? `<div class="ensino-romaji espiar oculto">${escapeHtml(it.romaji)}</div>` : ''}
+        <div class="ensino-pt espiar oculto">${escapeHtml(correta)}</div>
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
-      <p class="sub ensino-instr">Qual é a tradução? (toque no kanji para espiar)</p>
+      <p class="sub ensino-instr">${kana ? 'Que som é este?' : 'Qual é a tradução?'} (toque no ${kana ? 'caractere' : 'kanji'} para espiar)</p>
       <div class="opcoes-grade" id="opcoes"></div>
-      <div class="acoes-centro oculto" id="cont">
-        <button class="btn" id="continuar">Continuar →</button>
-      </div>`;
+      <div class="acoes-centro oculto" id="cont"><button class="btn" id="continuar">Continuar →</button></div>`;
 
-    falarJa(it.kana); // fala só em japonês, automaticamente
-    container.querySelector('#ouvir').addEventListener('click', () => falarJa(it.kana));
+    falarJa(som);
+    container.querySelector('#ouvir').addEventListener('click', () => falarJa(som));
 
-    // Romaji e tradução só aparecem ao passar por cima / tocar no kanji (furigana).
+    // Romaji e tradução só aparecem ao passar por cima / tocar.
     const palavra = container.querySelector('#palavra');
     const espiaveis = [...container.querySelectorAll('.espiar')];
     const mostrar = () => espiaveis.forEach((el) => el.classList.remove('oculto'));
@@ -79,9 +96,7 @@ export function mountSession(container, { aulaId }, deps) {
     palavra.addEventListener('mouseleave', esconder);
     palavra.addEventListener('click', fixar);
 
-    // 4 quadros de opção.
     const grade = container.querySelector('#opcoes');
-    const cont = container.querySelector('#cont');
     opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
@@ -89,44 +104,54 @@ export function mountSession(container, { aulaId }, deps) {
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.dataset.respondido = '1';
-        const correct = op === it.pt;
-        // grava o progresso (sem mexer no placar da prática)
-        deps.ctx.progress = recordResult(deps.ctx.progress, it.id, correct, Date.now());
-        deps.ctx.save();
-        fixar(); // revela romaji + tradução
-        if (correct) {
-          b.classList.add('ok');
-        } else {
+        const correct = op === correta;
+        // grava o SRS do item; o ensino não entra na nota da parada
+        salvar(recordResult(deps.ctx.progress, it.id, correct, Date.now()));
+        fixar();
+        if (correct) b.classList.add('ok');
+        else {
           b.classList.add('erro');
-          [...grade.children].find((el) => el.textContent === it.pt)?.classList.add('ok');
+          [...grade.children].find((el) => el.textContent === correta)?.classList.add('ok');
         }
-        cont.classList.remove('oculto');
+        container.querySelector('#cont').classList.remove('oculto');
       });
       grade.appendChild(b);
     });
 
     container.querySelector('#continuar').addEventListener('click', () => {
-      teachIndex += 1;
-      teach();
+      iEnsino += 1;
+      ensinar();
     });
   }
 
   // ---------- FASE 2: PRÁTICA MISTURADA ----------
+  let desafios = [];
   let index = 0;
+  let acertos = 0;
+
+  function praticar() {
+    // Da lição, entram só os itens já vistos (inclui os recém-ensinados).
+    const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
+    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), { length: LENGTH, apenas: vistos });
+    index = 0;
+    acertos = 0;
+    if (desafios.length === 0) return fim();
+    tela();
+  }
+
   function cabecalho() {
     const pct = Math.round((index / desafios.length) * 100);
     return `
       <header class="topo">
-        <a class="voltar" href="#/">‹ Sair</a>
+        <a class="voltar" href="#/">‹ Mapa</a>
         <div class="barra barra-sessao"><div class="barra-fill" style="width:${pct}%"></div></div>
-        <p class="sub">${index + 1} de ${desafios.length}</p>
+        <p class="sub">${escapeHtml(tituloParada)} · ${index + 1} de ${desafios.length}</p>
       </header>`;
   }
 
   function registrar(id, correct) {
     if (correct) acertos += 1;
-    deps.ctx.progress = recordResult(deps.ctx.progress, id, correct, Date.now());
-    deps.ctx.save();
+    salvar(recordResult(deps.ctx.progress, id, correct, Date.now()));
   }
 
   function proximo() {
@@ -135,51 +160,43 @@ export function mountSession(container, { aulaId }, deps) {
     else tela();
   }
 
-  function praticar() {
-    index = 0;
-    if (desafios.length === 0) return fim();
-    tela();
-  }
-
   function tela() {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     return telaEscolha(d);
   }
 
-  // Monta o enunciado conforme o tipo, aplicando furigana onde cabe.
   function promptHtmlDe(d) {
     if (d.kind === 'fill') {
-      return `<div class="frase-jp" id="frase">${renderPrompt(d.template)}</div>
-        ${d.furigana ? `<div class="frase-furi">${renderPrompt(d.furigana)}</div>` : ''}
-        ${d.pt ? `<div class="frase-pt">${d.pt}</div>` : ''}`;
+      return `<div class="frase-jp" id="frase">${escapeHtml(renderPrompt(d.template))}</div>
+        ${d.furigana ? `<div class="frase-furi">${escapeHtml(renderPrompt(d.furigana))}</div>` : ''}
+        ${d.pt ? `<div class="frase-pt">${escapeHtml(d.pt)}</div>` : ''}`;
     }
-    // mcq: jp-pt mostra a palavra com furigana; reading NÃO (a leitura é a resposta)
     let promptHtml;
     if (d.lado === 'jp-pt') {
       const it = byId(d.itemId);
-      promptHtml = `<div class="frase-jp">${it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : d.prompt}</div>`;
-    } else if (d.lado === 'reading') {
-      promptHtml = `<div class="frase-jp">${d.prompt}</div>`; // sem furigana de propósito
+      promptHtml = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
     } else {
-      promptHtml = `<div class="frase-jp">${d.prompt}</div>`; // pt-jp: prompt é português
+      // reading (a leitura é a resposta), pt-jp e kana: sem furigana no enunciado
+      promptHtml = escapeHtml(d.prompt);
     }
-    return `<div class="pergunta">${d.enunciado}</div>${promptHtml}`;
+    const grande = d.lado === 'kana-romaji' ? ' frase-kana' : '';
+    return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 
   function telaEscolha(d) {
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
-      <div class="opcoes-grade" id="opcoes"></div>`;
+      <div class="opcoes-grade${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
 
     const grade = container.querySelector('#opcoes');
-    // Nas opções em japonês (pt-jp) pomos furigana; nas demais, texto simples.
     const comFurigana = d.kind === 'mcq' && d.lado === 'pt-jp';
 
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
+      b.dataset.valor = op;
       if (comFurigana) b.innerHTML = rubyWord(op);
       else b.textContent = op;
       b.addEventListener('click', () => {
@@ -195,9 +212,9 @@ export function mountSession(container, { aulaId }, deps) {
           }
         } else {
           b.classList.add('erro');
-          [...grade.children].find((el) => (el.textContent || '').trim() === d.resposta)?.classList.add('ok');
+          [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
         }
-        setTimeout(proximo, correct ? 650 : 1050);
+        setTimeout(proximo, correct ? 650 : 1100);
       });
       grade.appendChild(b);
     });
@@ -205,44 +222,74 @@ export function mountSession(container, { aulaId }, deps) {
 
   function telaFlash(d) {
     const it = byId(d.itemId);
-    const frenteHtml = it ? ruby(d.frente, d.frente !== it.kana ? it.kana : null) : d.frente;
+    const frenteHtml = it ? ruby(d.frente, d.frente !== it.kana ? it.kana : null) : escapeHtml(d.frente);
     container.innerHTML = `
       ${cabecalho()}
       <div class="flash" id="flash">
         <div class="flash-frente">${frenteHtml}</div>
-        <div class="flash-verso oculto">${d.verso}</div>
-        <p class="dica" id="dica">toque para revelar</p>
+        <div class="flash-verso oculto">${escapeHtml(d.verso)}</div>
+        <p class="dica" id="dica">Você lembra o significado? Toque para conferir</p>
       </div>
       <div class="acoes oculto" id="acoes">
-        <button class="btn secundario" id="errei">Errei</button>
-        <button class="btn" id="acertei">Acertei</button>
+        <button class="btn secundario" id="errei">Não lembrei</button>
+        <button class="btn" id="acertei">Lembrei</button>
       </div>`;
 
-    const flash = container.querySelector('#flash');
-    flash.addEventListener('click', () => {
+    container.querySelector('#flash').addEventListener('click', () => {
       container.querySelector('.flash-verso').classList.remove('oculto');
       container.querySelector('#dica').classList.add('oculto');
       container.querySelector('#acoes').classList.remove('oculto');
-      if (it) speakSequence([{ text: it.kana, lang: 'ja-JP' }]);
+      if (it) falarJa(it.kana);
     });
     const responder = (correct) => { registrar(d.itemId, correct); proximo(); };
     container.querySelector('#acertei').addEventListener('click', () => responder(true));
     container.querySelector('#errei').addEventListener('click', () => responder(false));
   }
 
+  // ---------- RESULTADO ----------
   function fim() {
-    const pct = desafios.length ? Math.round((acertos / desafios.length) * 100) : 0;
+    const pct = sessionPct(acertos, desafios.length);
+    const faltam = itens.novos.filter((it) => !deps.ctx.progress.cards[it.id]).length;
+    const jaConcluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+    salvar(recordStop(deps.ctx.progress, stop.id, pct, faltam === 0));
+    const concluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+
+    let titulo, texto, botao;
+    if (concluida && !jaConcluida) {
+      titulo = 'Parada concluída';
+      texto = stop.tipo === 'desafio'
+        ? `Você venceu o desafio de ${modulo.titulo}. Novos caminhos se abriram no mapa.`
+        : 'O caminho até a próxima parada está aberto.';
+      botao = null;
+    } else if (concluida) {
+      titulo = 'Boa revisão';
+      texto = 'Esta parada já estava concluída.';
+      botao = 'Refazer';
+    } else if (pct >= PASS_PCT) {
+      titulo = 'Muito bem';
+      texto = `Ainda faltam ${faltam} ${faltam === 1 ? 'item' : 'itens'} desta lição para concluir a parada.`;
+      botao = 'Continuar a lição';
+    } else {
+      titulo = 'Quase lá';
+      texto = `Para concluir a parada é preciso acertar ${PASS_PCT}%.`;
+      botao = 'Tentar de novo';
+    }
+
     container.innerHTML = `
       <div class="fim">
-        <h1>よくできました！</h1>
-        <p class="sub">Você acertou ${acertos} de ${desafios.length} (${pct}%).</p>
+        <h1>${titulo}</h1>
+        <p class="fim-pct">${pct}%</p>
+        <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
         <p>
-          <a class="btn" href="#/sessao/${aulaId}">Praticar de novo</a>
-          <a class="btn secundario" href="#/">Início</a>
+          <a class="btn" href="#/">Voltar ao mapa</a>
+          ${botao ? `<button class="btn secundario" id="denovo">${botao}</button>` : ''}
         </p>
       </div>`;
+    container.querySelector('#denovo')?.addEventListener('click', () => {
+      container.innerHTML = '';
+      mountSession(container, { stopId }, deps);
+    });
   }
 
-  // Começa ensinando (se houver novos) e depois pratica.
-  teach();
+  gramatica();
 }
