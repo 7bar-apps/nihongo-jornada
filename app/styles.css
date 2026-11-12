@@ -271,3 +271,67 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
   .samurai { transition: none; }
   .no.no-proxima .no-halo { animation: none; opacity: 1; }
 }
+
+/* ================= Papéis de parede japoneses ================= */
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: url('assets/bg/sakura.svg') 0 0 / 160px 160px; opacity: 0.55;
+}
+body[data-tela="mapa"]::before { background: url('assets/bg/seigaiha.svg') 0 0 / 60px 30px; opacity: 0.5; }
+body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220px 130px; opacity: 0.6; }
+@media (prefers-color-scheme: dark) {
+  body::before, body[data-tela="mapa"]::before, body[data-tela="info"]::before { opacity: 0.16; }
+}
+/* Fora do mapa, o conteúdo fica sobre uma folha levemente translúcida, para o texto continuar legível. */
+#app:not(.tela-mapa) { background: color-mix(in srgb, var(--bg) 80%, transparent); }
+
+/* ================= Sessão: compacta, com o botão sempre à vista ================= */
+#app:not(.tela-mapa) { padding-top: 10px; padding-bottom: 16px; }
+.topo { margin-bottom: 8px; }
+.topo .sub { margin-bottom: 6px; }
+.ensino { padding: 14px 16px; margin: 6px 0 10px; gap: 4px; }
+.ensino-rotulo { margin: 0; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; color: #9f5fd6; }
+.ensino-palavra { font-size: 2.6rem; line-height: 1.7; padding: 0 10px; }
+.ensino-palavra.ensino-kana { font-size: 4rem; line-height: 1.25; }
+.ensino .btn { padding: 8px 18px; font-size: 0.9rem; }
+.ensino-instr { margin: 2px 0 8px; font-size: 0.9rem; }
+.enunciado { padding: 16px; margin: 8px 0 12px; }
+.opcoes-grade.duas { grid-template-columns: 1fr 1fr; gap: 10px; }
+.opcao { padding: 12px 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; }
+.opcao.com-figura { padding: 10px 6px 12px; }
+.opcao-figura { font-size: 2.8rem; line-height: 1.15; }
+.opcao-rotulo { font-size: 1.05rem; line-height: 1.5; }
+.rodape-fixo {
+  position: sticky; bottom: 0; z-index: 4; display: flex; justify-content: center;
+  padding: 14px 0 10px; margin-top: 4px;
+  background: linear-gradient(to bottom, transparent, var(--bg) 40%);
+}
+.rodape-fixo .btn { min-width: 72%; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+
+/* ================= Mapa: caminho de terra e cenário japonês ================= */
+.trilha-borda { stroke: #a48d63; stroke-width: 19; stroke-linecap: round; }
+.trilha { stroke: #e2d2ad; }
+.trilha-feita { stroke: #f0b429; }
+.d-base { fill: #b9a888; } .d-parede { fill: #f6eedb; }
+.d-viga { fill: none; stroke: #7a5a3a; stroke-width: 1.5; }
+.d-shoji { fill: #fffaf0; stroke: #7a5a3a; stroke-width: 0.8; }
+.d-shoji-linha { fill: none; stroke: #b89c78; stroke-width: 0.8; }
+.d-telhado { fill: #4a5568; }
+.d-cumeeira { fill: none; stroke: #2d3748; stroke-width: 2.5; stroke-linecap: round; }
+.d-pagode, .d-vermelho { fill: #c0392b; } .d-ouro { fill: #e3a008; }
+.d-pedra { fill: #a7aeb8; } .d-pedra-escura { fill: #7d8693; } .d-luz { fill: #ffd66b; }
+.d-tronco { fill: #7a5a3a; } .d-galho { fill: none; stroke: #7a5a3a; stroke-width: 2.5; stroke-linecap: round; }
+.d-sakura { fill: #f4a9c0; } .d-sakura-clara { fill: #fbd0dd; }
+.d-sakura-ponto { fill: none; stroke: #d9638a; stroke-width: 2.6; stroke-linecap: round; }
+.d-pinho { fill: #2f6b3f; } .d-pinho-claro { fill: #3f8a52; }
+.d-bambu { fill: none; stroke: #6aa84f; stroke-width: 3; stroke-linecap: round; }
+.d-bambu-no { fill: none; stroke: #3f7d2c; stroke-width: 1.2; }
+.d-folha, .d-broto, .d-caule { fill: none; stroke: #4f8a3c; stroke-width: 1.6; stroke-linecap: round; }
+.d-caule { stroke-width: 1.2; }
+.d-agua { fill: #b9dcc9; }
+.d-flor-rosa { fill: #f28fb1; } .d-flor-amarela { fill: #f6c945; } .d-flor-branca { fill: #ffffff; stroke: #d5d9df; stroke-width: 0.6; }
+.d-miolo { fill: #e3a008; }
+@media (prefers-color-scheme: dark) {
+  .trilha-borda { stroke: #4a4030; } .trilha { stroke: #6b5d43; } .trilha-feita { stroke: #c58a06; }
+  .d-agua { fill: #2f4a3f; } .d-parede { fill: #d8cfba; }
+}
