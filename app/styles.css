@@ -172,3 +172,102 @@ ruby rt { font-size: 0.5em; color: var(--muted); font-weight: 600; user-select: 
 .oculto { display: none !important; }
 .acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .acoes .btn { width: 100%; }
+
+/* ================= Jornada: mapa ================= */
+:root {
+  --cen-vila: #e9f0d6; --cen-arrozal: #d6ebcf; --cen-mercado: #f4e8cf;
+  --cen-estrada: #ece5d3; --cen-cidade: #e2e6ee; --cen-dojo: #f0e0db;
+  --trilha: #cdbb98; --trilha-feita: #e3a008; --no-bloq: #c3cad6; --no-andamento: #dd6b20;
+  --rotulo-contorno: rgba(255, 255, 255, 0.85);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cen-vila: #232b1c; --cen-arrozal: #1b2b20; --cen-mercado: #2d2618;
+    --cen-estrada: #29251c; --cen-cidade: #1f2430; --cen-dojo: #2c1f1d;
+    --trilha: #5b5038; --trilha-feita: #c58a06; --no-bloq: #3b4556; --no-andamento: #c05621;
+    --rotulo-contorno: rgba(0, 0, 0, 0.6);
+  }
+}
+#app.tela-mapa { padding: 0; max-width: 520px; }
+.mapa-topo {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 14px; background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.mapa-topo h1 { font-size: 1.05rem; margin: 0; }
+svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
+.faixa.cen-vila { fill: var(--cen-vila); } .faixa.cen-arrozal { fill: var(--cen-arrozal); }
+.faixa.cen-mercado { fill: var(--cen-mercado); } .faixa.cen-estrada { fill: var(--cen-estrada); }
+.faixa.cen-cidade { fill: var(--cen-cidade); } .faixa.cen-dojo { fill: var(--cen-dojo); }
+
+.trilha { stroke: var(--trilha); stroke-width: 12; stroke-linecap: round; }
+.trilha-ramo { stroke-width: 6; stroke-dasharray: 1 13; }
+.trilha-feita { stroke: var(--trilha-feita); }
+
+.no { cursor: pointer; outline: none; }
+.no-base { stroke: var(--card); stroke-width: 3; fill: var(--no-bloq); }
+.no.st-disponivel .no-base { fill: var(--brand); }
+.no.st-em-andamento .no-base { fill: var(--no-andamento); }
+.no.st-concluida .no-base { fill: var(--ok); }
+.no-halo { fill: none; stroke: transparent; stroke-width: 3; }
+.no.no-proxima .no-halo { stroke: var(--brand); animation: pulsar 1.6s ease-in-out infinite; }
+.no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: var(--fg); animation: none; opacity: 1; }
+@keyframes pulsar { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.no-texto { fill: #fff; font-size: 18px; font-weight: 800; text-anchor: middle; pointer-events: none; }
+.no-cadeado rect { fill: #64748b; } .no-cadeado path { stroke: #64748b; stroke-width: 2.2; }
+.rotulo { font-size: 15px; font-weight: 800; fill: var(--fg); paint-order: stroke; stroke: var(--rotulo-contorno); stroke-width: 4px; }
+.rotulo-ramo { font-size: 13px; }
+
+.samurai { transition: transform 0.45s ease; pointer-events: none; }
+.sam-sombra { fill: rgba(0, 0, 0, 0.22); }
+.sam-corpo { fill: #2b3a67; } .sam-gola { fill: none; stroke: #e8e2d0; stroke-width: 2; }
+.sam-faixa { fill: #b3261e; } .sam-rosto { fill: #f2c9a0; } .sam-olho { fill: #2d2a26; }
+.sam-elmo { fill: #b3261e; } .sam-aba { fill: #7f1a14; } .sam-chifre { fill: #e3a008; }
+.sam-lamina { stroke: #9aa5b1; stroke-width: 2.4; stroke-linecap: round; }
+.sam-cabo { stroke: #3b2f2f; stroke-width: 3.2; stroke-linecap: round; }
+
+.dec { opacity: 0.85; }
+.dec-parede { fill: #f3ead7; } .dec-telhado { fill: #8b5a3c; } .dec-porta { fill: #6b4630; }
+.dec-tronco { fill: #7a5a3a; } .dec-copa { fill: #6fa35b; }
+.dec-agua { fill: #b9dcc9; } .dec-broto { stroke: #4f8a3c; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+.dec-torii-v { fill: #c0392b; }
+@media (prefers-color-scheme: dark) {
+  .dec { opacity: 0.6; }
+  .dec-agua { fill: #2f4a3f; }
+}
+
+.painel-parada {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 12px; z-index: 10;
+  width: min(480px, calc(100% - 24px)); background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px 18px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+}
+.painel-parada h2 { font-size: 1.1rem; margin: 0 28px 4px 0; }
+.painel-desc { margin: 0 0 4px; font-weight: 600; }
+.painel-parada .sub { margin: 0; font-size: 0.9rem; }
+.painel-aviso { margin: 10px 0 0; color: var(--muted); font-size: 0.95rem; }
+.painel-btn { display: block; text-align: center; margin-top: 12px; }
+.painel-fechar {
+  position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--muted);
+  font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 4px 8px;
+}
+
+/* ================= Jornada: sessão ================= */
+.centro { text-align: center; }
+.gram-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin: 8px 0 20px; }
+.gram-rotulo { margin: 0; color: var(--brand); font-size: 0.85rem; font-weight: 700; }
+.gram-titulo { margin: 4px 0 10px; font-size: 1.4rem; }
+.gram-texto { margin: 0 0 14px; line-height: 1.6; }
+.gram-exemplos { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.gram-exemplo { border-left: 3px solid var(--brand); padding: 4px 0 4px 12px; }
+.gram-jp { font-size: 1.25rem; font-weight: 700; }
+.gram-furi, .gram-pt { color: var(--muted); font-size: 0.95rem; }
+.ensino-kana { font-size: 5rem; line-height: 1.2; }
+.frase-kana { font-size: 4rem; }
+.opcoes-kana { grid-template-columns: 1fr 1fr; }
+.opcoes-kana .opcao { font-size: 2rem; }
+.fim-pct { font-size: 3rem; font-weight: 800; color: var(--brand); margin: 0; }
+.fim .btn { border: 2px solid var(--brand); }
+
+@media (prefers-reduced-motion: reduce) {
+  .samurai { transition: none; }
+  .no.no-proxima .no-halo { animation: none; opacity: 1; }
+}
