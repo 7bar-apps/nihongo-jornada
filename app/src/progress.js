@@ -6,7 +6,29 @@ const DIA_MS = 86400000;
 const MASTER_BOX = 4;
 
 export function emptyProgress() {
-  return { cards: {}, settings: { romaji: true } };
+  return { cards: {}, settings: { romaji: true }, paradas: {} };
+}
+
+// ---- Paradas da jornada ----
+export const PASS_PCT = 80;
+
+// Situação de uma parada. Estados antigos, sem "paradas", contam como nunca tentados.
+export function stopInfo(state, stopId) {
+  const p = (state.paradas || {})[stopId];
+  if (!p) return { concluida: false, melhorPct: 0, tentada: false };
+  return { concluida: !!p.concluida, melhorPct: p.melhorPct || 0, tentada: true };
+}
+
+// Registra o resultado de uma sessão numa parada (imutável).
+// Conclui com pct >= 80 e se todos os itens da parada já foram vistos (cobriuTudo).
+// Uma parada concluída nunca volta atrás; melhorPct guarda o maior valor.
+export function recordStop(state, stopId, pct, cobriuTudo = true) {
+  const antes = stopInfo(state, stopId);
+  const parada = {
+    concluida: antes.concluida || (pct >= PASS_PCT && cobriuTudo),
+    melhorPct: Math.max(antes.melhorPct, pct),
+  };
+  return { ...state, paradas: { ...(state.paradas || {}), [stopId]: parada } };
 }
 
 // Registra um resultado para um item e devolve um NOVO estado (não muta o anterior).

@@ -43,3 +43,44 @@ test('recordResult não muta o estado anterior', () => {
   recordResult(s0, 'x', true, 0);
   assert.deepEqual(s0.cards, {});
 });
+
+// ---- paradas da jornada ----
+import { recordStop, stopInfo } from '../app/src/progress.js';
+
+test('emptyProgress inclui paradas vazias', () => {
+  assert.deepEqual(emptyProgress().paradas, {});
+});
+
+test('recordStop com 85% conclui a parada', () => {
+  const s = recordStop(emptyProgress(), 'pessoas-1', 85);
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 85, tentada: true });
+});
+
+test('recordStop com 60% não conclui, mas marca como tentada', () => {
+  const s = recordStop(emptyProgress(), 'pessoas-1', 60);
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: false, melhorPct: 60, tentada: true });
+});
+
+test('refazer parada concluída com nota menor mantém concluída e o melhor resultado', () => {
+  let s = recordStop(emptyProgress(), 'pessoas-1', 90);
+  s = recordStop(s, 'pessoas-1', 40);
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 90, tentada: true });
+});
+
+test('com 100% mas sem ter visto todos os itens, a parada não conclui', () => {
+  const s = recordStop(emptyProgress(), 'hiragana-3', 100, false);
+  assert.equal(stopInfo(s, 'hiragana-3').concluida, false);
+  assert.equal(stopInfo(s, 'hiragana-3').tentada, true);
+});
+
+test('stopInfo em estado antigo (sem paradas) não lança', () => {
+  const antigo = { cards: { x: { box: 2, dueAt: 0 } }, settings: { romaji: true } };
+  assert.deepEqual(stopInfo(antigo, 'qualquer'), { concluida: false, melhorPct: 0, tentada: false });
+  assert.equal(stopInfo(recordStop(antigo, 'a-1', 80), 'a-1').concluida, true);
+});
+
+test('recordStop não muta o estado anterior', () => {
+  const s0 = emptyProgress();
+  recordStop(s0, 'a-1', 100);
+  assert.deepEqual(s0.paradas, {});
+});
