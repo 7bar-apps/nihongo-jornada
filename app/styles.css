@@ -335,3 +335,8 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
   .trilha-borda { stroke: #4a4030; } .trilha { stroke: #6b5d43; } .trilha-feita { stroke: #c58a06; }
   .d-agua { fill: #2f4a3f; } .d-parede { fill: #d8cfba; }
 }
+
+/* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
+.opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
+.opcoes-kana .opcao { min-height: 76px; }
+.opcoes-kana .opcao .opcao-rotulo { font-size: 2.4rem; font-weight: 500; line-height: 1.2; }
