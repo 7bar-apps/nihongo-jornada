@@ -4,7 +4,7 @@ export function mountSettings(container, _params, deps) {
 
   container.innerHTML = `
     <header class="topo">
-      <a class="voltar" href="#/">‹ Início</a>
+      <a class="voltar" href="#/">‹ Mapa</a>
       <h1>Ajustes</h1>
     </header>
     <div class="ajuste-linha">
