@@ -1,62 +1,80 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildSession } from '../app/src/engine/session-builder.js';
-import { emptyProgress } from '../app/src/progress.js';
+import { buildStopSession, sessionPct, selectNewItems, teachOptions } from '../app/src/engine/session-builder.js';
+import { emptyProgress, recordResult } from '../app/src/progress.js';
 
-const items = [
-  { id: 'a', kanji: '人', kana: 'ひと', pt: 'pessoa' },
-  { id: 'b', kanji: '男', kana: 'おとこ', pt: 'homem' },
-  { id: 'c', kanji: '女', kana: 'おんな', pt: 'mulher' },
-  { id: 'd', kanji: '子供', kana: 'こども', pt: 'criança' },
-  { id: 'e', kana: 'アニメ', pt: 'anime' }, // sem kanji
-];
+const v = (id, kanji, kana, pt) => ({ id, kanji, kana, pt });
+const novos = [v('a', '人', 'ひと', 'pessoa'), v('b', '男', 'おとこ', 'homem'), v('c', '女', 'おんな', 'mulher')];
+const revisao = [v('d', '子供', 'こども', 'criança'), v('e', undefined, 'アニメ', 'anime'), v('f', '友達', 'ともだち', 'amigo')];
 const frases = [
   { id: 'f1', template: '私は{0}です', furigana: 'わたしは{0}です', resposta: '学生', opcoes: ['学生', '先生', '医者'], pt: 'Eu sou estudante.' },
 ];
+const kana = ['a', 'i', 'u', 'e', 'o'].map((r, i) => ({ id: `hira-${r}`, char: 'あいうえお'[i], romaji: r, tipo: 'hiragana', grupo: 'vogais' }));
+const ids = (s) => s.map((d) => d.itemId);
 
-test('monta no máximo `length` desafios', () => {
-  const s = buildSession(items, frases, emptyProgress(), 0, { length: 3 });
-  assert.equal(s.length, 3);
+test('sessão de lição inclui todos os itens novos quando cabem', () => {
+  const s = buildStopSession({ novos, revisao, frases }, emptyProgress(), 0, { length: 12 });
+  for (const it of novos) assert.ok(ids(s).includes(it.id), it.id);
 });
 
-test('todo desafio tem itemId e kind conhecido', () => {
-  const s = buildSession(items, frases, emptyProgress(), 0, { length: 20 });
-  const kinds = new Set(['mcq', 'fill', 'flash']);
-  for (const d of s) {
-    assert.ok(d.itemId, 'faltou itemId');
-    assert.ok(kinds.has(d.kind), 'kind inesperado: ' + d.kind);
-  }
+test('respeita o tamanho máximo', () => {
+  const s = buildStopSession({ novos, revisao, frases }, emptyProgress(), 0, { length: 4 });
+  assert.equal(s.length, 4);
 });
 
-test('desafio mcq tem a resposta entre as opcoes, sem repetir', () => {
-  const s = buildSession(items, frases, emptyProgress(), 0, { length: 20 });
-  for (const d of s.filter((x) => x.kind === 'mcq')) {
+test('desafio (sem novos) usa a revisão e as frases', () => {
+  const s = buildStopSession({ novos: [], revisao, frases }, emptyProgress(), 0, { length: 12 });
+  assert.ok(s.length >= revisao.length);
+  assert.ok(s.some((d) => d.kind === 'fill'));
+});
+
+test('com "apenas", os novos ficam restritos aos ids informados', () => {
+  const s = buildStopSession({ novos, revisao: [], frases: [] }, emptyProgress(), 0, { length: 12, apenas: ['a'] });
+  assert.deepEqual([...new Set(ids(s))], ['a']);
+});
+
+test('todo desafio de múltipla escolha tem a resposta nas opções, sem repetidos nem vazios', () => {
+  const s = buildStopSession({ novos, revisao, frases }, emptyProgress(), 0, { length: 30 });
+  for (const d of s.filter((x) => x.kind !== 'flash')) {
     assert.ok(d.opcoes.includes(d.resposta));
     assert.equal(new Set(d.opcoes).size, d.opcoes.length);
+    assert.ok(d.opcoes.every((o) => typeof o === 'string' && o.length > 0));
   }
 });
 
-test('desafio fill carrega template e opcoes com a resposta', () => {
-  const s = buildSession(items, frases, emptyProgress(), 0, { length: 20 });
-  const fill = s.find((x) => x.kind === 'fill');
-  if (fill) {
-    assert.match(fill.template, /\{0\}/);
-    assert.ok(fill.opcoes.includes(fill.resposta));
+test('itens de kana geram só desafios kana↔romaji válidos', () => {
+  const s = buildStopSession({ novos: kana, revisao: [], frases: [] }, emptyProgress(), 0, { length: 12 });
+  assert.equal(s.length, kana.length);
+  for (const d of s) {
+    assert.equal(d.kind, 'mcq');
+    assert.ok(['kana-romaji', 'romaji-kana'].includes(d.lado), d.lado);
+    assert.ok(d.opcoes.includes(d.resposta));
+    assert.ok(d.opcoes.every((o) => typeof o === 'string' && o.length > 0));
+    assert.ok(d.prompt);
   }
 });
 
-test('rng diferente muda a ordem/seleção (re-sorteio)', () => {
-  let i = 0;
-  const rngA = () => ((i = (i + 1) % 97), i / 97);
-  let j = 50;
-  const rngB = () => ((j = (j + 7) % 97), j / 97);
-  const a = buildSession(items, frases, emptyProgress(), 0, { length: 5, rng: rngA });
-  const b = buildSession(items, frases, emptyProgress(), 0, { length: 5, rng: rngB });
-  assert.notDeepEqual(a.map((d) => d.kind + d.itemId), b.map((d) => d.kind + d.itemId));
+test('prioriza o que está mais fraco no SRS quando não cabe tudo', () => {
+  let state = emptyProgress();
+  for (let i = 0; i < 3; i++) state = recordResult(state, 'd', true, 0); // 'd' bem sabido
+  const s = buildStopSession({ novos: [], revisao, frases: [] }, state, 0, { length: 2 });
+  assert.ok(!ids(s).includes('d'));
 });
 
-test('sessão sem frases ainda funciona (só itens)', () => {
-  const s = buildSession(items, [], emptyProgress(), 0, { length: 4 });
-  assert.equal(s.length, 4);
-  assert.ok(s.every((d) => d.kind !== 'fill'));
+test('sessionPct arredonda para inteiro e trata total zero', () => {
+  assert.equal(sessionPct(9, 12), 75);
+  assert.equal(sessionPct(2, 3), 67);
+  assert.equal(sessionPct(0, 0), 0);
+});
+
+test('selectNewItems inclui kana ainda não estudado', () => {
+  const state = recordResult(emptyProgress(), 'hira-a', true, 0);
+  assert.deepEqual(selectNewItems(kana, state, 10).map((k) => k.id), ['hira-i', 'hira-u', 'hira-e', 'hira-o']);
+});
+
+test('teachOptions de kana devolve romaji, com a correta incluída', () => {
+  const op = teachOptions(kana[0], kana);
+  assert.ok(op.includes('a'));
+  assert.ok(op.length >= 2 && op.length <= 4);
+  assert.ok(op.every((o) => ['a', 'i', 'u', 'e', 'o'].includes(o)));
 });

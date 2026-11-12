@@ -1,5 +1,5 @@
-// Monta uma sessão de prática MISTURADA (pergunta a pergunta), re-sorteada a
-// cada chamada. Lógica pura, sem DOM. Reusa a ideia de SRS para priorizar.
+// Monta a sessão de prática MISTURADA de uma parada da jornada (pergunta a
+// pergunta), re-sorteada a cada chamada. Lógica pura, sem DOM.
 
 function shuffle(arr, rng = Math.random) {
   const a = arr.slice();
@@ -10,29 +10,35 @@ function shuffle(arr, rng = Math.random) {
   return a;
 }
 
+const ehKana = (it) => typeof it.char === 'string';
 const palavra = (it) => it.kanji || it.kana;
 
 // Monta um desafio de múltipla escolha a partir de um item e de um "lado".
-// lados possíveis para o item: jp-pt, pt-jp, reading (só com kanji).
+// Vocabulário: jp-pt, pt-jp, reading (só com kanji). Kana: kana-romaji, romaji-kana.
+const LADOS = {
+  'jp-pt': { prompt: palavra, resposta: (o) => o.pt, rotulo: 'Qual a tradução?' },
+  'pt-jp': { prompt: (o) => o.pt, resposta: palavra, rotulo: 'Como se diz em japonês?' },
+  reading: { prompt: (o) => o.kanji, resposta: (o) => o.kana, rotulo: 'Qual a leitura (hiragana)?' },
+  'kana-romaji': { prompt: (o) => o.char, resposta: (o) => o.romaji, rotulo: 'Que som é este?' },
+  'romaji-kana': { prompt: (o) => o.romaji, resposta: (o) => o.char, rotulo: 'Qual é o caractere?' },
+};
+
 function mcqChallenge(item, pool, lado, rng) {
-  let prompt, resposta, extrair;
-  if (lado === 'jp-pt') {
-    prompt = palavra(item); resposta = item.pt; extrair = (o) => o.pt;
-  } else if (lado === 'pt-jp') {
-    prompt = item.pt; resposta = palavra(item); extrair = (o) => palavra(o);
-  } else {
-    prompt = item.kanji; resposta = item.kana; extrair = (o) => o.kana;
-  }
+  const def = LADOS[lado];
+  const prompt = def.prompt(item);
+  const resposta = def.resposta(item);
+  if (!prompt || !resposta) return null;
+  // Distratores vêm de itens do mesmo tipo (kana com kana, palavra com palavra).
   const distratores = shuffle(
-    pool.filter((o) => o.id !== item.id).map(extrair).filter((v) => v && v !== resposta),
+    pool
+      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+      .map(def.resposta)
+      .filter((v) => v && v !== resposta),
     rng
-  ).slice(0, 3);
-  const opcoes = shuffle([resposta, ...new Set(distratores)], rng);
+  );
+  const opcoes = shuffle([resposta, ...[...new Set(distratores)].slice(0, 3)], rng);
   if (opcoes.length < 2) return null;
-  const rotulo = lado === 'jp-pt' ? 'Qual a tradução?'
-    : lado === 'pt-jp' ? 'Como se diz em japonês?'
-    : 'Qual a leitura (hiragana)?';
-  return { kind: 'mcq', itemId: item.id, lado, enunciado: rotulo, prompt, resposta, opcoes };
+  return { kind: 'mcq', itemId: item.id, lado, enunciado: def.rotulo, prompt, resposta, opcoes };
 }
 
 function flashChallenge(item) {
@@ -58,50 +64,62 @@ function ordenarPorSrs(items, state) {
     .map((s) => s.it);
 }
 
-// Tipos de desafio possíveis para um item (sorteia um).
+// Tipos de desafio possíveis para um item (um é sorteado).
 function tiposPara(item) {
+  if (ehKana(item)) return ['kana-romaji', 'romaji-kana'];
   const t = ['jp-pt', 'pt-jp', 'flash'];
   if (item.kanji) t.push('reading');
   return t;
 }
 
-// 4 opções de tradução (PT) para o card de ensino: a correta + até 3 distratores.
+// Um desafio para o item, tentando os tipos em ordem sorteada.
+function desafioPara(item, pool, rng) {
+  for (const t of shuffle(tiposPara(item), rng)) {
+    const d = t === 'flash' ? flashChallenge(item) : mcqChallenge(item, pool, t, rng);
+    if (d) return d;
+  }
+  return null;
+}
+
+// Opções do card de ensino: a correta + até 3 distratores.
+// Vocabulário → traduções; kana → romaji.
 export function teachOptions(item, pool, rng = Math.random) {
-  const correct = item.pt;
+  const valor = ehKana(item) ? (o) => o.romaji : (o) => o.pt;
+  const correct = valor(item);
   const distratores = shuffle(
-    pool.filter((o) => o.id !== item.id && o.pt && o.pt !== correct).map((o) => o.pt),
+    pool
+      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+      .map(valor)
+      .filter((x) => x && x !== correct),
     rng
   );
-  const uniq = [...new Set(distratores)].slice(0, 3);
-  return shuffle([correct, ...uniq], rng);
+  return shuffle([correct, ...[...new Set(distratores)].slice(0, 3)], rng);
 }
 
-// Itens nunca estudados (sem card no progresso), para a fase de ensino. Puro.
+// Itens nunca estudados (sem card no progresso), para a fase de ensino.
 export function selectNewItems(items, state, cap) {
-  return items.filter((it) => it.pt && !state.cards[it.id]).slice(0, cap);
+  return items.filter((it) => (it.pt || ehKana(it)) && !state.cards[it.id]).slice(0, cap);
 }
 
-export function buildSession(items, frases, state, now, { length = 12, rng = Math.random } = {}) {
-  const validos = items.filter((it) => it.pt && palavra(it));
-  const priorizados = ordenarPorSrs(validos, state).slice(0, length);
+// Percentual inteiro de acerto (0–100). Sem perguntas → 0.
+export function sessionPct(acertos, total) {
+  return total > 0 ? Math.round((acertos / total) * 100) : 0;
+}
 
-  const desafios = [];
-  for (const item of priorizados) {
-    const tipos = shuffle(tiposPara(item), rng);
-    let d = null;
-    for (const t of tipos) {
-      d = t === 'flash' ? flashChallenge(item) : mcqChallenge(item, validos, t, rng);
-      if (d) break;
-    }
-    if (d) desafios.push(d);
-  }
+// Sessão de uma parada. Recebe { novos, revisao, frases } (de content.stopItems):
+// entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
+// frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
+// lição é grande e só parte dela foi ensinada nesta sessão.
+export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas } = {}) {
+  const valido = (it) => ehKana(it) || (it.pt && palavra(it));
+  const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
+  const resto = revisao.filter(valido);
+  const pool = [...novos, ...revisao].filter(valido);
 
-  // Intercala alguns desafios de frase (até ~1/4 da sessão).
-  const maxFill = Math.max(1, Math.round(length / 4));
-  for (const f of shuffle(frases, rng).slice(0, maxFill)) {
-    const d = fillChallenge(f, rng);
-    if (d) desafios.push(d);
-  }
+  const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
+  const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
+  const escolhidos = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
 
-  return shuffle(desafios, rng).slice(0, length);
+  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng)).filter(Boolean);
+  return shuffle([...desafios, ...fills.slice(0, nFill)], rng);
 }
