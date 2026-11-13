@@ -81,6 +81,15 @@
       "requer": "numeros",
       "cenario": "estrada",
       "arquivo": "mod-rotina.json"
+    },
+    {
+      "id": "lugares",
+      "titulo": "Lugares da cidade",
+      "tema": "あります / います, に, で",
+      "tipo": "tronco",
+      "requer": "rotina",
+      "cenario": "cidade",
+      "arquivo": "mod-lugares.json"
     }
   ]
 }
