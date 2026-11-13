@@ -210,7 +210,7 @@ export function mountSession(container, { stopId }, deps) {
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
-      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 500); },
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1300); },
     });
   }
 

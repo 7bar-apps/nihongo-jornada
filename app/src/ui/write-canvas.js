@@ -33,6 +33,7 @@ export function renderWrite(container, d, it, { cabecalho = '', onConcluido } = 
         <g class="escrita-num"></g>
         <path class="escrita-vivo" fill="none"/>
       </svg>
+      <div class="escrita-leitura oculto" id="escrita-leitura" aria-live="polite"></div>
       <div class="escrita-acoes">
         <button class="btn secundario" id="ver-ordem">Ver ordem</button>
       </div>
@@ -111,7 +112,13 @@ export function renderWrite(container, d, it, { cabecalho = '', onConcluido } = 
       }
     }
     vivo.setAttribute('d', '');
-    if (pinta() === null && onConcluido) onConcluido();
+    if (pinta() === null) {
+      // Concluído: mostra a leitura — kana → romaji; kanji → hiragana.
+      const leitura = it ? (it.char ? it.romaji : it.kana) : '';
+      const el = container.querySelector('#escrita-leitura');
+      if (leitura && el) { el.textContent = leitura; el.classList.remove('oculto'); }
+      if (onConcluido) onConcluido();
+    }
   }
 
   svg.addEventListener('pointerup', finaliza);
