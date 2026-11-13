@@ -99,6 +99,15 @@
       "requer": "lugares",
       "cenario": "cidade",
       "arquivo": "mod-descrevendo.json"
+    },
+    {
+      "id": "kanji-n5",
+      "titulo": "Kanji N5",
+      "tema": "consolidação de kanji",
+      "tipo": "tronco",
+      "requer": "descrevendo",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n5.json"
     }
   ]
 }
