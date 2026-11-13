@@ -59,6 +59,9 @@ function simbolo(stop, status) {
 
 const ROTULO_STATUS = { bloqueada: 'bloqueada', disponivel: 'disponível', 'em-andamento': 'em andamento', concluida: 'concluída' };
 
+// Raio de uma bolinha no mapa (desafio maior; laterais menores).
+const raio = (s) => (s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22);
+
 export function mountMap(container, _params, deps) {
   const { content, progress } = deps.ctx;
   const curriculo = content.curriculo;
@@ -86,7 +89,11 @@ export function mountMap(container, _params, deps) {
       // Laterais: arco de verdade — ponto de controle deslocado PERPENDICULAR à
       // linha (num trecho curto a tangente vertical mal curva; este arco é visível).
       if (t.tipo === 'lateral') {
-        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="${curvaLateral(a, b)}"/>` };
+        // Começa na BORDA (meio lateral) da bolinha principal e termina na borda da lateral.
+        const dirH = b.x >= a.x ? 1 : -1;
+        const ini = { x: a.x + dirH * raio(stopDe[t.de]), y: a.y };
+        const fim = { x: b.x - dirH * raio(stopDe[t.para]), y: b.y };
+        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="${curvaLateral(ini, fim)}"/>` };
       }
       // Tronco e ramos: caminho curvo (tangentes verticais) em vez de reta.
       const my = (a.y + b.y) / 2;
@@ -103,7 +110,7 @@ export function mountMap(container, _params, deps) {
     .map((n) => {
       const s = stopDe[n.stopId];
       const st = status[n.stopId];
-      const r = s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22;
+      const r = raio(s);
       const rotTipo = s.tipo === 'desafio' ? 'desafio'
         : s.tipo === 'escrita' ? 'escrita'
         : s.tipo === 'palavras' ? 'palavras'
