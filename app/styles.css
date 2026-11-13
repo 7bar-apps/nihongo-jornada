@@ -353,6 +353,23 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .romaji-hint:hover::after, .romaji-hint:focus::after, .romaji-hint.mostrar::after { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .romaji-hint::after { transition: none; } }
 
+/* Revelar leitura no hover/toque: kana→romaji, kanji→furigana (legível). */
+.leitura-hint { position: relative; border-bottom: 1px dotted currentColor; cursor: help; }
+.leitura-hint::after {
+  content: attr(data-hint);
+  position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, -6px);
+  background: #1f2430; color: #fff; line-height: 1.25; white-space: nowrap;
+  padding: 4px 10px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,.28);
+  opacity: 0; pointer-events: none; transition: opacity .12s ease; z-index: 30;
+}
+.leitura-romaji::after { font-size: 0.85rem; }
+.leitura-furi::after { font-size: 1.15rem; font-weight: 600; }
+.leitura-hint:hover::after, .leitura-hint:focus::after, .leitura-hint.mostrar::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .leitura-hint::after { transition: none; } }
+
+/* Enunciado com kanji um pouco maior (leitura/tradução). */
+.frase-kanji { font-size: 2.6rem; }
+
 /* Escrita de kanji (traçar/completar). */
 .escrita { text-align: center; }
 .escrita-dica { font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }
