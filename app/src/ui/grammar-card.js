@@ -1,5 +1,5 @@
 // Card de gramática de um módulo: título, explicação e exemplos. Puro (devolve HTML).
-import { escapeHtml } from './ruby.js';
+import { escapeHtml, romajiHint } from './ruby.js';
 import { renderPrompt } from '../modes/fill-blank.js';
 
 export function grammarCardHtml(gramatica, byId) {
@@ -9,7 +9,7 @@ export function grammarCardHtml(gramatica, byId) {
     .filter(Boolean)
     .map((f) => `
       <li class="gram-exemplo">
-        <div class="gram-jp">${escapeHtml(renderPrompt(f.template, f.resposta))}</div>
+        <div class="gram-jp">${romajiHint(renderPrompt(f.template, f.resposta), f.romaji)}</div>
         ${f.furigana ? `<div class="gram-furi">${escapeHtml(renderPrompt(f.furigana, f.resposta))}</div>` : ''}
         ${f.pt ? `<div class="gram-pt">${escapeHtml(f.pt)}</div>` : ''}
       </li>`)

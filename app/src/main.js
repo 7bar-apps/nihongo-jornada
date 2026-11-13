@@ -12,6 +12,16 @@ import { mountStats } from './ui/stats.js';
 
 const app = document.getElementById('app');
 
+// Romaji no toque (celular): tocar num .romaji-hint abre/fecha o balão; tocar
+// fora fecha. Delegado no #app, que persiste entre as telas.
+app.addEventListener('click', (e) => {
+  const alvo = e.target.closest('.romaji-hint');
+  for (const el of app.querySelectorAll('.romaji-hint.mostrar')) {
+    if (el !== alvo) el.classList.remove('mostrar');
+  }
+  if (alvo) alvo.classList.toggle('mostrar');
+});
+
 // Estado global simples da sessão.
 const ctx = {
   content: null, // índice do currículo (indexContent)

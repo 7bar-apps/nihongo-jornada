@@ -196,7 +196,11 @@ export function mountSession(container, { stopId }, deps) {
     let promptHtml;
     if (d.lado === 'jp-pt') {
       const it = byId(d.itemId);
-      promptHtml = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
+      const interno = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
+      // Mantém o furigana e adiciona o romaji no hover/toque (mesmo contrato visual do helper romajiHint).
+      promptHtml = it && it.romaji
+        ? `<span class="romaji-hint" data-romaji="${escapeHtml(it.romaji)}" tabindex="0">${interno}</span>`
+        : interno;
     } else {
       // reading (a leitura é a resposta), pt-jp e kana: sem furigana no enunciado
       promptHtml = escapeHtml(d.prompt);
