@@ -7,6 +7,7 @@ import { renderPrompt } from './fill-blank.js';
 import { ruby, escapeHtml } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
+import { renderWrite } from '../ui/write-canvas.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -153,7 +154,7 @@ export function mountSession(container, { stopId }, deps) {
   function praticar() {
     // Da lição, entram só os itens já vistos (inclui os recém-ensinados).
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
-    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), { length: LENGTH, apenas: vistos });
+    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), { length: LENGTH, apenas: vistos, strokes: content.strokes });
     index = 0;
     acertos = 0;
     if (desafios.length === 0) return fim();
@@ -184,7 +185,15 @@ export function mountSession(container, { stopId }, deps) {
   function tela() {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
+    if (d.kind === 'escrever') return telaEscrever(d);
     return telaEscolha(d);
+  }
+
+  function telaEscrever(d) {
+    renderWrite(container, d, byId(d.itemId), {
+      cabecalho: cabecalho(),
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 500); },
+    });
   }
 
   function promptHtmlDe(d) {

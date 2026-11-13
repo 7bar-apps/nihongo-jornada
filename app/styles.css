@@ -352,3 +352,30 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 }
 .romaji-hint:hover::after, .romaji-hint:focus::after, .romaji-hint.mostrar::after { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .romaji-hint::after { transition: none; } }
+
+/* Escrita de kanji (traçar/completar). */
+.escrita { text-align: center; }
+.escrita-dica { font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }
+.escrita-kanji { font-size: 1.6rem; font-weight: 700; margin-right: 0.3rem; }
+.escrita-area {
+  width: min(78vw, 300px); height: auto; aspect-ratio: 1 / 1; display: block; margin: 0.4rem auto;
+  background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08);
+  touch-action: none; -webkit-user-select: none; user-select: none;
+}
+.escrita-moldura { fill: none; stroke: #e3e6ea; stroke-width: 1.5; }
+.escrita-grade { stroke: #eef0f3; stroke-width: 1; stroke-dasharray: 4 4; }
+.escrita-fantasma { fill: none; stroke: #d7dbe0; stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-alvo { fill: none; stroke: #bcd3ef; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-feito { fill: none; stroke: #2b2b33; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-vivo { fill: none; stroke: #1f7a4d; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-numero { fill: #c58a06; font-size: 7px; font-weight: 700; }
+.escrita-acoes { margin-top: 0.3rem; }
+@media (prefers-color-scheme: dark) {
+  .escrita-area { background: #15181d; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+  .escrita-moldura { stroke: #2b313a; }
+  .escrita-grade { stroke: #23272e; }
+  .escrita-fantasma { stroke: #3a414b; }
+  .escrita-alvo { stroke: #3d5f86; }
+  .escrita-feito { stroke: #e8eaee; }
+  .escrita-vivo { stroke: #37c07e; }
+}
