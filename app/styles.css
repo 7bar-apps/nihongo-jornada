@@ -370,14 +370,18 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Enunciado com kanji um pouco maior (leitura/tradução). */
 .frase-kanji { font-size: 2.6rem; }
 
-/* Bloco revelado após responder: leitura (furigana + romaji) + tradução. */
+/* Bloco revelado após responder: mesma pauta do card de ensino (leitura em azul). */
 .revelado {
-  display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; align-items: baseline;
-  margin: 0.1rem 0 0.6rem; color: var(--muted); font-size: 1rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: baseline;
+  margin: 0.1rem 0 0.6rem; font-size: 1.4rem; font-weight: 600;
 }
-.revelado .rev-kana { font-size: 1.25rem; color: var(--fg); }
+.revelado .rev-kana { color: var(--fg); }
+.revelado .rev-romaji { color: var(--brand); }
 .revelado .rev-pt { font-weight: 700; color: var(--fg); }
-.revelado .rev-sep { color: var(--muted); }
+.revelado .rev-sep { color: var(--muted); font-weight: 400; }
+
+/* Foco de teclado nas opções. */
+.opcao.focado { outline: 3px solid var(--brand); outline-offset: 2px; }
 
 /* Escrita de kanji (traçar/completar). */
 .escrita { text-align: center; }

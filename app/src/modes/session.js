@@ -103,7 +103,6 @@ export function mountSession(container, { stopId }, deps) {
         <div class="ensino-pt espiar oculto">${escapeHtml(correta)}</div>
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
-      <p class="sub ensino-instr">${kana ? 'Que som é este?' : 'Qual é a tradução?'} (toque no ${kana ? 'caractere' : 'kanji'} para espiar)</p>
       <div class="opcoes-grade duas" id="opcoes"></div>
       <div class="rodape-fixo oculto" id="cont"><button class="btn" id="continuar">Continuar →</button></div>`;
 
