@@ -35,6 +35,15 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 96, margin = 
     });
   }
 
+  // ---- bolinhas laterais (escrita à esquerda, palavras à direita da lição) ----
+  const OFF = Math.round(width * 0.2);
+  for (const s of stops.filter((x) => x.lateral)) {
+    const base = pos[s.parent];
+    if (!base) continue;
+    pos[s.id] = { x: base.x + (s.tipo === 'escrita' ? -OFF : OFF), y: base.y };
+    trilhas.push({ de: s.parent, para: s.id, tipo: 'lateral' });
+  }
+
   // ---- desloca para caber com margem ----
   const ys = Object.values(pos).map((p) => p.y);
   const desloc = margin - Math.min(...ys);

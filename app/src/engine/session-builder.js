@@ -128,8 +128,19 @@ export function sessionPct(acertos, total) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {} } = {}) {
+export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false } = {}) {
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
+
+  // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
+  if (soEscrever) {
+    const items = [...novos, ...revisao].filter(valido);
+    const desafios = ordenarPorSrs(items, state)
+      .map((it) => escreverChallenge(it, strokes, rng))
+      .filter(Boolean)
+      .slice(0, length);
+    return shuffle(desafios, rng);
+  }
+
   const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
   const resto = revisao.filter(valido);
   const pool = [...novos, ...revisao].filter(valido);

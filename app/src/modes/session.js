@@ -28,7 +28,11 @@ export function mountSession(container, { stopId }, deps) {
   const pool = [...itens.novos, ...itens.revisao];
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
-  const tituloParada = `${modulo.titulo} · ${stop.tipo === 'desafio' ? 'Desafio' : `Lição ${stop.indice + 1}`}`;
+  const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
+    : stop.tipo === 'escrita' ? 'Escrita'
+    : stop.tipo === 'palavras' ? 'Palavras'
+    : `Lição ${stop.indice + 1}`;
+  const tituloParada = `${modulo.titulo} · ${rotuloParada}`;
 
   // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
   const readingMap = {};
@@ -153,9 +157,22 @@ export function mountSession(container, { stopId }, deps) {
   let acertos = 0;
 
   function praticar() {
-    // Da lição, entram só os itens já vistos (inclui os recém-ensinados).
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
-    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), { length: LENGTH, apenas: vistos, strokes: content.strokes });
+    const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
+    const opts = { length: LENGTH, apenas: vistos };
+    if (stop.tipo === 'escrita') {
+      // Bolinha lateral: só desenhar os kana da lição.
+      opts.soEscrever = true;
+      opts.strokes = content.strokes;
+      opts.apenas = undefined;
+    } else if (stop.tipo === 'palavras') {
+      // Bolinha lateral: só as palavras (reconhecimento/vocabulário).
+    } else if (!ehKanaMod) {
+      // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
+      opts.strokes = content.strokes;
+    }
+    // Lição de kana na trilha principal: sem strokes → só reconhecimento.
+    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     index = 0;
     acertos = 0;
     if (desafios.length === 0) return fim();
