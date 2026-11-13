@@ -4,7 +4,7 @@
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
-import { ruby, escapeHtml } from '../ui/ruby.js';
+import { ruby, escapeHtml, leituraHint } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
@@ -35,8 +35,6 @@ export function mountSession(container, { stopId }, deps) {
   for (const it of pool) {
     if (!ehKana(it) && it.kana) readingMap[it.kanji || it.kana] = it.kana;
   }
-  const rubyWord = (w) => ruby(w, readingMap[w]);
-
   // Opções viram cartões com desenho quando correspondem a uma palavra com emoji.
   // tipo: 'pt' (traduções), 'jp' (palavras em japonês) ou 'texto' (sem desenho).
   const porPt = {};
@@ -46,9 +44,13 @@ export function mountSession(container, { stopId }, deps) {
     porPt[it.pt] = it;
     porPalavra[it.kanji || it.kana] = it;
   }
+  const temKana = (s) => /[ぁ-ゖァ-ヺ]/.test(s);
   function preencherOpcao(botao, op, tipo) {
     const it = tipo === 'pt' ? porPt[op] : tipo === 'jp' ? porPalavra[op] : null;
-    const rotulo = tipo === 'jp' ? rubyWord(op) : escapeHtml(op);
+    // Opções em japonês revelam a leitura no hover; kana → romaji, kanji → furigana.
+    const rotulo = tipo === 'jp' ? leituraHint(op, { kana: readingMap[op] })
+      : tipo === 'texto' && temKana(op) ? leituraHint(op, {})
+      : escapeHtml(op);
     botao.dataset.valor = op;
     if (it && it.emoji) {
       botao.classList.add('com-figura');
@@ -204,17 +206,15 @@ export function mountSession(container, { stopId }, deps) {
     }
     let promptHtml;
     if (d.lado === 'jp-pt') {
+      // Enunciado é a palavra (kanji). Furigana no hover; romaji só se for kana.
       const it = byId(d.itemId);
-      const interno = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
-      // Mantém o furigana e adiciona o romaji no hover/toque (mesmo contrato visual do helper romajiHint).
-      promptHtml = it && it.romaji
-        ? `<span class="romaji-hint" data-romaji="${escapeHtml(it.romaji)}" tabindex="0">${interno}</span>`
-        : interno;
+      promptHtml = leituraHint(d.prompt, { kana: it && it.kana });
     } else {
-      // reading (a leitura é a resposta), pt-jp e kana: sem furigana no enunciado
+      // reading (a leitura é a resposta), pt-jp e kana: sem dica (não entregar).
       promptHtml = escapeHtml(d.prompt);
     }
-    const grande = d.lado === 'kana-romaji' ? ' frase-kana' : '';
+    const grande = d.lado === 'kana-romaji' ? ' frase-kana'
+      : (d.lado === 'jp-pt' || d.lado === 'reading') ? ' frase-kanji' : '';
     return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 

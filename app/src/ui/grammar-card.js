@@ -1,5 +1,5 @@
 // Card de gramática de um módulo: título, explicação e exemplos. Puro (devolve HTML).
-import { escapeHtml, romajiHint } from './ruby.js';
+import { escapeHtml, leituraHint, marcarKana } from './ruby.js';
 import { renderPrompt } from '../modes/fill-blank.js';
 
 export function grammarCardHtml(gramatica, byId) {
@@ -7,19 +7,22 @@ export function grammarCardHtml(gramatica, byId) {
   const exemplos = (gramatica.exemplos || [])
     .map(byId)
     .filter(Boolean)
-    .map((f) => `
+    .map((f) => {
+      const jp = renderPrompt(f.template, f.resposta);
+      const kana = f.furigana ? renderPrompt(f.furigana, f.resposta) : undefined;
+      return `
       <li class="gram-exemplo">
-        <div class="gram-jp">${romajiHint(renderPrompt(f.template, f.resposta), f.romaji)}</div>
-        ${f.furigana ? `<div class="gram-furi">${escapeHtml(renderPrompt(f.furigana, f.resposta))}</div>` : ''}
+        <div class="gram-jp">${leituraHint(jp, { kana, romaji: f.romaji })}</div>
         ${f.pt ? `<div class="gram-pt">${escapeHtml(f.pt)}</div>` : ''}
-      </li>`)
+      </li>`;
+    })
     .join('');
 
   return `
     <div class="gram-card">
       <p class="gram-rotulo">Gramática deste módulo</p>
       <h2 class="gram-titulo">${escapeHtml(gramatica.titulo)}</h2>
-      <p class="gram-texto">${escapeHtml(gramatica.explicacao_pt)}</p>
+      <p class="gram-texto">${marcarKana(gramatica.explicacao_pt)}</p>
       ${exemplos ? `<ul class="gram-exemplos">${exemplos}</ul>` : ''}
     </div>`;
 }
