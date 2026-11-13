@@ -54,6 +54,15 @@
       "requer": "pessoas",
       "cenario": "arrozal",
       "arquivo": "mod-familia.json"
+    },
+    {
+      "id": "coisas",
+      "titulo": "Coisas ao redor",
+      "tema": "これ / それ / あれ",
+      "tipo": "tronco",
+      "requer": "familia",
+      "cenario": "mercado",
+      "arquivo": "mod-coisas.json"
     }
   ]
 }
