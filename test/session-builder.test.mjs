@@ -81,6 +81,27 @@ test('sem dados de traço, kanji não vira desafio escrever', () => {
   }
 });
 
+const kanaItem = { id: 'hira-a', char: 'あ', romaji: 'a', tipo: 'hiragana', grupo: 'vogais' };
+
+test('caractere de kana com traços pode virar desafio escrever', () => {
+  const strokes = { あ: { vb: '0 0 109 109', tracos: ['M1', 'M2'] } };
+  let achou = null;
+  for (let i = 0; i < 80 && !achou; i++) {
+    const s = buildStopSession({ novos: [kanaItem], revisao: [], frases: [] }, emptyProgress(), 0, { length: 1, strokes });
+    achou = s.find((d) => d.kind === 'escrever');
+  }
+  assert.ok(achou, 'deveria gerar escrever para o kana');
+  assert.equal(achou.kanji, 'あ');
+  assert.ok(achou.tracos.length >= 1);
+});
+
+test('kana sem traços não vira desafio escrever', () => {
+  for (let i = 0; i < 40; i++) {
+    const s = buildStopSession({ novos: [kanaItem], revisao: [], frases: [] }, emptyProgress(), 0, { length: 1, strokes: {} });
+    assert.ok(!s.some((d) => d.kind === 'escrever'));
+  }
+});
+
 test('sessionPct arredonda para inteiro e trata total zero', () => {
   assert.equal(sessionPct(9, 12), 75);
   assert.equal(sessionPct(2, 3), 67);
