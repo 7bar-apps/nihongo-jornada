@@ -92,6 +92,33 @@ test('gramatica devolve a do módulo, ou undefined em kana', () => {
   assert.equal(c.gramatica('hiragana'), undefined);
 });
 
+test('lição de kana inclui os caracteres do grupo e as palavras da lição', () => {
+  const c2 = indexContent({
+    curriculo: { modulos: [{ id: 'hiragana', titulo: 'H', tipo: 'tronco' }] },
+    modulos: {
+      hiragana: {
+        id: 'hiragana', fonte: 'kana', tipoKana: 'hiragana',
+        licoes: [
+          { id: 'hiragana-1', titulo: 'Vogais', grupos: ['vogais'], palavras: ['w-ao'] },
+          { id: 'hiragana-2', titulo: 'K', grupos: ['k'], palavras: [] },
+          { id: 'hiragana-3', titulo: 'S', grupos: ['s'], palavras: [] },
+        ],
+        vocab: [{ id: 'w-ao', kana: 'あお', romaji: 'ao', pt: 'azul' }],
+      },
+    },
+    kana: [
+      { id: 'hira-a', char: 'あ', romaji: 'a', tipo: 'hiragana', grupo: 'vogais' },
+      { id: 'hira-o', char: 'お', romaji: 'o', tipo: 'hiragana', grupo: 'vogais' },
+      { id: 'hira-ka', char: 'か', romaji: 'ka', tipo: 'hiragana', grupo: 'k' },
+    ],
+  });
+  const r = c2.stopItems({ id: 'hiragana-1', moduloId: 'hiragana', tipo: 'licao', indice: 0 });
+  const novos = r.novos.map((x) => x.id);
+  assert.ok(novos.includes('hira-a') && novos.includes('hira-o'), 'kana do grupo');
+  assert.ok(novos.includes('w-ao'), 'palavra da lição');
+  assert.equal(c2.byId('w-ao').pt, 'azul');
+});
+
 test('parada de módulo desconhecido devolve listas vazias', () => {
   assert.deepEqual(c.stopItems(stop('x-1', 'x', 'licao', 0)), { novos: [], revisao: [], frases: [] });
   assert.deepEqual(c.moduleItems('x'), []);
