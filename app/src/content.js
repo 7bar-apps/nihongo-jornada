@@ -57,6 +57,7 @@ export function indexContent(bundle) {
   return {
     curriculo: bundle.curriculo,
     modulos,
+    strokes: bundle.strokes || {},
     modulo: (id) => modulos[id],
     stopItems,
     moduleItems,
@@ -71,5 +72,7 @@ export async function loadBundle(base = 'content') {
   const curriculo = await ler('curriculo.json');
   const arquivos = await Promise.all(curriculo.modulos.map((m) => ler(m.arquivo)));
   const modulos = Object.fromEntries(curriculo.modulos.map((m, i) => [m.id, arquivos[i]]));
-  return { curriculo, modulos, kana: await ler('kana.json') };
+  const kana = await ler('kana.json');
+  const strokes = await ler('strokes.json').catch(() => ({})); // sem traços → app segue sem escrita
+  return { curriculo, modulos, kana, strokes };
 }
