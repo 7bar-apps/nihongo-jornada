@@ -167,11 +167,14 @@ export function mountSession(container, { stopId }, deps) {
       opts.apenas = undefined;
     } else if (stop.tipo === 'palavras') {
       // Bolinha lateral: só as palavras (reconhecimento/vocabulário).
-    } else if (!ehKanaMod) {
+    } else if (ehKanaMod) {
+      // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
+      opts.kanaLicao = true;
+      opts.length = 16;
+    } else {
       // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
       opts.strokes = content.strokes;
     }
-    // Lição de kana na trilha principal: sem strokes → só reconhecimento.
     desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     index = 0;
     acertos = 0;

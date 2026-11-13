@@ -9,10 +9,16 @@
     { "id": "hiragana-4", "titulo": "Linha T た ち つ て と", "grupos": ["t"], "palavras": ["wh-te", "wh-tako", "wh-tsuki", "wh-toshi", "wh-tokei"] },
     { "id": "hiragana-5", "titulo": "Linha N な に ぬ ね の", "grupos": ["n"], "palavras": ["wh-nani", "wh-neko", "wh-inu", "wh-natsu", "wh-niku"] },
     { "id": "hiragana-6", "titulo": "Linha H は ひ ふ へ ほ", "grupos": ["h"], "palavras": ["wh-hana", "wh-hoshi", "wh-fune", "wh-hito", "wh-hako"] },
-    { "id": "hiragana-7", "titulo": "Linhas M e Y ま…も や ゆ よ", "grupos": ["m", "y"], "palavras": ["wh-mimi", "wh-yama", "wh-yume", "wh-momo", "wh-ame"] },
-    { "id": "hiragana-8", "titulo": "Linhas R, W e ん ら…ろ わ を ん", "grupos": ["r", "w", "n-final"], "palavras": ["wh-saru", "wh-tori", "wh-yoru", "wh-hon", "wh-watashi", "wh-kuruma"] },
-    { "id": "hiragana-9", "titulo": "Sons sonoros が ざ だ ば ぱ", "grupos": ["g", "z", "d", "b", "p"], "palavras": ["wh-kaban", "wh-denwa", "wh-mizu", "wh-buta", "wh-gakkou"] },
-    { "id": "hiragana-10", "titulo": "Combinações きゃ しゃ ちょ…", "grupos": ["ky", "sh", "ch", "ny", "hy", "my", "ry", "gy", "j", "by", "py"], "palavras": ["wh-kyou", "wh-densha", "wh-ryokou", "wh-toukyou", "wh-shashin"] }
+    { "id": "hiragana-7", "titulo": "Linha M ま み む め も", "grupos": ["m"], "palavras": ["wh-mimi", "wh-ame", "wh-momo"] },
+    { "id": "hiragana-8", "titulo": "Linha Y や ゆ よ", "grupos": ["y"], "palavras": ["wh-yama", "wh-yume"] },
+    { "id": "hiragana-9", "titulo": "Linha R ら り る れ ろ", "grupos": ["r"], "palavras": ["wh-saru", "wh-tori", "wh-yoru", "wh-kuruma"] },
+    { "id": "hiragana-10", "titulo": "W e ん わ を ん", "grupos": ["w", "n-final"], "palavras": ["wh-hon", "wh-watashi"] },
+    { "id": "hiragana-11", "titulo": "Linha G が ぎ ぐ げ ご", "grupos": ["g"], "palavras": ["wh-gakkou"] },
+    { "id": "hiragana-12", "titulo": "Linha Z ざ じ ず ぜ ぞ", "grupos": ["z"], "palavras": ["wh-mizu"] },
+    { "id": "hiragana-13", "titulo": "Linha D だ ぢ づ で ど", "grupos": ["d"], "palavras": ["wh-denwa"] },
+    { "id": "hiragana-14", "titulo": "B e P ば… ぱ…", "grupos": ["b", "p"], "palavras": ["wh-kaban", "wh-buta"] },
+    { "id": "hiragana-15", "titulo": "Combinações きゃ しゃ じゃ…", "grupos": ["ky", "gy", "sh", "j"], "palavras": ["wh-kyou", "wh-densha", "wh-toukyou", "wh-shashin"] },
+    { "id": "hiragana-16", "titulo": "Combinações ちゃ にゃ りょ…", "grupos": ["ch", "ny", "hy", "my", "ry", "by", "py"], "palavras": ["wh-ryokou"] }
   ],
   "vocab": [
     { "id": "wh-ai", "kana": "あい", "romaji": "ai", "pt": "amor", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "❤️" },

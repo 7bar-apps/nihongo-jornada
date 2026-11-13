@@ -128,7 +128,7 @@ export function sessionPct(acertos, total) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false } = {}) {
+export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false } = {}) {
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
 
   // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
@@ -144,6 +144,19 @@ export function buildStopSession({ novos, revisao, frases }, state, now, { lengt
   const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
   const resto = revisao.filter(valido);
   const pool = [...novos, ...revisao].filter(valido);
+
+  // Lição de kana na trilha: teste mais longo — cada kana novo nos DOIS sentidos
+  // (kana→romaji e romaji→kana) + revisão dos já aprendidos, para não acabar rápido.
+  if (kanaLicao) {
+    const novosK = ordenarPorSrs(foco.filter(ehKana), state);
+    const ambos = novosK.flatMap((it) => [
+      mcqChallenge(it, pool, 'kana-romaji', rng),
+      mcqChallenge(it, pool, 'romaji-kana', rng),
+    ]);
+    const rev = ordenarPorSrs(resto.filter(ehKana), state)
+      .map((it) => mcqChallenge(it, pool, rng() < 0.5 ? 'kana-romaji' : 'romaji-kana', rng));
+    return shuffle([...ambos, ...rev].filter(Boolean).slice(0, length), rng);
+  }
 
   const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
   const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
