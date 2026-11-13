@@ -35,15 +35,21 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 
     });
   }
 
-  // ---- bolinhas laterais: escrita em cima-à-esquerda, palavras embaixo-à-direita
-  // (um leve desencontro no y dá assimetria natural e deixa a curva mais agradável).
-  const OFFX = Math.round(width * 0.2);
-  const OFFY = 22;
+  // ---- bolinhas laterais: bem para fora (aproveitando o jardim das bordas), com
+  // uma altura própria (umas acima, umas abaixo) para cada curva sair diferente.
+  const OFFX = Math.round(width * 0.28);
+  const VARY = [-30, -18, 18, 30];
+  const hashId = (str) => {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  };
   for (const s of stops.filter((x) => x.lateral)) {
     const base = pos[s.parent];
     if (!base) continue;
     const esc = s.tipo === 'escrita';
-    pos[s.id] = { x: base.x + (esc ? -OFFX : OFFX), y: base.y + (esc ? -OFFY : OFFY) };
+    const dy = VARY[hashId(s.id) % VARY.length];
+    pos[s.id] = { x: base.x + (esc ? -OFFX : OFFX), y: base.y + dy };
     trilhas.push({ de: s.parent, para: s.id, tipo: 'lateral' });
   }
 
