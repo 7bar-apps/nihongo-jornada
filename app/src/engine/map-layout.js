@@ -7,7 +7,7 @@
 const ZIGUEZAGUE = [0.5, 0.62, 0.5, 0.38]; // fração da largura, em ciclo
 const BORDA = { direita: 0.86, esquerda: 0.14 };
 
-export function layoutMap(curriculo, stops, { width = 360, stepY = 96, margin = 80 } = {}) {
+export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 80 } = {}) {
   const mod = Object.fromEntries(curriculo.modulos.map((m) => [m.id, m]));
   const doModulo = (id) => stops.filter((s) => s.moduloId === id);
   const ehTronco = (s) => mod[s.moduloId].tipo === 'tronco';
@@ -15,8 +15,8 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 96, margin = 
   const pos = {}; // stopId -> { x, y } (y ainda sem deslocamento)
   const trilhas = [];
 
-  // ---- tronco ----
-  const tronco = stops.filter(ehTronco);
+  // ---- tronco (só as paradas PRINCIPAIS: lições e desafio; laterais ficam de fora) ----
+  const tronco = stops.filter((s) => ehTronco(s) && !s.lateral);
   tronco.forEach((s, i) => {
     pos[s.id] = { x: Math.round(width * ZIGUEZAGUE[i % ZIGUEZAGUE.length]), y: -i * stepY };
     if (i > 0) trilhas.push({ de: tronco[i - 1].id, para: s.id, tipo: 'tronco' });

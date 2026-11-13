@@ -70,9 +70,16 @@ export function mountMap(container, _params, deps) {
   const trilhas = mapa.trilhas
     .map((t) => {
       const a = noDe[t.de], b = noDe[t.para];
+      // Laterais: linha curta e simples (sem destaque de "feita").
+      if (t.tipo === 'lateral') {
+        return { borda: '', leito: `<line class="trilha trilha-lateral" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>` };
+      }
+      // Tronco e ramos: caminho curvo (tangentes verticais nas paradas) em vez de reta.
+      const my = (a.y + b.y) / 2;
+      const d = `M${a.x} ${a.y} C ${a.x} ${my}, ${b.x} ${my}, ${b.x} ${b.y}`;
       const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
-      const linha = (cls) => `<line class="${cls}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
-      return { borda: t.tipo === 'tronco' ? linha('trilha-borda') : '', leito: linha(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
+      const caminho = (cls) => `<path class="${cls}" fill="none" d="${d}"/>`;
+      return { borda: t.tipo === 'tronco' ? caminho('trilha-borda') : '', leito: caminho(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
     });
   // Primeiro todas as bordas, depois os leitos: o caminho fica contínuo nas curvas.
   const trilhasHtml = trilhas.map((t) => t.borda).join('') + trilhas.map((t) => t.leito).join('');
