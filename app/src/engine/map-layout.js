@@ -35,12 +35,15 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 
     });
   }
 
-  // ---- bolinhas laterais (escrita à esquerda, palavras à direita da lição) ----
-  const OFF = Math.round(width * 0.2);
+  // ---- bolinhas laterais: escrita em cima-à-esquerda, palavras embaixo-à-direita
+  // (um leve desencontro no y dá assimetria natural e deixa a curva mais agradável).
+  const OFFX = Math.round(width * 0.2);
+  const OFFY = 22;
   for (const s of stops.filter((x) => x.lateral)) {
     const base = pos[s.parent];
     if (!base) continue;
-    pos[s.id] = { x: base.x + (s.tipo === 'escrita' ? -OFF : OFF), y: base.y };
+    const esc = s.tipo === 'escrita';
+    pos[s.id] = { x: base.x + (esc ? -OFFX : OFFX), y: base.y + (esc ? -OFFY : OFFY) };
     trilhas.push({ de: s.parent, para: s.id, tipo: 'lateral' });
   }
 
@@ -76,7 +79,9 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 
   // ---- rótulos: junto à primeira parada de cada módulo ----
   const rotulos = curriculo.modulos.map((m) => {
     const primeiro = noDe[doModulo(m.id)[0].id];
-    const lado = m.tipo === 'ramo' ? 'acima' : primeiro.x >= width / 2 ? 'esquerda' : 'direita';
+    const temLat = doModulo(m.id).some((s) => s.lateral);
+    // Módulos de kana têm bolinhas dos dois lados → rótulo acima, centralizado.
+    const lado = temLat ? 'topo' : m.tipo === 'ramo' ? 'acima' : primeiro.x >= width / 2 ? 'esquerda' : 'direita';
     return { moduloId: m.id, x: primeiro.x, y: primeiro.y, lado };
   });
 

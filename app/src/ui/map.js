@@ -67,24 +67,26 @@ export function mountMap(container, _params, deps) {
     .map((f) => `<rect class="faixa cen-${f.cenario}" x="0" y="${f.y0}" width="${mapa.width}" height="${f.y1 - f.y0}"/>`)
     .join('');
 
+  // Trilhas laterais só aparecem quando a bolinha está liberada (sem cadeado).
   const trilhas = mapa.trilhas
+    .filter((t) => !(t.tipo === 'lateral' && status[t.para] === 'bloqueada'))
     .map((t) => {
       const a = noDe[t.de], b = noDe[t.para];
-      // Laterais: linha curta e simples (sem destaque de "feita").
-      if (t.tipo === 'lateral') {
-        return { borda: '', leito: `<line class="trilha trilha-lateral" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>` };
-      }
-      // Tronco e ramos: caminho curvo (tangentes verticais nas paradas) em vez de reta.
+      // Caminho curvo (tangentes verticais) em vez de reta — tronco, ramos e laterais.
       const my = (a.y + b.y) / 2;
       const d = `M${a.x} ${a.y} C ${a.x} ${my}, ${b.x} ${my}, ${b.x} ${b.y}`;
-      const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
       const caminho = (cls) => `<path class="${cls}" fill="none" d="${d}"/>`;
+      if (t.tipo === 'lateral') {
+        return { borda: '', leito: caminho('trilha trilha-lateral') };
+      }
+      const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
       return { borda: t.tipo === 'tronco' ? caminho('trilha-borda') : '', leito: caminho(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
     });
   // Primeiro todas as bordas, depois os leitos: o caminho fica contínuo nas curvas.
   const trilhasHtml = trilhas.map((t) => t.borda).join('') + trilhas.map((t) => t.leito).join('');
 
   const nos = mapa.nodes
+    .filter((n) => { const s = stopDe[n.stopId]; return !(s.lateral && status[n.stopId] === 'bloqueada'); })
     .map((n) => {
       const s = stopDe[n.stopId];
       const st = status[n.stopId];
@@ -107,6 +109,9 @@ export function mountMap(container, _params, deps) {
   const rotulos = mapa.rotulos
     .map((r) => {
       const m = modDe[r.moduloId];
+      if (r.lado === 'topo') {
+        return `<text class="rotulo rotulo-topo" x="${r.x}" y="${r.y - 36}" text-anchor="middle">${escapeHtml(m.titulo)}</text>`;
+      }
       if (r.lado === 'acima') {
         const naDireita = r.x > mapa.width / 2;
         return `<text class="rotulo rotulo-ramo" x="${naDireita ? mapa.width - 8 : 8}" y="${r.y + 46}"
