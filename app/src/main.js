@@ -12,14 +12,38 @@ import { mountStats } from './ui/stats.js';
 
 const app = document.getElementById('app');
 
-// Romaji no toque (celular): tocar num .romaji-hint abre/fecha o balão; tocar
+// Romaji/leitura no toque (celular): tocar num hint abre/fecha o balão; tocar
 // fora fecha. Delegado no #app, que persiste entre as telas.
 app.addEventListener('click', (e) => {
-  const alvo = e.target.closest('.romaji-hint');
-  for (const el of app.querySelectorAll('.romaji-hint.mostrar')) {
+  const alvo = e.target.closest('.romaji-hint, .leitura-hint');
+  for (const el of app.querySelectorAll('.romaji-hint.mostrar, .leitura-hint.mostrar')) {
     if (el !== alvo) el.classList.remove('mostrar');
   }
   if (alvo) alvo.classList.toggle('mostrar');
+});
+
+// Teclado nas telas de opções: setas movem o foco entre as respostas; Enter
+// responde; com a pergunta já respondida, Enter aciona "Continuar" (quando há).
+document.addEventListener('keydown', (e) => {
+  const grade = app.querySelector('#opcoes');
+  if (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) && grade) {
+    const ops = [...grade.querySelectorAll('.opcao')];
+    if (!ops.length) return;
+    let i = ops.findIndex((o) => o.classList.contains('focado'));
+    if (i < 0) i = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? ops.length - 1 : 0;
+    else i = (i + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1) + ops.length) % ops.length;
+    ops.forEach((o, k) => o.classList.toggle('focado', k === i));
+    e.preventDefault();
+    return;
+  }
+  if (e.key === 'Enter') {
+    if (grade && !grade.dataset.respondido) {
+      const foc = grade.querySelector('.opcao.focado');
+      if (foc) { foc.click(); e.preventDefault(); return; }
+    }
+    const cont = app.querySelector('#continuar');
+    if (cont && cont.offsetParent !== null) { cont.click(); e.preventDefault(); }
+  }
 });
 
 // Estado global simples da sessão.
