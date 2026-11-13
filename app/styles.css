@@ -370,6 +370,15 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Enunciado com kanji um pouco maior (leitura/tradução). */
 .frase-kanji { font-size: 2.6rem; }
 
+/* Bloco revelado após responder: leitura (furigana + romaji) + tradução. */
+.revelado {
+  display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; align-items: baseline;
+  margin: 0.1rem 0 0.6rem; color: var(--muted); font-size: 1rem;
+}
+.revelado .rev-kana { font-size: 1.25rem; color: var(--fg); }
+.revelado .rev-pt { font-weight: 700; color: var(--fg); }
+.revelado .rev-sep { color: var(--muted); }
+
 /* Escrita de kanji (traçar/completar). */
 .escrita { text-align: center; }
 .escrita-dica { font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }

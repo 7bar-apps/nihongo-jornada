@@ -4,7 +4,7 @@
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
-import { ruby, escapeHtml, leituraHint } from '../ui/ruby.js';
+import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
@@ -218,10 +218,26 @@ export function mountSession(container, { stopId }, deps) {
     return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 
+  // Ao responder, revela a leitura completa (furigana + romaji) e a tradução.
+  function reveladoHtml(d) {
+    const it = byId(d.itemId);
+    if (!it) return '';
+    const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
+    const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
+    const partes = [
+      kana ? `<span class="rev-kana">${escapeHtml(kana)}</span>` : '',
+      romaji ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
+      it.pt ? `<span class="rev-pt">${escapeHtml(it.pt)}</span>` : '',
+    ].filter(Boolean);
+    return partes.length ? partes.join('<span class="rev-sep">·</span>') : '';
+  }
+
   function telaEscolha(d) {
+    const rev = reveladoHtml(d);
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
+      ${rev ? `<div class="revelado oculto" id="revelado">${rev}</div>` : ''}
       <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
 
     const grade = container.querySelector('#opcoes');
@@ -246,7 +262,8 @@ export function mountSession(container, { stopId }, deps) {
           b.classList.add('erro');
           [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
         }
-        setTimeout(proximo, correct ? 650 : 1100);
+        container.querySelector('#revelado')?.classList.remove('oculto');
+        setTimeout(proximo, correct ? 1300 : 2000);
       });
       grade.appendChild(b);
     });
