@@ -10,17 +10,25 @@ import { sceneryHtml, portalHtml } from './scenery.js';
 const BOTAO = { disponivel: 'Começar', 'em-andamento': 'Continuar', concluida: 'Refazer', bloqueada: null };
 
 // Conteúdo do painel de uma parada. Puro.
+const ROTULO_TIPO = { desafio: 'Desafio', escrita: 'Escrita', palavras: 'Palavras' };
+
 export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
-  const ehDesafio = stop.tipo === 'desafio';
+  const rot = ROTULO_TIPO[stop.tipo] || `Lição ${stop.indice + 1}`;
   let aviso = '';
   if (status === 'bloqueada') {
-    aviso = stop.indice === 0 && requerTitulo
-      ? `Conclua o desafio de ${requerTitulo} para abrir este caminho.`
-      : 'Conclua a parada anterior para abrir esta.';
+    aviso = stop.lateral
+      ? 'Conclua a lição ao lado para abrir esta prática.'
+      : stop.indice === 0 && requerTitulo
+        ? `Conclua o desafio de ${requerTitulo} para abrir este caminho.`
+        : 'Conclua a parada anterior para abrir esta.';
   }
+  const descricao = stop.tipo === 'desafio' ? 'Mistura tudo o que você viu neste módulo.'
+    : stop.tipo === 'escrita' ? 'Treine escrever à mão os caracteres desta lição.'
+    : stop.tipo === 'palavras' ? 'Pratique as palavras formadas com estas sílabas.'
+    : stop.titulo;
   return {
-    titulo: `${modulo.titulo} · ${ehDesafio ? 'Desafio' : `Lição ${stop.indice + 1}`}`,
-    descricao: ehDesafio ? 'Mistura tudo o que você viu neste módulo.' : stop.titulo,
+    titulo: `${modulo.titulo} · ${rot}`,
+    descricao,
     resultado: info.tentada ? `Melhor resultado: ${info.melhorPct}%` : '',
     botao: BOTAO[status] ?? null,
     aviso,
@@ -31,6 +39,8 @@ const CADEADO = `<g class="no-cadeado"><rect x="-6" y="-2" width="12" height="10
 
 function simbolo(stop, status) {
   if (status === 'bloqueada') return CADEADO;
+  if (stop.tipo === 'escrita') return `<text class="no-texto no-texto-lat" y="5">✍️</text>`;
+  if (stop.tipo === 'palavras') return `<text class="no-texto no-texto-lat" y="5">💬</text>`;
   if (status === 'concluida') return `<text class="no-texto" y="6">✓</text>`;
   if (stop.tipo === 'desafio') return `<text class="no-texto" y="6">★</text>`;
   return `<text class="no-texto" y="6">${stop.indice + 1}</text>`;
@@ -71,8 +81,12 @@ export function mountMap(container, _params, deps) {
     .map((n) => {
       const s = stopDe[n.stopId];
       const st = status[n.stopId];
-      const r = s.tipo === 'desafio' ? 27 : 22;
-      const nome = `${modDe[s.moduloId].titulo}, ${s.tipo === 'desafio' ? 'desafio' : `lição ${s.indice + 1}`}, ${ROTULO_STATUS[st]}`;
+      const r = s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22;
+      const rotTipo = s.tipo === 'desafio' ? 'desafio'
+        : s.tipo === 'escrita' ? 'escrita'
+        : s.tipo === 'palavras' ? 'palavras'
+        : `lição ${s.indice + 1}`;
+      const nome = `${modDe[s.moduloId].titulo}, ${rotTipo}, ${ROTULO_STATUS[st]}`;
       return `
         <g class="no st-${st} tipo-${s.tipo}${n.stopId === proxima ? ' no-proxima' : ''}" data-stop="${n.stopId}"
            transform="translate(${n.x} ${n.y})" tabindex="0" role="button" aria-label="${escapeHtml(nome)}">
@@ -132,8 +146,9 @@ export function mountMap(container, _params, deps) {
     const requer = m.requer ? modDe[m.requer].titulo : null;
     const modelo = stopPanelModel(s, m, st, stopInfo(deps.ctx.progress, stopId), requer);
     const itens = content.stopItems(s);
-    const resumo = s.tipo === 'desafio'
-      ? `${itens.revisao.length} itens do módulo`
+    const resumo = s.tipo === 'desafio' ? `${itens.revisao.length} itens do módulo`
+      : s.tipo === 'escrita' ? `${itens.novos.length} caracteres para escrever`
+      : s.tipo === 'palavras' ? `${itens.novos.length} palavras`
       : `${itens.novos.length} itens novos${s.indice === 0 && m.tema ? ` · ${m.tema}` : ''}`;
 
     container.querySelectorAll('.no-sel').forEach((el) => el.classList.remove('no-sel'));

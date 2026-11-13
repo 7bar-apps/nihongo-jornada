@@ -86,6 +86,34 @@ test('samuraiStop é a última concluída do tronco, ou a primeira parada', () =
   assert.equal(samuraiStop(curriculo, stops, status(state)), 'b-1');
 });
 
+test('kana: bolinhas laterais abrem só após concluir a lição e são opcionais', () => {
+  const cur = { modulos: [{ id: 'hira', titulo: 'Hira', tipo: 'tronco' }] };
+  const mods = {
+    hira: {
+      id: 'hira', fonte: 'kana', licoes: [
+        { id: 'hira-1', titulo: 'V', grupos: ['vogais'], palavras: ['w1'] },
+        { id: 'hira-2', titulo: 'K', grupos: ['k'], palavras: [] },
+        { id: 'hira-3', titulo: 'S', grupos: ['s'], palavras: [] },
+      ],
+    },
+  };
+  const st = listStops(cur, mods);
+  assert.ok(st.find((s) => s.id === 'hira-1-escrita' && s.lateral), 'tem lateral de escrita');
+  assert.ok(st.find((s) => s.id === 'hira-1-palavras' && s.lateral), 'tem lateral de palavras');
+
+  let status = stopStatus(cur, st, emptyProgress());
+  assert.equal(status['hira-1'], 'disponivel');
+  assert.equal(status['hira-1-escrita'], 'bloqueada', 'lateral fechada antes de concluir a lição');
+  assert.equal(nextStop(cur, st, status), 'hira-1', 'nextStop ignora laterais');
+
+  const s1 = recordStop(emptyProgress(), 'hira-1', 100);
+  status = stopStatus(cur, st, s1);
+  assert.equal(status['hira-1-escrita'], 'disponivel');
+  assert.equal(status['hira-1-palavras'], 'disponivel');
+  assert.equal(status['hira-2'], 'disponivel', 'lição 2 abre sem precisar das laterais');
+  assert.equal(nextStop(cur, st, status), 'hira-2');
+});
+
 // ---- Currículo REAL: tronco N5 completo (Plano B) ----
 const aqui = dirname(fileURLToPath(import.meta.url));
 const lerConteudo = (nome) => JSON.parse(readFileSync(join(aqui, '../app/content', nome), 'utf8'));

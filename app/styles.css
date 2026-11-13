@@ -201,6 +201,8 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 
 .trilha { stroke: var(--trilha); stroke-width: 12; stroke-linecap: round; }
 .trilha-ramo { stroke-width: 6; stroke-dasharray: 1 13; }
+.trilha-lateral { stroke-width: 5; stroke-dasharray: 1 10; }
+.no-texto-lat { font-size: 15px; font-weight: 400; }
 .trilha-feita { stroke: var(--trilha-feita); }
 
 .no { cursor: pointer; outline: none; }
