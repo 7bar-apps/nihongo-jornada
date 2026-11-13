@@ -84,6 +84,27 @@ export function validateContent(bundle) {
         }
         if (!(l.grupos || []).length) errors.push(`${ctx}: lição "${l.id}" sem grupos`);
       });
+
+      // Palavras das lições: só podem usar kana já ensinados até a lição (progressão).
+      const permitidos = new Set(['っ', 'ッ', 'ー', '・']);
+      licoes.forEach((l) => {
+        for (const g of l.grupos || []) {
+          for (const kk of kana.filter((x) => x.tipo === mod.tipoKana && x.grupo === g)) {
+            for (const cp of kk.char) permitidos.add(cp);
+          }
+        }
+        for (const id of l.palavras || []) {
+          const w = (mod.vocab || []).find((v) => v.id === id);
+          if (!w) { errors.push(`${ctx}: lição "${l.id}" cita palavra fora do módulo: "${id}"`); continue; }
+          if (!texto(w.kana)) { errors.push(`palavra "${id}": "kana" obrigatório`); continue; }
+          if (!texto(w.pt)) errors.push(`palavra "${id}": "pt" obrigatório`);
+          for (const cp of w.kana) {
+            if (!permitidos.has(cp)) {
+              errors.push(`${ctx}: palavra "${id}" (${w.kana}) usa "${cp}" ainda não ensinado até "${l.id}"`);
+            }
+          }
+        }
+      });
       continue;
     }
 

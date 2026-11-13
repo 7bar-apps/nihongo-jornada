@@ -146,3 +146,37 @@ test('regra de traços só vale para kanji-n5', () => {
   const b = validBundle(); // apresentacoes tem kanji 人, mas não exige strokes
   assert.equal(validateContent(b).ok, true, erros(b));
 });
+
+// --- Progressão das palavras de kana ---
+function kanaWordsBundle(palavraKana) {
+  return {
+    curriculo: { modulos: [{ id: 'hiragana', titulo: 'H', tipo: 'tronco', cenario: 'vila', arquivo: 'mod-hiragana.json' }] },
+    modulos: {
+      hiragana: {
+        id: 'hiragana', fonte: 'kana', tipoKana: 'hiragana',
+        licoes: [
+          { id: 'hiragana-1', titulo: 'Vogais', grupos: ['vogais'], palavras: ['w-x'] },
+          { id: 'hiragana-2', titulo: 'K', grupos: ['k'], palavras: [] },
+          { id: 'hiragana-3', titulo: 'S', grupos: ['s'], palavras: [] },
+        ],
+        vocab: [{ id: 'w-x', kana: palavraKana, romaji: 'x', pt: 'palavra' }],
+      },
+    },
+    kana: [
+      { id: 'hira-a', char: 'あ', romaji: 'a', tipo: 'hiragana', grupo: 'vogais' },
+      { id: 'hira-o', char: 'お', romaji: 'o', tipo: 'hiragana', grupo: 'vogais' },
+      { id: 'hira-ka', char: 'か', romaji: 'ka', tipo: 'hiragana', grupo: 'k' },
+      { id: 'hira-sa', char: 'さ', romaji: 'sa', tipo: 'hiragana', grupo: 's' },
+    ],
+  };
+}
+
+test('kana: palavra da lição 1 com kana da lição 1 é aceita', () => {
+  const b = kanaWordsBundle('あお'); // あ, お (vogais) na lição de vogais
+  assert.equal(validateContent(b).ok, true, erros(b));
+});
+
+test('kana: palavra da lição 1 usando kana de lição posterior é recusada', () => {
+  const b = kanaWordsBundle('かお'); // か é do grupo k (lição 2), mas está na lição 1
+  assert.match(erros(b), /か|ensinado/);
+});
