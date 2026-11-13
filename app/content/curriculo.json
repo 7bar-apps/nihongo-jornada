@@ -90,6 +90,15 @@
       "requer": "rotina",
       "cenario": "cidade",
       "arquivo": "mod-lugares.json"
+    },
+    {
+      "id": "descrevendo",
+      "titulo": "Descrevendo",
+      "tema": "adjetivos い e な",
+      "tipo": "tronco",
+      "requer": "lugares",
+      "cenario": "cidade",
+      "arquivo": "mod-descrevendo.json"
     }
   ]
 }
