@@ -21,7 +21,9 @@ export function indexContent(bundle) {
   function itensDaLicao(mod, licao) {
     if (mod.fonte === 'kana') {
       const grupos = licao.grupos || [];
-      return kana.filter((k) => k.tipo === mod.tipoKana && grupos.includes(k.grupo));
+      const chars = kana.filter((k) => k.tipo === mod.tipoKana && grupos.includes(k.grupo));
+      const palavras = (licao.palavras || []).map((id) => porId[id]).filter(Boolean);
+      return [...chars, ...palavras];
     }
     return (licao.vocab || []).map((id) => porId[id]).filter(Boolean);
   }
