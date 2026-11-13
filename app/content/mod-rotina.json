@@ -1,0 +1,89 @@
+{
+  "id": "rotina",
+  "gramatica": {
+    "titulo": "Verbos em ます, を, に e へ",
+    "explicacao_pt": "Os verbos educados terminam em ます: 食べます (como), 行きます (vou). A partícula を marca o objeto direto: ごはんを食べます (como arroz). A partícula に marca a hora: 七時に起きます (acordo às 7). A partícula へ (lida \"e\") marca o destino: 駅へ行きます (vou à estação). Por enquanto, guarde os verbos inteiros; a conjugação vem mais adiante.",
+    "exemplos": ["ro-frase-comer", "ro-frase-hora", "ro-frase-ir"]
+  },
+  "licoes": [
+    {
+      "id": "rotina-1",
+      "titulo": "Acordar e dormir",
+      "vocab": ["ro-okimasu", "ro-nemasu", "ro-ji", "ro-asa", "ro-yoru", "ro-ima", "ro-mainichi", "ro-ni"],
+      "frases": ["ro-frase-hora"]
+    },
+    {
+      "id": "rotina-2",
+      "titulo": "Comer, beber e ler",
+      "vocab": ["ro-tabemasu", "ro-nomimasu", "ro-mimasu", "ro-yomimasu", "ro-kakimasu", "ro-wo", "ro-gohan", "ro-ocha"],
+      "frases": ["ro-frase-comer"]
+    },
+    {
+      "id": "rotina-3",
+      "titulo": "Ir e voltar",
+      "vocab": ["ro-ikimasu", "ro-kaerimasu", "ro-kimasu", "ro-shimasu", "ro-he", "ro-eki", "ro-ie", "ro-kaisha"],
+      "frases": ["ro-frase-ir"]
+    }
+  ],
+  "vocab": [
+    { "id": "ro-okimasu", "kanji": "起きます", "kana": "おきます", "romaji": "okimasu", "pt": "acordar / levantar", "nivel": "N5", "tags": ["verbos"], "emoji": "⏰" },
+    { "id": "ro-nemasu", "kanji": "寝ます", "kana": "ねます", "romaji": "nemasu", "pt": "dormir", "nivel": "N5", "tags": ["verbos"], "emoji": "😴" },
+    { "id": "ro-ji", "kanji": "時", "kana": "じ", "romaji": "ji", "pt": "hora (o'clock)", "nivel": "N5", "tags": ["tempo"], "emoji": "🕐" },
+    { "id": "ro-asa", "kanji": "朝", "kana": "あさ", "romaji": "asa", "pt": "manhã", "nivel": "N5", "tags": ["tempo"], "emoji": "🌅" },
+    { "id": "ro-yoru", "kanji": "夜", "kana": "よる", "romaji": "yoru", "pt": "noite", "nivel": "N5", "tags": ["tempo"], "emoji": "🌙" },
+    { "id": "ro-ima", "kanji": "今", "kana": "いま", "romaji": "ima", "pt": "agora", "nivel": "N5", "tags": ["tempo"], "emoji": "⌛" },
+    { "id": "ro-mainichi", "kanji": "毎日", "kana": "まいにち", "romaji": "mainichi", "pt": "todo dia", "nivel": "N5", "tags": ["tempo"], "emoji": "📅" },
+    { "id": "ro-ni", "kana": "に", "romaji": "ni", "pt": "partícula de hora/destino", "nivel": "N5", "tags": ["particulas"], "emoji": "⏱️" },
+    { "id": "ro-tabemasu", "kanji": "食べます", "kana": "たべます", "romaji": "tabemasu", "pt": "comer", "nivel": "N5", "tags": ["verbos"], "emoji": "🍚" },
+    { "id": "ro-nomimasu", "kanji": "飲みます", "kana": "のみます", "romaji": "nomimasu", "pt": "beber", "nivel": "N5", "tags": ["verbos"], "emoji": "🥤" },
+    { "id": "ro-mimasu", "kanji": "見ます", "kana": "みます", "romaji": "mimasu", "pt": "ver / assistir", "nivel": "N5", "tags": ["verbos"], "emoji": "👀" },
+    { "id": "ro-yomimasu", "kanji": "読みます", "kana": "よみます", "romaji": "yomimasu", "pt": "ler", "nivel": "N5", "tags": ["verbos"], "emoji": "📖" },
+    { "id": "ro-kakimasu", "kanji": "書きます", "kana": "かきます", "romaji": "kakimasu", "pt": "escrever", "nivel": "N5", "tags": ["verbos"], "emoji": "✍️" },
+    { "id": "ro-wo", "kana": "を", "romaji": "wo", "pt": "partícula de objeto", "nivel": "N5", "tags": ["particulas"], "emoji": "🎯" },
+    { "id": "ro-gohan", "kana": "ごはん", "romaji": "gohan", "pt": "arroz / refeição", "nivel": "N5", "tags": ["comida"], "emoji": "🍚" },
+    { "id": "ro-ocha", "kanji": "お茶", "kana": "おちゃ", "romaji": "ocha", "pt": "chá", "nivel": "N5", "tags": ["comida"], "emoji": "🍵" },
+    { "id": "ro-ikimasu", "kanji": "行きます", "kana": "いきます", "romaji": "ikimasu", "pt": "ir", "nivel": "N5", "tags": ["verbos"], "emoji": "🚶" },
+    { "id": "ro-kaerimasu", "kanji": "帰ります", "kana": "かえります", "romaji": "kaerimasu", "pt": "voltar (para casa)", "nivel": "N5", "tags": ["verbos"], "emoji": "🔙" },
+    { "id": "ro-kimasu", "kanji": "来ます", "kana": "きます", "romaji": "kimasu", "pt": "vir", "nivel": "N5", "tags": ["verbos"], "emoji": "🏃" },
+    { "id": "ro-shimasu", "kana": "します", "romaji": "shimasu", "pt": "fazer", "nivel": "N5", "tags": ["verbos"], "emoji": "🔧" },
+    { "id": "ro-he", "kana": "へ", "romaji": "e", "pt": "partícula de destino", "nivel": "N5", "tags": ["particulas"], "emoji": "➡️" },
+    { "id": "ro-eki", "kanji": "駅", "kana": "えき", "romaji": "eki", "pt": "estação", "nivel": "N5", "tags": ["lugares"], "emoji": "🚉" },
+    { "id": "ro-ie", "kanji": "家", "kana": "いえ", "romaji": "ie", "pt": "casa", "nivel": "N5", "tags": ["lugares"], "emoji": "🏠" },
+    { "id": "ro-kaisha", "kanji": "会社", "kana": "かいしゃ", "romaji": "kaisha", "pt": "empresa", "nivel": "N5", "tags": ["lugares"], "emoji": "🏢" }
+  ],
+  "frases": [
+    {
+      "id": "ro-frase-hora",
+      "template": "七時に{0}。",
+      "furigana": "七（しち）時（じ）に{0}。",
+      "resposta": "起きます",
+      "opcoes": ["起きます", "寝ます", "食べます", "行きます"],
+      "pt": "Acordo às sete horas.",
+      "romaji": "Shichi-ji ni okimasu.",
+      "nivel": "N5",
+      "usa": ["nu-nana", "ro-ji", "ro-ni", "ro-okimasu"]
+    },
+    {
+      "id": "ro-frase-comer",
+      "template": "朝、{0}を食べます。",
+      "furigana": "朝（あさ）、{0}を食（た）べます。",
+      "resposta": "ごはん",
+      "opcoes": ["ごはん", "お茶", "本", "傘"],
+      "pt": "De manhã, como arroz.",
+      "romaji": "Asa, gohan o tabemasu.",
+      "nivel": "N5",
+      "usa": ["ro-asa", "ro-wo", "ro-tabemasu", "ro-gohan"]
+    },
+    {
+      "id": "ro-frase-ir",
+      "template": "{0}へ行きます。",
+      "furigana": "{0}へ行（い）きます。",
+      "resposta": "駅",
+      "opcoes": ["駅", "家", "会社", "窓"],
+      "pt": "Vou à estação.",
+      "romaji": "Eki e ikimasu.",
+      "nivel": "N5",
+      "usa": ["ro-eki", "ro-he", "ro-ikimasu"]
+    }
+  ]
+}

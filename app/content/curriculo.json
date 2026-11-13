@@ -72,6 +72,15 @@
       "requer": "coisas",
       "cenario": "mercado",
       "arquivo": "mod-numeros.json"
+    },
+    {
+      "id": "rotina",
+      "titulo": "Rotina diária",
+      "tema": "verbos ます, を, に, へ",
+      "tipo": "tronco",
+      "requer": "numeros",
+      "cenario": "estrada",
+      "arquivo": "mod-rotina.json"
     }
   ]
 }
