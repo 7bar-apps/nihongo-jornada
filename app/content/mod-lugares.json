@@ -1,0 +1,89 @@
+{
+  "id": "lugares",
+  "gramatica": {
+    "titulo": "あります / います, に e で",
+    "explicacao_pt": "Para dizer que algo existe, usa-se あります (coisas e plantas) e います (pessoas e animais): 本があります (há um livro), 猫がいます (há um gato). A partícula に marca o lugar onde algo existe: 公園に犬がいます (no parque há um cachorro). Já で marca o lugar de uma ação: レストランで食べます (como no restaurante).",
+    "exemplos": ["lu-frase-arimasu", "lu-frase-imasu", "lu-frase-de"]
+  },
+  "licoes": [
+    {
+      "id": "lugares-1",
+      "titulo": "Existir e posição",
+      "vocab": ["lu-arimasu", "lu-imasu", "lu-ue", "lu-shita", "lu-naka", "lu-tonari", "lu-mae", "lu-ushiro"],
+      "frases": ["lu-frase-arimasu", "lu-frase-imasu"]
+    },
+    {
+      "id": "lugares-2",
+      "titulo": "Lugares da cidade",
+      "vocab": ["lu-mise", "lu-gakkou", "lu-byouin", "lu-ginkou", "lu-kouen", "lu-toshokan", "lu-suupaa", "lu-resutoran"],
+      "frases": []
+    },
+    {
+      "id": "lugares-3",
+      "titulo": "Agir num lugar",
+      "vocab": ["lu-de", "lu-kodomo", "lu-tomodachi", "lu-sakana", "lu-tori", "lu-ki", "lu-hana", "lu-otoko"],
+      "frases": ["lu-frase-de"]
+    }
+  ],
+  "vocab": [
+    { "id": "lu-arimasu", "kana": "あります", "romaji": "arimasu", "pt": "haver / existir (coisas)", "nivel": "N5", "tags": ["verbos"], "emoji": "📍" },
+    { "id": "lu-imasu", "kana": "います", "romaji": "imasu", "pt": "haver / existir (seres vivos)", "nivel": "N5", "tags": ["verbos"], "emoji": "🧍" },
+    { "id": "lu-ue", "kanji": "上", "kana": "うえ", "romaji": "ue", "pt": "em cima", "nivel": "N5", "tags": ["posicao"], "emoji": "⬆️" },
+    { "id": "lu-shita", "kanji": "下", "kana": "した", "romaji": "shita", "pt": "embaixo", "nivel": "N5", "tags": ["posicao"], "emoji": "⬇️" },
+    { "id": "lu-naka", "kanji": "中", "kana": "なか", "romaji": "naka", "pt": "dentro", "nivel": "N5", "tags": ["posicao"], "emoji": "🔛" },
+    { "id": "lu-tonari", "kana": "となり", "romaji": "tonari", "pt": "ao lado", "nivel": "N5", "tags": ["posicao"], "emoji": "↔️" },
+    { "id": "lu-mae", "kanji": "前", "kana": "まえ", "romaji": "mae", "pt": "na frente", "nivel": "N5", "tags": ["posicao"], "emoji": "⏮️" },
+    { "id": "lu-ushiro", "kanji": "後ろ", "kana": "うしろ", "romaji": "ushiro", "pt": "atrás", "nivel": "N5", "tags": ["posicao"], "emoji": "⏭️" },
+    { "id": "lu-mise", "kanji": "店", "kana": "みせ", "romaji": "mise", "pt": "loja", "nivel": "N5", "tags": ["cidade"], "emoji": "🏪" },
+    { "id": "lu-gakkou", "kanji": "学校", "kana": "がっこう", "romaji": "gakkou", "pt": "escola", "nivel": "N5", "tags": ["cidade"], "emoji": "🏫" },
+    { "id": "lu-byouin", "kanji": "病院", "kana": "びょういん", "romaji": "byouin", "pt": "hospital", "nivel": "N5", "tags": ["cidade"], "emoji": "🏥" },
+    { "id": "lu-ginkou", "kanji": "銀行", "kana": "ぎんこう", "romaji": "ginkou", "pt": "banco", "nivel": "N5", "tags": ["cidade"], "emoji": "🏦" },
+    { "id": "lu-kouen", "kanji": "公園", "kana": "こうえん", "romaji": "kouen", "pt": "parque", "nivel": "N5", "tags": ["cidade"], "emoji": "🏞️" },
+    { "id": "lu-toshokan", "kanji": "図書館", "kana": "としょかん", "romaji": "toshokan", "pt": "biblioteca", "nivel": "N5", "tags": ["cidade"], "emoji": "📚" },
+    { "id": "lu-suupaa", "kana": "スーパー", "romaji": "suupaa", "pt": "supermercado", "nivel": "N5", "tags": ["cidade"], "emoji": "🛒" },
+    { "id": "lu-resutoran", "kana": "レストラン", "romaji": "resutoran", "pt": "restaurante", "nivel": "N5", "tags": ["cidade"], "emoji": "🍽️" },
+    { "id": "lu-de", "kana": "で", "romaji": "de", "pt": "partícula de local de ação", "nivel": "N5", "tags": ["particulas"], "emoji": "🎬" },
+    { "id": "lu-kodomo", "kanji": "子供", "kana": "こども", "romaji": "kodomo", "pt": "criança", "nivel": "N5", "tags": ["pessoas"], "emoji": "🧒" },
+    { "id": "lu-tomodachi", "kanji": "友達", "kana": "ともだち", "romaji": "tomodachi", "pt": "amigo", "nivel": "N5", "tags": ["pessoas"], "emoji": "🧑‍🤝‍🧑" },
+    { "id": "lu-sakana", "kanji": "魚", "kana": "さかな", "romaji": "sakana", "pt": "peixe", "nivel": "N5", "tags": ["animais"], "emoji": "🐟" },
+    { "id": "lu-tori", "kanji": "鳥", "kana": "とり", "romaji": "tori", "pt": "pássaro", "nivel": "N5", "tags": ["animais"], "emoji": "🐦" },
+    { "id": "lu-ki", "kanji": "木", "kana": "き", "romaji": "ki", "pt": "árvore", "nivel": "N5", "tags": ["natureza"], "emoji": "🌳" },
+    { "id": "lu-hana", "kanji": "花", "kana": "はな", "romaji": "hana", "pt": "flor", "nivel": "N5", "tags": ["natureza"], "emoji": "🌸" },
+    { "id": "lu-otoko", "kanji": "男", "kana": "おとこ", "romaji": "otoko", "pt": "homem", "nivel": "N5", "tags": ["pessoas"], "emoji": "👨" }
+  ],
+  "frases": [
+    {
+      "id": "lu-frase-arimasu",
+      "template": "店に{0}があります。",
+      "furigana": "店（みせ）に{0}があります。",
+      "resposta": "時計",
+      "opcoes": ["時計", "本", "猫", "鳥"],
+      "pt": "Na loja há um relógio.",
+      "romaji": "Mise ni tokei ga arimasu.",
+      "nivel": "N5",
+      "usa": ["lu-mise", "lu-arimasu"]
+    },
+    {
+      "id": "lu-frase-imasu",
+      "template": "公園に{0}がいます。",
+      "furigana": "公園（こうえん）に{0}がいます。",
+      "resposta": "犬",
+      "opcoes": ["犬", "傘", "鳥", "机"],
+      "pt": "No parque há um cachorro.",
+      "romaji": "Kouen ni inu ga imasu.",
+      "nivel": "N5",
+      "usa": ["lu-kouen", "lu-imasu"]
+    },
+    {
+      "id": "lu-frase-de",
+      "template": "{0}でごはんを食べます。",
+      "furigana": "{0}でごはんを食（た）べます。",
+      "resposta": "レストラン",
+      "opcoes": ["レストラン", "スーパー", "銀行", "病院"],
+      "pt": "Como no restaurante.",
+      "romaji": "Resutoran de gohan o tabemasu.",
+      "nivel": "N5",
+      "usa": ["lu-resutoran", "lu-de", "ro-gohan", "ro-tabemasu"]
+    }
+  ]
+}
