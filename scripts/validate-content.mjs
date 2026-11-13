@@ -30,6 +30,7 @@ export function validateContent(bundle) {
   const lista = (bundle.curriculo && bundle.curriculo.modulos) || [];
   const modulos = bundle.modulos || {};
   const kana = bundle.kana || [];
+  const strokes = bundle.strokes || {};
   const porId = Object.fromEntries(lista.map((m) => [m.id, m]));
 
   // ---- kana ----
@@ -87,6 +88,17 @@ export function validateContent(bundle) {
     }
 
     if (licoes.length !== 3) errors.push(`${ctx}: precisa de exatamente 3 lições (tem ${licoes.length})`);
+
+    // Módulo de kanji dedicado: cada kanji precisa de traços em strokes.json.
+    if (mid === 'kanji-n5') {
+      for (const v of mod.vocab || []) {
+        const t = strokes[v.kanji] && strokes[v.kanji].tracos;
+        if (v.kanji && !(Array.isArray(t) && t.length)) {
+          errors.push(`${ctx}: kanji "${v.kanji}" (${v.id}) sem traços em strokes.json`);
+        }
+      }
+    }
+
     const vocabIds = new Set((mod.vocab || []).map((v) => v.id));
     const fraseIds = new Set((mod.frases || []).map((f) => f.id));
 
@@ -157,7 +169,13 @@ export function loadBundleFromDir(dir) {
       /* ausência é reportada pelo validador */
     }
   }
-  return { curriculo, modulos, kana: ler('kana.json') };
+  let strokes = {};
+  try {
+    strokes = ler('strokes.json');
+  } catch {
+    /* sem strokes.json → {} (a regra só vale para kanji-n5) */
+  }
+  return { curriculo, modulos, kana: ler('kana.json'), strokes };
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];

@@ -109,3 +109,40 @@ test('rejeita frase que usa vocabulário de módulo que não é pré-requisito',
   b.modulos.apresentacoes.frases[0].usa = ['id-de-outro-lugar'];
   assert.match(erros(b), /id-de-outro-lugar/);
 });
+
+// --- Cobertura de traços (só para o módulo kanji-n5) ---
+function kanjiN5Bundle(strokes) {
+  const kanjis = ['日', '月', '水'];
+  const vocab = ['hi', 'tsuki', 'mizu'].map((s, i) => ({ id: `kn5-${s}`, kanji: kanjis[i], kana: 'ひ', pt: s }));
+  return {
+    curriculo: { modulos: [{ id: 'kanji-n5', titulo: 'Kanji N5', tipo: 'tronco', cenario: 'dojo', arquivo: 'mod-kanji-n5.json' }] },
+    modulos: {
+      'kanji-n5': {
+        id: 'kanji-n5',
+        licoes: [
+          { id: 'kanji-n5-1', titulo: 'L1', vocab: ['kn5-hi'], frases: [] },
+          { id: 'kanji-n5-2', titulo: 'L2', vocab: ['kn5-tsuki'], frases: [] },
+          { id: 'kanji-n5-3', titulo: 'L3', vocab: ['kn5-mizu'], frases: [] },
+        ],
+        vocab, frases: [],
+      },
+    },
+    kana: [],
+    strokes,
+  };
+}
+
+test('kanji-n5: aceita quando todos os kanji têm traços', () => {
+  const b = kanjiN5Bundle({ 日: { vb: '', tracos: ['M'] }, 月: { vb: '', tracos: ['M'] }, 水: { vb: '', tracos: ['M'] } });
+  assert.equal(validateContent(b).ok, true, erros(b));
+});
+
+test('kanji-n5: rejeita kanji sem traços em strokes', () => {
+  const b = kanjiN5Bundle({ 日: { vb: '', tracos: ['M'] }, 月: { vb: '', tracos: ['M'] } }); // falta 水
+  assert.match(erros(b), /水|traço/i);
+});
+
+test('regra de traços só vale para kanji-n5', () => {
+  const b = validBundle(); // apresentacoes tem kanji 人, mas não exige strokes
+  assert.equal(validateContent(b).ok, true, erros(b));
+});
