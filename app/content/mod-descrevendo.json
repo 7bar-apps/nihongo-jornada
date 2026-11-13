@@ -45,7 +45,7 @@
     { "id": "de-omoshiroi", "kanji": "面白い", "kana": "おもしろい", "romaji": "omoshiroi", "pt": "interessante", "nivel": "N5", "tags": ["adj-i"], "emoji": "😄" },
     { "id": "de-tsumaranai", "kana": "つまらない", "romaji": "tsumaranai", "pt": "chato / sem graça", "nivel": "N4", "tags": ["adj-i"], "emoji": "😐" },
     { "id": "de-muzukashii", "kanji": "難しい", "kana": "むずかしい", "romaji": "muzukashii", "pt": "difícil", "nivel": "N5", "tags": ["adj-i"], "emoji": "🧩" },
-    { "id": "de-yasashii", "kanji": "易しい", "kana": "やさしい", "romaji": "yasashii", "pt": "fácil / gentil", "nivel": "N5", "tags": ["adj-i"], "emoji": "🙂" },
+    { "id": "de-yasashii", "kanji": "易しい", "kana": "やさしい", "romaji": "yasashii", "pt": "fácil (de entender)", "nivel": "N5", "tags": ["adj-i"], "emoji": "🙂" },
     { "id": "de-isogashii", "kanji": "忙しい", "kana": "いそがしい", "romaji": "isogashii", "pt": "ocupado", "nivel": "N4", "tags": ["adj-i"], "emoji": "😓" },
     { "id": "de-tanoshii", "kanji": "楽しい", "kana": "たのしい", "romaji": "tanoshii", "pt": "divertido", "nivel": "N5", "tags": ["adj-i"], "emoji": "🎉" },
     { "id": "de-ii", "kanji": "いい", "kana": "いい", "romaji": "ii", "pt": "bom", "nivel": "N5", "tags": ["adj-i"], "emoji": "👍" },
