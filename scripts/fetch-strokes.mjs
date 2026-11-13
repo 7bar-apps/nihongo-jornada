@@ -15,30 +15,33 @@ const BASE = 'https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji';
 
 const arquivoDe = (kanji) => `${kanji.codePointAt(0).toString(16).padStart(5, '0')}.svg`;
 
+const umCodepoint = (ch) => [...ch].length === 1;
+
 async function main() {
   const mod = JSON.parse(readFileSync(join(raiz, 'app/content/mod-kanji-n5.json'), 'utf8'));
-  const kanjis = [...new Set((mod.vocab || []).map((v) => v.kanji).filter(Boolean))];
+  const kanjis = (mod.vocab || []).map((v) => v.kanji).filter(Boolean);
+  // Kana de 1 codepoint (os combos きゃ etc. são 2 caracteres e não têm arquivo único).
+  const kana = JSON.parse(readFileSync(join(raiz, 'app/content/kana.json'), 'utf8'))
+    .map((k) => k.char)
+    .filter(umCodepoint);
 
+  const chars = [...new Set([...kanjis, ...kana])];
   const saida = {
     _licenca: 'Traços de KanjiVG (https://kanjivg.tagaini.net), © Ulrich Apel, CC BY-SA 3.0.',
   };
-  for (const k of kanjis) {
-    const url = `${BASE}/${arquivoDe(k)}`;
-    const svg = await fetch(url).then((r) => {
-      if (!r.ok) throw new Error(`${k}: HTTP ${r.status} (${url})`);
-      return r.text();
-    });
-    const { vb, tracos } = parseKanjiSvg(svg);
-    if (!tracos.length) throw new Error(`${k}: nenhum traço extraído`);
-    saida[k] = { vb, tracos };
-    console.log(`  ${k} — ${tracos.length} traços`);
+  let ok = 0;
+  for (const c of chars) {
+    const url = `${BASE}/${arquivoDe(c)}`;
+    const res = await fetch(url);
+    if (!res.ok) { console.warn(`  (pulado) ${c} — HTTP ${res.status}`); continue; }
+    const { vb, tracos } = parseKanjiSvg(await res.text());
+    if (!tracos.length) { console.warn(`  (pulado) ${c} — sem traços`); continue; }
+    saida[c] = { vb, tracos };
+    ok += 1;
   }
 
-  // Grava com os kanji em ordem estável para diffs limpos.
-  const ordenado = { _licenca: saida._licenca };
-  for (const k of kanjis) ordenado[k] = saida[k];
-  writeFileSync(join(raiz, 'app/content/strokes.json'), JSON.stringify(ordenado, null, 2) + '\n');
-  console.log(`OK — ${kanjis.length} kanji em app/content/strokes.json`);
+  writeFileSync(join(raiz, 'app/content/strokes.json'), JSON.stringify(saida, null, 2) + '\n');
+  console.log(`OK — ${ok} caracteres (kanji + kana) em app/content/strokes.json`);
 }
 
 main().catch((e) => {
