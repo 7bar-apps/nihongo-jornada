@@ -47,6 +47,15 @@ function flashChallenge(item) {
   return { kind: 'flash', itemId: item.id, frente, verso };
 }
 
+// Desafio de escrita: traçar o kanji (sombra ou traços faltantes). Só para
+// kanji com dados de traço em `strokes`.
+function escreverChallenge(item, strokes, rng) {
+  const s = strokes && strokes[item.kanji];
+  if (!item.kanji || !s || !Array.isArray(s.tracos) || !s.tracos.length) return null;
+  const modo = rng() < 0.5 ? 'sombra' : 'faltantes';
+  return { kind: 'escrever', itemId: item.id, kanji: item.kanji, vb: s.vb, tracos: s.tracos, modo };
+}
+
 function fillChallenge(f, rng) {
   if (!Array.isArray(f.opcoes) || !f.opcoes.includes(f.resposta)) return null;
   return {
@@ -65,17 +74,20 @@ function ordenarPorSrs(items, state) {
 }
 
 // Tipos de desafio possíveis para um item (um é sorteado).
-function tiposPara(item) {
+function tiposPara(item, strokes) {
   if (ehKana(item)) return ['kana-romaji', 'romaji-kana'];
   const t = ['jp-pt', 'pt-jp', 'flash'];
   if (item.kanji) t.push('reading');
+  if (item.kanji && strokes && strokes[item.kanji] && (strokes[item.kanji].tracos || []).length) t.push('escrever');
   return t;
 }
 
 // Um desafio para o item, tentando os tipos em ordem sorteada.
-function desafioPara(item, pool, rng) {
-  for (const t of shuffle(tiposPara(item), rng)) {
-    const d = t === 'flash' ? flashChallenge(item) : mcqChallenge(item, pool, t, rng);
+function desafioPara(item, pool, rng, strokes) {
+  for (const t of shuffle(tiposPara(item, strokes), rng)) {
+    const d = t === 'flash' ? flashChallenge(item)
+      : t === 'escrever' ? escreverChallenge(item, strokes, rng)
+      : mcqChallenge(item, pool, t, rng);
     if (d) return d;
   }
   return null;
@@ -110,7 +122,7 @@ export function sessionPct(acertos, total) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas } = {}) {
+export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {} } = {}) {
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
   const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
   const resto = revisao.filter(valido);
@@ -120,6 +132,6 @@ export function buildStopSession({ novos, revisao, frases }, state, now, { lengt
   const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
   const escolhidos = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
 
-  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng)).filter(Boolean);
+  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes)).filter(Boolean);
   return shuffle([...desafios, ...fills.slice(0, nFill)], rng);
 }
