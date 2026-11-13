@@ -1,0 +1,93 @@
+{
+  "id": "numeros",
+  "gramatica": {
+    "titulo": "Números, 〜円 e 〜歳",
+    "explicacao_pt": "Os números de 1 a 10: 一二三四五六七八九十. Depois vêm 百 (100) e 千 (1000). Para preço, junta-se 円 (iene) ao número: 千円です = são 1000 ienes. Para idade, usa-se 〜歳: 十歳です = tenho 10 anos (atenção: 20 anos é はたち, 二十歳). Para perguntar: いくらですか (quanto custa?) e 何歳ですか (quantos anos?).",
+    "exemplos": [
+      "nu-frase-preco",
+      "nu-frase-idade",
+      "nu-frase-quanto"
+    ]
+  },
+  "licoes": [
+    {
+      "id": "numeros-1",
+      "titulo": "Um a oito",
+      "vocab": ["nu-ichi", "nu-ni", "nu-san", "nu-yon", "nu-go", "nu-roku", "nu-nana", "nu-hachi"],
+      "frases": []
+    },
+    {
+      "id": "numeros-2",
+      "titulo": "Dezenas, centenas e preço",
+      "vocab": ["nu-kyuu", "nu-juu", "nu-hyaku", "nu-sen", "nu-en", "nu-zero", "nu-ikura", "nu-nedan"],
+      "frases": ["nu-frase-preco", "nu-frase-quanto"]
+    },
+    {
+      "id": "numeros-3",
+      "titulo": "Idade e contagem",
+      "vocab": ["nu-sai", "nu-nansai", "nu-hatachi", "nu-hitotsu", "nu-futatsu", "nu-mittsu", "nu-yottsu", "nu-ikutsu"],
+      "frases": ["nu-frase-idade"]
+    }
+  ],
+  "vocab": [
+    { "id": "nu-ichi", "kanji": "一", "kana": "いち", "romaji": "ichi", "pt": "um (1)", "nivel": "N5", "tags": ["numeros"], "emoji": "1️⃣" },
+    { "id": "nu-ni", "kanji": "二", "kana": "に", "romaji": "ni", "pt": "dois (2)", "nivel": "N5", "tags": ["numeros"], "emoji": "2️⃣" },
+    { "id": "nu-san", "kanji": "三", "kana": "さん", "romaji": "san", "pt": "três (3)", "nivel": "N5", "tags": ["numeros"], "emoji": "3️⃣" },
+    { "id": "nu-yon", "kanji": "四", "kana": "よん", "romaji": "yon", "pt": "quatro (4)", "nivel": "N5", "tags": ["numeros"], "emoji": "4️⃣" },
+    { "id": "nu-go", "kanji": "五", "kana": "ご", "romaji": "go", "pt": "cinco (5)", "nivel": "N5", "tags": ["numeros"], "emoji": "5️⃣" },
+    { "id": "nu-roku", "kanji": "六", "kana": "ろく", "romaji": "roku", "pt": "seis (6)", "nivel": "N5", "tags": ["numeros"], "emoji": "6️⃣" },
+    { "id": "nu-nana", "kanji": "七", "kana": "なな", "romaji": "nana", "pt": "sete (7)", "nivel": "N5", "tags": ["numeros"], "emoji": "7️⃣" },
+    { "id": "nu-hachi", "kanji": "八", "kana": "はち", "romaji": "hachi", "pt": "oito (8)", "nivel": "N5", "tags": ["numeros"], "emoji": "8️⃣" },
+    { "id": "nu-kyuu", "kanji": "九", "kana": "きゅう", "romaji": "kyuu", "pt": "nove (9)", "nivel": "N5", "tags": ["numeros"], "emoji": "9️⃣" },
+    { "id": "nu-juu", "kanji": "十", "kana": "じゅう", "romaji": "juu", "pt": "dez (10)", "nivel": "N5", "tags": ["numeros"], "emoji": "🔟" },
+    { "id": "nu-hyaku", "kanji": "百", "kana": "ひゃく", "romaji": "hyaku", "pt": "cem (100)", "nivel": "N5", "tags": ["numeros"], "emoji": "💯" },
+    { "id": "nu-sen", "kanji": "千", "kana": "せん", "romaji": "sen", "pt": "mil (1000)", "nivel": "N5", "tags": ["numeros"], "emoji": "🔢" },
+    { "id": "nu-en", "kanji": "円", "kana": "えん", "romaji": "en", "pt": "iene (¥)", "nivel": "N5", "tags": ["dinheiro"], "emoji": "💴" },
+    { "id": "nu-zero", "kana": "ゼロ", "romaji": "zero", "pt": "zero (0)", "nivel": "N5", "tags": ["numeros"], "emoji": "0️⃣" },
+    { "id": "nu-ikura", "kana": "いくら", "romaji": "ikura", "pt": "quanto (preço)", "nivel": "N5", "tags": ["perguntas"], "emoji": "💰" },
+    { "id": "nu-nedan", "kanji": "値段", "kana": "ねだん", "romaji": "nedan", "pt": "preço", "nivel": "N4", "tags": ["dinheiro"], "emoji": "🏷️" },
+    { "id": "nu-sai", "kanji": "歳", "kana": "さい", "romaji": "sai", "pt": "anos (de idade)", "nivel": "N5", "tags": ["idade"], "emoji": "🎂" },
+    { "id": "nu-nansai", "kanji": "何歳", "kana": "なんさい", "romaji": "nansai", "pt": "quantos anos", "nivel": "N5", "tags": ["perguntas"], "emoji": "❓" },
+    { "id": "nu-hatachi", "kanji": "二十歳", "kana": "はたち", "romaji": "hatachi", "pt": "vinte anos", "nivel": "N5", "tags": ["idade"], "emoji": "🎉" },
+    { "id": "nu-hitotsu", "kanji": "一つ", "kana": "ひとつ", "romaji": "hitotsu", "pt": "uma unidade", "nivel": "N5", "tags": ["contagem"], "emoji": "☝️" },
+    { "id": "nu-futatsu", "kanji": "二つ", "kana": "ふたつ", "romaji": "futatsu", "pt": "duas unidades", "nivel": "N5", "tags": ["contagem"], "emoji": "✌️" },
+    { "id": "nu-mittsu", "kanji": "三つ", "kana": "みっつ", "romaji": "mittsu", "pt": "três unidades", "nivel": "N5", "tags": ["contagem"], "emoji": "🤟" },
+    { "id": "nu-yottsu", "kanji": "四つ", "kana": "よっつ", "romaji": "yottsu", "pt": "quatro unidades", "nivel": "N5", "tags": ["contagem"], "emoji": "🖖" },
+    { "id": "nu-ikutsu", "kana": "いくつ", "romaji": "ikutsu", "pt": "quantos (unidades)", "nivel": "N5", "tags": ["perguntas"], "emoji": "❔" }
+  ],
+  "frases": [
+    {
+      "id": "nu-frase-preco",
+      "template": "この傘は{0}円です。",
+      "furigana": "この傘（かさ）は{0}円（えん）です。",
+      "resposta": "千",
+      "opcoes": ["千", "百", "五", "八"],
+      "pt": "Este guarda-chuva custa 1000 ienes.",
+      "romaji": "Kono kasa wa sen'en desu.",
+      "nivel": "N5",
+      "usa": ["co-kasa", "nu-sen", "nu-en"]
+    },
+    {
+      "id": "nu-frase-idade",
+      "template": "私は{0}歳です。",
+      "furigana": "私（わたし）は{0}歳（さい）です。",
+      "resposta": "十",
+      "opcoes": ["十", "百", "千", "五"],
+      "pt": "Eu tenho 10 anos.",
+      "romaji": "Watashi wa jussai desu.",
+      "nivel": "N5",
+      "usa": ["a2-watashi", "nu-juu", "nu-sai"]
+    },
+    {
+      "id": "nu-frase-quanto",
+      "template": "{0}はいくらですか。",
+      "furigana": "{0}はいくらですか。",
+      "resposta": "これ",
+      "opcoes": ["これ", "それ", "あれ", "この"],
+      "pt": "Quanto custa isto?",
+      "romaji": "Kore wa ikura desu ka.",
+      "nivel": "N5",
+      "usa": ["co-kore", "nu-ikura"]
+    }
+  ]
+}

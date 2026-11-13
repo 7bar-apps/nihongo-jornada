@@ -63,6 +63,15 @@
       "requer": "familia",
       "cenario": "mercado",
       "arquivo": "mod-coisas.json"
+    },
+    {
+      "id": "numeros",
+      "titulo": "Números e idade",
+      "tema": "contagem, 円, 歳",
+      "tipo": "tronco",
+      "requer": "coisas",
+      "cenario": "mercado",
+      "arquivo": "mod-numeros.json"
     }
   ]
 }
