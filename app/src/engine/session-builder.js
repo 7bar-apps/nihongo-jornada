@@ -47,13 +47,17 @@ function flashChallenge(item) {
   return { kind: 'flash', itemId: item.id, frente, verso };
 }
 
-// Desafio de escrita: traçar o kanji (sombra ou traços faltantes). Só para
-// kanji com dados de traço em `strokes`.
+// Caractere a desenhar: o kana (char) ou o kanji da palavra.
+const glifoDe = (item) => (ehKana(item) ? item.char : item.kanji);
+
+// Desafio de escrita: traçar o caractere (sombra ou traços faltantes). Só para
+// caracteres (kana ou kanji) com dados de traço em `strokes`.
 function escreverChallenge(item, strokes, rng) {
-  const s = strokes && strokes[item.kanji];
-  if (!item.kanji || !s || !Array.isArray(s.tracos) || !s.tracos.length) return null;
+  const glifo = glifoDe(item);
+  const s = glifo && strokes && strokes[glifo];
+  if (!s || !Array.isArray(s.tracos) || !s.tracos.length) return null;
   const modo = rng() < 0.5 ? 'sombra' : 'faltantes';
-  return { kind: 'escrever', itemId: item.id, kanji: item.kanji, vb: s.vb, tracos: s.tracos, modo };
+  return { kind: 'escrever', itemId: item.id, kanji: glifo, vb: s.vb, tracos: s.tracos, modo };
 }
 
 function fillChallenge(f, rng) {
@@ -75,10 +79,12 @@ function ordenarPorSrs(items, state) {
 
 // Tipos de desafio possíveis para um item (um é sorteado).
 function tiposPara(item, strokes) {
-  if (ehKana(item)) return ['kana-romaji', 'romaji-kana'];
+  const glifo = glifoDe(item);
+  const temTracos = !!(glifo && strokes && strokes[glifo] && (strokes[glifo].tracos || []).length);
+  if (ehKana(item)) return temTracos ? ['kana-romaji', 'romaji-kana', 'escrever'] : ['kana-romaji', 'romaji-kana'];
   const t = ['jp-pt', 'pt-jp', 'flash'];
   if (item.kanji) t.push('reading');
-  if (item.kanji && strokes && strokes[item.kanji] && (strokes[item.kanji].tracos || []).length) t.push('escrever');
+  if (temTracos) t.push('escrever');
   return t;
 }
 
