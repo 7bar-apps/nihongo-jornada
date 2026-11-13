@@ -9,6 +9,33 @@ import { sceneryHtml, portalHtml } from './scenery.js';
 
 const BOTAO = { disponivel: 'Começar', 'em-andamento': 'Continuar', concluida: 'Refazer', bloqueada: null };
 
+// Hash determinístico de um id → variação estável (mesmo mapa, mesma curva).
+function hashId(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+// Caminho curvo do raminho lateral, com curvatura PRÓPRIA por bolinha:
+// 1 a 3 arcos (2º/3º grau), sentido (cima/baixo) e amplitude variando pelo id.
+function curvaLateral(a, b, id) {
+  const h = hashId(id);
+  const nArcs = 1 + (h % 3); // 1, 2 ou 3 arcos
+  const baseSign = (h & 4) ? 1 : -1; // umas curvam pra cima, outras pra baixo
+  const amp = 20 + (h % 20); // 20..39 px de amplitude
+  const dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1;
+  const ux = -dy / len, uy = dx / len; // perpendicular unitário
+  let d = `M${a.x} ${a.y}`;
+  for (let i = 0; i < nArcs; i++) {
+    const t1 = (i + 1) / nArcs, tm = (i + 0.5) / nArcs;
+    const sgn = baseSign * (i % 2 === 0 ? 1 : -1); // arcos alternam → S de 2/3 ondas
+    const cx = (a.x + dx * tm + ux * amp * sgn).toFixed(1);
+    const cy = (a.y + dy * tm + uy * amp * sgn).toFixed(1);
+    d += ` Q ${cx} ${cy}, ${(a.x + dx * t1).toFixed(1)} ${(a.y + dy * t1).toFixed(1)}`;
+  }
+  return d;
+}
+
 // Conteúdo do painel de uma parada. Puro.
 const ROTULO_TIPO = { desafio: 'Desafio', escrita: 'Escrita', palavras: 'Palavras' };
 
@@ -75,13 +102,7 @@ export function mountMap(container, _params, deps) {
       // Laterais: arco de verdade — ponto de controle deslocado PERPENDICULAR à
       // linha (num trecho curto a tangente vertical mal curva; este arco é visível).
       if (t.tipo === 'lateral') {
-        const mx = (a.x + b.x) / 2, mcy = (a.y + b.y) / 2;
-        const dx = b.x - a.x, dy = b.y - a.y;
-        const len = Math.hypot(dx, dy) || 1;
-        const s = stopDe[t.para].tipo === 'escrita' ? -1 : 1; // lados curvam em sentidos opostos
-        const cx = (mx + (-dy / len) * 34 * s).toFixed(1);
-        const cy = (mcy + (dx / len) * 34 * s).toFixed(1);
-        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="M${a.x} ${a.y} Q ${cx} ${cy}, ${b.x} ${b.y}"/>` };
+        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="${curvaLateral(a, b, t.para)}"/>` };
       }
       // Tronco e ramos: caminho curvo (tangentes verticais) em vez de reta.
       const my = (a.y + b.y) / 2;
