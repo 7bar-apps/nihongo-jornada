@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
 import { listStops, stopStatus, isModuleDone, nextStop, samuraiStop } from '../app/src/engine/journey.js';
 import { emptyProgress, recordStop } from '../app/src/progress.js';
 
@@ -81,4 +84,40 @@ test('samuraiStop é a última concluída do tronco, ou a primeira parada', () =
   assert.equal(samuraiStop(curriculo, stops, status(emptyProgress())), 'a-1');
   const state = concluir(emptyProgress(), ...moduloInteiro('a'), ...moduloInteiro('r'), 'b-1');
   assert.equal(samuraiStop(curriculo, stops, status(state)), 'b-1');
+});
+
+// ---- Currículo REAL: tronco N5 completo (Plano B) ----
+const aqui = dirname(fileURLToPath(import.meta.url));
+const lerConteudo = (nome) => JSON.parse(readFileSync(join(aqui, '../app/content', nome), 'utf8'));
+const curriculoReal = lerConteudo('curriculo.json');
+const modulosReais = Object.fromEntries(
+  curriculoReal.modulos.map((m) => [m.id, lerConteudo(m.arquivo)]),
+);
+const stopsReais = listStops(curriculoReal, modulosReais);
+const troncoIds = curriculoReal.modulos.filter((m) => m.tipo === 'tronco').map((m) => m.id);
+// Conclui (pct 100) todas as paradas dos módulos indicados.
+const concluirModulos = (state, ids) =>
+  stopsReais.filter((s) => ids.includes(s.moduloId)).reduce((s, stop) => recordStop(s, stop.id, 100), state);
+const statusReal = (state) => stopStatus(curriculoReal, stopsReais, state);
+
+test('tronco real termina em kanji-n5, na ordem N5 esperada', () => {
+  assert.deepEqual(troncoIds, [
+    'hiragana', 'katakana', 'apresentacoes', 'pessoas', 'familia',
+    'coisas', 'numeros', 'rotina', 'lugares', 'descrevendo', 'kanji-n5',
+  ]);
+});
+
+test('concluir o Desafio de familia abre coisas e mantém numeros bloqueado', () => {
+  const ate = troncoIds.slice(0, troncoIds.indexOf('familia') + 1);
+  const st = statusReal(concluirModulos(emptyProgress(), ate));
+  assert.equal(st['coisas-1'], 'disponivel');
+  assert.equal(st['numeros-1'], 'bloqueada');
+});
+
+test('com o N5 temático concluído, a próxima parada é kanji-n5-1', () => {
+  const ateDescrevendo = troncoIds.slice(0, troncoIds.indexOf('descrevendo') + 1);
+  const state = concluirModulos(emptyProgress(), ateDescrevendo);
+  const st = statusReal(state);
+  assert.equal(st['kanji-n5-1'], 'disponivel');
+  assert.equal(nextStop(curriculoReal, stopsReais, st), 'kanji-n5-1');
 });
