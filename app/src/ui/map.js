@@ -200,9 +200,34 @@ export function mountMap(container, _params, deps) {
     });
   }
 
+  let atual = proxima || samuraiEm;
   function tocar(stopId) {
+    atual = stopId;
     if (status[stopId] !== 'bloqueada') posicionar(stopId); // o samurai caminha até a parada
     abrirPainel(stopId);
+  }
+
+  // Setas movem o samurai para a bolinha visível mais próxima naquela direção.
+  function navegar(dir) {
+    const cur = noDe[atual];
+    if (!cur) return;
+    let alvo = null, melhor = Infinity;
+    for (const n of mapa.nodes) {
+      const s = stopDe[n.stopId];
+      if (n.stopId === atual || (s.lateral && status[n.stopId] === 'bloqueada')) continue;
+      const dx = n.x - cur.x, dy = n.y - cur.y;
+      let ok = false, score = 0;
+      if (dir === 'up' && dy < -1) { ok = true; score = -dy + Math.abs(dx) * 2.2; }
+      else if (dir === 'down' && dy > 1) { ok = true; score = dy + Math.abs(dx) * 2.2; }
+      else if (dir === 'left' && dx < -1) { ok = true; score = -dx + Math.abs(dy) * 2.2; }
+      else if (dir === 'right' && dx > 1) { ok = true; score = dx + Math.abs(dy) * 2.2; }
+      if (ok && score < melhor) { melhor = score; alvo = n.stopId; }
+    }
+    if (alvo) {
+      tocar(alvo);
+      container.querySelector(`[data-stop="${alvo}"]`)?.focus({ preventScroll: true });
+      container.querySelector(`[data-stop="${alvo}"]`)?.scrollIntoView({ block: 'center' });
+    }
   }
 
   container.querySelector('.mapa').addEventListener('click', (e) => {
@@ -210,17 +235,23 @@ export function mountMap(container, _params, deps) {
     if (g) tocar(g.dataset.stop);
   });
   container.querySelector('.mapa').addEventListener('keydown', (e) => {
-    const g = e.target.closest('[data-stop]');
-    if (g && (e.key === 'Enter' || e.key === ' ')) {
+    const dir = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right' }[e.key];
+    if (dir) { e.preventDefault(); navegar(dir); return; }
+    if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      tocar(g.dataset.stop);
+      const btn = painel.classList.contains('oculto') ? null : painel.querySelector('.painel-btn');
+      if (btn) { btn.click(); return; } // painel aberto com "Começar/Continuar" → inicia
+      const g = e.target.closest('[data-stop]');
+      tocar(g ? g.dataset.stop : atual);
     }
   });
 
-  // Abre já mostrando o que fazer a seguir e rola até lá.
+  // Abre já mostrando o que fazer a seguir, foca (para as setas funcionarem) e rola até lá.
   const foco = proxima || samuraiEm;
   if (proxima) abrirPainel(proxima);
   requestAnimationFrame(() => {
-    container.querySelector(`[data-stop="${foco}"]`)?.scrollIntoView({ block: 'center' });
+    const el = container.querySelector(`[data-stop="${foco}"]`);
+    el?.scrollIntoView({ block: 'center' });
+    el?.focus({ preventScroll: true });
   });
 }

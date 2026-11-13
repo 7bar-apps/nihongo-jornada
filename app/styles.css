@@ -402,6 +402,7 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .escrita-vivo { fill: none; stroke: #1f7a4d; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
 .escrita-numero { fill: #c58a06; font-size: 7px; font-weight: 700; }
 .escrita-acoes { margin-top: 0.3rem; }
+.escrita-leitura { margin: 0.3rem 0 0; font-size: 1.6rem; font-weight: 700; color: var(--brand); }
 @media (prefers-color-scheme: dark) {
   .escrita-area { background: #15181d; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
   .escrita-moldura { stroke: #2b313a; }
