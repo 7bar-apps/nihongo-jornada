@@ -72,13 +72,21 @@ export function mountMap(container, _params, deps) {
     .filter((t) => !(t.tipo === 'lateral' && status[t.para] === 'bloqueada'))
     .map((t) => {
       const a = noDe[t.de], b = noDe[t.para];
-      // Caminho curvo (tangentes verticais) em vez de reta — tronco, ramos e laterais.
+      // Laterais: arco de verdade — ponto de controle deslocado PERPENDICULAR à
+      // linha (num trecho curto a tangente vertical mal curva; este arco é visível).
+      if (t.tipo === 'lateral') {
+        const mx = (a.x + b.x) / 2, mcy = (a.y + b.y) / 2;
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const len = Math.hypot(dx, dy) || 1;
+        const s = stopDe[t.para].tipo === 'escrita' ? -1 : 1; // lados curvam em sentidos opostos
+        const cx = (mx + (-dy / len) * 34 * s).toFixed(1);
+        const cy = (mcy + (dx / len) * 34 * s).toFixed(1);
+        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="M${a.x} ${a.y} Q ${cx} ${cy}, ${b.x} ${b.y}"/>` };
+      }
+      // Tronco e ramos: caminho curvo (tangentes verticais) em vez de reta.
       const my = (a.y + b.y) / 2;
       const d = `M${a.x} ${a.y} C ${a.x} ${my}, ${b.x} ${my}, ${b.x} ${b.y}`;
       const caminho = (cls) => `<path class="${cls}" fill="none" d="${d}"/>`;
-      if (t.tipo === 'lateral') {
-        return { borda: '', leito: caminho('trilha trilha-lateral') };
-      }
       const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
       return { borda: t.tipo === 'tronco' ? caminho('trilha-borda') : '', leito: caminho(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
     });
