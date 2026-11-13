@@ -54,6 +54,60 @@
       "requer": "pessoas",
       "cenario": "arrozal",
       "arquivo": "mod-familia.json"
+    },
+    {
+      "id": "coisas",
+      "titulo": "Coisas ao redor",
+      "tema": "これ / それ / あれ",
+      "tipo": "tronco",
+      "requer": "familia",
+      "cenario": "mercado",
+      "arquivo": "mod-coisas.json"
+    },
+    {
+      "id": "numeros",
+      "titulo": "Números e idade",
+      "tema": "contagem, 円, 歳",
+      "tipo": "tronco",
+      "requer": "coisas",
+      "cenario": "mercado",
+      "arquivo": "mod-numeros.json"
+    },
+    {
+      "id": "rotina",
+      "titulo": "Rotina diária",
+      "tema": "verbos ます, を, に, へ",
+      "tipo": "tronco",
+      "requer": "numeros",
+      "cenario": "estrada",
+      "arquivo": "mod-rotina.json"
+    },
+    {
+      "id": "lugares",
+      "titulo": "Lugares da cidade",
+      "tema": "あります / います, に, で",
+      "tipo": "tronco",
+      "requer": "rotina",
+      "cenario": "cidade",
+      "arquivo": "mod-lugares.json"
+    },
+    {
+      "id": "descrevendo",
+      "titulo": "Descrevendo",
+      "tema": "adjetivos い e な",
+      "tipo": "tronco",
+      "requer": "lugares",
+      "cenario": "cidade",
+      "arquivo": "mod-descrevendo.json"
+    },
+    {
+      "id": "kanji-n5",
+      "titulo": "Kanji N5",
+      "tema": "consolidação de kanji",
+      "tipo": "tronco",
+      "requer": "descrevendo",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n5.json"
     }
   ]
 }
