@@ -53,6 +53,7 @@ const ctx = {
   stops: [], // todas as paradas da jornada
   progress: null, // ProgressState
   user: null, // usuário logado (ou null = visitante)
+  personagem: null, // 'samurai' | 'geisha' | null
   save() { return salvar(); },
 };
 
@@ -89,6 +90,8 @@ async function boot() {
         import('./ui/auth-screen.js')
           .then((m) => m.mountAuth(c, p, d))
           .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
+      { pattern: '/personagem', handler: (c, p, d) =>
+        import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
     ],
     { render }
   );
@@ -111,15 +114,23 @@ async function boot() {
           await salvarNuvem(uid, ctx.progress);
           let t;
           salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
+          const { carregarPerfil } = await import('./auth/profile.js');
+          const perfil = await carregarPerfil(uid);
+          ctx.personagem = perfil.personagem || null;
         } catch (e) {
           console.warn('nuvem indisponível:', e && e.message);
         }
       } else if (!user) {
         sincronizado = null;
+        ctx.personagem = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
-      if (uid !== antesUid) router.start(); // só re-renderiza quando entra/sai de fato
+      const mudou = uid !== antesUid;
       antesUid = uid;
+      if (!mudou) return;
+      // Primeiro login sem personagem escolhido → tela de escolha; senão re-renderiza.
+      if (user && !ctx.personagem) location.hash = '#/personagem';
+      else router.start();
     });
   }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
