@@ -148,6 +148,7 @@ export function mountMap(container, _params, deps) {
     <header class="mapa-topo">
       <h1>${escapeHtml(curriculo.titulo || 'Nihongo')}</h1>
       <nav class="topo-acoes">
+        <a class="engrenagem" href="#/entrar" aria-label="Conta">👤</a>
         <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
         <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
       </nav>

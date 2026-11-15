@@ -81,6 +81,11 @@ async function boot() {
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
+      // Tela de conta carregada sob demanda (não pesa no boot nem depende do CDN).
+      { pattern: '/entrar', handler: (c, p, d) =>
+        import('./ui/auth-screen.js')
+          .then((m) => m.mountAuth(c, p, d))
+          .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
     ],
     { render }
   );
