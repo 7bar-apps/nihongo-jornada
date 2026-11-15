@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v19';
+const CACHE = 'nihongo-v20';
 const CORE = [
   './',
   './index.html',
@@ -61,18 +61,17 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-// Cache-first; o que faltar busca na rede e guarda para a próxima.
+// Network-first: busca sempre a versão nova e atualiza o cache; só cai para o
+// cache quando está offline. Evita servir conteúdo velho durante o uso/teste.
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
-    caches.match(e.request).then(
-      (hit) =>
-        hit ||
-        fetch(e.request).then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
-          return res;
-        }).catch(() => hit)
-    )
+    fetch(e.request)
+      .then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+        return res;
+      })
+      .catch(() => caches.match(e.request))
   );
 });
