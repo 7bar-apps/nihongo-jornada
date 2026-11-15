@@ -1,6 +1,7 @@
 // Tela de conta: entrar, cadastrar e recuperar senha. Carregada sob demanda
 // (import dinâmico), para o app educacional não depender do Supabase no boot.
-import { signInGoogle, signInEmail, signUpEmail, resetPassword } from '../auth/session.js';
+import { signInGoogle, signInEmail, signUpEmail, resetPassword, signOut } from '../auth/session.js';
+import { escapeHtml } from './ruby.js';
 
 function traduzErro(m = '') {
   if (/invalid login credentials/i.test(m)) return 'E-mail ou senha incorretos.';
@@ -12,6 +13,23 @@ function traduzErro(m = '') {
 }
 
 export function mountAuth(container, _params, deps) {
+  // Já logado: mostra a conta e a opção de sair.
+  if (deps.ctx && deps.ctx.user) {
+    const email = deps.ctx.user.email || 'sua conta';
+    container.innerHTML = `
+      <header class="topo"><a class="voltar" href="#/">‹ Mapa</a><p class="sub">Conta</p></header>
+      <div class="auth">
+        <h1 class="auth-titulo">Sua conta</h1>
+        <p class="auth-msg">Conectado como <strong>${escapeHtml(email)}</strong>.<br>Seu progresso é salvo na nuvem.</p>
+        <button class="btn secundario" id="sair">Sair</button>
+      </div>`;
+    container.querySelector('#sair').addEventListener('click', async () => {
+      await signOut();
+      deps.go('/');
+    });
+    return;
+  }
+
   let modo = 'entrar'; // 'entrar' | 'cadastrar' | 'recuperar'
 
   function render() {

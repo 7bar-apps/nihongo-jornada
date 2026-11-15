@@ -5,6 +5,7 @@ import { createRouter } from './router.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { emptyProgress } from './progress.js';
 import { listStops } from './engine/journey.js';
+import { mergeProgress } from './engine/merge-progress.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
@@ -51,10 +52,12 @@ const ctx = {
   content: null, // índice do currículo (indexContent)
   stops: [], // todas as paradas da jornada
   progress: null, // ProgressState
-  async save() {
-    await saveProgress(this.progress);
-  },
+  user: null, // usuário logado (ou null = visitante)
+  save() { return salvar(); },
 };
+
+// Onde o progresso é gravado. Visitante → IndexedDB; logado → nuvem (trocado ao logar).
+let salvar = async () => { await saveProgress(ctx.progress); };
 
 const deps = { ctx, go: (path) => (location.hash = '#' + path) };
 
@@ -90,6 +93,35 @@ async function boot() {
     { render }
   );
   router.start();
+
+  // Nuvem (opcional e sob demanda): ao logar, migra o progresso local para a conta
+  // e passa a salvar na nuvem; ao sair, volta a salvar no aparelho (visitante).
+  import('./auth/session.js').then(({ onSession }) => {
+    let sincronizado = null;
+    let antesUid = null;
+    onSession(async (user) => {
+      const uid = user ? user.id : null;
+      ctx.user = user || null;
+      if (user && sincronizado !== uid) {
+        sincronizado = uid;
+        try {
+          const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
+          const nuvem = await carregarNuvem(uid);
+          ctx.progress = mergeProgress(ctx.progress, nuvem);
+          await salvarNuvem(uid, ctx.progress);
+          let t;
+          salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
+        } catch (e) {
+          console.warn('nuvem indisponível:', e && e.message);
+        }
+      } else if (!user) {
+        sincronizado = null;
+        salvar = async () => { await saveProgress(ctx.progress); };
+      }
+      if (uid !== antesUid) router.start(); // só re-renderiza quando entra/sai de fato
+      antesUid = uid;
+    });
+  }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
 
 if ('serviceWorker' in navigator) {
