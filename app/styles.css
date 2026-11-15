@@ -226,6 +226,8 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 .sam-elmo { fill: #b3261e; } .sam-aba { fill: #7f1a14; } .sam-chifre { fill: #e3a008; }
 .sam-lamina { stroke: #9aa5b1; stroke-width: 2.4; stroke-linecap: round; }
 .sam-cabo { stroke: #3b2f2f; stroke-width: 3.2; stroke-linecap: round; }
+.gei-kimono { fill: #c23b6a; } .gei-obi { fill: #e3a008; } .gei-cabelo { fill: #2a2622; }
+.gei-flor { fill: #f2c200; } .gei-boca { fill: none; stroke: #b3261e; stroke-width: 1.4; stroke-linecap: round; }
 
 .dec { opacity: 0.85; }
 .dec-parede { fill: #f3ead7; } .dec-telhado { fill: #8b5a3c; } .dec-porta { fill: #6b4630; }
@@ -418,6 +420,13 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .auth-erro { color: var(--err); }
 .auth-links { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
 .auth-links a { color: var(--brand); font-size: 0.9rem; }
+
+/* Escolha de personagem (samurai/geisha). */
+.escolha { max-width: 420px; margin: 1rem auto; padding: 0 16px; text-align: center; }
+.escolha-grade { display: flex; gap: 1rem; justify-content: center; margin-top: 1.2rem; }
+.escolha-card { flex: 1; max-width: 170px; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 1rem 0.6rem; border: 2px solid var(--line); border-radius: 16px; background: var(--card); cursor: pointer; font-size: 1.1rem; font-weight: 700; color: var(--fg); }
+.escolha-card:hover, .escolha-card:focus { border-color: var(--brand); }
+.escolha-svg { width: 92px; height: 120px; }
 @media (prefers-color-scheme: dark) {
   .escrita-area { background: #15181d; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
   .escrita-moldura { stroke: #2b313a; }
