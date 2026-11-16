@@ -74,7 +74,6 @@
   "vocab": [
     {
       "id": "co-kore",
-      "kanji": "これ",
       "kana": "これ",
       "romaji": "kore",
       "pt": "isto",
@@ -86,7 +85,6 @@
     },
     {
       "id": "co-sore",
-      "kanji": "それ",
       "kana": "それ",
       "romaji": "sore",
       "pt": "isso",
@@ -98,7 +96,6 @@
     },
     {
       "id": "co-are",
-      "kanji": "あれ",
       "kana": "あれ",
       "romaji": "are",
       "pt": "aquilo",
@@ -110,7 +107,6 @@
     },
     {
       "id": "co-dore",
-      "kanji": "どれ",
       "kana": "どれ",
       "romaji": "dore",
       "pt": "qual",
@@ -134,7 +130,6 @@
     },
     {
       "id": "co-pen",
-      "kanji": "ペン",
       "kana": "ペン",
       "romaji": "pen",
       "pt": "caneta",
@@ -146,7 +141,6 @@
     },
     {
       "id": "co-nooto",
-      "kanji": "ノート",
       "kana": "ノート",
       "romaji": "nooto",
       "pt": "caderno",
@@ -158,7 +152,6 @@
     },
     {
       "id": "co-kono",
-      "kanji": "この",
       "kana": "この",
       "romaji": "kono",
       "pt": "este / esta",
@@ -170,7 +163,6 @@
     },
     {
       "id": "co-sono",
-      "kanji": "その",
       "kana": "その",
       "romaji": "sono",
       "pt": "esse / essa",
@@ -182,7 +174,6 @@
     },
     {
       "id": "co-ano",
-      "kanji": "あの",
       "kana": "あの",
       "romaji": "ano",
       "pt": "aquele / aquela",
@@ -194,7 +185,6 @@
     },
     {
       "id": "co-dono",
-      "kanji": "どの",
       "kana": "どの",
       "romaji": "dono",
       "pt": "qual (+ substantivo)",
@@ -230,7 +220,6 @@
     },
     {
       "id": "co-kaban",
-      "kanji": "かばん",
       "kana": "かばん",
       "romaji": "kaban",
       "pt": "bolsa",
@@ -278,7 +267,6 @@
     },
     {
       "id": "co-doa",
-      "kanji": "ドア",
       "kana": "ドア",
       "romaji": "doa",
       "pt": "porta",
@@ -290,7 +278,6 @@
     },
     {
       "id": "co-terebi",
-      "kanji": "テレビ",
       "kana": "テレビ",
       "romaji": "terebi",
       "pt": "televisão",

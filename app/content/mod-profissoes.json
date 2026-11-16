@@ -300,7 +300,6 @@
     },
     {
       "id": "prf-uitaa",
-      "kanji": "ウェイター",
       "kana": "ウェイター",
       "romaji": "uぇitaa",
       "pt": "garçom",
@@ -324,7 +323,6 @@
     },
     {
       "id": "prf-enjinia",
-      "kanji": "エンジニア",
       "kana": "エンジニア",
       "romaji": "enjinia",
       "pt": "engenheiro(a)",
@@ -336,7 +334,6 @@
     },
     {
       "id": "prf-puroguramaa",
-      "kanji": "プログラマー",
       "kana": "プログラマー",
       "romaji": "puroguramaa",
       "pt": "programador(a)",

@@ -39,6 +39,19 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
     return;
   }
+  // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
+  const pares = app.querySelector('.pares');
+  if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
+    const itens = [...pares.querySelectorAll('.par-item:not(:disabled)')];
+    if (!itens.length) return;
+    const atual = itens.find((b) => b.classList.contains('par-foco'));
+    if (e.key === 'Enter') { if (atual) atual.click(); e.preventDefault(); return; }
+    const alvo = atual ? vizinha(itens, atual, e.key) || atual : itens[0];
+    pares.querySelectorAll('.par-foco').forEach((b) => b.classList.remove('par-foco'));
+    alvo.classList.add('par-foco');
+    e.preventDefault();
+    return;
+  }
   // Cartão (flash): 1º Enter vira o cartão; 2º Enter continua (conta como "lembrei").
   const flash = app.querySelector('#flash');
   if (e.key === 'Enter' && flash) {

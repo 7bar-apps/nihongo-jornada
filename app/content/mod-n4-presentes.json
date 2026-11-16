@@ -245,7 +245,6 @@
     },
     {
       "id": "pre-omocha",
-      "kanji": "おもちゃ",
       "kana": "おもちゃ",
       "romaji": "omocha",
       "pt": "brinquedo",
@@ -291,7 +290,6 @@
     },
     {
       "id": "pre-ageru",
-      "kanji": "あげる",
       "kana": "あげる",
       "romaji": "ageru",
       "pt": "dar (para outro)",
@@ -302,7 +300,6 @@
     },
     {
       "id": "pre-kureru",
-      "kanji": "くれる",
       "kana": "くれる",
       "romaji": "kureru",
       "pt": "dar (para mim)",
@@ -313,7 +310,6 @@
     },
     {
       "id": "pre-morau",
-      "kanji": "もらう",
       "kana": "もらう",
       "romaji": "morau",
       "pt": "receber",
@@ -335,7 +331,6 @@
     },
     {
       "id": "pre-itadaku",
-      "kanji": "いただく",
       "kana": "いただく",
       "romaji": "itadaku",
       "pt": "receber (humilde)",

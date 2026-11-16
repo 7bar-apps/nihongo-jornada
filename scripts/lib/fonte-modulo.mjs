@@ -84,7 +84,7 @@ export function montarModulo(texto) {
     const ids = l.itens.map(([kanji, kana, pt, a, b]) => {
       if (!kana || !pt) throw new Error(`item incompleto na lição "${l.titulo}": ${kanji}`);
       const romaji = kanaToRomaji(kana);
-      const v = { id: novoId(romaji.replace(/[^a-z]/g, '') || 'x'), kanji: kanji || undefined, kana, romaji, pt, nivel, tags: [meta.id] };
+      const v = { id: novoId(romaji.replace(/[^a-z]/g, '') || 'x'), kanji: kanji && /[一-鿿々]/.test(kanji) ? kanji : undefined, kana, romaji, pt, nivel, tags: [meta.id] };
       if (a && /^[ァ-ヿ,、]+$/.test(a)) { v.onyomi = a.split(/[,、]/); v.kunyomi = b ? b.split(/[,、]/) : []; }
       else if (a) v.emoji = a;
       vocab.push(v);
