@@ -80,6 +80,7 @@ const ctx = {
   user: null, // usuário logado (ou null = visitante)
   personagem: null, // 'samurai' | 'geisha' | null
   carteira: null, // { mon, koban } quando logado; null = visitante
+  perfilPronto: false, // true depois que o perfil do usuário logado foi lido
   save() { return salvar(); },
 };
 
@@ -90,8 +91,9 @@ const deps = { ctx, go: (path) => (location.hash = '#' + path) };
 
 function render(handler, params) {
   const rota = location.hash.replace(/^#/, '') || '/';
-  // Logado mas ainda sem personagem → a escolha vem antes de qualquer tela.
-  if (ctx.user && !ctx.personagem && rota !== '/personagem') {
+  // Logado, perfil já lido e sem personagem → a escolha vem antes de qualquer tela.
+  // (Enquanto o perfil carrega, não força nada: evita prender quem já escolheu.)
+  if (ctx.user && ctx.perfilPronto && !ctx.personagem && rota !== '/personagem') {
     location.hash = '#/personagem';
     return;
   }
@@ -131,13 +133,16 @@ async function boot() {
   // Nuvem (opcional e sob demanda): ao logar, migra o progresso local para a conta
   // e passa a salvar na nuvem; ao sair, volta a salvar no aparelho (visitante).
   import('./auth/session.js').then(({ onSession }) => {
-    let sincronizado = null;
-    let antesUid = null;
+    let atualUid; // undefined = ainda não processou nenhuma sessão
     onSession(async (user) => {
       const uid = user ? user.id : null;
+      // O Supabase avisa mais de uma vez (sessão inicial, login, renovação do
+      // token): só age quando o usuário realmente muda.
+      if (uid === atualUid) return;
+      atualUid = uid;
       ctx.user = user || null;
-      if (user && sincronizado !== uid) {
-        sincronizado = uid;
+      ctx.perfilPronto = false;
+      if (user) {
         try {
           const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
           const nuvem = await carregarNuvem(uid);
@@ -147,7 +152,8 @@ async function boot() {
           salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
           const { carregarPerfil } = await import('./auth/profile.js');
           const perfil = await carregarPerfil(uid);
-          ctx.personagem = perfil.personagem || null;
+          ctx.personagem = (perfil && perfil.personagem) || null;
+          ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
           const { carregarCarteira, recompensar } = await import('./auth/carteira.js');
           ctx.carteira = await carregarCarteira(uid);
           // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
@@ -160,18 +166,16 @@ async function boot() {
         } catch (e) {
           console.warn('nuvem indisponível:', e && e.message);
         }
-      } else if (!user) {
-        sincronizado = null;
+        if (atualUid !== uid) return; // trocou de usuário enquanto carregava
+      } else {
         ctx.personagem = null;
         ctx.carteira = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
-      const mudou = uid !== antesUid;
-      antesUid = uid;
-      if (!mudou) return;
-      // Re-renderiza a rota atual; o guard em render() leva à escolha de
-      // personagem quando está logado e ainda não escolheu.
-      router.start();
+      // Perfil carregado: se estava na escolha mas já tem personagem, vai ao mapa;
+      // senão re-renderiza (o guard em render() leva à escolha se faltar).
+      if (location.hash === '#/personagem' && (ctx.personagem || !ctx.user)) location.hash = '#/';
+      else router.start();
     });
   }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
