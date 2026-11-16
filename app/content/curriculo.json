@@ -30,7 +30,7 @@
     {
       "id": "profissoes",
       "titulo": "Profissões",
-      "tema": "ですか e じゃない",
+      "tema": "仕事は何ですか, 〜になりたい",
       "tipo": "ramo",
       "requer": "apresentacoes",
       "lado": "direita",
@@ -66,8 +66,8 @@
     },
     {
       "id": "numeros",
-      "titulo": "Números e idade",
-      "tema": "contagem, 円, 歳",
+      "titulo": "Números",
+      "tema": "contar, いくら, 何時, つ",
       "tipo": "tronco",
       "requer": "coisas",
       "cenario": "mercado",
@@ -75,8 +75,8 @@
     },
     {
       "id": "rotina",
-      "titulo": "Rotina diária",
-      "tema": "verbos ます, を, に, へ",
+      "titulo": "Rotina",
+      "tema": "ます/ません/ました, を, に, へ",
       "tipo": "tronco",
       "requer": "numeros",
       "cenario": "estrada",
@@ -85,7 +85,7 @@
     {
       "id": "lugares",
       "titulo": "Lugares da cidade",
-      "tema": "あります / います, に, で",
+      "tema": "あります/います, に, で, ここ/そこ/あそこ",
       "tipo": "tronco",
       "requer": "rotina",
       "cenario": "cidade",

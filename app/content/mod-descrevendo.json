@@ -1,89 +1,574 @@
 {
   "id": "descrevendo",
-  "gramatica": {
-    "titulo": "Adjetivos い e な, e a negativa",
-    "explicacao_pt": "Há duas classes de adjetivos. Os い terminam em い: 大きい (grande), 高い (caro). Os な precisam de な antes de um substantivo: 静かな公園 (parque silencioso). Para negar um adjetivo い, troca-se い por くない: 高い → 高くない (não é caro). Para negar um adjetivo な (ou um substantivo), usa-se じゃない: 静か → 静かじゃない (não é silencioso).",
-    "exemplos": ["de-frase-i", "de-frase-na", "de-frase-neg"]
-  },
   "licoes": [
     {
       "id": "descrevendo-1",
-      "titulo": "Adjetivos い",
-      "vocab": ["de-ookii", "de-chiisai", "de-takai", "de-yasui", "de-atarashii", "de-furui", "de-atsui", "de-samui"],
-      "frases": ["de-frase-i"]
+      "titulo": "Grande e pequeno",
+      "vocab": [
+        "de-ookii",
+        "de-chiisai",
+        "de-nagai",
+        "de-mijikai",
+        "de-furui",
+        "de-hiroi",
+        "de-semai"
+      ],
+      "frases": [
+        "de-frase-1",
+        "de-frase-2"
+      ]
     },
     {
       "id": "descrevendo-2",
-      "titulo": "Adjetivos な",
-      "vocab": ["de-kirei", "de-shizuka", "de-yuumei", "de-genki", "de-benri", "de-shinsetsu", "de-taisetsu", "de-kantan"],
-      "frases": ["de-frase-na"]
+      "titulo": "Como é?",
+      "vocab": [
+        "de-atsui",
+        "de-samui",
+        "de-atsui2",
+        "de-tsumetai",
+        "de-oishii",
+        "de-muzukashii",
+        "de-omoshiroi"
+      ],
+      "frases": [
+        "de-frase-3",
+        "de-frase-4",
+        "de-frase-5"
+      ]
     },
     {
       "id": "descrevendo-3",
-      "titulo": "Mais adjetivos e a negativa",
-      "vocab": ["de-omoshiroi", "de-tsumaranai", "de-muzukashii", "de-yasashii", "de-isogashii", "de-tanoshii", "de-ii", "de-warui"],
-      "frases": ["de-frase-neg"]
+      "titulo": "Adjetivos な",
+      "vocab": [
+        "de-kirei",
+        "de-shizuka",
+        "de-nigiyaka",
+        "de-benri",
+        "de-hima",
+        "de-kantan",
+        "de-ii"
+      ],
+      "frases": [
+        "de-frase-6",
+        "de-frase-7"
+      ]
+    },
+    {
+      "id": "descrevendo-4",
+      "titulo": "Cores e luz",
+      "vocab": [
+        "de-akai",
+        "de-aoi",
+        "de-shiroi",
+        "de-kuroi",
+        "de-akarui",
+        "de-kurai",
+        "de-isogashii"
+      ],
+      "frases": [
+        "de-frase-8",
+        "de-frase-9"
+      ]
     }
   ],
   "vocab": [
-    { "id": "de-ookii", "kanji": "大きい", "kana": "おおきい", "romaji": "ookii", "pt": "grande", "nivel": "N5", "tags": ["adj-i"], "emoji": "🐘" },
-    { "id": "de-chiisai", "kanji": "小さい", "kana": "ちいさい", "romaji": "chiisai", "pt": "pequeno", "nivel": "N5", "tags": ["adj-i"], "emoji": "🐜" },
-    { "id": "de-takai", "kanji": "高い", "kana": "たかい", "romaji": "takai", "pt": "alto / caro", "nivel": "N5", "tags": ["adj-i"], "emoji": "🏔️" },
-    { "id": "de-yasui", "kanji": "安い", "kana": "やすい", "romaji": "yasui", "pt": "barato", "nivel": "N5", "tags": ["adj-i"], "emoji": "🏷️" },
-    { "id": "de-atarashii", "kanji": "新しい", "kana": "あたらしい", "romaji": "atarashii", "pt": "novo", "nivel": "N5", "tags": ["adj-i"], "emoji": "✨" },
-    { "id": "de-furui", "kanji": "古い", "kana": "ふるい", "romaji": "furui", "pt": "velho (coisa)", "nivel": "N5", "tags": ["adj-i"], "emoji": "🏚️" },
-    { "id": "de-atsui", "kanji": "暑い", "kana": "あつい", "romaji": "atsui", "pt": "quente (clima)", "nivel": "N5", "tags": ["adj-i"], "emoji": "🥵" },
-    { "id": "de-samui", "kanji": "寒い", "kana": "さむい", "romaji": "samui", "pt": "frio (clima)", "nivel": "N5", "tags": ["adj-i"], "emoji": "🥶" },
-    { "id": "de-kirei", "kana": "きれい", "romaji": "kirei", "pt": "bonito / limpo", "nivel": "N5", "tags": ["adj-na"], "emoji": "🌺" },
-    { "id": "de-shizuka", "kanji": "静か", "kana": "しずか", "romaji": "shizuka", "pt": "silencioso", "nivel": "N5", "tags": ["adj-na"], "emoji": "🤫" },
-    { "id": "de-yuumei", "kanji": "有名", "kana": "ゆうめい", "romaji": "yuumei", "pt": "famoso", "nivel": "N5", "tags": ["adj-na"], "emoji": "🌟" },
-    { "id": "de-genki", "kanji": "元気", "kana": "げんき", "romaji": "genki", "pt": "saudável / animado", "nivel": "N5", "tags": ["adj-na"], "emoji": "💪" },
-    { "id": "de-benri", "kanji": "便利", "kana": "べんり", "romaji": "benri", "pt": "conveniente", "nivel": "N5", "tags": ["adj-na"], "emoji": "🛠️" },
-    { "id": "de-shinsetsu", "kanji": "親切", "kana": "しんせつ", "romaji": "shinsetsu", "pt": "gentil", "nivel": "N4", "tags": ["adj-na"], "emoji": "🤝" },
-    { "id": "de-taisetsu", "kanji": "大切", "kana": "たいせつ", "romaji": "taisetsu", "pt": "importante", "nivel": "N4", "tags": ["adj-na"], "emoji": "💎" },
-    { "id": "de-kantan", "kanji": "簡単", "kana": "かんたん", "romaji": "kantan", "pt": "fácil / simples", "nivel": "N4", "tags": ["adj-na"], "emoji": "✅" },
-    { "id": "de-omoshiroi", "kanji": "面白い", "kana": "おもしろい", "romaji": "omoshiroi", "pt": "interessante", "nivel": "N5", "tags": ["adj-i"], "emoji": "😄" },
-    { "id": "de-tsumaranai", "kana": "つまらない", "romaji": "tsumaranai", "pt": "chato / sem graça", "nivel": "N4", "tags": ["adj-i"], "emoji": "😐" },
-    { "id": "de-muzukashii", "kanji": "難しい", "kana": "むずかしい", "romaji": "muzukashii", "pt": "difícil", "nivel": "N5", "tags": ["adj-i"], "emoji": "🧩" },
-    { "id": "de-yasashii", "kanji": "易しい", "kana": "やさしい", "romaji": "yasashii", "pt": "fácil (de entender)", "nivel": "N5", "tags": ["adj-i"], "emoji": "🙂" },
-    { "id": "de-isogashii", "kanji": "忙しい", "kana": "いそがしい", "romaji": "isogashii", "pt": "ocupado", "nivel": "N4", "tags": ["adj-i"], "emoji": "😓" },
-    { "id": "de-tanoshii", "kanji": "楽しい", "kana": "たのしい", "romaji": "tanoshii", "pt": "divertido", "nivel": "N5", "tags": ["adj-i"], "emoji": "🎉" },
-    { "id": "de-ii", "kanji": "いい", "kana": "いい", "romaji": "ii", "pt": "bom", "nivel": "N5", "tags": ["adj-i"], "emoji": "👍" },
-    { "id": "de-warui", "kanji": "悪い", "kana": "わるい", "romaji": "warui", "pt": "ruim", "nivel": "N5", "tags": ["adj-i"], "emoji": "👎" }
+    {
+      "id": "de-ookii",
+      "kanji": "大きい",
+      "kana": "おおきい",
+      "romaji": "ookii",
+      "pt": "grande",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🐘"
+    },
+    {
+      "id": "de-chiisai",
+      "kanji": "小さい",
+      "kana": "ちいさい",
+      "romaji": "chiisai",
+      "pt": "pequeno",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🐭"
+    },
+    {
+      "id": "de-nagai",
+      "kanji": "長い",
+      "kana": "ながい",
+      "romaji": "nagai",
+      "pt": "comprido",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "de-mijikai",
+      "kanji": "短い",
+      "kana": "みじかい",
+      "romaji": "mijikai",
+      "pt": "curto",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "✂️"
+    },
+    {
+      "id": "de-furui",
+      "kanji": "古い",
+      "kana": "ふるい",
+      "romaji": "furui",
+      "pt": "velho (coisa)",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🏚️"
+    },
+    {
+      "id": "de-hiroi",
+      "kanji": "広い",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "amplo",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "de-semai",
+      "kanji": "狭い",
+      "kana": "せまい",
+      "romaji": "semai",
+      "pt": "apertado",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "de-atsui",
+      "kanji": "暑い",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente (clima)",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🥵"
+    },
+    {
+      "id": "de-samui",
+      "kanji": "寒い",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio (clima)",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "de-atsui2",
+      "kanji": "熱い",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente (coisa)",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "de-tsumetai",
+      "kanji": "冷たい",
+      "kana": "つめたい",
+      "romaji": "tsumetai",
+      "pt": "gelado",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "de-oishii",
+      "kanji": "おいしい",
+      "kana": "おいしい",
+      "romaji": "oishii",
+      "pt": "gostoso",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "😋"
+    },
+    {
+      "id": "de-muzukashii",
+      "kanji": "難しい",
+      "kana": "むずかしい",
+      "romaji": "muzukashii",
+      "pt": "difícil",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "de-omoshiroi",
+      "kanji": "面白い",
+      "kana": "おもしろい",
+      "romaji": "omoshiroi",
+      "pt": "interessante / engraçado",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "😂"
+    },
+    {
+      "id": "de-kirei",
+      "kanji": "きれい",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito / limpo",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "de-shizuka",
+      "kanji": "静か",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "pt": "tranquilo",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "de-nigiyaka",
+      "kanji": "にぎやか",
+      "kana": "にぎやか",
+      "romaji": "nigiyaka",
+      "pt": "movimentado",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "de-benri",
+      "kanji": "便利",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "de-hima",
+      "kanji": "暇",
+      "kana": "ひま",
+      "romaji": "hima",
+      "pt": "livre / sem nada para fazer",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "de-kantan",
+      "kanji": "簡単",
+      "kana": "かんたん",
+      "romaji": "kantan",
+      "pt": "fácil",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "de-ii",
+      "kanji": "いい",
+      "kana": "いい",
+      "romaji": "ii",
+      "pt": "bom",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "👌"
+    },
+    {
+      "id": "de-akai",
+      "kanji": "赤い",
+      "kana": "あかい",
+      "romaji": "akai",
+      "pt": "vermelho",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🔴"
+    },
+    {
+      "id": "de-aoi",
+      "kanji": "青い",
+      "kana": "あおい",
+      "romaji": "aoi",
+      "pt": "azul",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "de-shiroi",
+      "kanji": "白い",
+      "kana": "しろい",
+      "romaji": "shiroi",
+      "pt": "branco",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "⚪"
+    },
+    {
+      "id": "de-kuroi",
+      "kanji": "黒い",
+      "kana": "くろい",
+      "romaji": "kuroi",
+      "pt": "preto",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "⚫"
+    },
+    {
+      "id": "de-akarui",
+      "kanji": "明るい",
+      "kana": "あかるい",
+      "romaji": "akarui",
+      "pt": "claro / alegre",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "de-kurai",
+      "kanji": "暗い",
+      "kana": "くらい",
+      "romaji": "kurai",
+      "pt": "escuro",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🌑"
+    },
+    {
+      "id": "de-isogashii",
+      "kanji": "忙しい",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N5",
+      "tags": [
+        "descrevendo"
+      ],
+      "emoji": "🏃"
+    }
   ],
   "frases": [
     {
-      "id": "de-frase-i",
-      "template": "この傘は{0}です。",
-      "furigana": "この傘（かさ）は{0}です。",
-      "resposta": "高い",
-      "opcoes": ["高い", "安い", "大きい", "新しい"],
-      "pt": "Este guarda-chuva é caro.",
-      "romaji": "Kono kasa wa takai desu.",
+      "id": "de-frase-1",
+      "template": "私の家は{0}です。",
+      "furigana": "私（わたし）の家（いえ）は{0}です。",
+      "resposta": "小さい",
+      "opcoes": [
+        "広い",
+        "小さい",
+        "短い",
+        "狭い"
+      ],
+      "pt": "Minha casa é pequena.",
       "nivel": "N5",
-      "usa": ["co-kono", "co-kasa", "de-takai"]
+      "usa": [
+        "de-chiisai"
+      ]
     },
     {
-      "id": "de-frase-na",
+      "id": "de-frase-2",
+      "template": "東京は{0}町です。",
+      "furigana": "東京（とうきょう）は{0}町（まち）です。",
+      "resposta": "大きい",
+      "opcoes": [
+        "広い",
+        "小さい",
+        "短い",
+        "大きい"
+      ],
+      "pt": "Tóquio é uma cidade grande.",
+      "nivel": "N5",
+      "usa": [
+        "de-ookii"
+      ]
+    },
+    {
+      "id": "de-frase-3",
+      "template": "今日はとても{0}です。",
+      "furigana": "今日（きょう）はとても{0}です。",
+      "resposta": "暑い",
+      "opcoes": [
+        "寒い",
+        "面白い",
+        "暑い",
+        "冷たい"
+      ],
+      "pt": "Hoje está muito quente.",
+      "nivel": "N5",
+      "usa": [
+        "de-atsui"
+      ]
+    },
+    {
+      "id": "de-frase-4",
+      "template": "このラーメンは{0}です。",
+      "furigana": "このラーメンは{0}です。",
+      "resposta": "おいしい",
+      "opcoes": [
+        "寒い",
+        "暑い",
+        "おいしい",
+        "面白い"
+      ],
+      "pt": "Este lámen é gostoso.",
+      "nivel": "N5",
+      "usa": [
+        "de-oishii"
+      ]
+    },
+    {
+      "id": "de-frase-5",
+      "template": "日本語は{0}ですか。",
+      "furigana": "日本語（にほんご）は{0}ですか。",
+      "resposta": "難しい",
+      "opcoes": [
+        "難しい",
+        "寒い",
+        "熱い",
+        "おいしい"
+      ],
+      "pt": "O japonês é difícil?",
+      "nivel": "N5",
+      "usa": [
+        "de-muzukashii"
+      ]
+    },
+    {
+      "id": "de-frase-6",
       "template": "この公園は{0}です。",
       "furigana": "この公園（こうえん）は{0}です。",
       "resposta": "静か",
-      "opcoes": ["静か", "有名", "便利", "元気"],
-      "pt": "Este parque é silencioso.",
-      "romaji": "Kono kouen wa shizuka desu.",
+      "opcoes": [
+        "暇",
+        "にぎやか",
+        "便利",
+        "静か"
+      ],
+      "pt": "Este parque é tranquilo.",
       "nivel": "N5",
-      "usa": ["co-kono", "lu-kouen", "de-shizuka"]
+      "usa": [
+        "de-shizuka"
+      ]
     },
     {
-      "id": "de-frase-neg",
-      "template": "この店は{0}。",
-      "furigana": "この店（みせ）は{0}。",
-      "resposta": "高くないです",
-      "opcoes": ["高くないです", "安いです", "大きいです", "静かです"],
-      "pt": "Esta loja não é cara.",
-      "romaji": "Kono mise wa takakunai desu.",
+      "id": "de-frase-7",
+      "template": "{0}な町が好きです。",
+      "furigana": "{0}な町（まち）が好（す）きです。",
+      "resposta": "きれい",
+      "opcoes": [
+        "きれい",
+        "簡単",
+        "いい",
+        "便利"
+      ],
+      "pt": "Gosto de cidades bonitas.",
       "nivel": "N5",
-      "usa": ["co-kono", "lu-mise", "de-takai"]
+      "usa": [
+        "de-kirei"
+      ]
+    },
+    {
+      "id": "de-frase-8",
+      "template": "このかばんは高{0}。",
+      "furigana": "このかばんは高（たか）{0}。",
+      "resposta": "くないです",
+      "opcoes": [
+        "いです",
+        "かったです",
+        "くないです",
+        "ですか"
+      ],
+      "pt": "Esta bolsa não é cara.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "de-frase-9",
+      "template": "今日は{0}です。",
+      "furigana": "今日（きょう）は{0}です。",
+      "resposta": "忙しい",
+      "opcoes": [
+        "明るい",
+        "忙しい",
+        "暗い",
+        "赤い"
+      ],
+      "pt": "Hoje estou ocupado.",
+      "nivel": "N5",
+      "usa": [
+        "de-isogashii"
+      ]
     }
-  ]
+  ],
+  "gramatica": {
+    "titulo": "Adjetivos い e な",
+    "explicacao_pt": "Adjetivos い terminam em い: 大きい (grande). Negativa: troca い por くない (大きくない); passado: かった (大きかった). Exceção: いい → よくない. Adjetivos な recebem な antes do substantivo: 静かな公園 (parque tranquilo); no fim da frase usam です / じゃありません: この公園は静かです. Para descrever: 東京は大きい町です. \"Muito\": とても大きい; \"não muito\": あまり大きくない.",
+    "exemplos": [
+      "de-frase-1",
+      "de-frase-2",
+      "de-frase-3"
+    ]
+  }
 }

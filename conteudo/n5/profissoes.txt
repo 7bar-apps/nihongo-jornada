@@ -1,0 +1,51 @@
+id: profissoes
+titulo: Profissões
+tema: 仕事は何ですか, 〜になりたい
+prefixo: prf
+nivel: N5
+gramatica: Falar de trabalho | Pergunta: お仕事は何ですか (qual é o seu trabalho?). Resposta: 私は医者です. Onde trabalha: 病院で働いています (trabalho num hospital); 働いています é o "trabalhar" de agora, no dia a dia. Sonho de profissão: 〜になりたいです (quero me tornar…): 先生になりたいです.
+
+## Saúde
+看護師|かんごし|enfermeiro(a)|🧑‍⚕️
+歯医者|はいしゃ|dentista|🦷
+薬剤師|やくざいし|farmacêutico(a)|💊
+獣医|じゅうい|veterinário(a)|🐾
+患者|かんじゃ|paciente|🤒
+働きます|はたらきます|trabalhar|💪
+仕事|しごと|trabalho / profissão|💼
+
+## Serviço público
+警察官|けいさつかん|policial|👮
+消防士|しょうぼうし|bombeiro(a)|🧑‍🚒
+公務員|こうむいん|servidor público|🏛️
+弁護士|べんごし|advogado(a)|⚖️
+銀行員|ぎんこういん|bancário(a)|🏦
+運転手|うんてんしゅ|motorista|🚖
+郵便局員|ゆうびんきょくいん|carteiro / funcionário dos correios|📮
+
+## Comércio e comida
+料理人|りょうりにん|cozinheiro(a)|🧑‍🍳
+美容師|びようし|cabeleireiro(a)|💇
+農家|のうか|agricultor(a)|🧑‍🌾
+パン屋|パンや|padaria / padeiro|🥖
+花屋|はなや|floricultura|💐
+ウェイター|ウェイター|garçom|🍽️
+お客さん|おきゃくさん|cliente|🧍
+
+## Tecnologia e arte
+エンジニア|エンジニア|engenheiro(a)|🛠️
+プログラマー|プログラマー|programador(a)|💻
+建築家|けんちくか|arquiteto(a)|🏗️
+歌手|かしゅ|cantor(a)|🎤
+画家|がか|pintor(a)|🎨
+作家|さっか|escritor(a)|✍️
+写真家|しゃしんか|fotógrafo(a)|📸
+
+## frases
+お{0}は何（なん）ですか。|仕事|Qual é o seu trabalho?
+私（わたし）は{0}です。病院（びょういん）で働（はたら）いています。|看護師|Sou enfermeira. Trabalho num hospital.
+兄（あに）は{0}です。火事（かじ）と戦（たたか）います。|消防士|Meu irmão é bombeiro. Ele combate incêndios.
+父（ちち）はタクシーの{0}です。|運転手|Meu pai é motorista de táxi.
+{0}でパンを買（か）います。|パン屋|Compro pão na padaria.
+私（わたし）は{0}になりたいです。|建築家|Quero ser arquiteto(a).
+姉（あね）は会社（かいしゃ）で{0}。|働いています|Minha irmã trabalha numa empresa.|働きます,働きました,働きません

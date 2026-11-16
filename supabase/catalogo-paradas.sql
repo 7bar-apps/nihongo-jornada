@@ -1,5 +1,5 @@
 -- GERADO por scripts/gen-catalogo-sql.mjs — não editar à mão.
--- Paradas do currículo que valem moedas (259 paradas).
+-- Paradas do currículo que valem moedas (266 paradas).
 begin;
 delete from public.catalogo_paradas;
 insert into public.catalogo_paradas (id, modulo, tipo) values
@@ -104,6 +104,7 @@ insert into public.catalogo_paradas (id, modulo, tipo) values
   ('profissoes-1', 'profissoes', 'licao'),
   ('profissoes-2', 'profissoes', 'licao'),
   ('profissoes-3', 'profissoes', 'licao'),
+  ('profissoes-4', 'profissoes', 'licao'),
   ('profissoes-desafio', 'profissoes', 'desafio'),
   ('pessoas-1', 'pessoas', 'licao'),
   ('pessoas-2', 'pessoas', 'licao'),
@@ -123,18 +124,24 @@ insert into public.catalogo_paradas (id, modulo, tipo) values
   ('numeros-1', 'numeros', 'licao'),
   ('numeros-2', 'numeros', 'licao'),
   ('numeros-3', 'numeros', 'licao'),
+  ('numeros-4', 'numeros', 'licao'),
+  ('numeros-5', 'numeros', 'licao'),
   ('numeros-desafio', 'numeros', 'desafio'),
   ('rotina-1', 'rotina', 'licao'),
   ('rotina-2', 'rotina', 'licao'),
   ('rotina-3', 'rotina', 'licao'),
+  ('rotina-4', 'rotina', 'licao'),
+  ('rotina-5', 'rotina', 'licao'),
   ('rotina-desafio', 'rotina', 'desafio'),
   ('lugares-1', 'lugares', 'licao'),
   ('lugares-2', 'lugares', 'licao'),
   ('lugares-3', 'lugares', 'licao'),
+  ('lugares-4', 'lugares', 'licao'),
   ('lugares-desafio', 'lugares', 'desafio'),
   ('descrevendo-1', 'descrevendo', 'licao'),
   ('descrevendo-2', 'descrevendo', 'licao'),
   ('descrevendo-3', 'descrevendo', 'licao'),
+  ('descrevendo-4', 'descrevendo', 'licao'),
   ('descrevendo-desafio', 'descrevendo', 'desafio'),
   ('kanji-n5-1', 'kanji-n5', 'licao'),
   ('kanji-n5-2', 'kanji-n5', 'licao'),

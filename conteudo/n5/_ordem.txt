@@ -3,3 +3,8 @@ apresentacoes
 pessoas
 familia
 coisas
+numeros
+rotina
+lugares
+descrevendo
+profissoes
