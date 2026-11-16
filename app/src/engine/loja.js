@@ -14,11 +14,12 @@ export const SLOTS = [
   { id: 'companheiro', nome: 'Companheiro', pos: [1, 1] },
 ];
 
-// Botão de cada item: 'entrar' (visitante) | 'sem-saldo' | 'comprar' | 'possui' | 'equipado'.
+// Botão de cada item: 'entrar' (visitante) | 'sem-saldo' | 'comprar' | 'reais' | 'possui' | 'equipado'.
 export function estadoItem(item, inventario, carteira) {
   const meu = (inventario || []).find((v) => v.item_id === item.id);
   if (meu) return meu.equipado ? 'equipado' : 'possui';
   if (!carteira) return 'entrar';
+  if (item.moeda === 'brl') return 'reais'; // compra com dinheiro de verdade (Mercado Pago)
   return (carteira[item.moeda] || 0) >= item.preco ? 'comprar' : 'sem-saldo';
 }
 
@@ -37,4 +38,6 @@ export function equipados(inventario, itens) {
   return r;
 }
 
-export const precoTexto = (item) => `${item.moeda === 'koban' ? '金' : '文'} ${item.preco} ${item.moeda === 'koban' ? 'Koban' : 'Mon'}`;
+export const reais = (centavos) => `R$ ${(centavos / 100).toFixed(2).replace('.', ',')}`;
+
+export const precoTexto = (item) => item.moeda === 'brl' ? reais(item.preco) : `${item.moeda === 'koban' ? '金' : '文'} ${item.preco} ${item.moeda === 'koban' ? 'Koban' : 'Mon'}`;
