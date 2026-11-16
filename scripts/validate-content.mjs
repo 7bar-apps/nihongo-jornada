@@ -108,10 +108,10 @@ export function validateContent(bundle) {
       continue;
     }
 
-    if (licoes.length !== 3) errors.push(`${ctx}: precisa de exatamente 3 lições (tem ${licoes.length})`);
+    if (licoes.length < 3 || licoes.length > 12) errors.push(`${ctx}: precisa de 3 a 12 lições (tem ${licoes.length})`);
 
     // Módulo de kanji dedicado: cada kanji precisa de traços em strokes.json.
-    if (mid === 'kanji-n5') {
+    if (mid.startsWith('kanji-')) {
       for (const v of mod.vocab || []) {
         const t = strokes[v.kanji] && strokes[v.kanji].tracos;
         if (v.kanji && !(Array.isArray(t) && t.length)) {
