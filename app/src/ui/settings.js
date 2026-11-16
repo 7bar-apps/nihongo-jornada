@@ -15,7 +15,8 @@ export function mountSettings(container, _params, deps) {
       <button class="switch" id="romaji" role="switch" aria-checked="${progress.settings.romaji}">
         <span class="switch-bola"></span>
       </button>
-    </div>`;
+    </div>
+    <p class="sub creditos">Traços de kanji: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a> © Ulrich Apel (CC BY-SA 3.0).</p>`;
 
   const sw = container.querySelector('#romaji');
   const pinta = () => sw.classList.toggle('on', deps.ctx.progress.settings.romaji);

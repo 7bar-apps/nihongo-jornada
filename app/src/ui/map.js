@@ -4,23 +4,42 @@ import { listStops, stopStatus, nextStop, samuraiStop } from '../engine/journey.
 import { layoutMap } from '../engine/map-layout.js';
 import { stopInfo } from '../progress.js';
 import { escapeHtml } from './ruby.js';
-import { samuraiSvg } from './samurai.js';
+import { personagemSvg } from './samurai.js';
 import { sceneryHtml, portalHtml } from './scenery.js';
 
 const BOTAO = { disponivel: 'Começar', 'em-andamento': 'Continuar', concluida: 'Refazer', bloqueada: null };
 
+// Raminho lateral: curva suave que SAI NA HORIZONTAL do meio da bolinha principal
+// e chega na horizontal à lateral (tangentes horizontais → bezier cúbica elegante).
+// A variação para cima/baixo vem da altura própria de cada lateral (no layout).
+function curvaLateral(a, b) {
+  const dirH = b.x >= a.x ? 1 : -1;
+  const h = Math.abs(b.x - a.x) * 0.5;
+  const c1x = (a.x + dirH * h).toFixed(1);
+  const c2x = (b.x - dirH * h).toFixed(1);
+  return `M${a.x} ${a.y} C ${c1x} ${a.y}, ${c2x} ${b.y}, ${b.x} ${b.y}`;
+}
+
 // Conteúdo do painel de uma parada. Puro.
+const ROTULO_TIPO = { desafio: 'Desafio', escrita: 'Escrita', palavras: 'Palavras' };
+
 export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
-  const ehDesafio = stop.tipo === 'desafio';
+  const rot = ROTULO_TIPO[stop.tipo] || `Lição ${stop.indice + 1}`;
   let aviso = '';
   if (status === 'bloqueada') {
-    aviso = stop.indice === 0 && requerTitulo
-      ? `Conclua o desafio de ${requerTitulo} para abrir este caminho.`
-      : 'Conclua a parada anterior para abrir esta.';
+    aviso = stop.lateral
+      ? 'Conclua a lição ao lado para abrir esta prática.'
+      : stop.indice === 0 && requerTitulo
+        ? `Conclua o desafio de ${requerTitulo} para abrir este caminho.`
+        : 'Conclua a parada anterior para abrir esta.';
   }
+  const descricao = stop.tipo === 'desafio' ? 'Mistura tudo o que você viu neste módulo.'
+    : stop.tipo === 'escrita' ? 'Treine escrever à mão os caracteres desta lição.'
+    : stop.tipo === 'palavras' ? 'Pratique as palavras formadas com estas sílabas.'
+    : stop.titulo;
   return {
-    titulo: `${modulo.titulo} · ${ehDesafio ? 'Desafio' : `Lição ${stop.indice + 1}`}`,
-    descricao: ehDesafio ? 'Mistura tudo o que você viu neste módulo.' : stop.titulo,
+    titulo: `${modulo.titulo} · ${rot}`,
+    descricao,
     resultado: info.tentada ? `Melhor resultado: ${info.melhorPct}%` : '',
     botao: BOTAO[status] ?? null,
     aviso,
@@ -31,12 +50,17 @@ const CADEADO = `<g class="no-cadeado"><rect x="-6" y="-2" width="12" height="10
 
 function simbolo(stop, status) {
   if (status === 'bloqueada') return CADEADO;
+  if (stop.tipo === 'escrita') return `<text class="no-texto no-texto-lat" y="5">✍️</text>`;
+  if (stop.tipo === 'palavras') return `<text class="no-texto no-texto-lat" y="5">💬</text>`;
   if (status === 'concluida') return `<text class="no-texto" y="6">✓</text>`;
   if (stop.tipo === 'desafio') return `<text class="no-texto" y="6">★</text>`;
   return `<text class="no-texto" y="6">${stop.indice + 1}</text>`;
 }
 
 const ROTULO_STATUS = { bloqueada: 'bloqueada', disponivel: 'disponível', 'em-andamento': 'em andamento', concluida: 'concluída' };
+
+// Raio de uma bolinha no mapa (desafio maior; laterais menores).
+const raio = (s) => (s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22);
 
 export function mountMap(container, _params, deps) {
   const { content, progress } = deps.ctx;
@@ -57,22 +81,41 @@ export function mountMap(container, _params, deps) {
     .map((f) => `<rect class="faixa cen-${f.cenario}" x="0" y="${f.y0}" width="${mapa.width}" height="${f.y1 - f.y0}"/>`)
     .join('');
 
+  // Trilhas laterais só aparecem quando a bolinha está liberada (sem cadeado).
   const trilhas = mapa.trilhas
+    .filter((t) => !(t.tipo === 'lateral' && status[t.para] === 'bloqueada'))
     .map((t) => {
       const a = noDe[t.de], b = noDe[t.para];
+      // Laterais: arco de verdade — ponto de controle deslocado PERPENDICULAR à
+      // linha (num trecho curto a tangente vertical mal curva; este arco é visível).
+      if (t.tipo === 'lateral') {
+        // Começa na BORDA (meio lateral) da bolinha principal e termina na borda da lateral.
+        const dirH = b.x >= a.x ? 1 : -1;
+        const ini = { x: a.x + dirH * raio(stopDe[t.de]), y: a.y };
+        const fim = { x: b.x - dirH * raio(stopDe[t.para]), y: b.y };
+        return { borda: '', leito: `<path class="trilha trilha-lateral" fill="none" d="${curvaLateral(ini, fim)}"/>` };
+      }
+      // Tronco e ramos: caminho curvo (tangentes verticais) em vez de reta.
+      const my = (a.y + b.y) / 2;
+      const d = `M${a.x} ${a.y} C ${a.x} ${my}, ${b.x} ${my}, ${b.x} ${b.y}`;
+      const caminho = (cls) => `<path class="${cls}" fill="none" d="${d}"/>`;
       const feita = status[t.de] === 'concluida' && status[t.para] !== 'bloqueada';
-      const linha = (cls) => `<line class="${cls}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
-      return { borda: t.tipo === 'tronco' ? linha('trilha-borda') : '', leito: linha(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
+      return { borda: t.tipo === 'tronco' ? caminho('trilha-borda') : '', leito: caminho(`trilha trilha-${t.tipo}${feita ? ' trilha-feita' : ''}`) };
     });
   // Primeiro todas as bordas, depois os leitos: o caminho fica contínuo nas curvas.
   const trilhasHtml = trilhas.map((t) => t.borda).join('') + trilhas.map((t) => t.leito).join('');
 
   const nos = mapa.nodes
+    .filter((n) => { const s = stopDe[n.stopId]; return !(s.lateral && status[n.stopId] === 'bloqueada'); })
     .map((n) => {
       const s = stopDe[n.stopId];
       const st = status[n.stopId];
-      const r = s.tipo === 'desafio' ? 27 : 22;
-      const nome = `${modDe[s.moduloId].titulo}, ${s.tipo === 'desafio' ? 'desafio' : `lição ${s.indice + 1}`}, ${ROTULO_STATUS[st]}`;
+      const r = raio(s);
+      const rotTipo = s.tipo === 'desafio' ? 'desafio'
+        : s.tipo === 'escrita' ? 'escrita'
+        : s.tipo === 'palavras' ? 'palavras'
+        : `lição ${s.indice + 1}`;
+      const nome = `${modDe[s.moduloId].titulo}, ${rotTipo}, ${ROTULO_STATUS[st]}`;
       return `
         <g class="no st-${st} tipo-${s.tipo}${n.stopId === proxima ? ' no-proxima' : ''}" data-stop="${n.stopId}"
            transform="translate(${n.x} ${n.y})" tabindex="0" role="button" aria-label="${escapeHtml(nome)}">
@@ -86,6 +129,9 @@ export function mountMap(container, _params, deps) {
   const rotulos = mapa.rotulos
     .map((r) => {
       const m = modDe[r.moduloId];
+      if (r.lado === 'topo') {
+        return `<text class="rotulo rotulo-topo" x="${r.x}" y="${r.y - 36}" text-anchor="middle">${escapeHtml(m.titulo)}</text>`;
+      }
       if (r.lado === 'acima') {
         const naDireita = r.x > mapa.width / 2;
         return `<text class="rotulo rotulo-ramo" x="${naDireita ? mapa.width - 8 : 8}" y="${r.y + 46}"
@@ -102,6 +148,7 @@ export function mountMap(container, _params, deps) {
     <header class="mapa-topo">
       <h1>${escapeHtml(curriculo.titulo || 'Nihongo')}</h1>
       <nav class="topo-acoes">
+        <a class="engrenagem" href="#/entrar" aria-label="Conta">👤</a>
         <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
         <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
       </nav>
@@ -113,7 +160,7 @@ export function mountMap(container, _params, deps) {
       ${trilhasHtml}
       ${rotulos}
       ${nos}
-      <g class="samurai" id="samurai">${samuraiSvg()}</g>
+      <g class="samurai" id="samurai">${personagemSvg(deps.ctx.personagem)}</g>
     </svg>
     <div class="painel-parada oculto" id="painel" role="dialog" aria-live="polite"></div>`;
 
@@ -132,8 +179,9 @@ export function mountMap(container, _params, deps) {
     const requer = m.requer ? modDe[m.requer].titulo : null;
     const modelo = stopPanelModel(s, m, st, stopInfo(deps.ctx.progress, stopId), requer);
     const itens = content.stopItems(s);
-    const resumo = s.tipo === 'desafio'
-      ? `${itens.revisao.length} itens do módulo`
+    const resumo = s.tipo === 'desafio' ? `${itens.revisao.length} itens do módulo`
+      : s.tipo === 'escrita' ? `${itens.novos.length} caracteres para escrever`
+      : s.tipo === 'palavras' ? `${itens.novos.length} palavras`
       : `${itens.novos.length} itens novos${s.indice === 0 && m.tema ? ` · ${m.tema}` : ''}`;
 
     container.querySelectorAll('.no-sel').forEach((el) => el.classList.remove('no-sel'));
@@ -153,9 +201,34 @@ export function mountMap(container, _params, deps) {
     });
   }
 
+  let atual = proxima || samuraiEm;
   function tocar(stopId) {
+    atual = stopId;
     if (status[stopId] !== 'bloqueada') posicionar(stopId); // o samurai caminha até a parada
     abrirPainel(stopId);
+  }
+
+  // Setas movem o samurai para a bolinha visível mais próxima naquela direção.
+  function navegar(dir) {
+    const cur = noDe[atual];
+    if (!cur) return;
+    let alvo = null, melhor = Infinity;
+    for (const n of mapa.nodes) {
+      const s = stopDe[n.stopId];
+      if (n.stopId === atual || (s.lateral && status[n.stopId] === 'bloqueada')) continue;
+      const dx = n.x - cur.x, dy = n.y - cur.y;
+      let ok = false, score = 0;
+      if (dir === 'up' && dy < -1) { ok = true; score = -dy + Math.abs(dx) * 2.2; }
+      else if (dir === 'down' && dy > 1) { ok = true; score = dy + Math.abs(dx) * 2.2; }
+      else if (dir === 'left' && dx < -1) { ok = true; score = -dx + Math.abs(dy) * 2.2; }
+      else if (dir === 'right' && dx > 1) { ok = true; score = dx + Math.abs(dy) * 2.2; }
+      if (ok && score < melhor) { melhor = score; alvo = n.stopId; }
+    }
+    if (alvo) {
+      tocar(alvo);
+      container.querySelector(`[data-stop="${alvo}"]`)?.focus({ preventScroll: true });
+      container.querySelector(`[data-stop="${alvo}"]`)?.scrollIntoView({ block: 'center' });
+    }
   }
 
   container.querySelector('.mapa').addEventListener('click', (e) => {
@@ -163,17 +236,23 @@ export function mountMap(container, _params, deps) {
     if (g) tocar(g.dataset.stop);
   });
   container.querySelector('.mapa').addEventListener('keydown', (e) => {
-    const g = e.target.closest('[data-stop]');
-    if (g && (e.key === 'Enter' || e.key === ' ')) {
+    const dir = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right' }[e.key];
+    if (dir) { e.preventDefault(); navegar(dir); return; }
+    if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      tocar(g.dataset.stop);
+      const btn = painel.classList.contains('oculto') ? null : painel.querySelector('.painel-btn');
+      if (btn) { btn.click(); return; } // painel aberto com "Começar/Continuar" → inicia
+      const g = e.target.closest('[data-stop]');
+      tocar(g ? g.dataset.stop : atual);
     }
   });
 
-  // Abre já mostrando o que fazer a seguir e rola até lá.
+  // Abre já mostrando o que fazer a seguir, foca (para as setas funcionarem) e rola até lá.
   const foco = proxima || samuraiEm;
   if (proxima) abrirPainel(proxima);
   requestAnimationFrame(() => {
-    container.querySelector(`[data-stop="${foco}"]`)?.scrollIntoView({ block: 'center' });
+    const el = container.querySelector(`[data-stop="${foco}"]`);
+    el?.scrollIntoView({ block: 'center' });
+    el?.focus({ preventScroll: true });
   });
 }

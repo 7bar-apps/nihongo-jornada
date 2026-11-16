@@ -30,6 +30,7 @@ export function validateContent(bundle) {
   const lista = (bundle.curriculo && bundle.curriculo.modulos) || [];
   const modulos = bundle.modulos || {};
   const kana = bundle.kana || [];
+  const strokes = bundle.strokes || {};
   const porId = Object.fromEntries(lista.map((m) => [m.id, m]));
 
   // ---- kana ----
@@ -83,10 +84,42 @@ export function validateContent(bundle) {
         }
         if (!(l.grupos || []).length) errors.push(`${ctx}: lição "${l.id}" sem grupos`);
       });
+
+      // Palavras das lições: só podem usar kana já ensinados até a lição (progressão).
+      const permitidos = new Set(['っ', 'ッ', 'ー', '・']);
+      licoes.forEach((l) => {
+        for (const g of l.grupos || []) {
+          for (const kk of kana.filter((x) => x.tipo === mod.tipoKana && x.grupo === g)) {
+            for (const cp of kk.char) permitidos.add(cp);
+          }
+        }
+        for (const id of l.palavras || []) {
+          const w = (mod.vocab || []).find((v) => v.id === id);
+          if (!w) { errors.push(`${ctx}: lição "${l.id}" cita palavra fora do módulo: "${id}"`); continue; }
+          if (!texto(w.kana)) { errors.push(`palavra "${id}": "kana" obrigatório`); continue; }
+          if (!texto(w.pt)) errors.push(`palavra "${id}": "pt" obrigatório`);
+          for (const cp of w.kana) {
+            if (!permitidos.has(cp)) {
+              errors.push(`${ctx}: palavra "${id}" (${w.kana}) usa "${cp}" ainda não ensinado até "${l.id}"`);
+            }
+          }
+        }
+      });
       continue;
     }
 
     if (licoes.length !== 3) errors.push(`${ctx}: precisa de exatamente 3 lições (tem ${licoes.length})`);
+
+    // Módulo de kanji dedicado: cada kanji precisa de traços em strokes.json.
+    if (mid === 'kanji-n5') {
+      for (const v of mod.vocab || []) {
+        const t = strokes[v.kanji] && strokes[v.kanji].tracos;
+        if (v.kanji && !(Array.isArray(t) && t.length)) {
+          errors.push(`${ctx}: kanji "${v.kanji}" (${v.id}) sem traços em strokes.json`);
+        }
+      }
+    }
+
     const vocabIds = new Set((mod.vocab || []).map((v) => v.id));
     const fraseIds = new Set((mod.frases || []).map((f) => f.id));
 
@@ -157,7 +190,13 @@ export function loadBundleFromDir(dir) {
       /* ausência é reportada pelo validador */
     }
   }
-  return { curriculo, modulos, kana: ler('kana.json') };
+  let strokes = {};
+  try {
+    strokes = ler('strokes.json');
+  } catch {
+    /* sem strokes.json → {} (a regra só vale para kanji-n5) */
+  }
+  return { curriculo, modulos, kana: ler('kana.json'), strokes };
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
