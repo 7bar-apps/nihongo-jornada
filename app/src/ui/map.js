@@ -62,6 +62,18 @@ const ROTULO_STATUS = { bloqueada: 'bloqueada', disponivel: 'disponível', 'em-a
 // Raio de uma bolinha no mapa (desafio maior; laterais menores).
 const raio = (s) => (s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22);
 
+// Sol nascente (seleção): anel fino + 12 raios triangulares pequenos.
+function solHtml(r) {
+  const ri = r + 6, re = r + 11, meia = 0.11; // raio interno/externo e meia-largura (rad)
+  const p = (a, d) => `${(Math.cos(a) * d).toFixed(1)},${(Math.sin(a) * d).toFixed(1)}`;
+  let raios = '';
+  for (let i = 0; i < 12; i++) {
+    const a = (i * Math.PI) / 6;
+    raios += `<polygon points="${p(a - meia, ri)} ${p(a, re)} ${p(a + meia, ri)}"/>`;
+  }
+  return `<g class="no-sol" aria-hidden="true"><circle r="${r + 4}"/><g class="no-sol-raios">${raios}</g></g>`;
+}
+
 export function mountMap(container, _params, deps) {
   const { content, progress } = deps.ctx;
   const curriculo = content.curriculo;
@@ -120,6 +132,7 @@ export function mountMap(container, _params, deps) {
         <g class="no st-${st} tipo-${s.tipo}${n.stopId === proxima ? ' no-proxima' : ''}" data-stop="${n.stopId}"
            transform="translate(${n.x} ${n.y})" tabindex="0" role="button" aria-label="${escapeHtml(nome)}">
           <circle class="no-halo" r="${r + 7}"/>
+          ${solHtml(r)}
           <circle class="no-base" r="${r}"/>
           ${simbolo(s, st)}
         </g>`;
@@ -214,10 +227,37 @@ export function mountMap(container, _params, deps) {
     abrirPainel(stopId);
   }
 
-  // Setas movem o samurai para a bolinha visível mais próxima naquela direção.
+  // Setas: ↑/↓ andam pelo caminho principal (ordem do currículo); ←/→ vão às
+  // bolinhas laterais da lição atual (e voltam dela). Sem opção nessa direção,
+  // cai na bolinha visível mais próxima (ex.: ramos fora do tronco).
+  const tipoMod = (s) => modDe[s.moduloId].tipo;
+  const visivel = (s) => !(s.lateral && status[s.id] === 'bloqueada');
   function navegar(dir) {
+    const s = stopDe[atual];
+    if (!s) return;
+    const base = s.lateral ? stopDe[s.parent] : s;
+    let alvo = null;
+    if (dir === 'up' || dir === 'down') {
+      const seq = stops.filter((x) => !x.lateral && (tipoMod(base) === 'tronco'
+        ? tipoMod(x) === 'tronco' : x.moduloId === base.moduloId));
+      const i = seq.indexOf(base);
+      if (s.lateral && dir === 'down') alvo = base.id; // da lateral, ↓ volta à lição
+      else alvo = seq[i + (dir === 'up' ? 1 : -1)]?.id || null;
+    } else {
+      const lado = (x) => (dir === 'left' ? noDe[x.id].x < noDe[base.id].x : noDe[x.id].x > noDe[base.id].x);
+      if (s.lateral) alvo = lado(s) ? null : base.id; // lado oposto → volta à lição
+      else alvo = stops.find((x) => x.lateral && x.parent === base.id && visivel(x) && lado(x))?.id || null;
+    }
+    if (!alvo) alvo = maisProximo(dir);
+    if (alvo) {
+      tocar(alvo);
+      container.querySelector(`[data-stop="${alvo}"]`)?.focus({ preventScroll: true });
+      container.querySelector(`[data-stop="${alvo}"]`)?.scrollIntoView({ block: 'center' });
+    }
+  }
+
+  function maisProximo(dir) {
     const cur = noDe[atual];
-    if (!cur) return;
     let alvo = null, melhor = Infinity;
     for (const n of mapa.nodes) {
       const s = stopDe[n.stopId];
@@ -230,32 +270,33 @@ export function mountMap(container, _params, deps) {
       else if (dir === 'right' && dx > 1) { ok = true; score = dx + Math.abs(dy) * 2.2; }
       if (ok && score < melhor) { melhor = score; alvo = n.stopId; }
     }
-    if (alvo) {
-      tocar(alvo);
-      container.querySelector(`[data-stop="${alvo}"]`)?.focus({ preventScroll: true });
-      container.querySelector(`[data-stop="${alvo}"]`)?.scrollIntoView({ block: 'center' });
-    }
+    return alvo;
   }
 
   container.querySelector('.mapa').addEventListener('click', (e) => {
     const g = e.target.closest('[data-stop]');
     if (g) tocar(g.dataset.stop);
   });
-  container.querySelector('.mapa').addEventListener('keydown', (e) => {
+  // Teclado no documento (funciona mesmo se o foco sair do mapa). Enter entra na
+  // lição onde o personagem está; numa parada bloqueada só mostra o painel.
+  const svg = container.querySelector('.mapa');
+  function teclas(e) {
+    if (!svg.isConnected) { document.removeEventListener('keydown', teclas); return; }
+    if (e.target.closest && e.target.closest('input, textarea, a, button')) return;
     const dir = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right' }[e.key];
     if (dir) { e.preventDefault(); navegar(dir); return; }
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      const btn = painel.classList.contains('oculto') ? null : painel.querySelector('.painel-btn');
-      if (btn) { btn.click(); return; } // painel aberto com "Começar/Continuar" → inicia
-      const g = e.target.closest('[data-stop]');
-      tocar(g ? g.dataset.stop : atual);
+      if (status[atual] !== 'bloqueada') location.hash = `#/parada/${atual}`;
+      else tocar(atual);
     }
-  });
+  }
+  document.addEventListener('keydown', teclas);
 
-  // Abre já mostrando o que fazer a seguir, foca (para as setas funcionarem) e rola até lá.
-  const foco = proxima || samuraiEm;
-  if (proxima) abrirPainel(proxima);
+  // Abre já mostrando o que fazer a seguir, com o personagem em cima dela.
+  const foco = atual;
+  if (status[foco] !== 'bloqueada') posicionar(foco);
+  abrirPainel(foco);
   requestAnimationFrame(() => {
     const el = container.querySelector(`[data-stop="${foco}"]`);
     el?.scrollIntoView({ block: 'center' });

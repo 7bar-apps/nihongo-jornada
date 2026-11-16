@@ -1,5 +1,5 @@
 {
-  "titulo": "Nihongo — a jornada do samurai",
+  "titulo": "Nihongo no tabi",
   "modulos": [
     {
       "id": "hiragana",
@@ -108,6 +108,213 @@
       "requer": "descrevendo",
       "cenario": "dojo",
       "arquivo": "mod-kanji-n5.json"
+    },
+    {
+      "id": "n4-transporte",
+      "titulo": "Transporte",
+      "tema": "forma て e ～てください",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-transporte.json",
+      "requer": "kanji-n5"
+    },
+    {
+      "id": "n4-cidade",
+      "titulo": "Na cidade",
+      "tema": "～ています",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-cidade.json",
+      "requer": "n4-transporte"
+    },
+    {
+      "id": "n4-trabalho",
+      "titulo": "Trabalho",
+      "tema": "～てもいい / ～てはいけない",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-trabalho.json",
+      "requer": "n4-cidade"
+    },
+    {
+      "id": "kanji-n4a",
+      "titulo": "Kanji N4 · I",
+      "tema": "kanji de lugares, pessoas e ações",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n4a.json",
+      "requer": "n4-trabalho"
+    },
+    {
+      "id": "n4-saude",
+      "titulo": "Saúde",
+      "tema": "forma ない e ～ないでください",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-saude.json",
+      "requer": "kanji-n4a"
+    },
+    {
+      "id": "n4-compras",
+      "titulo": "Compras",
+      "tema": "passado simples e ～たことがある",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-compras.json",
+      "requer": "n4-saude"
+    },
+    {
+      "id": "n4-casa",
+      "titulo": "Em casa",
+      "tema": "～たり～たりする",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-casa.json",
+      "requer": "n4-compras"
+    },
+    {
+      "id": "n4-escola",
+      "titulo": "Escola e estudo",
+      "tema": "forma potencial",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-escola.json",
+      "requer": "n4-casa"
+    },
+    {
+      "id": "n4-clima",
+      "titulo": "Clima e natureza",
+      "tema": "～でしょう e ～と思う",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n4-clima.json",
+      "requer": "n4-escola"
+    },
+    {
+      "id": "n4-sentimentos",
+      "titulo": "Sentimentos",
+      "tema": "～たい e ～がほしい",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-sentimentos.json",
+      "requer": "n4-clima"
+    },
+    {
+      "id": "n4-viagem",
+      "titulo": "Viagem",
+      "tema": "～つもり e ～予定",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-viagem.json",
+      "requer": "n4-sentimentos"
+    },
+    {
+      "id": "n4-presentes",
+      "titulo": "Presentes e favores",
+      "tema": "あげる / くれる / もらう",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-presentes.json",
+      "requer": "n4-viagem"
+    },
+    {
+      "id": "n4-comida",
+      "titulo": "Cozinha",
+      "tema": "～てみる e ～てしまう",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-comida.json",
+      "requer": "n4-presentes"
+    },
+    {
+      "id": "n4-esportes",
+      "titulo": "Esportes e lazer",
+      "tema": "～ながら e ～すぎる",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n4-esportes.json",
+      "requer": "n4-comida"
+    },
+    {
+      "id": "kanji-n4b",
+      "titulo": "Kanji N4 · II",
+      "tema": "kanji de tempo, corpo e qualidades",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n4b.json",
+      "requer": "n4-esportes"
+    },
+    {
+      "id": "n4-tecnologia",
+      "titulo": "Tecnologia",
+      "tema": "condicional ～ば e ～たら",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-tecnologia.json",
+      "requer": "kanji-n4b"
+    },
+    {
+      "id": "n4-eventos",
+      "titulo": "Eventos e festas",
+      "tema": "～と e ～なら",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-eventos.json",
+      "requer": "n4-tecnologia"
+    },
+    {
+      "id": "n4-noticias",
+      "titulo": "Notícias",
+      "tema": "voz passiva",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-noticias.json",
+      "requer": "n4-eventos"
+    },
+    {
+      "id": "n4-criacao",
+      "titulo": "Criando os filhos",
+      "tema": "forma causativa",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-criacao.json",
+      "requer": "n4-noticias"
+    },
+    {
+      "id": "n4-aparencia",
+      "titulo": "Aparência e impressões",
+      "tema": "～そう, ～よう, ～みたい",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-aparencia.json",
+      "requer": "n4-criacao"
+    },
+    {
+      "id": "n4-cortesia",
+      "titulo": "Linguagem respeitosa",
+      "tema": "敬語 (keigo básico)",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n4-cortesia.json",
+      "requer": "n4-aparencia"
+    },
+    {
+      "id": "n4-vida",
+      "titulo": "Vida e metas",
+      "tema": "～ておく, ～ようにする, volitiva",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-vida.json",
+      "requer": "n4-cortesia"
+    },
+    {
+      "id": "kanji-n4c",
+      "titulo": "Kanji N4 · III",
+      "tema": "kanji de estudo, sociedade e verbos",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n4c.json",
+      "requer": "n4-vida"
     }
   ]
 }

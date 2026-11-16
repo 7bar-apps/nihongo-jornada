@@ -1,0 +1,47 @@
+id: n4-compras
+titulo: Compras
+tema: passado simples e ～たことがある
+cenario: mercado
+prefixo: com
+gramatica: Forma た (passado simples) | A forma た é a forma て trocando て→た e で→だ: 買って → 買った, 読んで → 読んだ, 食べて → 食べた. É o passado da fala casual (昨日、本を買った = ontem comprei um livro). Com ～ことがあります fala de experiência: 富士山に登ったことがあります (já subi o Monte Fuji).
+
+## Na loja
+売り場|うりば|seção da loja
+値段|ねだん|preço|🏷️
+品物|しなもの|mercadoria
+お釣り|おつり|troco
+財布|さいふ|carteira|👛
+袋|ふくろ|sacola|🛍️
+箱|はこ|caixa|📦
+レジ|レジ|caixa (registradora)
+カード|カード|cartão|💳
+現金|げんきん|dinheiro vivo|💵
+
+## Roupas e acessórios
+着物|きもの|quimono|👘
+下着|したぎ|roupa íntima
+手袋|てぶくろ|luvas|🧤
+指輪|ゆびわ|anel|💍
+腕時計|うでどけい|relógio de pulso|⌚
+眼鏡|めがね|óculos|👓
+化粧品|けしょうひん|cosméticos|💄
+お土産|おみやげ|lembrança de viagem|🎁
+サイズ|サイズ|tamanho
+色|いろ|cor|🎨
+
+## Comprar e pagar
+払う|はらう|pagar
+売る|うる|vender
+選ぶ|えらぶ|escolher
+比べる|くらべる|comparar
+包む|つつむ|embrulhar
+試着する|しちゃくする|experimentar (roupa)
+注文する|ちゅうもんする|encomendar / pedir
+割引|わりびき|desconto
+高価|こうか|caro / de alto valor
+安心|あんしん|tranquilidade
+
+## frases
+昨日（きのう）、新（あたら）しい財布（さいふ）を{0}。|買った|Ontem comprei uma carteira nova.|買う,買って,買わない
+着物（きもの）を{0}ことがありますか。|着た|Você já vestiu quimono?|着る,着て,着ない
+カードで{0}もいいですか。|払って|Posso pagar com cartão?|払う,払った,払わない

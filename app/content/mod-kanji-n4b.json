@@ -1,0 +1,1045 @@
+{
+  "id": "kanji-n4b",
+  "licoes": [
+    {
+      "id": "kanji-n4b-1",
+      "titulo": "Tempo e natureza",
+      "vocab": [
+        "kn4b-haru",
+        "kn4b-natsu",
+        "kn4b-aki",
+        "kn4b-fuyu",
+        "kn4b-asa",
+        "kn4b-hiru",
+        "kn4b-yuu",
+        "kn4b-yoru",
+        "kn4b-ban",
+        "kn4b-shuu",
+        "kn4b-you",
+        "kn4b-hayai",
+        "kn4b-atsui",
+        "kn4b-samui",
+        "kn4b-kaze",
+        "kn4b-sora",
+        "kn4b-umi",
+        "kn4b-ike",
+        "kn4b-no"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-2",
+      "titulo": "Corpo e saúde",
+      "vocab": [
+        "kn4b-karada",
+        "kn4b-atama",
+        "kn4b-kao",
+        "kn4b-kubi",
+        "kn4b-ashi",
+        "kn4b-kuchi",
+        "kn4b-me",
+        "kn4b-mimi",
+        "kn4b-koe",
+        "kn4b-byou",
+        "kn4b-ki",
+        "kn4b-kusuri",
+        "kn4b-kokoro",
+        "kn4b-chikara",
+        "kn4b-niku",
+        "kn4b-shinu",
+        "kn4b-yasumu",
+        "kn4b-moto"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-3",
+      "titulo": "Qualidades",
+      "vocab": [
+        "kn4b-akai",
+        "kn4b-kuroi",
+        "kn4b-aoi",
+        "kn4b-iro",
+        "kn4b-akarui",
+        "kn4b-kurai",
+        "kn4b-tsuyoi",
+        "kn4b-yowai",
+        "kn4b-omoi",
+        "kn4b-karui",
+        "kn4b-ooi",
+        "kn4b-sukoshi",
+        "kn4b-hiroi",
+        "kn4b-hikui",
+        "kn4b-chikai",
+        "kn4b-tooi",
+        "kn4b-warui",
+        "kn4b-ben",
+        "kn4b-ri"
+      ],
+      "frases": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "kn4b-haru",
+      "kanji": "春",
+      "kana": "はる",
+      "romaji": "haru",
+      "pt": "primavera",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シュン"
+      ],
+      "kunyomi": [
+        "はる"
+      ]
+    },
+    {
+      "id": "kn4b-natsu",
+      "kanji": "夏",
+      "kana": "なつ",
+      "romaji": "natsu",
+      "pt": "verão",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "なつ"
+      ]
+    },
+    {
+      "id": "kn4b-aki",
+      "kanji": "秋",
+      "kana": "あき",
+      "romaji": "aki",
+      "pt": "outono",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あき"
+      ]
+    },
+    {
+      "id": "kn4b-fuyu",
+      "kanji": "冬",
+      "kana": "ふゆ",
+      "romaji": "fuyu",
+      "pt": "inverno",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ふゆ"
+      ]
+    },
+    {
+      "id": "kn4b-asa",
+      "kanji": "朝",
+      "kana": "あさ",
+      "romaji": "asa",
+      "pt": "manhã",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "あさ"
+      ]
+    },
+    {
+      "id": "kn4b-hiru",
+      "kanji": "昼",
+      "kana": "ひる",
+      "romaji": "hiru",
+      "pt": "meio-dia / dia",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "ひる"
+      ]
+    },
+    {
+      "id": "kn4b-yuu",
+      "kanji": "夕",
+      "kana": "ゆう",
+      "romaji": "yuu",
+      "pt": "tarde / entardecer",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "ゆう"
+      ]
+    },
+    {
+      "id": "kn4b-yoru",
+      "kanji": "夜",
+      "kana": "よる",
+      "romaji": "yoru",
+      "pt": "noite",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ヤ"
+      ],
+      "kunyomi": [
+        "よる",
+        "よ"
+      ]
+    },
+    {
+      "id": "kn4b-ban",
+      "kanji": "晩",
+      "kana": "ばん",
+      "romaji": "ban",
+      "pt": "noite",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "バン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4b-shuu",
+      "kanji": "週",
+      "kana": "しゅう",
+      "romaji": "shuu",
+      "pt": "semana",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4b-you",
+      "kanji": "曜",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "dia da semana",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4b-hayai",
+      "kanji": "早",
+      "kana": "はやい",
+      "romaji": "hayai",
+      "pt": "cedo / rápido",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はや"
+      ]
+    },
+    {
+      "id": "kn4b-atsui",
+      "kanji": "暑",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente (clima)",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "あつ"
+      ]
+    },
+    {
+      "id": "kn4b-samui",
+      "kanji": "寒",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "さむ"
+      ]
+    },
+    {
+      "id": "kn4b-kaze",
+      "kanji": "風",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "vento",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "フウ",
+        "フ"
+      ],
+      "kunyomi": [
+        "かぜ"
+      ]
+    },
+    {
+      "id": "kn4b-sora",
+      "kanji": "空",
+      "kana": "そら",
+      "romaji": "sora",
+      "pt": "céu / vazio",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "クウ"
+      ],
+      "kunyomi": [
+        "そら",
+        "あ"
+      ]
+    },
+    {
+      "id": "kn4b-umi",
+      "kanji": "海",
+      "kana": "うみ",
+      "romaji": "umi",
+      "pt": "mar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "うみ"
+      ]
+    },
+    {
+      "id": "kn4b-ike",
+      "kanji": "池",
+      "kana": "いけ",
+      "romaji": "ike",
+      "pt": "lago",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "いけ"
+      ]
+    },
+    {
+      "id": "kn4b-no",
+      "kanji": "野",
+      "kana": "の",
+      "romaji": "no",
+      "pt": "campo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ヤ"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
+      "id": "kn4b-karada",
+      "kanji": "体",
+      "kana": "からだ",
+      "romaji": "karada",
+      "pt": "corpo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "からだ"
+      ]
+    },
+    {
+      "id": "kn4b-atama",
+      "kanji": "頭",
+      "kana": "あたま",
+      "romaji": "atama",
+      "pt": "cabeça",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "トウ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "あたま"
+      ]
+    },
+    {
+      "id": "kn4b-kao",
+      "kanji": "顔",
+      "kana": "かお",
+      "romaji": "kao",
+      "pt": "rosto",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "かお"
+      ]
+    },
+    {
+      "id": "kn4b-kubi",
+      "kanji": "首",
+      "kana": "くび",
+      "romaji": "kubi",
+      "pt": "pescoço",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "くび"
+      ]
+    },
+    {
+      "id": "kn4b-ashi",
+      "kanji": "足",
+      "kana": "あし",
+      "romaji": "ashi",
+      "pt": "pé / perna",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし",
+        "た"
+      ]
+    },
+    {
+      "id": "kn4b-kuchi",
+      "kanji": "口",
+      "kana": "くち",
+      "romaji": "kuchi",
+      "pt": "boca",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "くち"
+      ]
+    },
+    {
+      "id": "kn4b-me",
+      "kanji": "目",
+      "kana": "め",
+      "romaji": "me",
+      "pt": "olho",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "モク"
+      ],
+      "kunyomi": [
+        "め"
+      ]
+    },
+    {
+      "id": "kn4b-mimi",
+      "kanji": "耳",
+      "kana": "みみ",
+      "romaji": "mimi",
+      "pt": "orelha",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "みみ"
+      ]
+    },
+    {
+      "id": "kn4b-koe",
+      "kanji": "声",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "こえ"
+      ]
+    },
+    {
+      "id": "kn4b-byou",
+      "kanji": "病",
+      "kana": "びょう",
+      "romaji": "byou",
+      "pt": "doença",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ビョウ"
+      ],
+      "kunyomi": [
+        "や"
+      ]
+    },
+    {
+      "id": "kn4b-ki",
+      "kanji": "気",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "espírito / ar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "キ",
+        "ケ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4b-kusuri",
+      "kanji": "薬",
+      "kana": "くすり",
+      "romaji": "kusuri",
+      "pt": "remédio",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [
+        "くすり"
+      ]
+    },
+    {
+      "id": "kn4b-kokoro",
+      "kanji": "心",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "こころ"
+      ]
+    },
+    {
+      "id": "kn4b-chikara",
+      "kanji": "力",
+      "kana": "ちから",
+      "romaji": "chikara",
+      "pt": "força",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "リョク",
+        "リキ"
+      ],
+      "kunyomi": [
+        "ちから"
+      ]
+    },
+    {
+      "id": "kn4b-niku",
+      "kanji": "肉",
+      "kana": "にく",
+      "romaji": "niku",
+      "pt": "carne",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ニク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4b-shinu",
+      "kanji": "死",
+      "kana": "しぬ",
+      "romaji": "shinu",
+      "pt": "morrer",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "し"
+      ]
+    },
+    {
+      "id": "kn4b-yasumu",
+      "kanji": "休",
+      "kana": "やすむ",
+      "romaji": "yasumu",
+      "pt": "descansar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす"
+      ]
+    },
+    {
+      "id": "kn4b-moto",
+      "kanji": "元",
+      "kana": "もと",
+      "romaji": "moto",
+      "pt": "origem",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ゲン",
+        "ガン"
+      ],
+      "kunyomi": [
+        "もと"
+      ]
+    },
+    {
+      "id": "kn4b-akai",
+      "kanji": "赤",
+      "kana": "あかい",
+      "romaji": "akai",
+      "pt": "vermelho",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "あか"
+      ]
+    },
+    {
+      "id": "kn4b-kuroi",
+      "kanji": "黒",
+      "kana": "くろい",
+      "romaji": "kuroi",
+      "pt": "preto",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くろ"
+      ]
+    },
+    {
+      "id": "kn4b-aoi",
+      "kanji": "青",
+      "kana": "あおい",
+      "romaji": "aoi",
+      "pt": "azul",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "あお"
+      ]
+    },
+    {
+      "id": "kn4b-iro",
+      "kanji": "色",
+      "kana": "いろ",
+      "romaji": "iro",
+      "pt": "cor",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "いろ"
+      ]
+    },
+    {
+      "id": "kn4b-akarui",
+      "kanji": "明",
+      "kana": "あかるい",
+      "romaji": "akarui",
+      "pt": "claro / brilhante",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "あか",
+        "あ"
+      ]
+    },
+    {
+      "id": "kn4b-kurai",
+      "kanji": "暗",
+      "kana": "くらい",
+      "romaji": "kurai",
+      "pt": "escuro",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "くら"
+      ]
+    },
+    {
+      "id": "kn4b-tsuyoi",
+      "kanji": "強",
+      "kana": "つよい",
+      "romaji": "tsuyoi",
+      "pt": "forte",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "つよ"
+      ]
+    },
+    {
+      "id": "kn4b-yowai",
+      "kanji": "弱",
+      "kana": "よわい",
+      "romaji": "yowai",
+      "pt": "fraco",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ジャク"
+      ],
+      "kunyomi": [
+        "よわ"
+      ]
+    },
+    {
+      "id": "kn4b-omoi",
+      "kanji": "重",
+      "kana": "おもい",
+      "romaji": "omoi",
+      "pt": "pesado",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "おも",
+        "かさ"
+      ]
+    },
+    {
+      "id": "kn4b-karui",
+      "kanji": "軽",
+      "kana": "かるい",
+      "romaji": "karui",
+      "pt": "leve",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かる"
+      ]
+    },
+    {
+      "id": "kn4b-ooi",
+      "kanji": "多",
+      "kana": "おおい",
+      "romaji": "ooi",
+      "pt": "muito",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "おお"
+      ]
+    },
+    {
+      "id": "kn4b-sukoshi",
+      "kanji": "少",
+      "kana": "すこし",
+      "romaji": "sukoshi",
+      "pt": "pouco",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "すく",
+        "すこ"
+      ]
+    },
+    {
+      "id": "kn4b-hiroi",
+      "kanji": "広",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "amplo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ"
+      ]
+    },
+    {
+      "id": "kn4b-hikui",
+      "kanji": "低",
+      "kana": "ひくい",
+      "romaji": "hikui",
+      "pt": "baixo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "ひく"
+      ]
+    },
+    {
+      "id": "kn4b-chikai",
+      "kanji": "近",
+      "kana": "ちかい",
+      "romaji": "chikai",
+      "pt": "perto",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "キン"
+      ],
+      "kunyomi": [
+        "ちか"
+      ]
+    },
+    {
+      "id": "kn4b-tooi",
+      "kanji": "遠",
+      "kana": "とおい",
+      "romaji": "tooi",
+      "pt": "longe",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "とお"
+      ]
+    },
+    {
+      "id": "kn4b-warui",
+      "kanji": "悪",
+      "kana": "わるい",
+      "romaji": "warui",
+      "pt": "ruim",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "アク"
+      ],
+      "kunyomi": [
+        "わる"
+      ]
+    },
+    {
+      "id": "kn4b-ben",
+      "kanji": "便",
+      "kana": "べん",
+      "romaji": "ben",
+      "pt": "conveniência",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "ベン",
+        "ビン"
+      ],
+      "kunyomi": [
+        "たよ"
+      ]
+    },
+    {
+      "id": "kn4b-ri",
+      "kanji": "利",
+      "kana": "り",
+      "romaji": "ri",
+      "pt": "benefício",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4b"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    }
+  ],
+  "frases": [],
+  "gramatica": {
+    "titulo": "Radicais que dão pistas",
+    "explicacao_pt": "Muitos kanji têm uma parte (radical) que indica o tema: 日 (sol/dia) em 曜, 晩, 暑, 暗; 氵 (água) em 洗, 池, 海; 亻 (pessoa) em 体, 仕, 働; 月 (carne/corpo) em 肉, 胸, 腕. Reconhecer o radical ajuda a lembrar o significado e a chutar palavras novas.",
+    "exemplos": []
+  }
+}
