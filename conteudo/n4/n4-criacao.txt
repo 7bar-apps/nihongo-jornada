@@ -1,0 +1,47 @@
+id: n4-criacao
+titulo: Criando os filhos
+tema: forma causativa
+cenario: vila
+prefixo: cri
+gramatica: Causativa ～させる (fazer / deixar fazer) | Grupo 2: る → させる (食べる → 食べさせる). Grupo 1: u → a + せる (行く → 行かせる, 読む → 読ませる, 言う → 言わせる). する → させる, 来る → こさせる. Quem é obrigado ou autorizado leva に ou を: 子供に野菜を食べさせる (faço a criança comer verdura). Para pedir permissão: ～させてください (休ませてください = deixe-me descansar).
+
+## Família e crianças
+赤ちゃん|あかちゃん|bebê|👶
+息子|むすこ|filho
+娘|むすめ|filha
+両親|りょうしん|pais
+祖父|そふ|avô
+祖母|そぼ|avó
+孫|まご|neto(a)
+親戚|しんせき|parente
+保育園|ほいくえん|creche
+育児|いくじ|criação dos filhos
+
+## Educação
+教育|きょういく|educação
+習い事|ならいごと|atividade extra (curso)
+お小遣い|おこづかい|mesada
+約束|やくそく|promessa / combinado
+責任|せきにん|responsabilidade
+習慣|しゅうかん|hábito
+態度|たいど|atitude
+我慢|がまん|paciência / aguentar
+わがまま|わがまま|mimado / egoísta
+素直|すなお|obediente / sincero
+
+## Verbos
+育てる|そだてる|criar / educar
+育つ|そだつ|crescer
+叱る|しかる|repreender
+許す|ゆるす|perdoar / permitir
+守る|まもる|proteger / cumprir
+育む|はぐくむ|cultivar / nutrir
+迎える|むかえる|buscar / receber
+預ける|あずける|deixar aos cuidados
+生まれる|うまれる|nascer
+甘やかす|あまやかす|mimar
+
+## frases
+母（はは）は子供（こども）に野菜（やさい）を{0}。|食べさせます|A mãe faz a criança comer verdura.|食べます,食べられます,食べたい
+少（すこ）し{0}ください。|休ませて|Deixe-me descansar um pouco, por favor.|休んで,休まない,休みたい
+父（ちち）は息子（むすこ）を留学（りゅうがく）{0}。|させました|O pai deixou o filho estudar no exterior.|しました,されました,したい

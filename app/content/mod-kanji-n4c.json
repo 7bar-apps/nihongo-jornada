@@ -1,0 +1,1048 @@
+{
+  "id": "kanji-n4c",
+  "licoes": [
+    {
+      "id": "kanji-n4c-1",
+      "titulo": "Estudo e cultura",
+      "vocab": [
+        "kn4c-bun",
+        "kn4c-ji",
+        "kn4c-kan",
+        "kn4c-ei",
+        "kn4c-oshieru",
+        "kn4c-narau",
+        "kn4c-ben",
+        "kn4c-ken",
+        "kn4c-kyuu",
+        "kn4c-mon",
+        "kn4c-dai",
+        "kn4c-kotae",
+        "kn4c-tamesu",
+        "kn4c-ken2",
+        "kn4c-shitsu",
+        "kn4c-setsu",
+        "kn4c-i",
+        "kn4c-aji",
+        "kn4c-kangaeru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-2",
+      "titulo": "Sociedade e coisas",
+      "vocab": [
+        "kn4c-shiru",
+        "kn4c-omou",
+        "kn4c-kei",
+        "kn4c-ga",
+        "kn4c-utsusu",
+        "kn4c-ma",
+        "kn4c-ei2",
+        "kn4c-oto",
+        "kn4c-tanoshii",
+        "kn4c-uta",
+        "kn4c-ryou",
+        "kn4c-ri",
+        "kn4c-dai2",
+        "kn4c-gyou",
+        "kn4c-shina",
+        "kn4c-mono",
+        "kn4c-san",
+        "kn4c-kou",
+        "kn4c-to"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-3",
+      "titulo": "Verbos",
+      "vocab": [
+        "kn4c-akeru",
+        "kn4c-shimeru",
+        "kn4c-atsumeru",
+        "kn4c-kimeru",
+        "kn4c-tooru",
+        "kn4c-arau",
+        "kn4c-kaeru",
+        "kn4c-uru",
+        "kn4c-kau",
+        "kn4c-saru",
+        "kn4c-hatsu",
+        "kn4c-ten",
+        "kn4c-mawaru",
+        "kn4c-chigau",
+        "kn4c-hiku",
+        "kn4c-chuu",
+        "kn4c-you",
+        "kn4c-fuku",
+        "kn4c-you2"
+      ],
+      "frases": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "kn4c-bun",
+      "kanji": "文",
+      "kana": "ぶん",
+      "romaji": "bun",
+      "pt": "frase / texto",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "ふみ"
+      ]
+    },
+    {
+      "id": "kn4c-ji",
+      "kanji": "字",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "letra",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "あざ"
+      ]
+    },
+    {
+      "id": "kn4c-kan",
+      "kanji": "漢",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "China (Han)",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-ei",
+      "kanji": "英",
+      "kana": "えい",
+      "romaji": "ei",
+      "pt": "inglês / excelente",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-oshieru",
+      "kanji": "教",
+      "kana": "おしえる",
+      "romaji": "oshieru",
+      "pt": "ensinar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おし"
+      ]
+    },
+    {
+      "id": "kn4c-narau",
+      "kanji": "習",
+      "kana": "ならう",
+      "romaji": "narau",
+      "pt": "aprender",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "なら"
+      ]
+    },
+    {
+      "id": "kn4c-ben",
+      "kanji": "勉",
+      "kana": "べん",
+      "romaji": "ben",
+      "pt": "esforço (estudo)",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ベン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-ken",
+      "kanji": "研",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "polir / pesquisar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "kn4c-kyuu",
+      "kanji": "究",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "investigar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "きわ"
+      ]
+    },
+    {
+      "id": "kn4c-mon",
+      "kanji": "問",
+      "kana": "もん",
+      "romaji": "mon",
+      "pt": "pergunta",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "kn4c-dai",
+      "kanji": "題",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "tema / título",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-kotae",
+      "kanji": "答",
+      "kana": "こたえ",
+      "romaji": "kotae",
+      "pt": "resposta",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "こた"
+      ]
+    },
+    {
+      "id": "kn4c-tamesu",
+      "kanji": "試",
+      "kana": "ためす",
+      "romaji": "tamesu",
+      "pt": "testar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ため",
+        "こころ"
+      ]
+    },
+    {
+      "id": "kn4c-ken2",
+      "kanji": "験",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "verificação",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-shitsu",
+      "kanji": "質",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "qualidade / pergunta",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-setsu",
+      "kanji": "説",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "teoria / explicar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "kn4c-i",
+      "kanji": "意",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "intenção / sentido",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-aji",
+      "kanji": "味",
+      "kana": "あじ",
+      "romaji": "aji",
+      "pt": "sabor",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ミ"
+      ],
+      "kunyomi": [
+        "あじ"
+      ]
+    },
+    {
+      "id": "kn4c-kangaeru",
+      "kanji": "考",
+      "kana": "かんがえる",
+      "romaji": "kangaeru",
+      "pt": "pensar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが"
+      ]
+    },
+    {
+      "id": "kn4c-shiru",
+      "kanji": "知",
+      "kana": "しる",
+      "romaji": "shiru",
+      "pt": "saber",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "し"
+      ]
+    },
+    {
+      "id": "kn4c-omou",
+      "kanji": "思",
+      "kana": "おもう",
+      "romaji": "omou",
+      "pt": "pensar / achar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "おも"
+      ]
+    },
+    {
+      "id": "kn4c-kei",
+      "kanji": "計",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "medir / plano",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "はか"
+      ]
+    },
+    {
+      "id": "kn4c-ga",
+      "kanji": "画",
+      "kana": "が",
+      "romaji": "ga",
+      "pt": "imagem / plano",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ガ",
+        "カク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-utsusu",
+      "kanji": "写",
+      "kana": "うつす",
+      "romaji": "utsusu",
+      "pt": "copiar / fotografar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "うつ"
+      ]
+    },
+    {
+      "id": "kn4c-ma",
+      "kanji": "真",
+      "kana": "ま",
+      "romaji": "ma",
+      "pt": "verdade",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ま"
+      ]
+    },
+    {
+      "id": "kn4c-ei2",
+      "kanji": "映",
+      "kana": "えい",
+      "romaji": "ei",
+      "pt": "projetar / refletir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "うつ",
+        "は"
+      ]
+    },
+    {
+      "id": "kn4c-oto",
+      "kanji": "音",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "オン"
+      ],
+      "kunyomi": [
+        "おと",
+        "ね"
+      ]
+    },
+    {
+      "id": "kn4c-tanoshii",
+      "kanji": "楽",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido / música",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ガク",
+        "ラク"
+      ],
+      "kunyomi": [
+        "たの"
+      ]
+    },
+    {
+      "id": "kn4c-uta",
+      "kanji": "歌",
+      "kana": "うた",
+      "romaji": "uta",
+      "pt": "canção",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "うた"
+      ]
+    },
+    {
+      "id": "kn4c-ryou",
+      "kanji": "料",
+      "kana": "りょう",
+      "romaji": "ryou",
+      "pt": "taxa / material",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-ri",
+      "kanji": "理",
+      "kana": "り",
+      "romaji": "ri",
+      "pt": "razão / lógica",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-dai2",
+      "kanji": "代",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "geração / preço",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "か",
+        "よ"
+      ]
+    },
+    {
+      "id": "kn4c-gyou",
+      "kanji": "業",
+      "kana": "ぎょう",
+      "romaji": "gyou",
+      "pt": "trabalho / indústria",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "わざ"
+      ]
+    },
+    {
+      "id": "kn4c-shina",
+      "kanji": "品",
+      "kana": "しな",
+      "romaji": "shina",
+      "pt": "artigo / produto",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ヒン"
+      ],
+      "kunyomi": [
+        "しな"
+      ]
+    },
+    {
+      "id": "kn4c-mono",
+      "kanji": "物",
+      "kana": "もの",
+      "romaji": "mono",
+      "pt": "coisa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunyomi": [
+        "もの"
+      ]
+    },
+    {
+      "id": "kn4c-san",
+      "kanji": "産",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "produção",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "う"
+      ]
+    },
+    {
+      "id": "kn4c-kou",
+      "kanji": "工",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "construção / obra",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-to",
+      "kanji": "都",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "capital / metrópole",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ト",
+        "ツ"
+      ],
+      "kunyomi": [
+        "みやこ"
+      ]
+    },
+    {
+      "id": "kn4c-akeru",
+      "kanji": "開",
+      "kana": "あける",
+      "romaji": "akeru",
+      "pt": "abrir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あ",
+        "ひら"
+      ]
+    },
+    {
+      "id": "kn4c-shimeru",
+      "kanji": "閉",
+      "kana": "しめる",
+      "romaji": "shimeru",
+      "pt": "fechar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "し",
+        "と"
+      ]
+    },
+    {
+      "id": "kn4c-atsumeru",
+      "kanji": "集",
+      "kana": "あつめる",
+      "romaji": "atsumeru",
+      "pt": "juntar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あつ"
+      ]
+    },
+    {
+      "id": "kn4c-kimeru",
+      "kanji": "決",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
+      "id": "kn4c-tooru",
+      "kanji": "通",
+      "kana": "とおる",
+      "romaji": "tooru",
+      "pt": "passar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ツウ"
+      ],
+      "kunyomi": [
+        "とお",
+        "かよ"
+      ]
+    },
+    {
+      "id": "kn4c-arau",
+      "kanji": "洗",
+      "kana": "あらう",
+      "romaji": "arau",
+      "pt": "lavar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あら"
+      ]
+    },
+    {
+      "id": "kn4c-kaeru",
+      "kanji": "帰",
+      "kana": "かえる",
+      "romaji": "kaeru",
+      "pt": "voltar para casa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "かえ"
+      ]
+    },
+    {
+      "id": "kn4c-uru",
+      "kanji": "売",
+      "kana": "うる",
+      "romaji": "uru",
+      "pt": "vender",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う"
+      ]
+    },
+    {
+      "id": "kn4c-kau",
+      "kanji": "買",
+      "kana": "かう",
+      "romaji": "kau",
+      "pt": "comprar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "kn4c-saru",
+      "kanji": "去",
+      "kana": "さる",
+      "romaji": "saru",
+      "pt": "ir embora / passado",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "さ"
+      ]
+    },
+    {
+      "id": "kn4c-hatsu",
+      "kanji": "発",
+      "kana": "はつ",
+      "romaji": "hatsu",
+      "pt": "partir / emitir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ハツ",
+        "ホツ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-ten",
+      "kanji": "転",
+      "kana": "てん",
+      "romaji": "ten",
+      "pt": "rolar / virar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "ころ"
+      ]
+    },
+    {
+      "id": "kn4c-mawaru",
+      "kanji": "回",
+      "kana": "まわる",
+      "romaji": "mawaru",
+      "pt": "girar / vez",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "まわ"
+      ]
+    },
+    {
+      "id": "kn4c-chigau",
+      "kanji": "違",
+      "kana": "ちがう",
+      "romaji": "chigau",
+      "pt": "ser diferente / errado",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "ちが"
+      ]
+    },
+    {
+      "id": "kn4c-hiku",
+      "kanji": "引",
+      "kana": "ひく",
+      "romaji": "hiku",
+      "pt": "puxar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "ひ"
+      ]
+    },
+    {
+      "id": "kn4c-chuu",
+      "kanji": "注",
+      "kana": "ちゅう",
+      "romaji": "chuu",
+      "pt": "despejar / atenção",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "そそ"
+      ]
+    },
+    {
+      "id": "kn4c-you",
+      "kanji": "用",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "uso / tarefa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "もち"
+      ]
+    },
+    {
+      "id": "kn4c-fuku",
+      "kanji": "服",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "roupa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4c-you2",
+      "kanji": "洋",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "ocidental / oceano",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4c"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "gramatica": {
+    "titulo": "Mesma leitura, kanji diferente",
+    "explicacao_pt": "O japonês tem muitas leituras iguais com kanji diferentes: 会 e 回 (カイ), 館 e 漢 (カン), 写 e 社 (シャ). Na leitura, o kanji desfaz a dúvida: 会話 (conversa) × 回数 (número de vezes). Por isso vale aprender o significado de cada um, não só o som.",
+    "exemplos": []
+  }
+}

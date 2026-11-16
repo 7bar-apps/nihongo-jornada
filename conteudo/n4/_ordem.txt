@@ -10,3 +10,15 @@ n4-escola
 n4-clima
 n4-sentimentos
 n4-viagem
+n4-presentes
+n4-comida
+n4-esportes
+kanji-n4b
+n4-tecnologia
+n4-eventos
+n4-noticias
+n4-criacao
+n4-aparencia
+n4-cortesia
+n4-vida
+kanji-n4c

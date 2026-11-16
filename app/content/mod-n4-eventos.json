@@ -1,0 +1,458 @@
+{
+  "id": "n4-eventos",
+  "licoes": [
+    {
+      "id": "n4-eventos-1",
+      "titulo": "Festas e eventos",
+      "vocab": [
+        "eve-oshougatsu",
+        "eve-hanabi",
+        "eve-bonodori",
+        "eve-tanabata",
+        "eve-seijinshiki",
+        "eve-sotsugyoushiki",
+        "eve-nyuugakushiki",
+        "eve-kaijou",
+        "eve-gyouji",
+        "eve-kyuujitsu"
+      ],
+      "frases": [
+        "eve-frase-1"
+      ]
+    },
+    {
+      "id": "n4-eventos-2",
+      "titulo": "Na festa",
+      "vocab": [
+        "eve-nomikai",
+        "eve-kanpai",
+        "eve-yatai",
+        "eve-yukata",
+        "eve-chouchin",
+        "eve-taiko",
+        "eve-hitogomi",
+        "eve-gyouretsu",
+        "eve-shikai",
+        "eve-keihin"
+      ],
+      "frases": [
+        "eve-frase-2"
+      ]
+    },
+    {
+      "id": "n4-eventos-3",
+      "titulo": "Verbos",
+      "vocab": [
+        "eve-iwau",
+        "eve-maneku",
+        "eve-hiraku",
+        "eve-saku",
+        "eve-narabu",
+        "eve-sawagu",
+        "eve-moriagaru",
+        "eve-kazaritsukeru",
+        "eve-katazuku",
+        "eve-miokuru"
+      ],
+      "frases": [
+        "eve-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "eve-oshougatsu",
+      "kanji": "お正月",
+      "kana": "おしょうがつ",
+      "romaji": "oshougatsu",
+      "pt": "Ano-Novo",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🎍"
+    },
+    {
+      "id": "eve-hanabi",
+      "kanji": "花火",
+      "kana": "はなび",
+      "romaji": "hanabi",
+      "pt": "fogos de artifício",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🎆"
+    },
+    {
+      "id": "eve-bonodori",
+      "kanji": "盆踊り",
+      "kana": "ぼんおどり",
+      "romaji": "bonodori",
+      "pt": "dança do Obon",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-tanabata",
+      "kanji": "七夕",
+      "kana": "たなばた",
+      "romaji": "tanabata",
+      "pt": "Tanabata",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🎋"
+    },
+    {
+      "id": "eve-seijinshiki",
+      "kanji": "成人式",
+      "kana": "せいじんしき",
+      "romaji": "seijinshiki",
+      "pt": "cerimônia da maioridade",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-sotsugyoushiki",
+      "kanji": "卒業式",
+      "kana": "そつぎょうしき",
+      "romaji": "sotsugyoushiki",
+      "pt": "formatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "eve-nyuugakushiki",
+      "kanji": "入学式",
+      "kana": "にゅうがくしき",
+      "romaji": "nyuugakushiki",
+      "pt": "cerimônia de ingresso",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-kaijou",
+      "kanji": "会場",
+      "kana": "かいじょう",
+      "romaji": "kaijou",
+      "pt": "local do evento",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-gyouji",
+      "kanji": "行事",
+      "kana": "ぎょうじ",
+      "romaji": "gyouji",
+      "pt": "evento / cerimônia",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-kyuujitsu",
+      "kanji": "休日",
+      "kana": "きゅうじつ",
+      "romaji": "kyuujitsu",
+      "pt": "feriado",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-nomikai",
+      "kanji": "飲み会",
+      "kana": "のみかい",
+      "romaji": "nomikai",
+      "pt": "happy hour / bebedeira",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-kanpai",
+      "kanji": "乾杯",
+      "kana": "かんぱい",
+      "romaji": "kanpai",
+      "pt": "brinde",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🥂"
+    },
+    {
+      "id": "eve-yatai",
+      "kanji": "屋台",
+      "kana": "やたい",
+      "romaji": "yatai",
+      "pt": "barraca de comida",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-yukata",
+      "kanji": "浴衣",
+      "kana": "ゆかた",
+      "romaji": "yukata",
+      "pt": "yukata",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-chouchin",
+      "kanji": "提灯",
+      "kana": "ちょうちん",
+      "romaji": "chouchin",
+      "pt": "lanterna de papel",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🏮"
+    },
+    {
+      "id": "eve-taiko",
+      "kanji": "太鼓",
+      "kana": "たいこ",
+      "romaji": "taiko",
+      "pt": "tambor japonês",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🥁"
+    },
+    {
+      "id": "eve-hitogomi",
+      "kanji": "人込み",
+      "kana": "ひとごみ",
+      "romaji": "hitogomi",
+      "pt": "multidão",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-gyouretsu",
+      "kanji": "行列",
+      "kana": "ぎょうれつ",
+      "romaji": "gyouretsu",
+      "pt": "fila / desfile",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-shikai",
+      "kanji": "司会",
+      "kana": "しかい",
+      "romaji": "shikai",
+      "pt": "apresentador (evento)",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-keihin",
+      "kanji": "景品",
+      "kana": "けいひん",
+      "romaji": "keihin",
+      "pt": "brinde / prêmio",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-iwau",
+      "kanji": "祝う",
+      "kana": "いわう",
+      "romaji": "iwau",
+      "pt": "celebrar",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-maneku",
+      "kanji": "招く",
+      "kana": "まねく",
+      "romaji": "maneku",
+      "pt": "convidar",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-hiraku",
+      "kanji": "開く",
+      "kana": "ひらく",
+      "romaji": "hiraku",
+      "pt": "abrir / realizar",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-saku",
+      "kanji": "咲く",
+      "kana": "さく",
+      "romaji": "saku",
+      "pt": "florescer",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "eve-narabu",
+      "kanji": "並ぶ",
+      "kana": "ならぶ",
+      "romaji": "narabu",
+      "pt": "fazer fila",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-sawagu",
+      "kanji": "騒ぐ",
+      "kana": "さわぐ",
+      "romaji": "sawagu",
+      "pt": "fazer barulho",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-moriagaru",
+      "kanji": "盛り上がる",
+      "kana": "もりあがる",
+      "romaji": "moriagaru",
+      "pt": "animar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-kazaritsukeru",
+      "kanji": "飾り付ける",
+      "kana": "かざりつける",
+      "romaji": "kazaritsukeru",
+      "pt": "enfeitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-katazuku",
+      "kanji": "片付く",
+      "kana": "かたづく",
+      "romaji": "katazuku",
+      "pt": "ficar arrumado",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    },
+    {
+      "id": "eve-miokuru",
+      "kanji": "見送る",
+      "kana": "みおくる",
+      "romaji": "miokuru",
+      "pt": "despedir-se (de quem parte)",
+      "nivel": "N4",
+      "tags": [
+        "n4-eventos"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "eve-frase-1",
+      "template": "春になる{0}、桜が咲きます。",
+      "furigana": "春（はる）になる{0}、桜（さくら）が咲（さ）きます。",
+      "resposta": "と",
+      "opcoes": [
+        "なら",
+        "ても",
+        "と",
+        "たり"
+      ],
+      "pt": "Quando chega a primavera, as cerejeiras florescem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "eve-frase-2",
+      "template": "花火を見る{0}、川の近くがいいですよ。",
+      "furigana": "花火（はなび）を見（み）る{0}、川（かわ）の近（ちか）くがいいですよ。",
+      "resposta": "なら",
+      "opcoes": [
+        "ながら",
+        "と",
+        "なら",
+        "たら"
+      ],
+      "pt": "Se for ver os fogos, perto do rio é melhor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "eve-frase-3",
+      "template": "お祭りの屋台に人が{0}います。",
+      "furigana": "お祭（まつ）りの屋台（やたい）に人（ひと）が{0}います。",
+      "resposta": "並んで",
+      "opcoes": [
+        "並ばない",
+        "並んで",
+        "並ぶ",
+        "並んだ"
+      ],
+      "pt": "As pessoas estão em fila nas barracas do festival.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "～と e ～なら",
+    "explicacao_pt": "Forma de dicionário + と = sempre que / consequência natural: 春になると、桜が咲きます (quando chega a primavera, as cerejeiras florescem); 右に曲がると、駅があります (virando à direita, há a estação). ～なら = \"se for o caso de...\", reagindo ao que o outro disse: 京都に行くなら、お寺を見てください (se você vai a Kyoto, veja os templos).",
+    "exemplos": [
+      "eve-frase-1",
+      "eve-frase-2",
+      "eve-frase-3"
+    ]
+  }
+}
