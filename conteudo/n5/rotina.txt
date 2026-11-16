@@ -1,0 +1,61 @@
+id: rotina
+titulo: Rotina
+tema: ます/ません/ました, を, に, へ
+prefixo: ro
+nivel: N5
+gramatica: Verbos em ます | Forma educada do presente/futuro: 食べます (como / vou comer). Negativa: ません (食べません). Passado: ました (食べました); passado negativo: ませんでした. を marca o objeto: パンを食べます. に marca a hora: 七時に起きます. へ (lê-se "e") ou に marca o destino: 学校へ行きます. Com frequência: いつも (sempre), よく (muito), 時々 (às vezes), あまり〜ません (quase nunca), 全然〜ません (nunca).
+
+## De manhã
+起きます|おきます|acordar|⏰
+朝|あさ|manhã|🌅
+朝ご飯|あさごはん|café da manhã|🍳
+食べます|たべます|comer|🍽️
+飲みます|のみます|beber|🥤
+水|みず|água|💧
+洗います|あらいます|lavar|🧼
+
+## Durante o dia
+行きます|いきます|ir|🚶
+来ます|きます|vir|👋
+帰ります|かえります|voltar (para casa)|🏠
+学校|がっこう|escola|🏫
+会社|かいしゃ|empresa|🏢
+仕事|しごと|trabalho|💼
+勉強します|べんきょうします|estudar|📚
+
+## À noite
+夜|よる|noite|🌙
+晩ご飯|ばんごはん|jantar|🍛
+見ます|みます|ver / assistir|👀
+読みます|よみます|ler|📖
+聞きます|ききます|ouvir|🎧
+お風呂|おふろ|banho (de banheira)|🛁
+寝ます|ねます|dormir|😴
+
+## Com que frequência?
+いつも|いつも|sempre|🔁
+よく|よく|muito / com frequência|👍
+時々|ときどき|às vezes|🔀
+あまり|あまり|quase não (+ negativa)|🤏
+全然|ぜんぜん|nada / nunca (+ negativa)|🚫
+毎朝|まいあさ|toda manhã|🌄
+毎晩|まいばん|toda noite|🌃
+
+## Ontem, hoje, amanhã
+昨日|きのう|ontem|⬅️
+今日|きょう|hoje|📍
+明日|あした|amanhã|➡️
+先週|せんしゅう|semana passada|⏮️
+来週|らいしゅう|semana que vem|⏭️
+作ります|つくります|fazer / preparar|🥞
+休みます|やすみます|descansar / faltar|🛌
+
+## frases
+毎朝（まいあさ）六時（ろくじ）に{0}。|起きます|Toda manhã acordo às seis.
+朝（あさ）、パンを{0}。|食べます|De manhã, como pão.
+コーヒーを{0}。|飲みます|Bebo café.
+明日（あした）、学校（がっこう）へ{0}。|行きます|Amanhã vou à escola.
+昨日（きのう）、本（ほん）を{0}。|読みました|Ontem li um livro.|読みます,読みません,読んで
+私（わたし）はお酒（さけ）を{0}飲（の）みません。|全然|Eu não bebo álcool de jeito nenhum.
+{0}アニメを見（み）ます。|時々|Às vezes vejo anime.
+夜（よる）十一時（じゅういちじ）に{0}。|寝ます|Durmo às onze da noite.

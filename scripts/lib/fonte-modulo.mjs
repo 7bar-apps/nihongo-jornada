@@ -15,7 +15,7 @@
 // mesma lição da resposta.
 import { kanaToRomaji } from '../../app/src/ui/ruby.js';
 
-const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica'];
+const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica', 'dividir'];
 
 export function parseFonte(texto) {
   const meta = {};
@@ -50,8 +50,24 @@ function semente(str) {
 
 const semFurigana = (s) => s.replace(/（[^）]*）/g, '');
 
+// "dividir: 5" quebra cada seção em lições de até 5 itens, de tamanhos
+// equilibrados (19 → 5+5+5+4), com título "Seção (1/4)".
+function dividirLicoes(licoes, n) {
+  return licoes.flatMap((l) => {
+    const partes = Math.ceil(l.itens.length / n);
+    if (partes <= 1) return [l];
+    const tam = Math.ceil(l.itens.length / partes);
+    return Array.from({ length: partes }, (_, k) => ({
+      titulo: `${l.titulo} (${k + 1}/${partes})`,
+      itens: l.itens.slice(k * tam, (k + 1) * tam),
+    })).filter((p) => p.itens.length);
+  });
+}
+
 export function montarModulo(texto) {
-  const { meta, licoes, frases } = parseFonte(texto);
+  const parsed = parseFonte(texto);
+  const { meta, frases } = parsed;
+  const licoes = meta.dividir ? dividirLicoes(parsed.licoes, Number(meta.dividir)) : parsed.licoes;
   for (const c of ['id', 'titulo', 'prefixo']) if (!meta[c]) throw new Error(`campo "${c}" obrigatório`);
   const nivel = meta.nivel || 'N4';
   const usados = new Set();

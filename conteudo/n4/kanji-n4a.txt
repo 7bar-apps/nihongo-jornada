@@ -3,6 +3,7 @@ titulo: Kanji N4 · I
 tema: kanji de lugares, pessoas e ações
 cenario: dojo
 prefixo: kn4a
+dividir: 5
 gramatica: Kanji em palavras compostas | No N4 os kanji aparecem quase sempre combinados. A leitura on (katakana) costuma valer nas palavras compostas: 会 (カイ) em 会社 e 会議; a leitura kun (hiragana) vale quando o kanji está sozinho ou com okurigana: 会う (あう). Aprender o kanji pelo significado ajuda a adivinhar palavras novas.
 
 ## Lugares e coisas

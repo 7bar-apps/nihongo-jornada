@@ -2,7 +2,7 @@
 // módulo) → ensino dos itens novos → prática misturada → resultado gravado na
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
-import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
+import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
 import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
@@ -57,11 +57,14 @@ export function mountSession(container, { stopId }, deps) {
       : tipo === 'texto' && temKana(op) ? leituraHint(op, {})
       : escapeHtml(op);
     botao.dataset.valor = op;
+    // Japonês (kanji/kana) nas opções em letra maior, para ler bem o kanji.
+    const jp = tipo === 'jp' || (tipo === 'texto' && /[぀-ヿ一-鿿]/.test(op));
+    const cls = jp ? 'opcao-rotulo rotulo-jp' : 'opcao-rotulo';
     if (it && it.emoji) {
       botao.classList.add('com-figura');
-      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="opcao-rotulo">${rotulo}</span>`;
+      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="${cls}">${rotulo}</span>`;
     } else {
-      botao.innerHTML = `<span class="opcao-rotulo">${rotulo}</span>`;
+      botao.innerHTML = `<span class="${cls}">${rotulo}</span>`;
     }
   }
 
@@ -172,6 +175,7 @@ export function mountSession(container, { stopId }, deps) {
       // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
       opts.kanaLicao = true;
       opts.length = 16;
+      opts.strokes = content.strokes;
     } else {
       // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
       opts.strokes = content.strokes;
@@ -208,13 +212,64 @@ export function mountSession(container, { stopId }, deps) {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     if (d.kind === 'escrever') return telaEscrever(d);
+    if (d.kind === 'pares') return telaPares(d);
     return telaEscolha(d);
+  }
+
+  // Ligar pares: toca um item da esquerda e o par na direita. Acertou, os dois
+  // ficam verdes; errou, piscam em vermelho. Conta como acerto se não errar nenhum.
+  function telaPares(d) {
+    const porId = Object.fromEntries(d.pares.map((p) => [p.id, p]));
+    const botao = (id, lado) => {
+      const txt = porId[id][lado];
+      const jp = /[぀-ヿ一-鿿]/.test(txt);
+      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${escapeHtml(txt)}</button>`;
+    };
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="enunciado"><div class="pergunta">Ligue os pares</div></div>
+      <div class="pares">
+        <div class="pares-col">${d.esquerda.map((id) => botao(id, 'esq')).join('')}</div>
+        <div class="pares-col">${d.direita.map((id) => botao(id, 'dir')).join('')}</div>
+      </div>`;
+    const erros = {};
+    let sel = null;
+    let feitos = 0;
+    container.querySelectorAll('.par-item').forEach((b) => b.addEventListener('click', () => {
+      if (b.disabled) return;
+      if (!sel || sel.dataset.lado === b.dataset.lado) {
+        sel?.classList.remove('par-sel');
+        sel = b;
+        b.classList.add('par-sel');
+        if (b.dataset.lado === 'esq' && /[぀-ヿ]/.test(b.textContent)) falarJa(b.textContent);
+        return;
+      }
+      const a = sel; sel = null;
+      a.classList.remove('par-sel');
+      if (a.dataset.id === b.dataset.id) {
+        [a, b].forEach((x) => { x.classList.add('par-ok'); x.disabled = true; });
+        feitos += 1;
+        if (feitos === d.pares.length) {
+          let total = 0;
+          for (const p of d.pares) {
+            total += erros[p.id] || 0;
+            salvar(recordResult(deps.ctx.progress, p.id, !erros[p.id], Date.now()));
+          }
+          if (total === 0) acertos += 1;
+          setTimeout(proximo, 700);
+        }
+      } else {
+        const id = a.dataset.lado === 'esq' ? a.dataset.id : b.dataset.id;
+        erros[id] = (erros[id] || 0) + 1;
+        [a, b].forEach((x) => { x.classList.add('par-erro'); setTimeout(() => x.classList.remove('par-erro'), 450); });
+      }
+    }));
   }
 
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
-      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1300); },
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1000); },
     });
   }
 
@@ -242,6 +297,9 @@ export function mountSession(container, { stopId }, deps) {
   function reveladoHtml(d) {
     const it = byId(d.itemId);
     if (!it) return '';
+    // Kana: nunca repete o romaji. Quando a pergunta é "qual é o caractere?",
+    // revela o próprio caractere em azul; no sentido kana→romaji não há o que revelar.
+    if (it.char) return d.lado === 'romaji-kana' ? `<span class="rev-kana rev-resposta">${escapeHtml(it.char)}</span>` : '';
     const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
     const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
     const partes = [
@@ -283,7 +341,7 @@ export function mountSession(container, { stopId }, deps) {
           [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
         }
         container.querySelector('#revelado')?.classList.remove('oculto');
-        setTimeout(proximo, correct ? 1300 : 2000);
+        setTimeout(proximo, correct ? 1000 : 1700);
       });
       grade.appendChild(b);
     });
@@ -320,8 +378,15 @@ export function mountSession(container, { stopId }, deps) {
     const pct = sessionPct(acertos, desafios.length);
     const faltam = itens.novos.filter((it) => !deps.ctx.progress.cards[it.id]).length;
     const jaConcluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+    const nivelAntes = nivelDe(stopInfo(deps.ctx.progress, stop.id));
     salvar(recordStop(deps.ctx.progress, stop.id, pct, faltam === 0));
     const concluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+    const nivel = nivelDe(stopInfo(deps.ctx.progress, stop.id));
+    const estrelas = '★'.repeat(nivel) + '☆'.repeat(NIVEL_MAX - nivel);
+    const nivelHtml = !concluida ? ''
+      : `<p class="fim-nivel"><span class="fim-estrelas" aria-hidden="true">${estrelas}</span>
+         ${nivel > nivelAntes && nivelAntes > 0 ? `Subiu para o nível ${nivel}!` : `Nível ${nivel} de ${NIVEL_MAX}`}
+         ${nivel >= NIVEL_MAX ? ' · domínio completo 👑' : ''}</p>`;
 
     let titulo, texto, botao;
     if (concluida && !jaConcluida) {
@@ -349,6 +414,7 @@ export function mountSession(container, { stopId }, deps) {
         <h1>${titulo}</h1>
         <p class="fim-pct">${pct}%</p>
         <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
+        ${nivelHtml}
         <p class="ganho oculto" id="ganho" aria-live="polite"></p>
         <p>
           <a class="btn" href="#/">Voltar ao mapa</a>

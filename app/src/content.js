@@ -49,11 +49,13 @@ export function indexContent(bundle) {
     if (stop.tipo === 'escrita') return { novos: itensDaLicao(mod, licao), revisao: [], frases: [] };
     if (stop.tipo === 'palavras') return { novos: palavrasDaLicao(licao), revisao: [], frases: [] };
 
-    // Lição na trilha principal: só reconhecimento dos caracteres (sem palavras).
+    // Lição na trilha principal. Em kana, também as palavras desta lição e das
+    // anteriores (todas formadas só com sílabas já estudadas), para a lição mista.
     return {
       novos: itensDaLicao(mod, licao),
       revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
       frases: frasesDaLicao(licao),
+      palavras: mod.fonte === 'kana' ? licoes.slice(0, stop.indice + 1).flatMap(palavrasDaLicao) : [],
     };
   }
 

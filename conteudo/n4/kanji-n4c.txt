@@ -3,6 +3,7 @@ titulo: Kanji N4 · III
 tema: kanji de estudo, sociedade e verbos
 cenario: dojo
 prefixo: kn4c
+dividir: 5
 gramatica: Mesma leitura, kanji diferente | O japonês tem muitas leituras iguais com kanji diferentes: 会 e 回 (カイ), 館 e 漢 (カン), 写 e 社 (シャ). Na leitura, o kanji desfaz a dúvida: 会話 (conversa) × 回数 (número de vezes). Por isso vale aprender o significado de cada um, não só o som.
 
 ## Estudo e cultura

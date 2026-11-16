@@ -10,6 +10,7 @@ import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
+import { montarLaterais } from './ui/laterais.js';
 
 const app = document.getElementById('app');
 
@@ -35,6 +36,15 @@ document.addEventListener('keydown', (e) => {
     // seta (pela posição na tela); se não houver vizinha, fica onde está.
     const alvo = atual ? vizinha(ops, atual, e.key) || atual : ops[0];
     ops.forEach((o) => o.classList.toggle('focado', o === alvo));
+    e.preventDefault();
+    return;
+  }
+  // Cartão (flash): 1º Enter vira o cartão; 2º Enter continua (conta como "lembrei").
+  const flash = app.querySelector('#flash');
+  if (e.key === 'Enter' && flash) {
+    const verso = flash.querySelector('.flash-verso');
+    if (verso && verso.classList.contains('oculto')) flash.click();
+    else app.querySelector('#acertei')?.click();
     e.preventDefault();
     return;
   }
@@ -87,7 +97,7 @@ const ctx = {
 // Onde o progresso é gravado. Visitante → IndexedDB; logado → nuvem (trocado ao logar).
 let salvar = async () => { await saveProgress(ctx.progress); };
 
-const deps = { ctx, go: (path) => (location.hash = '#' + path) };
+const deps = { ctx, go: (path) => (location.hash = '#' + path), atualizarLaterais: () => montarLaterais(deps) };
 
 function render(handler, params) {
   const rota = location.hash.replace(/^#/, '') || '/';
@@ -103,6 +113,7 @@ function render(handler, params) {
   // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
   document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
+  montarLaterais(deps);
 }
 
 async function boot() {
@@ -123,6 +134,8 @@ async function boot() {
         import('./ui/auth-screen.js')
           .then((m) => m.mountAuth(c, p, d))
           .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
+      { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
+      { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
       { pattern: '/personagem', handler: (c, p, d) =>
         import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
     ],
@@ -168,6 +181,8 @@ async function boot() {
           ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
           const { carregarCarteira, recompensar } = await import('./auth/carteira.js');
           ctx.carteira = await carregarCarteira(uid);
+          const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
+          [ctx.catalogo, ctx.inventario] = await Promise.all([carregarCatalogo(), carregarInventario(uid)]);
           // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
           let pendente = null;
           try { pendente = JSON.parse(sessionStorage.getItem('recompensaPendente')); sessionStorage.removeItem('recompensaPendente'); } catch { /* sem storage */ }
@@ -182,6 +197,7 @@ async function boot() {
       } else {
         ctx.personagem = null;
         ctx.carteira = null;
+        ctx.inventario = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
       // Perfil carregado: se estava na escolha mas já tem personagem, vai ao mapa;

@@ -1,0 +1,10 @@
+# Módulos N5 reescritos (atualizados no mesmo lugar do mapa)
+apresentacoes
+pessoas
+familia
+coisas
+numeros
+rotina
+lugares
+descrevendo
+profissoes
