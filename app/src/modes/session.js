@@ -2,7 +2,7 @@
 // módulo) → ensino dos itens novos → prática misturada → resultado gravado na
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
-import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
+import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
 import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
@@ -378,8 +378,15 @@ export function mountSession(container, { stopId }, deps) {
     const pct = sessionPct(acertos, desafios.length);
     const faltam = itens.novos.filter((it) => !deps.ctx.progress.cards[it.id]).length;
     const jaConcluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+    const nivelAntes = nivelDe(stopInfo(deps.ctx.progress, stop.id));
     salvar(recordStop(deps.ctx.progress, stop.id, pct, faltam === 0));
     const concluida = stopInfo(deps.ctx.progress, stop.id).concluida;
+    const nivel = nivelDe(stopInfo(deps.ctx.progress, stop.id));
+    const estrelas = '★'.repeat(nivel) + '☆'.repeat(NIVEL_MAX - nivel);
+    const nivelHtml = !concluida ? ''
+      : `<p class="fim-nivel"><span class="fim-estrelas" aria-hidden="true">${estrelas}</span>
+         ${nivel > nivelAntes && nivelAntes > 0 ? `Subiu para o nível ${nivel}!` : `Nível ${nivel} de ${NIVEL_MAX}`}
+         ${nivel >= NIVEL_MAX ? ' · domínio completo 👑' : ''}</p>`;
 
     let titulo, texto, botao;
     if (concluida && !jaConcluida) {
@@ -407,6 +414,7 @@ export function mountSession(container, { stopId }, deps) {
         <h1>${titulo}</h1>
         <p class="fim-pct">${pct}%</p>
         <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
+        ${nivelHtml}
         <p class="ganho oculto" id="ganho" aria-live="polite"></p>
         <p>
           <a class="btn" href="#/">Voltar ao mapa</a>

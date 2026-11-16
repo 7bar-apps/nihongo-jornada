@@ -210,6 +210,15 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 .no.st-disponivel .no-base { fill: var(--brand); }
 .no.st-em-andamento .no-base { fill: var(--no-andamento); }
 .no.st-concluida .no-base { fill: var(--ok); }
+/* Domínio: o anel acende 1 arco por nível e a bolinha escurece até virar ouro no 5. */
+.fim-nivel { font-weight: 700; color: #b7791f; margin: 0.4rem 0; }
+.fim-estrelas { display: block; font-size: 1.6rem; letter-spacing: 0.15em; color: #e0a526; }
+.nivel-seg { fill: none; stroke: rgba(0, 0, 0, 0.14); stroke-width: 3.6; stroke-linecap: round; }
+.nivel-seg.on { stroke: #e0a526; }
+.no.nivel-3 .no-base { fill: #2b8a3e; }
+.no.nivel-4 .no-base { fill: #1f6e33; }
+.no.nivel-5 .no-base { fill: #d4a017; }
+.no.nivel-5 .nivel-seg.on { stroke: #b8860b; }
 .no-halo { fill: none; stroke: transparent; stroke-width: 3; }
 .no.no-proxima .no-halo { stroke: var(--brand); animation: pulsar 1.6s ease-in-out infinite; }
 .no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: transparent; animation: none; }

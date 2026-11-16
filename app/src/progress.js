@@ -13,20 +13,31 @@ export function emptyProgress() {
 export const PASS_PCT = 80;
 
 // Situação de uma parada. Estados antigos, sem "paradas", contam como nunca tentados.
+// Domínio de uma parada: cada vez que ela é feita com aprovação, o nível sobe
+// (até NIVEL_MAX). Estados antigos sem contagem: concluída = nível 1.
+export const NIVEL_MAX = 5;
+export function nivelDe(info) {
+  return Math.min(NIVEL_MAX, info.vezes || (info.concluida ? 1 : 0));
+}
+
 export function stopInfo(state, stopId) {
   const p = (state.paradas || {})[stopId];
-  if (!p) return { concluida: false, melhorPct: 0, tentada: false };
-  return { concluida: !!p.concluida, melhorPct: p.melhorPct || 0, tentada: true };
+  if (!p) return { concluida: false, melhorPct: 0, tentada: false, vezes: 0 };
+  return { concluida: !!p.concluida, melhorPct: p.melhorPct || 0, tentada: true, vezes: p.vezes || 0 };
 }
 
 // Registra o resultado de uma sessão numa parada (imutável).
 // Conclui com pct >= 80 e se todos os itens da parada já foram vistos (cobriuTudo).
-// Uma parada concluída nunca volta atrás; melhorPct guarda o maior valor.
+// Uma parada concluída nunca volta atrás; melhorPct guarda o maior valor; vezes
+// conta as sessões aprovadas depois de concluída (domínio).
 export function recordStop(state, stopId, pct, cobriuTudo = true) {
   const antes = stopInfo(state, stopId);
+  const concluida = antes.concluida || (pct >= PASS_PCT && cobriuTudo);
+  const base = antes.vezes || (antes.concluida ? 1 : 0);
   const parada = {
-    concluida: antes.concluida || (pct >= PASS_PCT && cobriuTudo),
+    concluida,
     melhorPct: Math.max(antes.melhorPct, pct),
+    vezes: concluida && pct >= PASS_PCT ? base + 1 : base,
   };
   return { ...state, paradas: { ...(state.paradas || {}), [stopId]: parada } };
 }

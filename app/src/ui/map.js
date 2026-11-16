@@ -2,7 +2,7 @@
 // journey.js e map-layout.js; aqui só desenhamos e tratamos os toques.
 import { listStops, stopStatus, nextStop, samuraiStop } from '../engine/journey.js';
 import { layoutMap } from '../engine/map-layout.js';
-import { stopInfo } from '../progress.js';
+import { stopInfo, nivelDe, NIVEL_MAX } from '../progress.js';
 import { escapeHtml } from './ruby.js';
 import { personagemSvg } from './samurai.js';
 import { sceneryHtml, portalHtml } from './scenery.js';
@@ -40,7 +40,9 @@ export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
   return {
     titulo: `${modulo.titulo} · ${rot}`,
     descricao,
-    resultado: info.tentada ? `Melhor resultado: ${info.melhorPct}%` : '',
+    resultado: info.tentada
+      ? `Melhor resultado: ${info.melhorPct}%${info.concluida ? ` · Nível ${nivelDe(info)} de ${NIVEL_MAX}` : ''}`
+      : '',
     botao: BOTAO[status] ?? null,
     aviso,
   };
@@ -48,10 +50,11 @@ export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
 
 const CADEADO = `<g class="no-cadeado"><rect x="-6" y="-2" width="12" height="10" rx="2"/><path d="M-4 -2 v-3 a4 4 0 0 1 8 0 v3" fill="none"/></g>`;
 
-function simbolo(stop, status) {
+function simbolo(stop, status, nivel = 0) {
   if (status === 'bloqueada') return CADEADO;
   if (stop.tipo === 'escrita') return `<text class="no-texto no-texto-lat" y="5">✍️</text>`;
   if (stop.tipo === 'palavras') return `<text class="no-texto no-texto-lat" y="5">💬</text>`;
+  if (status === 'concluida' && nivel >= NIVEL_MAX) return `<text class="no-texto" y="7">👑</text>`;
   if (status === 'concluida') return `<text class="no-texto" y="6">✓</text>`;
   if (stop.tipo === 'desafio') return `<text class="no-texto" y="6">★</text>`;
   return `<text class="no-texto" y="6">${stop.indice + 1}</text>`;
@@ -63,15 +66,27 @@ const ROTULO_STATUS = { bloqueada: 'bloqueada', disponivel: 'disponível', 'em-a
 const raio = (s) => (s.tipo === 'desafio' ? 27 : s.lateral ? 15 : 22);
 
 // Sol nascente (seleção): anel fino + 12 raios triangulares pequenos.
+// Anel de domínio: 5 arcos em volta da bolinha; acesos = nível atingido.
+export function nivelHtml(r, nivel) {
+  const R = r + 5.5, gap = 0.22, passo = (2 * Math.PI) / NIVEL_MAX;
+  const p = (a) => `${(Math.cos(a) * R).toFixed(1)} ${(Math.sin(a) * R).toFixed(1)}`;
+  let arcos = '';
+  for (let i = 0; i < NIVEL_MAX; i++) {
+    const a0 = -Math.PI / 2 + i * passo + gap / 2, a1 = a0 + passo - gap;
+    arcos += `<path class="nivel-seg${i < nivel ? ' on' : ''}" d="M${p(a0)} A${R} ${R} 0 0 1 ${p(a1)}"/>`;
+  }
+  return `<g class="no-nivel" aria-hidden="true">${arcos}</g>`;
+}
+
 function solHtml(r) {
-  const ri = r + 6, re = r + 11, meia = 0.11; // raio interno/externo e meia-largura (rad)
+  const ri = r + 9, re = r + 14, meia = 0.1; // raio interno/externo e meia-largura (rad)
   const p = (a, d) => `${(Math.cos(a) * d).toFixed(1)},${(Math.sin(a) * d).toFixed(1)}`;
   let raios = '';
   for (let i = 0; i < 12; i++) {
     const a = (i * Math.PI) / 6;
     raios += `<polygon points="${p(a - meia, ri)} ${p(a, re)} ${p(a + meia, ri)}"/>`;
   }
-  return `<g class="no-sol" aria-hidden="true"><circle r="${r + 4}"/><g class="no-sol-raios">${raios}</g></g>`;
+  return `<g class="no-sol" aria-hidden="true"><circle r="${r + 7}"/><g class="no-sol-raios">${raios}</g></g>`;
 }
 
 export function mountMap(container, _params, deps) {
@@ -127,14 +142,16 @@ export function mountMap(container, _params, deps) {
         : s.tipo === 'escrita' ? 'escrita'
         : s.tipo === 'palavras' ? 'palavras'
         : `lição ${s.indice + 1}`;
-      const nome = `${modDe[s.moduloId].titulo}, ${rotTipo}, ${ROTULO_STATUS[st]}`;
+      const nivel = st === 'concluida' ? nivelDe(stopInfo(progress, n.stopId)) : 0;
+      const nome = `${modDe[s.moduloId].titulo}, ${rotTipo}, ${ROTULO_STATUS[st]}${nivel ? `, nível ${nivel} de ${NIVEL_MAX}` : ''}`;
       return `
-        <g class="no st-${st} tipo-${s.tipo}${n.stopId === proxima ? ' no-proxima' : ''}" data-stop="${n.stopId}"
+        <g class="no st-${st} tipo-${s.tipo}${nivel ? ` nivel-${nivel}` : ''}${n.stopId === proxima ? ' no-proxima' : ''}" data-stop="${n.stopId}"
            transform="translate(${n.x} ${n.y})" tabindex="0" role="button" aria-label="${escapeHtml(nome)}">
           <circle class="no-halo" r="${r + 7}"/>
           ${solHtml(r)}
           <circle class="no-base" r="${r}"/>
-          ${simbolo(s, st)}
+          ${nivel ? nivelHtml(r, nivel) : ''}
+          ${simbolo(s, st, nivel)}
         </g>`;
     })
     .join('');
