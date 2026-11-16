@@ -560,3 +560,5 @@ body[data-tela="sessao"] .lateral { display: none; }
 .sacola-item:hover { border-color: var(--brand); }
 .item-preview { width: 70px; height: 92px; }
 .lat-boneco { width: 60px; height: 78px; }
+.btn-reais { background: #009ee3; border-color: #009ee3; }
+.loja-grade.especiais .item-card { border-color: #e3a008; background: color-mix(in srgb, #e3a008 7%, var(--card)); }

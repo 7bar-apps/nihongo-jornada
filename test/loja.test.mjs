@@ -25,3 +25,13 @@ test('equipados devolve o item de cada slot', () => {
   const inv = [{ item_id: 'kasa', equipado: true }, { item_id: 'dragao', equipado: false }];
   assert.deepEqual(equipados(inv, [kasa, kabuto, dragao]), { cabeca: kasa });
 });
+
+test('item em reais: botão de compra em dinheiro e preço em R$', async () => {
+  const { reais, precoTexto } = await import('../app/src/engine/loja.js');
+  const kitsune = { id: 'kitsune', slot: 'companheiro', moeda: 'brl', preco: 1490 };
+  assert.equal(estadoItem(kitsune, [], null), 'entrar');
+  assert.equal(estadoItem(kitsune, [], { mon: 0, koban: 0 }), 'reais');
+  assert.equal(estadoItem(kitsune, [{ item_id: 'kitsune', equipado: false }], { mon: 0, koban: 0 }), 'possui');
+  assert.equal(reais(1490), 'R$ 14,90');
+  assert.equal(precoTexto(kitsune), 'R$ 14,90');
+});

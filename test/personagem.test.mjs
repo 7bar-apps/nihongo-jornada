@@ -29,6 +29,7 @@ test('equipDe monta {slot: id} só com itens equipados', () => {
 test('todo item do catálogo da loja tem desenho', () => {
   const ids = ['hachimaki', 'kasa', 'kanzashi', 'kabuto', 'kabuto-ouro', 'yukata', 'kimono-azul', 'kimono-vermelho', 'haori', 'kimono-seda',
     'hakama-preta', 'hakama-cinza', 'momohiki', 'waraji', 'geta', 'tabi', 'suneate', 'bokken', 'katana', 'yari', 'naginata',
-    'leque', 'wagasa', 'tate', 'lanterna', 'shiba', 'maneki', 'dragao'];
+    'leque', 'wagasa', 'tate', 'lanterna', 'shiba', 'maneki', 'dragao',
+    'kitsune', 'tanuki', 'tengu', 'kirin', 'daisho-musashi', 'armadura-daimyo'];
   for (const id of ids) assert.ok(CAMADAS[id], id);
 });

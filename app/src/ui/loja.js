@@ -2,7 +2,7 @@
 // Inventário no estilo Tibia: o boneco vestido, os espaços do corpo (cabeça,
 // tronco, pernas, pés, ataque, defesa, companheiro) e a sacola com o resto.
 import { porSlot, estadoItem, equipados, precoTexto, SLOTS } from '../engine/loja.js';
-import { carregarCatalogo, carregarInventario, comprar, equipar } from '../auth/loja.js';
+import { carregarCatalogo, carregarInventario, comprar, equipar, comprarReais, pedidosPendentes } from '../auth/loja.js';
 import { personagemSvg, equipDe } from './samurai.js';
 import { escapeHtml } from './ruby.js';
 
@@ -23,6 +23,7 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
         entrar: `<a class="btn secundario" href="#/entrar">Entrar para comprar</a>`,
         'sem-saldo': `<button class="btn secundario" disabled>Saldo insuficiente</button>`,
         comprar: `<button class="btn" data-acao="comprar" data-id="${it.id}">Comprar</button>`,
+        reais: `<button class="btn btn-reais" data-acao="reais" data-id="${it.id}">Comprar por ${precoTexto(it)}</button>`,
         possui: `<button class="btn secundario" data-acao="equipar" data-id="${it.id}">Equipar</button>`,
         equipado: `<button class="btn secundario" data-acao="tirar" data-id="${it.id}">✓ Equipado · tirar</button>`,
       }[est];
@@ -32,7 +33,12 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
         ${est === 'possui' || est === 'equipado' ? '<span class="item-preco">na sua sacola</span>' : `<span class="item-preco${it.moeda === 'koban' ? ' koban' : ''}">${precoTexto(it)}</span>`}
         ${botao}</li>`;
     };
-    return porSlot(ctx.catalogo).map((g) => `<h2 class="loja-slot">${g.nome}</h2><ul class="loja-grade">${g.itens.map(card).join('')}</ul>`).join('');
+    const especiais = ctx.catalogo.filter((i) => i.moeda === 'brl');
+    const comuns = ctx.catalogo.filter((i) => i.moeda !== 'brl');
+    return (especiais.length ? `<h2 class="loja-slot">✨ Itens especiais</h2>
+      <p class="sub">Companheiros míticos e peças lendárias. Pagamento seguro pelo Mercado Pago (Pix, cartão ou boleto); o item entra na sua sacola assim que o pagamento for confirmado.</p>
+      <ul class="loja-grade especiais">${especiais.map(card).join('')}</ul>` : '')
+      + porSlot(comuns).map((g) => `<h2 class="loja-slot">${g.nome}</h2><ul class="loja-grade">${g.itens.map(card).join('')}</ul>`).join('');
   }
 
   function inventarioHtml(inv) {
@@ -74,6 +80,15 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
       b.disabled = true;
       const id = b.dataset.id;
       const it = ctx.catalogo.find((i) => i.id === id);
+      if (b.dataset.acao === 'reais') {
+        msg = 'Abrindo o pagamento seguro do Mercado Pago…';
+        render();
+        const r = await comprarReais(id);
+        if (r.ok) { location.href = r.url; return; }
+        msg = /configurad/.test(r.erro) ? 'Pagamentos em reais ainda não estão ativos. Volte em breve!' : /já tem/.test(r.erro) ? 'Você já tem este item.' : 'Não foi possível abrir o pagamento agora.';
+        render();
+        return;
+      }
       if (b.dataset.acao === 'comprar') {
         const r = await comprar(id);
         if (r.ok) { ctx.carteira = r.carteira; msg = `Você comprou: ${it.nome}! Está na sua sacola.`; }
@@ -89,4 +104,27 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
     }));
   }
   render();
+
+  // Voltou do Mercado Pago: se houver pedido pendente, avisa e confere a sacola
+  // por alguns segundos (o webhook costuma confirmar em instantes).
+  if (ctx.user && aba !== 'loja') {
+    const pend = await pedidosPendentes(ctx.user.id);
+    if (pend.length) {
+      msg = 'Pagamento em processamento… o item aparece na sacola assim que o Mercado Pago confirmar.';
+      render();
+      for (let i = 0; i < 12; i++) {
+        await new Promise((r) => setTimeout(r, 4000));
+        if (!container.isConnected) return;
+        ctx.inventario = await carregarInventario(ctx.user.id);
+        if (pend.some((p) => ctx.inventario.some((v) => v.item_id === p.item_id))) {
+          msg = 'Pagamento confirmado! O item já está na sua sacola. 🎉';
+          render();
+          deps.atualizarLaterais?.();
+          return;
+        }
+      }
+      msg = 'Ainda aguardando a confirmação do pagamento. Se você pagou por boleto, pode levar até 3 dias úteis.';
+      render();
+    }
+  }
 }
