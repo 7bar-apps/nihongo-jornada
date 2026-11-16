@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v8';
+const CACHE = 'nihongo-v23';
 const CORE = [
   './',
   './index.html',
@@ -18,6 +18,7 @@ const CORE = [
   './src/engine/journey.js',
   './src/engine/map-layout.js',
   './src/engine/session-builder.js',
+  './src/engine/stroke.js',
   './src/ui/map.js',
   './src/ui/samurai.js',
   './src/ui/scenery.js',
@@ -26,16 +27,24 @@ const CORE = [
   './src/ui/stats.js',
   './src/ui/ruby.js',
   './src/ui/speak.js',
+  './src/ui/write-canvas.js',
   './src/modes/session.js',
   './src/modes/fill-blank.js',
   './content/curriculo.json',
   './content/kana.json',
+  './content/strokes.json',
   './content/mod-hiragana.json',
   './content/mod-katakana.json',
   './content/mod-apresentacoes.json',
   './content/mod-profissoes.json',
   './content/mod-pessoas.json',
   './content/mod-familia.json',
+  './content/mod-coisas.json',
+  './content/mod-numeros.json',
+  './content/mod-rotina.json',
+  './content/mod-lugares.json',
+  './content/mod-descrevendo.json',
+  './content/mod-kanji-n5.json',
 ];
 
 self.addEventListener('install', (e) => {
@@ -52,18 +61,17 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-// Cache-first; o que faltar busca na rede e guarda para a próxima.
+// Network-first: busca sempre a versão nova e atualiza o cache; só cai para o
+// cache quando está offline. Evita servir conteúdo velho durante o uso/teste.
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
-    caches.match(e.request).then(
-      (hit) =>
-        hit ||
-        fetch(e.request).then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
-          return res;
-        }).catch(() => hit)
-    )
+    fetch(e.request)
+      .then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+        return res;
+      })
+      .catch(() => caches.match(e.request))
   );
 });

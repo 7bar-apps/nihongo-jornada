@@ -18,6 +18,7 @@ export function indexContent(bundle) {
   }
 
   // Itens de uma lição (lista de vocabulário, ou kana filtrado por grupo).
+  // Caracteres de uma lição (kana filtrado por grupo) ou vocabulário da lição temática.
   function itensDaLicao(mod, licao) {
     if (mod.fonte === 'kana') {
       const grupos = licao.grupos || [];
@@ -25,6 +26,7 @@ export function indexContent(bundle) {
     }
     return (licao.vocab || []).map((id) => porId[id]).filter(Boolean);
   }
+  const palavrasDaLicao = (licao) => (licao.palavras || []).map((id) => porId[id]).filter(Boolean);
   const frasesDaLicao = (licao) => (licao.frases || []).map((id) => porId[id]).filter(Boolean);
 
   function stopItems(stop) {
@@ -33,14 +35,21 @@ export function indexContent(bundle) {
     const licoes = mod.licoes || [];
 
     if (stop.tipo === 'desafio') {
+      const palavras = mod.fonte === 'kana' ? mod.vocab || [] : [];
       return {
         novos: [],
-        revisao: licoes.flatMap((l) => itensDaLicao(mod, l)),
+        revisao: [...licoes.flatMap((l) => itensDaLicao(mod, l)), ...palavras],
         frases: mod.frases || [],
       };
     }
     const licao = licoes[stop.indice];
     if (!licao) return { novos: [], revisao: [], frases: [] };
+
+    // Paradas laterais de kana: só escrita (caracteres) ou só palavras.
+    if (stop.tipo === 'escrita') return { novos: itensDaLicao(mod, licao), revisao: [], frases: [] };
+    if (stop.tipo === 'palavras') return { novos: palavrasDaLicao(licao), revisao: [], frases: [] };
+
+    // Lição na trilha principal: só reconhecimento dos caracteres (sem palavras).
     return {
       novos: itensDaLicao(mod, licao),
       revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
@@ -57,6 +66,7 @@ export function indexContent(bundle) {
   return {
     curriculo: bundle.curriculo,
     modulos,
+    strokes: bundle.strokes || {},
     modulo: (id) => modulos[id],
     stopItems,
     moduleItems,
@@ -71,5 +81,7 @@ export async function loadBundle(base = 'content') {
   const curriculo = await ler('curriculo.json');
   const arquivos = await Promise.all(curriculo.modulos.map((m) => ler(m.arquivo)));
   const modulos = Object.fromEntries(curriculo.modulos.map((m, i) => [m.id, arquivos[i]]));
-  return { curriculo, modulos, kana: await ler('kana.json') };
+  const kana = await ler('kana.json');
+  const strokes = await ler('strokes.json').catch(() => ({})); // sem traços → app segue sem escrita
+  return { curriculo, modulos, kana, strokes };
 }

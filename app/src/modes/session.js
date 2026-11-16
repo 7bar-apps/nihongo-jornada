@@ -4,9 +4,10 @@
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
 import { renderPrompt } from './fill-blank.js';
-import { ruby, escapeHtml } from '../ui/ruby.js';
+import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
+import { renderWrite } from '../ui/write-canvas.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -27,15 +28,17 @@ export function mountSession(container, { stopId }, deps) {
   const pool = [...itens.novos, ...itens.revisao];
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
-  const tituloParada = `${modulo.titulo} · ${stop.tipo === 'desafio' ? 'Desafio' : `Lição ${stop.indice + 1}`}`;
+  const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
+    : stop.tipo === 'escrita' ? 'Escrita'
+    : stop.tipo === 'palavras' ? 'Palavras'
+    : `Lição ${stop.indice + 1}`;
+  const tituloParada = `${modulo.titulo} · ${rotuloParada}`;
 
   // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
   const readingMap = {};
   for (const it of pool) {
     if (!ehKana(it) && it.kana) readingMap[it.kanji || it.kana] = it.kana;
   }
-  const rubyWord = (w) => ruby(w, readingMap[w]);
-
   // Opções viram cartões com desenho quando correspondem a uma palavra com emoji.
   // tipo: 'pt' (traduções), 'jp' (palavras em japonês) ou 'texto' (sem desenho).
   const porPt = {};
@@ -45,9 +48,13 @@ export function mountSession(container, { stopId }, deps) {
     porPt[it.pt] = it;
     porPalavra[it.kanji || it.kana] = it;
   }
+  const temKana = (s) => /[ぁ-ゖァ-ヺ]/.test(s);
   function preencherOpcao(botao, op, tipo) {
     const it = tipo === 'pt' ? porPt[op] : tipo === 'jp' ? porPalavra[op] : null;
-    const rotulo = tipo === 'jp' ? rubyWord(op) : escapeHtml(op);
+    // Opções em japonês revelam a leitura no hover; kana → romaji, kanji → furigana.
+    const rotulo = tipo === 'jp' ? leituraHint(op, { kana: readingMap[op] })
+      : tipo === 'texto' && temKana(op) ? leituraHint(op, {})
+      : escapeHtml(op);
     botao.dataset.valor = op;
     if (it && it.emoji) {
       botao.classList.add('com-figura');
@@ -100,7 +107,6 @@ export function mountSession(container, { stopId }, deps) {
         <div class="ensino-pt espiar oculto">${escapeHtml(correta)}</div>
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
-      <p class="sub ensino-instr">${kana ? 'Que som é este?' : 'Qual é a tradução?'} (toque no ${kana ? 'caractere' : 'kanji'} para espiar)</p>
       <div class="opcoes-grade duas" id="opcoes"></div>
       <div class="rodape-fixo oculto" id="cont"><button class="btn" id="continuar">Continuar →</button></div>`;
 
@@ -151,9 +157,25 @@ export function mountSession(container, { stopId }, deps) {
   let acertos = 0;
 
   function praticar() {
-    // Da lição, entram só os itens já vistos (inclui os recém-ensinados).
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
-    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), { length: LENGTH, apenas: vistos });
+    const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
+    const opts = { length: LENGTH, apenas: vistos };
+    if (stop.tipo === 'escrita') {
+      // Bolinha lateral: só desenhar os kana da lição.
+      opts.soEscrever = true;
+      opts.strokes = content.strokes;
+      opts.apenas = undefined;
+    } else if (stop.tipo === 'palavras') {
+      // Bolinha lateral: só as palavras (reconhecimento/vocabulário).
+    } else if (ehKanaMod) {
+      // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
+      opts.kanaLicao = true;
+      opts.length = 16;
+    } else {
+      // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
+      opts.strokes = content.strokes;
+    }
+    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     index = 0;
     acertos = 0;
     if (desafios.length === 0) return fim();
@@ -184,7 +206,15 @@ export function mountSession(container, { stopId }, deps) {
   function tela() {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
+    if (d.kind === 'escrever') return telaEscrever(d);
     return telaEscolha(d);
+  }
+
+  function telaEscrever(d) {
+    renderWrite(container, d, byId(d.itemId), {
+      cabecalho: cabecalho(),
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1300); },
+    });
   }
 
   function promptHtmlDe(d) {
@@ -195,20 +225,38 @@ export function mountSession(container, { stopId }, deps) {
     }
     let promptHtml;
     if (d.lado === 'jp-pt') {
+      // Enunciado é a palavra (kanji). Furigana no hover; romaji só se for kana.
       const it = byId(d.itemId);
-      promptHtml = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
+      promptHtml = leituraHint(d.prompt, { kana: it && it.kana });
     } else {
-      // reading (a leitura é a resposta), pt-jp e kana: sem furigana no enunciado
+      // reading (a leitura é a resposta), pt-jp e kana: sem dica (não entregar).
       promptHtml = escapeHtml(d.prompt);
     }
-    const grande = d.lado === 'kana-romaji' ? ' frase-kana' : '';
+    const grande = d.lado === 'kana-romaji' ? ' frase-kana'
+      : (d.lado === 'jp-pt' || d.lado === 'reading') ? ' frase-kanji' : '';
     return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 
+  // Ao responder, revela a leitura completa (furigana + romaji) e a tradução.
+  function reveladoHtml(d) {
+    const it = byId(d.itemId);
+    if (!it) return '';
+    const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
+    const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
+    const partes = [
+      kana ? `<span class="rev-kana">${escapeHtml(kana)}</span>` : '',
+      romaji ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
+      it.pt ? `<span class="rev-pt">${escapeHtml(it.pt)}</span>` : '',
+    ].filter(Boolean);
+    return partes.length ? partes.join('<span class="rev-sep">·</span>') : '';
+  }
+
   function telaEscolha(d) {
+    const rev = reveladoHtml(d);
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
+      ${rev ? `<div class="revelado oculto" id="revelado">${rev}</div>` : ''}
       <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
 
     const grade = container.querySelector('#opcoes');
@@ -233,7 +281,8 @@ export function mountSession(container, { stopId }, deps) {
           b.classList.add('erro');
           [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
         }
-        setTimeout(proximo, correct ? 650 : 1100);
+        container.querySelector('#revelado')?.classList.remove('oculto');
+        setTimeout(proximo, correct ? 1300 : 2000);
       });
       grade.appendChild(b);
     });

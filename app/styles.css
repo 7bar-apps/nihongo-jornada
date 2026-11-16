@@ -201,6 +201,8 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 
 .trilha { stroke: var(--trilha); stroke-width: 12; stroke-linecap: round; }
 .trilha-ramo { stroke-width: 6; stroke-dasharray: 1 13; }
+.trilha-lateral { stroke: #d8c9a4; stroke-width: 6; stroke-dasharray: none; }
+.no-texto-lat { font-size: 15px; font-weight: 400; }
 .trilha-feita { stroke: var(--trilha-feita); }
 
 .no { cursor: pointer; outline: none; }
@@ -224,6 +226,8 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 .sam-elmo { fill: #b3261e; } .sam-aba { fill: #7f1a14; } .sam-chifre { fill: #e3a008; }
 .sam-lamina { stroke: #9aa5b1; stroke-width: 2.4; stroke-linecap: round; }
 .sam-cabo { stroke: #3b2f2f; stroke-width: 3.2; stroke-linecap: round; }
+.gei-kimono { fill: #c23b6a; } .gei-obi { fill: #e3a008; } .gei-cabelo { fill: #2a2622; }
+.gei-flor { fill: #f2c200; } .gei-boca { fill: none; stroke: #b3261e; stroke-width: 1.4; stroke-linecap: round; }
 
 .dec { opacity: 0.85; }
 .dec-parede { fill: #f3ead7; } .dec-telhado { fill: #8b5a3c; } .dec-porta { fill: #6b4630; }
@@ -340,3 +344,95 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
 .opcoes-kana .opcao { min-height: 76px; }
 .opcoes-kana .opcao .opcao-rotulo { font-size: 2.4rem; font-weight: 500; line-height: 1.2; }
+
+/* Romaji no hover/toque: balão com a leitura em letras latinas. */
+.romaji-hint { position: relative; border-bottom: 1px dotted currentColor; cursor: help; }
+.romaji-hint::after {
+  content: attr(data-romaji);
+  position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, -5px);
+  background: #1f2430; color: #fff; font-size: 0.72em; line-height: 1.2; white-space: nowrap;
+  padding: 3px 8px; border-radius: 7px; box-shadow: 0 2px 10px rgba(0,0,0,.28);
+  opacity: 0; pointer-events: none; transition: opacity .12s ease; z-index: 30;
+}
+.romaji-hint:hover::after, .romaji-hint:focus::after, .romaji-hint.mostrar::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .romaji-hint::after { transition: none; } }
+
+/* Revelar leitura no hover/toque: kana→romaji, kanji→furigana (legível). */
+.leitura-hint { position: relative; border-bottom: 1px dotted currentColor; cursor: help; }
+.leitura-hint::after {
+  content: attr(data-hint);
+  position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, -6px);
+  background: #1f2430; color: #fff; line-height: 1.25; white-space: nowrap;
+  padding: 4px 10px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,.28);
+  opacity: 0; pointer-events: none; transition: opacity .12s ease; z-index: 30;
+}
+.leitura-romaji::after { font-size: 0.85rem; }
+.leitura-furi::after { font-size: 1.15rem; font-weight: 600; }
+.leitura-hint:hover::after, .leitura-hint:focus::after, .leitura-hint.mostrar::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .leitura-hint::after { transition: none; } }
+
+/* Enunciado com kanji um pouco maior (leitura/tradução). */
+.frase-kanji { font-size: 2.6rem; }
+
+/* Bloco revelado após responder: mesma pauta do card de ensino (leitura em azul). */
+.revelado {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: baseline;
+  margin: 0.1rem 0 0.6rem; font-size: 1.4rem; font-weight: 600;
+}
+.revelado .rev-kana { color: var(--fg); }
+.revelado .rev-romaji { color: var(--brand); }
+.revelado .rev-pt { font-weight: 700; color: var(--fg); }
+.revelado .rev-sep { color: var(--muted); font-weight: 400; }
+
+/* Foco de teclado nas opções. */
+.opcao.focado { outline: 3px solid var(--brand); outline-offset: 2px; }
+
+/* Escrita de kanji (traçar/completar). */
+.escrita { text-align: center; }
+.escrita-dica { font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }
+.escrita-kanji { font-size: 1.6rem; font-weight: 700; margin-right: 0.3rem; }
+.escrita-area {
+  width: min(78vw, 300px); height: auto; aspect-ratio: 1 / 1; display: block; margin: 0.4rem auto;
+  background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08);
+  touch-action: none; -webkit-user-select: none; user-select: none;
+}
+.escrita-moldura { fill: none; stroke: #e3e6ea; stroke-width: 1.5; }
+.escrita-grade { stroke: #eef0f3; stroke-width: 1; stroke-dasharray: 4 4; }
+.escrita-fantasma { fill: none; stroke: #d7dbe0; stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-alvo { fill: none; stroke: #bcd3ef; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-feito { fill: none; stroke: #2b2b33; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-vivo { fill: none; stroke: #1f7a4d; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.escrita-numero { fill: #c58a06; font-size: 7px; font-weight: 700; }
+.escrita-acoes { margin-top: 0.3rem; }
+.escrita-leitura { margin: 0.3rem 0 0; font-size: 1.6rem; font-weight: 700; color: var(--brand); }
+
+/* Telas de conta (entrar/cadastrar/recuperar). */
+.auth { max-width: 360px; margin: 1.2rem auto; padding: 0 16px; text-align: center; }
+.auth-titulo { font-size: 1.5rem; margin: 0.4rem 0 1rem; }
+.auth-google { width: 100%; }
+.auth-ou { display: flex; align-items: center; gap: 10px; color: var(--muted); margin: 0.9rem 0; font-size: 0.85rem; }
+.auth-ou::before, .auth-ou::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+.auth-form { display: flex; flex-direction: column; gap: 0.7rem; text-align: left; }
+.auth-campo { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+.auth-campo input { padding: 11px 12px; font-size: 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); }
+.auth-form .btn { margin-top: 0.3rem; }
+.auth-msg { margin: 0.8rem 0 0; color: var(--muted); font-size: 0.95rem; }
+.auth-erro { color: var(--err); }
+.auth-links { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+.auth-links a { color: var(--brand); font-size: 0.9rem; }
+
+/* Escolha de personagem (samurai/geisha). */
+.escolha { max-width: 420px; margin: 1rem auto; padding: 0 16px; text-align: center; }
+.escolha-grade { display: flex; gap: 1rem; justify-content: center; margin-top: 1.2rem; }
+.escolha-card { flex: 1; max-width: 170px; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 1rem 0.6rem; border: 2px solid var(--line); border-radius: 16px; background: var(--card); cursor: pointer; font-size: 1.1rem; font-weight: 700; color: var(--fg); }
+.escolha-card:hover, .escolha-card:focus { border-color: var(--brand); }
+.escolha-svg { width: 92px; height: 120px; }
+@media (prefers-color-scheme: dark) {
+  .escrita-area { background: #15181d; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+  .escrita-moldura { stroke: #2b313a; }
+  .escrita-grade { stroke: #23272e; }
+  .escrita-fantasma { stroke: #3a414b; }
+  .escrita-alvo { stroke: #3d5f86; }
+  .escrita-feito { stroke: #e8eaee; }
+  .escrita-vivo { stroke: #37c07e; }
+}

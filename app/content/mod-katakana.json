@@ -3,50 +3,39 @@
   "fonte": "kana",
   "tipoKana": "katakana",
   "licoes": [
-    {
-      "id": "katakana-1",
-      "titulo": "Vogais e linhas K, S, T",
-      "grupos": [
-        "vogais",
-        "k",
-        "s",
-        "t"
-      ]
-    },
-    {
-      "id": "katakana-2",
-      "titulo": "Linhas N, H, M, Y, R, W e ん",
-      "grupos": [
-        "n",
-        "h",
-        "m",
-        "y",
-        "r",
-        "w",
-        "n-final"
-      ]
-    },
-    {
-      "id": "katakana-3",
-      "titulo": "Sons sonoros e combinações",
-      "grupos": [
-        "g",
-        "z",
-        "d",
-        "b",
-        "p",
-        "ky",
-        "sh",
-        "ch",
-        "ny",
-        "hy",
-        "my",
-        "ry",
-        "gy",
-        "j",
-        "by",
-        "py"
-      ]
-    }
+    { "id": "katakana-1", "titulo": "Vogais ア イ ウ エ オ", "grupos": ["vogais"], "palavras": [] },
+    { "id": "katakana-2", "titulo": "Linha K カ キ ク ケ コ", "grupos": ["k"], "palavras": [] },
+    { "id": "katakana-3", "titulo": "Linha S サ シ ス セ ソ", "grupos": ["s"], "palavras": ["wk-aisu"] },
+    { "id": "katakana-4", "titulo": "Linha T タ チ ツ テ ト", "grupos": ["t"], "palavras": ["wk-tesuto", "wk-kooto"] },
+    { "id": "katakana-5", "titulo": "Linha N ナ ニ ヌ ネ ノ", "grupos": ["n"], "palavras": ["wk-tenisu", "wk-nooto"] },
+    { "id": "katakana-6", "titulo": "Linha H ハ ヒ フ ヘ ホ", "grupos": ["h"], "palavras": ["wk-koohii"] },
+    { "id": "katakana-7", "titulo": "Linha M マ ミ ム メ モ", "grupos": ["m"], "palavras": ["wk-memo"] },
+    { "id": "katakana-8", "titulo": "Linha Y ヤ ユ ヨ", "grupos": ["y"], "palavras": [] },
+    { "id": "katakana-9", "titulo": "Linha R ラ リ ル レ ロ", "grupos": ["r"], "palavras": ["wk-kamera"] },
+    { "id": "katakana-10", "titulo": "W e ン ワ ヲ ン", "grupos": ["w", "n-final"], "palavras": ["wk-remon"] },
+    { "id": "katakana-11", "titulo": "Linha G ガ ギ グ ゲ ゴ", "grupos": ["g"], "palavras": ["wk-geemu"] },
+    { "id": "katakana-12", "titulo": "Linha Z ザ ジ ズ ゼ ゾ", "grupos": ["z"], "palavras": [] },
+    { "id": "katakana-13", "titulo": "Linha D ダ ヂ ヅ デ ド", "grupos": ["d"], "palavras": [] },
+    { "id": "katakana-14", "titulo": "B e P バ… パ…", "grupos": ["b", "p"], "palavras": ["wk-terebi", "wk-pan", "wk-banana"] },
+    { "id": "katakana-15", "titulo": "Combinações シャ ジュ キャ…", "grupos": ["ky", "gy", "sh", "j"], "palavras": ["wk-shatsu", "wk-juusu"] },
+    { "id": "katakana-16", "titulo": "Combinações チョ ニャ リョ…", "grupos": ["ch", "ny", "hy", "my", "ry", "by", "py"], "palavras": ["wk-choko"] }
+  ],
+  "vocab": [
+    { "id": "wk-aisu", "kana": "アイス", "romaji": "aisu", "pt": "sorvete", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍦" },
+    { "id": "wk-tesuto", "kana": "テスト", "romaji": "tesuto", "pt": "prova / teste", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📝" },
+    { "id": "wk-tenisu", "kana": "テニス", "romaji": "tenisu", "pt": "tênis", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🎾" },
+    { "id": "wk-nooto", "kana": "ノート", "romaji": "nooto", "pt": "caderno", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📓" },
+    { "id": "wk-kooto", "kana": "コート", "romaji": "kooto", "pt": "casaco", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🧥" },
+    { "id": "wk-koohii", "kana": "コーヒー", "romaji": "koohii", "pt": "café", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "☕" },
+    { "id": "wk-memo", "kana": "メモ", "romaji": "memo", "pt": "anotação", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🗒️" },
+    { "id": "wk-kamera", "kana": "カメラ", "romaji": "kamera", "pt": "câmera", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📷" },
+    { "id": "wk-remon", "kana": "レモン", "romaji": "remon", "pt": "limão", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍋" },
+    { "id": "wk-terebi", "kana": "テレビ", "romaji": "terebi", "pt": "televisão", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📺" },
+    { "id": "wk-pan", "kana": "パン", "romaji": "pan", "pt": "pão", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍞" },
+    { "id": "wk-geemu", "kana": "ゲーム", "romaji": "geemu", "pt": "jogo", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🎮" },
+    { "id": "wk-banana", "kana": "バナナ", "romaji": "banana", "pt": "banana", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍌" },
+    { "id": "wk-shatsu", "kana": "シャツ", "romaji": "shatsu", "pt": "camisa", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "👕" },
+    { "id": "wk-juusu", "kana": "ジュース", "romaji": "juusu", "pt": "suco", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🧃" },
+    { "id": "wk-choko", "kana": "チョコ", "romaji": "choko", "pt": "chocolate", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍫" }
   ]
 }

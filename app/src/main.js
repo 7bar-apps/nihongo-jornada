@@ -5,6 +5,7 @@ import { createRouter } from './router.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { emptyProgress } from './progress.js';
 import { listStops } from './engine/journey.js';
+import { mergeProgress } from './engine/merge-progress.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
@@ -12,24 +13,66 @@ import { mountStats } from './ui/stats.js';
 
 const app = document.getElementById('app');
 
+// Romaji/leitura no toque (celular): tocar num hint abre/fecha o balão; tocar
+// fora fecha. Delegado no #app, que persiste entre as telas.
+app.addEventListener('click', (e) => {
+  const alvo = e.target.closest('.romaji-hint, .leitura-hint');
+  for (const el of app.querySelectorAll('.romaji-hint.mostrar, .leitura-hint.mostrar')) {
+    if (el !== alvo) el.classList.remove('mostrar');
+  }
+  if (alvo) alvo.classList.toggle('mostrar');
+});
+
+// Teclado nas telas de opções: setas movem o foco entre as respostas; Enter
+// responde; com a pergunta já respondida, Enter aciona "Continuar" (quando há).
+document.addEventListener('keydown', (e) => {
+  const grade = app.querySelector('#opcoes');
+  if (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) && grade) {
+    const ops = [...grade.querySelectorAll('.opcao')];
+    if (!ops.length) return;
+    let i = ops.findIndex((o) => o.classList.contains('focado'));
+    if (i < 0) i = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? ops.length - 1 : 0;
+    else i = (i + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1) + ops.length) % ops.length;
+    ops.forEach((o, k) => o.classList.toggle('focado', k === i));
+    e.preventDefault();
+    return;
+  }
+  if (e.key === 'Enter') {
+    if (grade && !grade.dataset.respondido) {
+      const foc = grade.querySelector('.opcao.focado');
+      if (foc) { foc.click(); e.preventDefault(); return; }
+    }
+    const cont = app.querySelector('#continuar');
+    if (cont && cont.offsetParent !== null) { cont.click(); e.preventDefault(); }
+  }
+});
+
 // Estado global simples da sessão.
 const ctx = {
   content: null, // índice do currículo (indexContent)
   stops: [], // todas as paradas da jornada
   progress: null, // ProgressState
-  async save() {
-    await saveProgress(this.progress);
-  },
+  user: null, // usuário logado (ou null = visitante)
+  personagem: null, // 'samurai' | 'geisha' | null
+  save() { return salvar(); },
 };
+
+// Onde o progresso é gravado. Visitante → IndexedDB; logado → nuvem (trocado ao logar).
+let salvar = async () => { await saveProgress(ctx.progress); };
 
 const deps = { ctx, go: (path) => (location.hash = '#' + path) };
 
 function render(handler, params) {
+  const rota = location.hash.replace(/^#/, '') || '/';
+  // Logado mas ainda sem personagem → a escolha vem antes de qualquer tela.
+  if (ctx.user && !ctx.personagem && rota !== '/personagem') {
+    location.hash = '#/personagem';
+    return;
+  }
   app.className = '';
   app.innerHTML = '';
   window.scrollTo(0, 0);
   // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
-  const rota = location.hash.replace(/^#/, '');
   document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
 }
@@ -47,10 +90,54 @@ async function boot() {
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
+      // Tela de conta carregada sob demanda (não pesa no boot nem depende do CDN).
+      { pattern: '/entrar', handler: (c, p, d) =>
+        import('./ui/auth-screen.js')
+          .then((m) => m.mountAuth(c, p, d))
+          .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
+      { pattern: '/personagem', handler: (c, p, d) =>
+        import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
     ],
     { render }
   );
   router.start();
+
+  // Nuvem (opcional e sob demanda): ao logar, migra o progresso local para a conta
+  // e passa a salvar na nuvem; ao sair, volta a salvar no aparelho (visitante).
+  import('./auth/session.js').then(({ onSession }) => {
+    let sincronizado = null;
+    let antesUid = null;
+    onSession(async (user) => {
+      const uid = user ? user.id : null;
+      ctx.user = user || null;
+      if (user && sincronizado !== uid) {
+        sincronizado = uid;
+        try {
+          const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
+          const nuvem = await carregarNuvem(uid);
+          ctx.progress = mergeProgress(ctx.progress, nuvem);
+          await salvarNuvem(uid, ctx.progress);
+          let t;
+          salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
+          const { carregarPerfil } = await import('./auth/profile.js');
+          const perfil = await carregarPerfil(uid);
+          ctx.personagem = perfil.personagem || null;
+        } catch (e) {
+          console.warn('nuvem indisponível:', e && e.message);
+        }
+      } else if (!user) {
+        sincronizado = null;
+        ctx.personagem = null;
+        salvar = async () => { await saveProgress(ctx.progress); };
+      }
+      const mudou = uid !== antesUid;
+      antesUid = uid;
+      if (!mudou) return;
+      // Re-renderiza a rota atual; o guard em render() leva à escolha de
+      // personagem quando está logado e ainda não escolheu.
+      router.start();
+    });
+  }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
 
 if ('serviceWorker' in navigator) {
