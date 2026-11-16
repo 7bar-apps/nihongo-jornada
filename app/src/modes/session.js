@@ -175,6 +175,7 @@ export function mountSession(container, { stopId }, deps) {
       // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
       opts.kanaLicao = true;
       opts.length = 16;
+      opts.strokes = content.strokes;
     } else {
       // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
       opts.strokes = content.strokes;
@@ -211,7 +212,58 @@ export function mountSession(container, { stopId }, deps) {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     if (d.kind === 'escrever') return telaEscrever(d);
+    if (d.kind === 'pares') return telaPares(d);
     return telaEscolha(d);
+  }
+
+  // Ligar pares: toca um item da esquerda e o par na direita. Acertou, os dois
+  // ficam verdes; errou, piscam em vermelho. Conta como acerto se não errar nenhum.
+  function telaPares(d) {
+    const porId = Object.fromEntries(d.pares.map((p) => [p.id, p]));
+    const botao = (id, lado) => {
+      const txt = porId[id][lado];
+      const jp = /[぀-ヿ一-鿿]/.test(txt);
+      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${escapeHtml(txt)}</button>`;
+    };
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="enunciado"><div class="pergunta">Ligue os pares</div></div>
+      <div class="pares">
+        <div class="pares-col">${d.esquerda.map((id) => botao(id, 'esq')).join('')}</div>
+        <div class="pares-col">${d.direita.map((id) => botao(id, 'dir')).join('')}</div>
+      </div>`;
+    const erros = {};
+    let sel = null;
+    let feitos = 0;
+    container.querySelectorAll('.par-item').forEach((b) => b.addEventListener('click', () => {
+      if (b.disabled) return;
+      if (!sel || sel.dataset.lado === b.dataset.lado) {
+        sel?.classList.remove('par-sel');
+        sel = b;
+        b.classList.add('par-sel');
+        if (b.dataset.lado === 'esq' && /[぀-ヿ]/.test(b.textContent)) falarJa(b.textContent);
+        return;
+      }
+      const a = sel; sel = null;
+      a.classList.remove('par-sel');
+      if (a.dataset.id === b.dataset.id) {
+        [a, b].forEach((x) => { x.classList.add('par-ok'); x.disabled = true; });
+        feitos += 1;
+        if (feitos === d.pares.length) {
+          let total = 0;
+          for (const p of d.pares) {
+            total += erros[p.id] || 0;
+            salvar(recordResult(deps.ctx.progress, p.id, !erros[p.id], Date.now()));
+          }
+          if (total === 0) acertos += 1;
+          setTimeout(proximo, 700);
+        }
+      } else {
+        const id = a.dataset.lado === 'esq' ? a.dataset.id : b.dataset.id;
+        erros[id] = (erros[id] || 0) + 1;
+        [a, b].forEach((x) => { x.classList.add('par-erro'); setTimeout(() => x.classList.remove('par-erro'), 450); });
+      }
+    }));
   }
 
   function telaEscrever(d) {
