@@ -1,0 +1,454 @@
+{
+  "id": "n4-noticias",
+  "licoes": [
+    {
+      "id": "n4-noticias-1",
+      "titulo": "Notícias",
+      "vocab": [
+        "not-shinbun",
+        "not-kiji",
+        "not-jiken",
+        "not-hannin",
+        "not-dorobou",
+        "not-seiji",
+        "not-keizai",
+        "not-shakai",
+        "not-sekai",
+        "not-jinkou"
+      ],
+      "frases": [
+        "not-frase-1"
+      ]
+    },
+    {
+      "id": "n4-noticias-2",
+      "titulo": "Fatos",
+      "vocab": [
+        "not-genin",
+        "not-kekka",
+        "not-riyuu",
+        "not-chousa",
+        "not-happyou",
+        "not-iken",
+        "not-higai",
+        "not-kaji",
+        "not-sensou",
+        "not-heiwa"
+      ],
+      "frases": [
+        "not-frase-2"
+      ]
+    },
+    {
+      "id": "n4-noticias-3",
+      "titulo": "Verbos",
+      "vocab": [
+        "not-nusumu",
+        "not-tsukamaeru",
+        "not-okoru",
+        "not-kowasareru",
+        "not-tateru",
+        "not-erabu",
+        "not-tsutaeru",
+        "not-shiraseru",
+        "not-chuuisuru",
+        "not-hakkensuru"
+      ],
+      "frases": [
+        "not-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "not-shinbun",
+      "kanji": "新聞",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "pt": "jornal",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "not-kiji",
+      "kanji": "記事",
+      "kana": "きじ",
+      "romaji": "kiji",
+      "pt": "artigo / matéria",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-jiken",
+      "kanji": "事件",
+      "kana": "じけん",
+      "romaji": "jiken",
+      "pt": "incidente / caso",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-hannin",
+      "kanji": "犯人",
+      "kana": "はんにん",
+      "romaji": "hannin",
+      "pt": "criminoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-dorobou",
+      "kanji": "泥棒",
+      "kana": "どろぼう",
+      "romaji": "dorobou",
+      "pt": "ladrão",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-seiji",
+      "kanji": "政治",
+      "kana": "せいじ",
+      "romaji": "seiji",
+      "pt": "política",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-keizai",
+      "kanji": "経済",
+      "kana": "けいざい",
+      "romaji": "keizai",
+      "pt": "economia",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-shakai",
+      "kanji": "社会",
+      "kana": "しゃかい",
+      "romaji": "shakai",
+      "pt": "sociedade",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-sekai",
+      "kanji": "世界",
+      "kana": "せかい",
+      "romaji": "sekai",
+      "pt": "mundo",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": "not-jinkou",
+      "kanji": "人口",
+      "kana": "じんこう",
+      "romaji": "jinkou",
+      "pt": "população",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-genin",
+      "kanji": "原因",
+      "kana": "げんいん",
+      "romaji": "genin",
+      "pt": "causa",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-kekka",
+      "kanji": "結果",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-riyuu",
+      "kanji": "理由",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-chousa",
+      "kanji": "調査",
+      "kana": "ちょうさ",
+      "romaji": "chousa",
+      "pt": "investigação / pesquisa",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-happyou",
+      "kanji": "発表",
+      "kana": "はっぴょう",
+      "romaji": "happyou",
+      "pt": "anúncio / divulgação",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-iken",
+      "kanji": "意見",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-higai",
+      "kanji": "被害",
+      "kana": "ひがい",
+      "romaji": "higai",
+      "pt": "dano / prejuízo",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-kaji",
+      "kanji": "火事",
+      "kana": "かじ",
+      "romaji": "kaji",
+      "pt": "incêndio",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "not-sensou",
+      "kanji": "戦争",
+      "kana": "せんそう",
+      "romaji": "sensou",
+      "pt": "guerra",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-heiwa",
+      "kanji": "平和",
+      "kana": "へいわ",
+      "romaji": "heiwa",
+      "pt": "paz",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ],
+      "emoji": "🕊️"
+    },
+    {
+      "id": "not-nusumu",
+      "kanji": "盗む",
+      "kana": "ぬすむ",
+      "romaji": "nusumu",
+      "pt": "roubar",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-tsukamaeru",
+      "kanji": "捕まえる",
+      "kana": "つかまえる",
+      "romaji": "tsukamaeru",
+      "pt": "capturar / prender",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-okoru",
+      "kanji": "起こる",
+      "kana": "おこる",
+      "romaji": "okoru",
+      "pt": "acontecer",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-kowasareru",
+      "kanji": "壊される",
+      "kana": "こわされる",
+      "romaji": "kowasareru",
+      "pt": "ser destruído",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-tateru",
+      "kanji": "建てる",
+      "kana": "たてる",
+      "romaji": "tateru",
+      "pt": "construir",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-erabu",
+      "kanji": "選ぶ",
+      "kana": "えらぶ",
+      "romaji": "erabu",
+      "pt": "eleger / escolher",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-tsutaeru",
+      "kanji": "伝える",
+      "kana": "つたえる",
+      "romaji": "tsutaeru",
+      "pt": "transmitir / comunicar",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-shiraseru",
+      "kanji": "知らせる",
+      "kana": "しらせる",
+      "romaji": "shiraseru",
+      "pt": "avisar",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-chuuisuru",
+      "kanji": "注意する",
+      "kana": "ちゅういする",
+      "romaji": "chuuisuru",
+      "pt": "alertar / tomar cuidado",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    },
+    {
+      "id": "not-hakkensuru",
+      "kanji": "発見する",
+      "kana": "はっけんする",
+      "romaji": "hakkensuru",
+      "pt": "descobrir",
+      "nivel": "N4",
+      "tags": [
+        "n4-noticias"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "not-frase-1",
+      "template": "電車で財布を{0}。",
+      "furigana": "電車（でんしゃ）で財布（さいふ）を{0}。",
+      "resposta": "盗まれました",
+      "opcoes": [
+        "盗まない",
+        "盗みました",
+        "盗まれました",
+        "盗んで"
+      ],
+      "pt": "Roubaram minha carteira no trem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "not-frase-2",
+      "template": "犯人は警察に{0}。",
+      "furigana": "犯人（はんにん）は警察（けいさつ）に{0}。",
+      "resposta": "捕まえられました",
+      "opcoes": [
+        "捕まえない",
+        "捕まえられました",
+        "捕まえて",
+        "捕まえました"
+      ],
+      "pt": "O criminoso foi preso pela polícia.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "not-frase-3",
+      "template": "この寺は六百年前に{0}。",
+      "furigana": "この寺（てら）は六百年前（ろっぴゃくねんまえ）に{0}。",
+      "resposta": "建てられました",
+      "opcoes": [
+        "建てられました",
+        "建てました",
+        "建てて",
+        "建てない"
+      ],
+      "pt": "Este templo foi construído há 600 anos.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "Voz passiva ～られる",
+    "explicacao_pt": "Grupo 2: る → られる (見る → 見られる). Grupo 1: u → a + れる (書く → 書かれる, 盗む → 盗まれる, 言う → 言われる). する → される, 来る → こられる. Quem sofre a ação é o sujeito (は/が) e quem faz leva に: 私は先生に褒められました (fui elogiado pelo professor). Também expressa incômodo: 雨に降られた (peguei chuva).",
+    "exemplos": [
+      "not-frase-1",
+      "not-frase-2",
+      "not-frase-3"
+    ]
+  }
+}
