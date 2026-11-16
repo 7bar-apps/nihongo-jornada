@@ -128,6 +128,18 @@ async function boot() {
     ],
     { render }
   );
+  // Volta do login com Google: o token vem no endereço (#access_token=…). O
+  // Supabase precisa lê-lo ANTES de o roteador trocar o endereço por #/, senão
+  // o login se perde. Então, nesse caso, espera o Supabase processar primeiro.
+  if (/access_token=|refresh_token=|error_description=/.test(location.hash)) {
+    try {
+      const { getSupabase } = await import('./auth/supabase.js');
+      await getSupabase().auth.getSession();
+    } catch { /* sem conexão: segue como visitante */ }
+    if (/access_token=|refresh_token=|error_description=/.test(location.hash)) {
+      history.replaceState(null, '', location.pathname + '#/');
+    }
+  }
   router.start();
 
   // Nuvem (opcional e sob demanda): ao logar, migra o progresso local para a conta
