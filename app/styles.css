@@ -351,6 +351,16 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
 .opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
 .opcoes-kana .opcao { min-height: 76px; }
+.pares { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+.pares-col { display: flex; flex-direction: column; gap: 10px; }
+.par-item { min-height: 56px; padding: 10px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+.par-item.par-jp { font-size: 1.6rem; font-weight: 500; }
+.par-item:hover:not(:disabled) { border-color: var(--brand); }
+.par-item.par-sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.par-item.par-ok { border-color: #2f9e44; background: color-mix(in srgb, #2f9e44 14%, var(--card)); opacity: 0.55; cursor: default; }
+.par-item.par-erro { border-color: #d64545; animation: par-tremer 0.35s; }
+@keyframes par-tremer { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .par-item.par-erro { animation: none; } }
 .opcao .rotulo-jp { font-size: 1.9rem; font-weight: 600; line-height: 1.3; }
 .opcao.com-figura .rotulo-jp { font-size: 1.7rem; }
 .opcao:not(.com-figura) .opcao-rotulo.rotulo-jp { font-size: 2rem; font-weight: 600; }

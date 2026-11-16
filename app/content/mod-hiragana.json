@@ -3,73 +3,1578 @@
   "fonte": "kana",
   "tipoKana": "hiragana",
   "licoes": [
-    { "id": "hiragana-1", "titulo": "Vogais あ い う え お", "grupos": ["vogais"], "palavras": ["wh-ai", "wh-ie", "wh-ao", "wh-ue"] },
-    { "id": "hiragana-2", "titulo": "Linha K か き く け こ", "grupos": ["k"], "palavras": ["wh-kao", "wh-kiku", "wh-aki", "wh-koe", "wh-ike"] },
-    { "id": "hiragana-3", "titulo": "Linha S さ し す せ そ", "grupos": ["s"], "palavras": ["wh-sushi", "wh-asa", "wh-uso", "wh-isu", "wh-sekai"] },
-    { "id": "hiragana-4", "titulo": "Linha T た ち つ て と", "grupos": ["t"], "palavras": ["wh-te", "wh-tako", "wh-tsuki", "wh-toshi", "wh-tokei"] },
-    { "id": "hiragana-5", "titulo": "Linha N な に ぬ ね の", "grupos": ["n"], "palavras": ["wh-nani", "wh-neko", "wh-inu", "wh-natsu", "wh-niku"] },
-    { "id": "hiragana-6", "titulo": "Linha H は ひ ふ へ ほ", "grupos": ["h"], "palavras": ["wh-hana", "wh-hoshi", "wh-fune", "wh-hito", "wh-hako"] },
-    { "id": "hiragana-7", "titulo": "Linha M ま み む め も", "grupos": ["m"], "palavras": ["wh-mimi", "wh-ame", "wh-momo"] },
-    { "id": "hiragana-8", "titulo": "Linha Y や ゆ よ", "grupos": ["y"], "palavras": ["wh-yama", "wh-yume"] },
-    { "id": "hiragana-9", "titulo": "Linha R ら り る れ ろ", "grupos": ["r"], "palavras": ["wh-saru", "wh-tori", "wh-yoru", "wh-kuruma"] },
-    { "id": "hiragana-10", "titulo": "W e ん わ を ん", "grupos": ["w", "n-final"], "palavras": ["wh-hon", "wh-watashi"] },
-    { "id": "hiragana-11", "titulo": "Linha G が ぎ ぐ げ ご", "grupos": ["g"], "palavras": ["wh-gakkou"] },
-    { "id": "hiragana-12", "titulo": "Linha Z ざ じ ず ぜ ぞ", "grupos": ["z"], "palavras": ["wh-mizu"] },
-    { "id": "hiragana-13", "titulo": "Linha D だ ぢ づ で ど", "grupos": ["d"], "palavras": ["wh-denwa"] },
-    { "id": "hiragana-14", "titulo": "B e P ば… ぱ…", "grupos": ["b", "p"], "palavras": ["wh-kaban", "wh-buta"] },
-    { "id": "hiragana-15", "titulo": "Combinações きゃ しゃ じゃ…", "grupos": ["ky", "gy", "sh", "j"], "palavras": ["wh-kyou", "wh-densha", "wh-toukyou", "wh-shashin"] },
-    { "id": "hiragana-16", "titulo": "Combinações ちゃ にゃ りょ…", "grupos": ["ch", "ny", "hy", "my", "ry", "by", "py"], "palavras": ["wh-ryokou"] }
+    {
+      "id": "hiragana-1",
+      "titulo": "Vogais あ い う え お",
+      "grupos": [
+        "vogais"
+      ],
+      "palavras": [
+        "wh-ai",
+        "wh-ie",
+        "wh-ao",
+        "wh-ue",
+        "wh-ii",
+        "wh-aoi"
+      ]
+    },
+    {
+      "id": "hiragana-2",
+      "titulo": "Linha K か き く け こ",
+      "grupos": [
+        "k"
+      ],
+      "palavras": [
+        "wh-kao",
+        "wh-kiku",
+        "wh-aki",
+        "wh-koe",
+        "wh-ike",
+        "wh-iku",
+        "wh-kaku",
+        "wh-koi",
+        "wh-eki",
+        "wh-ookii"
+      ]
+    },
+    {
+      "id": "hiragana-3",
+      "titulo": "Linha S さ し す せ そ",
+      "grupos": [
+        "s"
+      ],
+      "palavras": [
+        "wh-sushi",
+        "wh-asa",
+        "wh-uso",
+        "wh-isu",
+        "wh-sekai",
+        "wh-suki",
+        "wh-shio",
+        "wh-kasa",
+        "wh-ashi"
+      ]
+    },
+    {
+      "id": "hiragana-4",
+      "titulo": "Linha T た ち つ て と",
+      "grupos": [
+        "t"
+      ],
+      "palavras": [
+        "wh-te",
+        "wh-tako",
+        "wh-tsuki",
+        "wh-toshi",
+        "wh-tokei",
+        "wh-takai",
+        "wh-chikai",
+        "wh-soto",
+        "wh-kutsu",
+        "wh-atsui"
+      ]
+    },
+    {
+      "id": "hiragana-5",
+      "titulo": "Linha N な に ぬ ね の",
+      "grupos": [
+        "n"
+      ],
+      "palavras": [
+        "wh-nani",
+        "wh-neko",
+        "wh-inu",
+        "wh-natsu",
+        "wh-niku",
+        "wh-naka",
+        "wh-okane",
+        "wh-ani",
+        "wh-kinoko"
+      ]
+    },
+    {
+      "id": "hiragana-6",
+      "titulo": "Linha H は ひ ふ へ ほ",
+      "grupos": [
+        "h"
+      ],
+      "palavras": [
+        "wh-hana",
+        "wh-hoshi",
+        "wh-fune",
+        "wh-hito",
+        "wh-hako",
+        "wh-hikouki",
+        "wh-fuku",
+        "wh-hashi",
+        "wh-heso"
+      ]
+    },
+    {
+      "id": "hiragana-7",
+      "titulo": "Linha M ま み む め も",
+      "grupos": [
+        "m"
+      ],
+      "palavras": [
+        "wh-mimi",
+        "wh-ame",
+        "wh-momo",
+        "wh-mise",
+        "wh-mushi",
+        "wh-kami",
+        "wh-umi",
+        "wh-samui"
+      ]
+    },
+    {
+      "id": "hiragana-8",
+      "titulo": "Linha Y や ゆ よ",
+      "grupos": [
+        "y"
+      ],
+      "palavras": [
+        "wh-yama",
+        "wh-yume",
+        "wh-yuki",
+        "wh-yasumi",
+        "wh-heya",
+        "wh-yasai"
+      ]
+    },
+    {
+      "id": "hiragana-9",
+      "titulo": "Linha R ら り る れ ろ",
+      "grupos": [
+        "r"
+      ],
+      "palavras": [
+        "wh-saru",
+        "wh-tori",
+        "wh-yoru",
+        "wh-kuruma",
+        "wh-iro",
+        "wh-kusuri",
+        "wh-hare",
+        "wh-karai",
+        "wh-shiroi"
+      ]
+    },
+    {
+      "id": "hiragana-10",
+      "titulo": "W e ん わ を ん",
+      "grupos": [
+        "w",
+        "n-final"
+      ],
+      "palavras": [
+        "wh-hon",
+        "wh-watashi",
+        "wh-kawa",
+        "wh-niwa",
+        "wh-mikan",
+        "wh-sensei",
+        "wh-wakai"
+      ]
+    },
+    {
+      "id": "hiragana-11",
+      "titulo": "Linha G が ぎ ぐ げ ご",
+      "grupos": [
+        "g"
+      ],
+      "palavras": [
+        "wh-gakkou",
+        "wh-kagi",
+        "wh-gohan",
+        "wh-megane",
+        "wh-eiga",
+        "wh-ginkou"
+      ]
+    },
+    {
+      "id": "hiragana-12",
+      "titulo": "Linha Z ざ じ ず ぜ ぞ",
+      "grupos": [
+        "z"
+      ],
+      "palavras": [
+        "wh-mizu",
+        "wh-chizu",
+        "wh-kaze",
+        "wh-zou",
+        "wh-jikan"
+      ]
+    },
+    {
+      "id": "hiragana-13",
+      "titulo": "Linha D だ ぢ づ で ど",
+      "grupos": [
+        "d"
+      ],
+      "palavras": [
+        "wh-denwa",
+        "wh-mado",
+        "wh-daigaku",
+        "wh-doko",
+        "wh-deguchi"
+      ]
+    },
+    {
+      "id": "hiragana-14",
+      "titulo": "B e P ば… ぱ…",
+      "grupos": [
+        "b",
+        "p"
+      ],
+      "palavras": [
+        "wh-kaban",
+        "wh-buta",
+        "wh-sanpo",
+        "wh-enpitsu",
+        "wh-boushi",
+        "wh-tenpura"
+      ]
+    },
+    {
+      "id": "hiragana-15",
+      "titulo": "Combinações きゃ しゃ じゃ…",
+      "grupos": [
+        "ky",
+        "gy",
+        "sh",
+        "j"
+      ],
+      "palavras": [
+        "wh-kyou",
+        "wh-densha",
+        "wh-toukyou",
+        "wh-shashin",
+        "wh-kyoushitsu",
+        "wh-kaisha",
+        "wh-gyuuniku",
+        "wh-shukudai"
+      ]
+    },
+    {
+      "id": "hiragana-16",
+      "titulo": "Combinações ちゃ にゃ りょ…",
+      "grupos": [
+        "ch",
+        "ny",
+        "hy",
+        "my",
+        "ry",
+        "by",
+        "py"
+      ],
+      "palavras": [
+        "wh-ryokou",
+        "wh-ocha",
+        "wh-hyaku",
+        "wh-ryouri",
+        "wh-byouin"
+      ]
+    }
   ],
   "vocab": [
-    { "id": "wh-ai", "kana": "あい", "romaji": "ai", "pt": "amor", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "❤️" },
-    { "id": "wh-ie", "kana": "いえ", "romaji": "ie", "pt": "casa", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🏠" },
-    { "id": "wh-ao", "kana": "あお", "romaji": "ao", "pt": "azul", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🔵" },
-    { "id": "wh-ue", "kana": "うえ", "romaji": "ue", "pt": "em cima", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "⬆️" },
-    { "id": "wh-kao", "kana": "かお", "romaji": "kao", "pt": "rosto", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "😊" },
-    { "id": "wh-kiku", "kana": "きく", "romaji": "kiku", "pt": "ouvir", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "👂" },
-    { "id": "wh-aki", "kana": "あき", "romaji": "aki", "pt": "outono", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍂" },
-    { "id": "wh-koe", "kana": "こえ", "romaji": "koe", "pt": "voz", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🗣️" },
-    { "id": "wh-ike", "kana": "いけ", "romaji": "ike", "pt": "lago", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🏞️" },
-    { "id": "wh-sushi", "kana": "すし", "romaji": "sushi", "pt": "sushi", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍣" },
-    { "id": "wh-asa", "kana": "あさ", "romaji": "asa", "pt": "manhã", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌅" },
-    { "id": "wh-uso", "kana": "うそ", "romaji": "uso", "pt": "mentira", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🤥" },
-    { "id": "wh-isu", "kana": "いす", "romaji": "isu", "pt": "cadeira", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🪑" },
-    { "id": "wh-sekai", "kana": "せかい", "romaji": "sekai", "pt": "mundo", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌍" },
-    { "id": "wh-te", "kana": "て", "romaji": "te", "pt": "mão", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "✋" },
-    { "id": "wh-tako", "kana": "たこ", "romaji": "tako", "pt": "polvo", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐙" },
-    { "id": "wh-tsuki", "kana": "つき", "romaji": "tsuki", "pt": "lua", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌙" },
-    { "id": "wh-toshi", "kana": "とし", "romaji": "toshi", "pt": "ano / idade", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🎂" },
-    { "id": "wh-tokei", "kana": "とけい", "romaji": "tokei", "pt": "relógio", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🕐" },
-    { "id": "wh-nani", "kana": "なに", "romaji": "nani", "pt": "o quê", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "❓" },
-    { "id": "wh-neko", "kana": "ねこ", "romaji": "neko", "pt": "gato", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐱" },
-    { "id": "wh-inu", "kana": "いぬ", "romaji": "inu", "pt": "cachorro", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐶" },
-    { "id": "wh-natsu", "kana": "なつ", "romaji": "natsu", "pt": "verão", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "☀️" },
-    { "id": "wh-niku", "kana": "にく", "romaji": "niku", "pt": "carne", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍖" },
-    { "id": "wh-hana", "kana": "はな", "romaji": "hana", "pt": "flor", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌸" },
-    { "id": "wh-hoshi", "kana": "ほし", "romaji": "hoshi", "pt": "estrela", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "⭐" },
-    { "id": "wh-fune", "kana": "ふね", "romaji": "fune", "pt": "barco", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "⛵" },
-    { "id": "wh-hito", "kana": "ひと", "romaji": "hito", "pt": "pessoa", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🧍" },
-    { "id": "wh-hako", "kana": "はこ", "romaji": "hako", "pt": "caixa", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📦" },
-    { "id": "wh-mimi", "kana": "みみ", "romaji": "mimi", "pt": "orelha", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "👂" },
-    { "id": "wh-yama", "kana": "やま", "romaji": "yama", "pt": "montanha", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "⛰️" },
-    { "id": "wh-yume", "kana": "ゆめ", "romaji": "yume", "pt": "sonho", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "💭" },
-    { "id": "wh-momo", "kana": "もも", "romaji": "momo", "pt": "pêssego", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🍑" },
-    { "id": "wh-ame", "kana": "あめ", "romaji": "ame", "pt": "chuva", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌧️" },
-    { "id": "wh-saru", "kana": "さる", "romaji": "saru", "pt": "macaco", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐒" },
-    { "id": "wh-tori", "kana": "とり", "romaji": "tori", "pt": "pássaro", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐦" },
-    { "id": "wh-yoru", "kana": "よる", "romaji": "yoru", "pt": "noite", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🌃" },
-    { "id": "wh-hon", "kana": "ほん", "romaji": "hon", "pt": "livro", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📖" },
-    { "id": "wh-watashi", "kana": "わたし", "romaji": "watashi", "pt": "eu", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🙋" },
-    { "id": "wh-kuruma", "kana": "くるま", "romaji": "kuruma", "pt": "carro", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🚗" },
-    { "id": "wh-kaban", "kana": "かばん", "romaji": "kaban", "pt": "bolsa", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "👜" },
-    { "id": "wh-denwa", "kana": "でんわ", "romaji": "denwa", "pt": "telefone", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "☎️" },
-    { "id": "wh-mizu", "kana": "みず", "romaji": "mizu", "pt": "água", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "💧" },
-    { "id": "wh-buta", "kana": "ぶた", "romaji": "buta", "pt": "porco", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🐷" },
-    { "id": "wh-gakkou", "kana": "がっこう", "romaji": "gakkou", "pt": "escola", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🏫" },
-    { "id": "wh-kyou", "kana": "きょう", "romaji": "kyou", "pt": "hoje", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📅" },
-    { "id": "wh-densha", "kana": "でんしゃ", "romaji": "densha", "pt": "trem", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🚃" },
-    { "id": "wh-ryokou", "kana": "りょこう", "romaji": "ryokou", "pt": "viagem", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "✈️" },
-    { "id": "wh-toukyou", "kana": "とうきょう", "romaji": "toukyou", "pt": "Tóquio", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "🗼" },
-    { "id": "wh-shashin", "kana": "しゃしん", "romaji": "shashin", "pt": "foto", "nivel": "N5", "tags": ["palavra-kana"], "emoji": "📷" }
+    {
+      "id": "wh-ai",
+      "kana": "あい",
+      "romaji": "ai",
+      "pt": "amor",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "wh-ie",
+      "kana": "いえ",
+      "romaji": "ie",
+      "pt": "casa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "wh-ao",
+      "kana": "あお",
+      "romaji": "ao",
+      "pt": "azul",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "wh-ue",
+      "kana": "うえ",
+      "romaji": "ue",
+      "pt": "em cima",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "wh-kao",
+      "kana": "かお",
+      "romaji": "kao",
+      "pt": "rosto",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "wh-kiku",
+      "kana": "きく",
+      "romaji": "kiku",
+      "pt": "ouvir",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "wh-aki",
+      "kana": "あき",
+      "romaji": "aki",
+      "pt": "outono",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍂"
+    },
+    {
+      "id": "wh-koe",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "wh-ike",
+      "kana": "いけ",
+      "romaji": "ike",
+      "pt": "lago",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "wh-sushi",
+      "kana": "すし",
+      "romaji": "sushi",
+      "pt": "sushi",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍣"
+    },
+    {
+      "id": "wh-asa",
+      "kana": "あさ",
+      "romaji": "asa",
+      "pt": "manhã",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "id": "wh-uso",
+      "kana": "うそ",
+      "romaji": "uso",
+      "pt": "mentira",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🤥"
+    },
+    {
+      "id": "wh-isu",
+      "kana": "いす",
+      "romaji": "isu",
+      "pt": "cadeira",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "wh-sekai",
+      "kana": "せかい",
+      "romaji": "sekai",
+      "pt": "mundo",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": "wh-te",
+      "kana": "て",
+      "romaji": "te",
+      "pt": "mão",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "✋"
+    },
+    {
+      "id": "wh-tako",
+      "kana": "たこ",
+      "romaji": "tako",
+      "pt": "polvo",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐙"
+    },
+    {
+      "id": "wh-tsuki",
+      "kana": "つき",
+      "romaji": "tsuki",
+      "pt": "lua",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "wh-toshi",
+      "kana": "とし",
+      "romaji": "toshi",
+      "pt": "ano / idade",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "id": "wh-tokei",
+      "kana": "とけい",
+      "romaji": "tokei",
+      "pt": "relógio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🕐"
+    },
+    {
+      "id": "wh-nani",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "wh-neko",
+      "kana": "ねこ",
+      "romaji": "neko",
+      "pt": "gato",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐱"
+    },
+    {
+      "id": "wh-inu",
+      "kana": "いぬ",
+      "romaji": "inu",
+      "pt": "cachorro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐶"
+    },
+    {
+      "id": "wh-natsu",
+      "kana": "なつ",
+      "romaji": "natsu",
+      "pt": "verão",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "wh-niku",
+      "kana": "にく",
+      "romaji": "niku",
+      "pt": "carne",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍖"
+    },
+    {
+      "id": "wh-hana",
+      "kana": "はな",
+      "romaji": "hana",
+      "pt": "flor",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "wh-hoshi",
+      "kana": "ほし",
+      "romaji": "hoshi",
+      "pt": "estrela",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "wh-fune",
+      "kana": "ふね",
+      "romaji": "fune",
+      "pt": "barco",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⛵"
+    },
+    {
+      "id": "wh-hito",
+      "kana": "ひと",
+      "romaji": "hito",
+      "pt": "pessoa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "wh-hako",
+      "kana": "はこ",
+      "romaji": "hako",
+      "pt": "caixa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "wh-mimi",
+      "kana": "みみ",
+      "romaji": "mimi",
+      "pt": "orelha",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "wh-yama",
+      "kana": "やま",
+      "romaji": "yama",
+      "pt": "montanha",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⛰️"
+    },
+    {
+      "id": "wh-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "wh-momo",
+      "kana": "もも",
+      "romaji": "momo",
+      "pt": "pêssego",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍑"
+    },
+    {
+      "id": "wh-ame",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌧️"
+    },
+    {
+      "id": "wh-saru",
+      "kana": "さる",
+      "romaji": "saru",
+      "pt": "macaco",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐒"
+    },
+    {
+      "id": "wh-tori",
+      "kana": "とり",
+      "romaji": "tori",
+      "pt": "pássaro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐦"
+    },
+    {
+      "id": "wh-yoru",
+      "kana": "よる",
+      "romaji": "yoru",
+      "pt": "noite",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌃"
+    },
+    {
+      "id": "wh-hon",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "livro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "wh-watashi",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "pt": "eu",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "wh-kuruma",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "wh-kaban",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "pt": "bolsa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "wh-denwa",
+      "kana": "でんわ",
+      "romaji": "denwa",
+      "pt": "telefone",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "☎️"
+    },
+    {
+      "id": "wh-mizu",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "wh-buta",
+      "kana": "ぶた",
+      "romaji": "buta",
+      "pt": "porco",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐷"
+    },
+    {
+      "id": "wh-gakkou",
+      "kana": "がっこう",
+      "romaji": "gakkou",
+      "pt": "escola",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "wh-kyou",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "pt": "hoje",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "wh-densha",
+      "kana": "でんしゃ",
+      "romaji": "densha",
+      "pt": "trem",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚃"
+    },
+    {
+      "id": "wh-ryokou",
+      "kana": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "wh-toukyou",
+      "kana": "とうきょう",
+      "romaji": "toukyou",
+      "pt": "Tóquio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🗼"
+    },
+    {
+      "id": "wh-shashin",
+      "kana": "しゃしん",
+      "romaji": "shashin",
+      "pt": "foto",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📷"
+    },
+    {
+      "id": "wh-ii",
+      "kana": "いい",
+      "romaji": "ii",
+      "pt": "bom",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "wh-aoi",
+      "kana": "あおい",
+      "romaji": "aoi",
+      "pt": "azul (adj.)",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🟦"
+    },
+    {
+      "id": "wh-iku",
+      "kana": "いく",
+      "romaji": "iku",
+      "pt": "ir",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "wh-kaku",
+      "kana": "かく",
+      "romaji": "kaku",
+      "pt": "escrever",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "wh-koi",
+      "kana": "こい",
+      "romaji": "koi",
+      "pt": "carpa (peixe)",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🎏"
+    },
+    {
+      "id": "wh-eki",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "estação",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚉"
+    },
+    {
+      "id": "wh-ookii",
+      "kana": "おおきい",
+      "romaji": "ookii",
+      "pt": "grande",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐘"
+    },
+    {
+      "id": "wh-suki",
+      "kana": "すき",
+      "romaji": "suki",
+      "pt": "gostar",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💗"
+    },
+    {
+      "id": "wh-shio",
+      "kana": "しお",
+      "romaji": "shio",
+      "pt": "sal",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🧂"
+    },
+    {
+      "id": "wh-kasa",
+      "kana": "かさ",
+      "romaji": "kasa",
+      "pt": "guarda-chuva",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "☂️"
+    },
+    {
+      "id": "wh-ashi",
+      "kana": "あし",
+      "romaji": "ashi",
+      "pt": "perna / pé",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🦶"
+    },
+    {
+      "id": "wh-takai",
+      "kana": "たかい",
+      "romaji": "takai",
+      "pt": "alto / caro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🗼"
+    },
+    {
+      "id": "wh-chikai",
+      "kana": "ちかい",
+      "romaji": "chikai",
+      "pt": "perto",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "wh-soto",
+      "kana": "そと",
+      "romaji": "soto",
+      "pt": "lado de fora",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "wh-kutsu",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "pt": "sapato",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "wh-atsui",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🥵"
+    },
+    {
+      "id": "wh-naka",
+      "kana": "なか",
+      "romaji": "naka",
+      "pt": "dentro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "wh-okane",
+      "kana": "おかね",
+      "romaji": "okane",
+      "pt": "dinheiro",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "wh-ani",
+      "kana": "あに",
+      "romaji": "ani",
+      "pt": "irmão mais velho",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "wh-kinoko",
+      "kana": "きのこ",
+      "romaji": "kinoko",
+      "pt": "cogumelo",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍄"
+    },
+    {
+      "id": "wh-hikouki",
+      "kana": "ひこうき",
+      "romaji": "hikouki",
+      "pt": "avião",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "wh-fuku",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "roupa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "wh-hashi",
+      "kana": "はし",
+      "romaji": "hashi",
+      "pt": "hashi / ponte",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🥢"
+    },
+    {
+      "id": "wh-heso",
+      "kana": "へそ",
+      "romaji": "heso",
+      "pt": "umbigo",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🫃"
+    },
+    {
+      "id": "wh-mise",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏪"
+    },
+    {
+      "id": "wh-mushi",
+      "kana": "むし",
+      "romaji": "mushi",
+      "pt": "inseto",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐛"
+    },
+    {
+      "id": "wh-kami",
+      "kana": "かみ",
+      "romaji": "kami",
+      "pt": "papel",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "wh-umi",
+      "kana": "うみ",
+      "romaji": "umi",
+      "pt": "mar",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "wh-samui",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "wh-yuki",
+      "kana": "ゆき",
+      "romaji": "yuki",
+      "pt": "neve",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "❄️"
+    },
+    {
+      "id": "wh-yasumi",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "wh-heya",
+      "kana": "へや",
+      "romaji": "heya",
+      "pt": "quarto",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🛏️"
+    },
+    {
+      "id": "wh-yasai",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "pt": "verdura",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "wh-iro",
+      "kana": "いろ",
+      "romaji": "iro",
+      "pt": "cor",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "wh-kusuri",
+      "kana": "くすり",
+      "romaji": "kusuri",
+      "pt": "remédio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💊"
+    },
+    {
+      "id": "wh-hare",
+      "kana": "はれ",
+      "romaji": "hare",
+      "pt": "tempo bom",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "wh-karai",
+      "kana": "からい",
+      "romaji": "karai",
+      "pt": "apimentado",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "wh-shiroi",
+      "kana": "しろい",
+      "romaji": "shiroi",
+      "pt": "branco",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⚪"
+    },
+    {
+      "id": "wh-kawa",
+      "kana": "かわ",
+      "romaji": "kawa",
+      "pt": "rio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "wh-niwa",
+      "kana": "にわ",
+      "romaji": "niwa",
+      "pt": "jardim",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌷"
+    },
+    {
+      "id": "wh-mikan",
+      "kana": "みかん",
+      "romaji": "mikan",
+      "pt": "tangerina",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍊"
+    },
+    {
+      "id": "wh-sensei",
+      "kana": "せんせい",
+      "romaji": "sensei",
+      "pt": "professor",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "wh-wakai",
+      "kana": "わかい",
+      "romaji": "wakai",
+      "pt": "jovem",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "wh-kagi",
+      "kana": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "wh-gohan",
+      "kana": "ごはん",
+      "romaji": "gohan",
+      "pt": "arroz / refeição",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "wh-megane",
+      "kana": "めがね",
+      "romaji": "megane",
+      "pt": "óculos",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "👓"
+    },
+    {
+      "id": "wh-eiga",
+      "kana": "えいが",
+      "romaji": "eiga",
+      "pt": "filme",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🎬"
+    },
+    {
+      "id": "wh-ginkou",
+      "kana": "ぎんこう",
+      "romaji": "ginkou",
+      "pt": "banco",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏦"
+    },
+    {
+      "id": "wh-chizu",
+      "kana": "ちず",
+      "romaji": "chizu",
+      "pt": "mapa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "wh-kaze",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "vento",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🌬️"
+    },
+    {
+      "id": "wh-zou",
+      "kana": "ぞう",
+      "romaji": "zou",
+      "pt": "elefante",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🐘"
+    },
+    {
+      "id": "wh-jikan",
+      "kana": "じかん",
+      "romaji": "jikan",
+      "pt": "tempo / horas",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "wh-mado",
+      "kana": "まど",
+      "romaji": "mado",
+      "pt": "janela",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🪟"
+    },
+    {
+      "id": "wh-daigaku",
+      "kana": "だいがく",
+      "romaji": "daigaku",
+      "pt": "universidade",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "wh-doko",
+      "kana": "どこ",
+      "romaji": "doko",
+      "pt": "onde",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "wh-deguchi",
+      "kana": "でぐち",
+      "romaji": "deguchi",
+      "pt": "saída",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "wh-sanpo",
+      "kana": "さんぽ",
+      "romaji": "sanpo",
+      "pt": "passeio",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "wh-enpitsu",
+      "kana": "えんぴつ",
+      "romaji": "enpitsu",
+      "pt": "lápis",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "✏️"
+    },
+    {
+      "id": "wh-boushi",
+      "kana": "ぼうし",
+      "romaji": "boushi",
+      "pt": "chapéu",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🧢"
+    },
+    {
+      "id": "wh-tenpura",
+      "kana": "てんぷら",
+      "romaji": "tenpura",
+      "pt": "tempurá",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍤"
+    },
+    {
+      "id": "wh-kyoushitsu",
+      "kana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "pt": "sala de aula",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "wh-kaisha",
+      "kana": "かいしゃ",
+      "romaji": "kaisha",
+      "pt": "empresa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏢"
+    },
+    {
+      "id": "wh-gyuuniku",
+      "kana": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "pt": "carne bovina",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🥩"
+    },
+    {
+      "id": "wh-shukudai",
+      "kana": "しゅくだい",
+      "romaji": "shukudai",
+      "pt": "lição de casa",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "wh-ocha",
+      "kana": "おちゃ",
+      "romaji": "ocha",
+      "pt": "chá",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "wh-hyaku",
+      "kana": "ひゃく",
+      "romaji": "hyaku",
+      "pt": "cem",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "wh-ryouri",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "wh-byouin",
+      "kana": "びょういん",
+      "romaji": "byouin",
+      "pt": "hospital",
+      "nivel": "N5",
+      "tags": [
+        "palavra-kana"
+      ],
+      "emoji": "🏥"
+    }
   ]
 }
