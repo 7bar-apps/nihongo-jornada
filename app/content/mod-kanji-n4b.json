@@ -11,7 +11,9 @@
         "kn4b-fuyu",
         "kn4b-asa"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-1"
+      ]
     },
     {
       "id": "kanji-n4b-2",
@@ -23,7 +25,9 @@
         "kn4b-ban",
         "kn4b-shuu"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-2"
+      ]
     },
     {
       "id": "kanji-n4b-3",
@@ -35,7 +39,9 @@
         "kn4b-samui",
         "kn4b-kaze"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-3"
+      ]
     },
     {
       "id": "kanji-n4b-4",
@@ -46,7 +52,9 @@
         "kn4b-ike",
         "kn4b-no"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-4"
+      ]
     },
     {
       "id": "kanji-n4b-5",
@@ -58,7 +66,9 @@
         "kn4b-kubi",
         "kn4b-ashi"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-5"
+      ]
     },
     {
       "id": "kanji-n4b-6",
@@ -70,7 +80,9 @@
         "kn4b-koe",
         "kn4b-byou"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-6"
+      ]
     },
     {
       "id": "kanji-n4b-7",
@@ -82,7 +94,9 @@
         "kn4b-chikara",
         "kn4b-niku"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-7"
+      ]
     },
     {
       "id": "kanji-n4b-8",
@@ -92,7 +106,9 @@
         "kn4b-yasumu",
         "kn4b-moto"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-8"
+      ]
     },
     {
       "id": "kanji-n4b-9",
@@ -104,7 +120,9 @@
         "kn4b-iro",
         "kn4b-akarui"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-9"
+      ]
     },
     {
       "id": "kanji-n4b-10",
@@ -116,7 +134,9 @@
         "kn4b-omoi",
         "kn4b-karui"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-10"
+      ]
     },
     {
       "id": "kanji-n4b-11",
@@ -128,7 +148,9 @@
         "kn4b-hikui",
         "kn4b-chikai"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-11"
+      ]
     },
     {
       "id": "kanji-n4b-12",
@@ -139,7 +161,9 @@
         "kn4b-ben",
         "kn4b-ri"
       ],
-      "frases": []
+      "frases": [
+        "kn4b-frase-12"
+      ]
     }
   ],
   "vocab": [
@@ -1099,10 +1123,218 @@
       ]
     }
   ],
-  "frases": [],
+  "frases": [
+    {
+      "id": "kn4b-frase-1",
+      "template": "{0}になると、桜が咲きます。",
+      "furigana": "{0}になると、桜（さくら）が咲（さ）きます。",
+      "resposta": "春",
+      "opcoes": [
+        "春",
+        "秋",
+        "冬",
+        "朝"
+      ],
+      "pt": "Quando chega a primavera, as cerejeiras florescem.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-haru"
+      ]
+    },
+    {
+      "id": "kn4b-frase-2",
+      "template": "{0}、星がきれいです。",
+      "furigana": "{0}、星（ほし）がきれいです。",
+      "resposta": "夜",
+      "opcoes": [
+        "夕",
+        "週",
+        "夜",
+        "晩"
+      ],
+      "pt": "À noite as estrelas são bonitas.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-yoru"
+      ]
+    },
+    {
+      "id": "kn4b-frase-3",
+      "template": "冬はとても{0}いです。",
+      "furigana": "冬（ふゆ）はとても{0}いです。",
+      "resposta": "寒",
+      "opcoes": [
+        "寒",
+        "曜",
+        "早",
+        "風"
+      ],
+      "pt": "O inverno é muito frio.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-samui"
+      ]
+    },
+    {
+      "id": "kn4b-frase-4",
+      "template": "夏休みに{0}へ行きます。",
+      "furigana": "夏休（なつやす）みに{0}へ行（い）きます。",
+      "resposta": "海",
+      "opcoes": [
+        "海",
+        "空",
+        "池",
+        "野"
+      ],
+      "pt": "Nas férias de verão vou à praia.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-umi"
+      ]
+    },
+    {
+      "id": "kn4b-frase-5",
+      "template": "{0}が痛いです。",
+      "furigana": "{0}が痛（いた）いです。",
+      "resposta": "頭",
+      "opcoes": [
+        "首",
+        "頭",
+        "顔",
+        "体"
+      ],
+      "pt": "Estou com dor de cabeça.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-atama"
+      ]
+    },
+    {
+      "id": "kn4b-frase-6",
+      "template": "猫の{0}は大きいです。",
+      "furigana": "猫（ねこ）の{0}は大（おお）きいです。",
+      "resposta": "目",
+      "opcoes": [
+        "耳",
+        "目",
+        "口",
+        "病"
+      ],
+      "pt": "Os olhos do gato são grandes.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-me"
+      ]
+    },
+    {
+      "id": "kn4b-frase-7",
+      "template": "この{0}を飲んでください。",
+      "furigana": "この{0}を飲（の）んでください。",
+      "resposta": "薬",
+      "opcoes": [
+        "気",
+        "薬",
+        "肉",
+        "心"
+      ],
+      "pt": "Tome este remédio, por favor.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-kusuri"
+      ]
+    },
+    {
+      "id": "kn4b-frase-8",
+      "template": "明日は{0}みです。",
+      "furigana": "明日（あした）は{0}みです。",
+      "resposta": "休",
+      "opcoes": [
+        "死",
+        "休",
+        "元"
+      ],
+      "pt": "Amanhã é folga.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-yasumu"
+      ]
+    },
+    {
+      "id": "kn4b-frase-9",
+      "template": "{0}いりんごを買いました。",
+      "furigana": "{0}いりんごを買（か）いました。",
+      "resposta": "赤",
+      "opcoes": [
+        "色",
+        "黒",
+        "明",
+        "赤"
+      ],
+      "pt": "Comprei uma maçã vermelha.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-akai"
+      ]
+    },
+    {
+      "id": "kn4b-frase-10",
+      "template": "彼はとても{0}いです。",
+      "furigana": "彼（かれ）はとても{0}いです。",
+      "resposta": "強",
+      "opcoes": [
+        "強",
+        "暗",
+        "重",
+        "軽"
+      ],
+      "pt": "Ele é muito forte.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-tsuyoi"
+      ]
+    },
+    {
+      "id": "kn4b-frase-11",
+      "template": "駅はここから{0}いです。",
+      "furigana": "駅（えき）はここから{0}いです。",
+      "resposta": "近",
+      "opcoes": [
+        "少",
+        "近",
+        "多",
+        "広"
+      ],
+      "pt": "A estação é perto daqui.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-chikai"
+      ]
+    },
+    {
+      "id": "kn4b-frase-12",
+      "template": "この町は{0}利です。",
+      "furigana": "この町（まち）は{0}利（り）です。",
+      "resposta": "便",
+      "opcoes": [
+        "便",
+        "悪",
+        "遠",
+        "利"
+      ],
+      "pt": "Esta cidade é prática.",
+      "nivel": "N4",
+      "usa": [
+        "kn4b-ben"
+      ]
+    }
+  ],
   "gramatica": {
     "titulo": "Radicais que dão pistas",
     "explicacao_pt": "Muitos kanji têm uma parte (radical) que indica o tema: 日 (sol/dia) em 曜, 晩, 暑, 暗; 氵 (água) em 洗, 池, 海; 亻 (pessoa) em 体, 仕, 働; 月 (carne/corpo) em 肉, 胸, 腕. Reconhecer o radical ajuda a lembrar o significado e a chutar palavras novas.",
-    "exemplos": []
+    "exemplos": [
+      "kn4b-frase-1",
+      "kn4b-frase-2",
+      "kn4b-frase-3"
+    ]
   }
 }

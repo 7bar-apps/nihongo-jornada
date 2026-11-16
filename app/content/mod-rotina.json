@@ -340,7 +340,6 @@
     },
     {
       "id": "ro-itsumo",
-      "kanji": "いつも",
       "kana": "いつも",
       "romaji": "itsumo",
       "pt": "sempre",
@@ -352,7 +351,6 @@
     },
     {
       "id": "ro-yoku",
-      "kanji": "よく",
       "kana": "よく",
       "romaji": "yoku",
       "pt": "muito / com frequência",
@@ -376,7 +374,6 @@
     },
     {
       "id": "ro-amari",
-      "kanji": "あまり",
       "kana": "あまり",
       "romaji": "amari",
       "pt": "quase não (+ negativa)",

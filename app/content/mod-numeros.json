@@ -147,7 +147,6 @@
     },
     {
       "id": "nu-zero",
-      "kanji": "ゼロ",
       "kana": "ゼロ",
       "romaji": "zero",
       "pt": "zero",
@@ -267,7 +266,6 @@
     },
     {
       "id": "nu-ikura",
-      "kanji": "いくら",
       "kana": "いくら",
       "romaji": "ikura",
       "pt": "quanto (preço)",
@@ -459,7 +457,6 @@
     },
     {
       "id": "nu-ikutsu",
-      "kanji": "いくつ",
       "kana": "いくつ",
       "romaji": "ikutsu",
       "pt": "quantos",

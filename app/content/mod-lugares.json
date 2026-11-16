@@ -146,7 +146,6 @@
     },
     {
       "id": "lu-resutoran",
-      "kanji": "レストラン",
       "kana": "レストラン",
       "romaji": "resutoran",
       "pt": "restaurante",
@@ -158,7 +157,6 @@
     },
     {
       "id": "lu-koko",
-      "kanji": "ここ",
       "kana": "ここ",
       "romaji": "koko",
       "pt": "aqui",
@@ -170,7 +168,6 @@
     },
     {
       "id": "lu-soko",
-      "kanji": "そこ",
       "kana": "そこ",
       "romaji": "soko",
       "pt": "aí",
@@ -182,7 +179,6 @@
     },
     {
       "id": "lu-asoko",
-      "kanji": "あそこ",
       "kana": "あそこ",
       "romaji": "asoko",
       "pt": "lá",
@@ -194,7 +190,6 @@
     },
     {
       "id": "lu-doko",
-      "kanji": "どこ",
       "kana": "どこ",
       "romaji": "doko",
       "pt": "onde",
@@ -206,7 +201,6 @@
     },
     {
       "id": "lu-toire",
-      "kanji": "トイレ",
       "kana": "トイレ",
       "romaji": "toire",
       "pt": "banheiro",
@@ -338,7 +332,6 @@
     },
     {
       "id": "lu-suupaa",
-      "kanji": "スーパー",
       "kana": "スーパー",
       "romaji": "suupaa",
       "pt": "supermercado",
@@ -398,7 +391,6 @@
     },
     {
       "id": "lu-arimasu",
-      "kanji": "あります",
       "kana": "あります",
       "romaji": "arimasu",
       "pt": "haver / existir (coisas)",

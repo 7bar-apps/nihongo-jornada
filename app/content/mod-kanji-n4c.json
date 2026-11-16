@@ -11,7 +11,9 @@
         "kn4c-ei",
         "kn4c-oshieru"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-1"
+      ]
     },
     {
       "id": "kanji-n4c-2",
@@ -23,7 +25,9 @@
         "kn4c-kyuu",
         "kn4c-mon"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-2"
+      ]
     },
     {
       "id": "kanji-n4c-3",
@@ -35,7 +39,9 @@
         "kn4c-ken2",
         "kn4c-shitsu"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-3"
+      ]
     },
     {
       "id": "kanji-n4c-4",
@@ -46,7 +52,9 @@
         "kn4c-aji",
         "kn4c-kangaeru"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-4"
+      ]
     },
     {
       "id": "kanji-n4c-5",
@@ -58,7 +66,9 @@
         "kn4c-ga",
         "kn4c-utsusu"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-5"
+      ]
     },
     {
       "id": "kanji-n4c-6",
@@ -70,7 +80,9 @@
         "kn4c-tanoshii",
         "kn4c-uta"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-6"
+      ]
     },
     {
       "id": "kanji-n4c-7",
@@ -82,7 +94,9 @@
         "kn4c-gyou",
         "kn4c-shina"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-7"
+      ]
     },
     {
       "id": "kanji-n4c-8",
@@ -93,7 +107,9 @@
         "kn4c-kou",
         "kn4c-to"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-8"
+      ]
     },
     {
       "id": "kanji-n4c-9",
@@ -105,7 +121,9 @@
         "kn4c-kimeru",
         "kn4c-tooru"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-9"
+      ]
     },
     {
       "id": "kanji-n4c-10",
@@ -117,7 +135,9 @@
         "kn4c-kau",
         "kn4c-saru"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-10"
+      ]
     },
     {
       "id": "kanji-n4c-11",
@@ -129,7 +149,9 @@
         "kn4c-chigau",
         "kn4c-hiku"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-11"
+      ]
     },
     {
       "id": "kanji-n4c-12",
@@ -140,7 +162,9 @@
         "kn4c-fuku",
         "kn4c-you2"
       ],
-      "frases": []
+      "frases": [
+        "kn4c-frase-12"
+      ]
     }
   ],
   "vocab": [
@@ -1102,10 +1126,219 @@
       "kunyomi": []
     }
   ],
-  "frases": [],
+  "frases": [
+    {
+      "id": "kn4c-frase-1",
+      "template": "{0}字を勉強します。",
+      "furigana": "{0}字（じ）を勉強（べんきょう）します。",
+      "resposta": "漢",
+      "opcoes": [
+        "字",
+        "教",
+        "漢",
+        "英"
+      ],
+      "pt": "Estudo kanji.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-kan"
+      ]
+    },
+    {
+      "id": "kn4c-frase-2",
+      "template": "ピアノを{0}っています。",
+      "furigana": "ピアノを{0}っています。",
+      "resposta": "習",
+      "opcoes": [
+        "問",
+        "勉",
+        "習",
+        "研"
+      ],
+      "pt": "Estou aprendendo piano.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-narau"
+      ]
+    },
+    {
+      "id": "kn4c-frase-3",
+      "template": "{0}えを書いてください。",
+      "furigana": "{0}えを書（か）いてください。",
+      "resposta": "答",
+      "opcoes": [
+        "験",
+        "試",
+        "質",
+        "答"
+      ],
+      "pt": "Escreva a resposta, por favor.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-kotae"
+      ]
+    },
+    {
+      "id": "kn4c-frase-4",
+      "template": "この言葉の{0}味は何ですか。",
+      "furigana": "この言葉（ことば）の{0}味（み）は何（なん）ですか。",
+      "resposta": "意",
+      "opcoes": [
+        "味",
+        "説",
+        "考",
+        "意"
+      ],
+      "pt": "Qual é o significado desta palavra?",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-i"
+      ]
+    },
+    {
+      "id": "kn4c-frase-5",
+      "template": "明日は雨だと{0}います。",
+      "furigana": "明日（あした）は雨（あめ）だと{0}います。",
+      "resposta": "思",
+      "opcoes": [
+        "思",
+        "画",
+        "写",
+        "知"
+      ],
+      "pt": "Acho que amanhã vai chover.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-omou"
+      ]
+    },
+    {
+      "id": "kn4c-frase-6",
+      "template": "{0}楽が好きです。",
+      "furigana": "{0}楽（がく）が好（す）きです。",
+      "resposta": "音",
+      "opcoes": [
+        "音",
+        "映",
+        "歌",
+        "真"
+      ],
+      "pt": "Gosto de música.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-oto"
+      ]
+    },
+    {
+      "id": "kn4c-frase-7",
+      "template": "母の{0}理はおいしいです。",
+      "furigana": "母（はは）の{0}理（り）はおいしいです。",
+      "resposta": "料",
+      "opcoes": [
+        "品",
+        "代",
+        "料",
+        "業"
+      ],
+      "pt": "A comida da minha mãe é gostosa.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-ryou"
+      ]
+    },
+    {
+      "id": "kn4c-frase-8",
+      "template": "買い{0}に行きます。",
+      "furigana": "買（か）い{0}に行（い）きます。",
+      "resposta": "物",
+      "opcoes": [
+        "産",
+        "物",
+        "都",
+        "工"
+      ],
+      "pt": "Vou fazer compras.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-mono"
+      ]
+    },
+    {
+      "id": "kn4c-frase-9",
+      "template": "窓を{0}けてください。",
+      "furigana": "窓（まど）を{0}けてください。",
+      "resposta": "開",
+      "opcoes": [
+        "通",
+        "閉",
+        "開",
+        "集"
+      ],
+      "pt": "Abra a janela, por favor.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-akeru"
+      ]
+    },
+    {
+      "id": "kn4c-frase-10",
+      "template": "六時に家へ{0}ります。",
+      "furigana": "六時（ろくじ）に家（いえ）へ{0}ります。",
+      "resposta": "帰",
+      "opcoes": [
+        "買",
+        "去",
+        "帰",
+        "洗"
+      ],
+      "pt": "Volto para casa às seis.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-kaeru"
+      ]
+    },
+    {
+      "id": "kn4c-frase-11",
+      "template": "一週間に三{0}、運動します。",
+      "furigana": "一週間（いっしゅうかん）に三{0}、運動（うんどう）します。",
+      "resposta": "回",
+      "opcoes": [
+        "発",
+        "転",
+        "引",
+        "回"
+      ],
+      "pt": "Faço exercício três vezes por semana.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-mawaru"
+      ]
+    },
+    {
+      "id": "kn4c-frase-12",
+      "template": "新しい{0}を買いました。",
+      "furigana": "新（あたら）しい{0}を買（か）いました。",
+      "resposta": "服",
+      "opcoes": [
+        "注",
+        "服",
+        "用",
+        "洋"
+      ],
+      "pt": "Comprei roupas novas.",
+      "nivel": "N4",
+      "usa": [
+        "kn4c-fuku"
+      ]
+    }
+  ],
   "gramatica": {
     "titulo": "Mesma leitura, kanji diferente",
     "explicacao_pt": "O japonês tem muitas leituras iguais com kanji diferentes: 会 e 回 (カイ), 館 e 漢 (カン), 写 e 社 (シャ). Na leitura, o kanji desfaz a dúvida: 会話 (conversa) × 回数 (número de vezes). Por isso vale aprender o significado de cada um, não só o som.",
-    "exemplos": []
+    "exemplos": [
+      "kn4c-frase-1",
+      "kn4c-frase-2",
+      "kn4c-frase-3"
+    ]
   }
 }
