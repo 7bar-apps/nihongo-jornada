@@ -1,0 +1,457 @@
+{
+  "id": "n4-sentimentos",
+  "licoes": [
+    {
+      "id": "n4-sentimentos-1",
+      "titulo": "Emoções",
+      "vocab": [
+        "sen-kimochi",
+        "sen-kokoro",
+        "sen-ai",
+        "sen-yume",
+        "sen-kibou",
+        "sen-kyoumi",
+        "sen-shinpai",
+        "sen-anzen",
+        "sen-hazukashii",
+        "sen-sabishii"
+      ],
+      "frases": [
+        "sen-frase-1"
+      ]
+    },
+    {
+      "id": "n4-sentimentos-2",
+      "titulo": "Adjetivos de sentimento",
+      "vocab": [
+        "sen-ureshii",
+        "sen-kanashii",
+        "sen-kowai",
+        "sen-mezurashii",
+        "sen-natsukashii",
+        "sen-yasashii",
+        "sen-kibishii",
+        "sen-zannen",
+        "sen-fuan",
+        "sen-suteki"
+      ],
+      "frases": [
+        "sen-frase-2"
+      ]
+    },
+    {
+      "id": "n4-sentimentos-3",
+      "titulo": "Verbos de sentimento",
+      "vocab": [
+        "sen-yorokobu",
+        "sen-naku",
+        "sen-warau",
+        "sen-okoru",
+        "sen-odoroku",
+        "sen-komaru",
+        "sen-kanjiru",
+        "sen-shinjiru",
+        "sen-homeru",
+        "sen-ayamaru"
+      ],
+      "frases": [
+        "sen-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "sen-kimochi",
+      "kanji": "気持ち",
+      "kana": "きもち",
+      "romaji": "kimochi",
+      "pt": "sentimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "💗"
+    },
+    {
+      "id": "sen-kokoro",
+      "kanji": "心",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração / mente",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-ai",
+      "kanji": "愛",
+      "kana": "あい",
+      "romaji": "ai",
+      "pt": "amor",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-yume",
+      "kanji": "夢",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-kibou",
+      "kanji": "希望",
+      "kana": "きぼう",
+      "romaji": "kibou",
+      "pt": "esperança",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-kyoumi",
+      "kanji": "興味",
+      "kana": "きょうみ",
+      "romaji": "kyoumi",
+      "pt": "interesse",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-shinpai",
+      "kanji": "心配",
+      "kana": "しんぱい",
+      "romaji": "shinpai",
+      "pt": "preocupação",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-anzen",
+      "kanji": "安全",
+      "kana": "あんぜん",
+      "romaji": "anzen",
+      "pt": "segurança",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-hazukashii",
+      "kanji": "恥ずかしい",
+      "kana": "はずかしい",
+      "romaji": "hazukashii",
+      "pt": "envergonhado",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-sabishii",
+      "kanji": "寂しい",
+      "kana": "さびしい",
+      "romaji": "sabishii",
+      "pt": "solitário",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "sen-ureshii",
+      "kanji": "嬉しい",
+      "kana": "うれしい",
+      "romaji": "ureshii",
+      "pt": "feliz",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "sen-kanashii",
+      "kanji": "悲しい",
+      "kana": "かなしい",
+      "romaji": "kanashii",
+      "pt": "triste",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-kowai",
+      "kanji": "怖い",
+      "kana": "こわい",
+      "romaji": "kowai",
+      "pt": "com medo / assustador",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😱"
+    },
+    {
+      "id": "sen-mezurashii",
+      "kanji": "珍しい",
+      "kana": "めずらしい",
+      "romaji": "mezurashii",
+      "pt": "raro",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-natsukashii",
+      "kanji": "懐かしい",
+      "kana": "なつかしい",
+      "romaji": "natsukashii",
+      "pt": "nostálgico",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-yasashii",
+      "kanji": "優しい",
+      "kana": "やさしい",
+      "romaji": "yasashii",
+      "pt": "gentil",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-kibishii",
+      "kanji": "厳しい",
+      "kana": "きびしい",
+      "romaji": "kibishii",
+      "pt": "rígido / severo",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-zannen",
+      "kanji": "残念",
+      "kana": "ざんねん",
+      "romaji": "zannen",
+      "pt": "que pena",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-fuan",
+      "kanji": "不安",
+      "kana": "ふあん",
+      "romaji": "fuan",
+      "pt": "ansiedade / insegurança",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-suteki",
+      "kanji": "素敵",
+      "kana": "すてき",
+      "romaji": "suteki",
+      "pt": "maravilhoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-yorokobu",
+      "kanji": "喜ぶ",
+      "kana": "よろこぶ",
+      "romaji": "yorokobu",
+      "pt": "alegrar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-naku",
+      "kanji": "泣く",
+      "kana": "なく",
+      "romaji": "naku",
+      "pt": "chorar",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😭"
+    },
+    {
+      "id": "sen-warau",
+      "kanji": "笑う",
+      "kana": "わらう",
+      "romaji": "warau",
+      "pt": "rir",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "sen-okoru",
+      "kanji": "怒る",
+      "kana": "おこる",
+      "romaji": "okoru",
+      "pt": "zangar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "sen-odoroku",
+      "kanji": "驚く",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-komaru",
+      "kanji": "困る",
+      "kana": "こまる",
+      "romaji": "komaru",
+      "pt": "ficar em apuros",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-kanjiru",
+      "kanji": "感じる",
+      "kana": "かんじる",
+      "romaji": "kanjiru",
+      "pt": "sentir",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-shinjiru",
+      "kanji": "信じる",
+      "kana": "しんじる",
+      "romaji": "shinjiru",
+      "pt": "acreditar",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-homeru",
+      "kanji": "褒める",
+      "kana": "ほめる",
+      "romaji": "homeru",
+      "pt": "elogiar",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    },
+    {
+      "id": "sen-ayamaru",
+      "kanji": "謝る",
+      "kana": "あやまる",
+      "romaji": "ayamaru",
+      "pt": "pedir desculpas",
+      "nivel": "N4",
+      "tags": [
+        "n4-sentimentos"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "sen-frase-1",
+      "template": "日本へ{0}です。",
+      "furigana": "日本（にほん）へ{0}です。",
+      "resposta": "行きたい",
+      "opcoes": [
+        "行って",
+        "行かない",
+        "行きます",
+        "行きたい"
+      ],
+      "pt": "Quero ir ao Japão.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "sen-frase-2",
+      "template": "新しいパソコンが{0}です。",
+      "furigana": "新（あたら）しいパソコンが{0}です。",
+      "resposta": "ほしい",
+      "opcoes": [
+        "ほしい",
+        "ほしくない",
+        "ほしくて",
+        "ほしかった"
+      ],
+      "pt": "Quero um computador novo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "sen-frase-3",
+      "template": "試験に合格して、母はとても{0}。",
+      "furigana": "試験（しけん）に合格（ごうかく）して、母（はは）はとても{0}。",
+      "resposta": "喜んだ",
+      "opcoes": [
+        "喜ばない",
+        "喜んで",
+        "喜ぶ",
+        "喜んだ"
+      ],
+      "pt": "Passei na prova e minha mãe ficou muito feliz.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "Desejos",
+    "explicacao_pt": "Radical da forma ます + たい = querer fazer: 行きます → 行きたい (quero ir). Conjuga como adjetivo い: 行きたくない (não quero ir), 行きたかった (queria ir). Para querer uma COISA: substantivo + がほしい (新しい車がほしい = quero um carro novo). Para falar do desejo de outra pessoa, use ～たがっている.",
+    "exemplos": [
+      "sen-frase-1",
+      "sen-frase-2",
+      "sen-frase-3"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+id: n4-viagem
+titulo: Viagem
+tema: ～つもり e ～予定
+cenario: estrada
+prefixo: via
+gramatica: Planos e intenções | Forma de dicionário + つもりです = pretendo fazer: 来年、日本へ行くつもりです. Negativa + つもり = não pretendo: 行かないつもりです. Para algo já marcado, use dicionário/substantivo + 予定です: 三時に着く予定です (está previsto chegar às 3). Com ～ようと思う fala de uma decisão recente: 旅行しようと思います.
+
+## Preparativos
+旅行|りょこう|viagem|🧳
+旅館|りょかん|pousada japonesa
+予約|よやく|reserva
+地方|ちほう|região / interior
+観光|かんこう|turismo|📸
+案内所|あんないじょ|posto de informações
+荷物|にもつ|bagagem
+旅券|りょけん|passaporte
+両替|りょうがえ|câmbio
+計画|けいかく|plano
+
+## Lugares de viagem
+景色|けしき|paisagem|🏞️
+温泉|おんせん|fonte termal|♨️
+港|みなと|porto|⚓
+城|しろ|castelo|🏯
+祭り|まつり|festival|🏮
+名所|めいしょ|ponto turístico
+田舎|いなか|interior / campo
+国際|こくさい|internacional
+外国|がいこく|país estrangeiro
+文化|ぶんか|cultura
+
+## Verbos de viagem
+泊まる|とまる|hospedar-se
+予約する|よやくする|reservar
+出発する|しゅっぱつする|partir
+到着する|とうちゃくする|chegar
+戻る|もどる|voltar
+寄る|よる|dar uma passada
+見物する|けんぶつする|passear vendo
+迷う|まよう|perder-se
+楽しむ|たのしむ|aproveitar
+準備する|じゅんびする|preparar
+
+## frases
+夏休（なつやす）みに京都（きょうと）へ行（い）く{0}です。|つもり|Pretendo ir a Kyoto nas férias de verão.|予定,ほう,こと
+今夜（こんや）は温泉（おんせん）の旅館（りょかん）に{0}。|泊まります|Esta noite vou me hospedar numa pousada com fonte termal.|泊まって,泊まった,泊まらない
+飛行機（ひこうき）は十時（じゅうじ）に{0}予定（よてい）です。|出発する|O avião está previsto para partir às dez.|出発して,出発した,出発しない

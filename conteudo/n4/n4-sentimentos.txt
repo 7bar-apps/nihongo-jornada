@@ -1,0 +1,47 @@
+id: n4-sentimentos
+titulo: Sentimentos
+tema: ～たい e ～がほしい
+cenario: vila
+prefixo: sen
+gramatica: Desejos | Radical da forma ます + たい = querer fazer: 行きます → 行きたい (quero ir). Conjuga como adjetivo い: 行きたくない (não quero ir), 行きたかった (queria ir). Para querer uma COISA: substantivo + がほしい (新しい車がほしい = quero um carro novo). Para falar do desejo de outra pessoa, use ～たがっている.
+
+## Emoções
+気持ち|きもち|sentimento|💗
+心|こころ|coração / mente
+愛|あい|amor
+夢|ゆめ|sonho
+希望|きぼう|esperança
+興味|きょうみ|interesse
+心配|しんぱい|preocupação
+安全|あんぜん|segurança
+恥ずかしい|はずかしい|envergonhado
+寂しい|さびしい|solitário|😢
+
+## Adjetivos de sentimento
+嬉しい|うれしい|feliz|😊
+悲しい|かなしい|triste
+怖い|こわい|com medo / assustador|😱
+珍しい|めずらしい|raro
+懐かしい|なつかしい|nostálgico
+優しい|やさしい|gentil
+厳しい|きびしい|rígido / severo
+残念|ざんねん|que pena
+不安|ふあん|ansiedade / insegurança
+素敵|すてき|maravilhoso
+
+## Verbos de sentimento
+喜ぶ|よろこぶ|alegrar-se
+泣く|なく|chorar|😭
+笑う|わらう|rir|😄
+怒る|おこる|zangar-se|😠
+驚く|おどろく|surpreender-se
+困る|こまる|ficar em apuros
+感じる|かんじる|sentir
+信じる|しんじる|acreditar
+褒める|ほめる|elogiar
+謝る|あやまる|pedir desculpas
+
+## frases
+日本（にほん）へ{0}です。|行きたい|Quero ir ao Japão.|行きます,行って,行かない
+新（あたら）しいパソコンが{0}です。|ほしい|Quero um computador novo.|ほしかった,ほしくない,ほしくて
+試験（しけん）に合格（ごうかく）して、母（はは）はとても{0}。|喜んだ|Passei na prova e minha mãe ficou muito feliz.|喜ぶ,喜んで,喜ばない

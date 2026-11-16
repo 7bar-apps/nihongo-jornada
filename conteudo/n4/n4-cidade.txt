@@ -1,0 +1,47 @@
+id: n4-cidade
+titulo: Na cidade
+tema: ～ています
+cenario: cidade
+prefixo: cid
+gramatica: ～ています | Forma て + います indica uma ação em andamento (今、雨が降っています = agora está chovendo) ou um estado que continua (結婚しています = sou casado; 東京に住んでいます = moro em Tóquio). Na fala casual vira ～てる: 何してる？ (o que está fazendo?).
+
+## Lugares
+町|まち|cidade / bairro
+近所|きんじょ|vizinhança
+建物|たてもの|prédio / construção
+工場|こうじょう|fábrica|🏭
+美術館|びじゅつかん|museu de arte|🖼️
+図書館|としょかん|biblioteca|📚
+神社|じんじゃ|santuário xintoísta|⛩️
+お寺|おてら|templo budista
+公園|こうえん|parque|🌳
+動物園|どうぶつえん|zoológico|🦁
+
+## Na rua
+交差点|こうさてん|cruzamento
+角|かど|esquina
+橋|はし|ponte|🌉
+坂|さか|ladeira
+歩道|ほどう|calçada
+駐車場|ちゅうしゃじょう|estacionamento|🅿️
+警察|けいさつ|polícia|👮
+交番|こうばん|posto policial
+地図|ちず|mapa|🗺️
+場所|ばしょ|lugar
+
+## Morar e circular
+住む|すむ|morar
+渡る|わたる|atravessar
+曲がる|まがる|virar (esquina)
+通る|とおる|passar por
+探す|さがす|procurar
+見つける|みつける|encontrar
+案内する|あんないする|guiar / mostrar o caminho
+込む|こむ|ficar lotado
+空く|すく|ficar vazio
+にぎやか|にぎやか|movimentado / animado
+
+## frases
+姉（あね）は大阪（おおさか）に{0}います。|住んで|Minha irmã mora em Osaka.|住む,住みます,住んだ
+次（つぎ）の角（かど）を右（みぎ）に{0}ください。|曲がって|Vire à direita na próxima esquina, por favor.|曲がる,曲がった,曲がります
+今（いま）、駅（えき）で友達（ともだち）を{0}います。|探して|Agora estou procurando meu amigo na estação.|探す,探した,探します

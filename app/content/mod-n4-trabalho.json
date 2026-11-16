@@ -1,0 +1,452 @@
+{
+  "id": "n4-trabalho",
+  "licoes": [
+    {
+      "id": "n4-trabalho-1",
+      "titulo": "No escritório",
+      "vocab": [
+        "tbl-kaishain",
+        "tbl-shachou",
+        "tbl-buchou",
+        "tbl-kachou",
+        "tbl-douryou",
+        "tbl-uketsuke",
+        "tbl-kaigi",
+        "tbl-shiryou",
+        "tbl-yotei",
+        "tbl-shigoto"
+      ],
+      "frases": [
+        "tbl-frase-1"
+      ]
+    },
+    {
+      "id": "n4-trabalho-2",
+      "titulo": "Rotina de trabalho",
+      "vocab": [
+        "tbl-kyuuryou",
+        "tbl-zangyou",
+        "tbl-shucchou",
+        "tbl-yasumi",
+        "tbl-shorui",
+        "tbl-renraku",
+        "tbl-keiken",
+        "tbl-kisoku",
+        "tbl-youji",
+        "tbl-tsugou"
+      ],
+      "frases": [
+        "tbl-frase-2"
+      ]
+    },
+    {
+      "id": "n4-trabalho-3",
+      "titulo": "Verbos de trabalho",
+      "vocab": [
+        "tbl-hataraku",
+        "tbl-yasumu",
+        "tbl-hajimeru",
+        "tbl-tsuzukeru",
+        "tbl-yameru",
+        "tbl-tetsudau",
+        "tbl-tanomu",
+        "tbl-kimeru",
+        "tbl-atsumeru",
+        "tbl-shiraberu"
+      ],
+      "frases": [
+        "tbl-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "tbl-kaishain",
+      "kanji": "会社員",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "funcionário de empresa",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-shachou",
+      "kanji": "社長",
+      "kana": "しゃちょう",
+      "romaji": "shachou",
+      "pt": "presidente da empresa",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-buchou",
+      "kanji": "部長",
+      "kana": "ぶちょう",
+      "romaji": "buchou",
+      "pt": "chefe de departamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-kachou",
+      "kanji": "課長",
+      "kana": "かちょう",
+      "romaji": "kachou",
+      "pt": "chefe de seção",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-douryou",
+      "kanji": "同僚",
+      "kana": "どうりょう",
+      "romaji": "douryou",
+      "pt": "colega de trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-uketsuke",
+      "kanji": "受付",
+      "kana": "うけつけ",
+      "romaji": "uketsuke",
+      "pt": "recepção",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-kaigi",
+      "kanji": "会議",
+      "kana": "かいぎ",
+      "romaji": "kaigi",
+      "pt": "reunião",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-shiryou",
+      "kanji": "資料",
+      "kana": "しりょう",
+      "romaji": "shiryou",
+      "pt": "documentos / material",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-yotei",
+      "kanji": "予定",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "plano / agenda",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "tbl-shigoto",
+      "kanji": "仕事",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-kyuuryou",
+      "kanji": "給料",
+      "kana": "きゅうりょう",
+      "romaji": "kyuuryou",
+      "pt": "salário",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "tbl-zangyou",
+      "kanji": "残業",
+      "kana": "ざんぎょう",
+      "romaji": "zangyou",
+      "pt": "hora extra",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-shucchou",
+      "kanji": "出張",
+      "kana": "しゅっちょう",
+      "romaji": "shucchou",
+      "pt": "viagem a trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-yasumi",
+      "kanji": "休み",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga / férias",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-shorui",
+      "kanji": "書類",
+      "kana": "しょるい",
+      "romaji": "shorui",
+      "pt": "papéis / formulários",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-renraku",
+      "kanji": "連絡",
+      "kana": "れんらく",
+      "romaji": "renraku",
+      "pt": "contato / aviso",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-keiken",
+      "kanji": "経験",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "pt": "experiência",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-kisoku",
+      "kanji": "規則",
+      "kana": "きそく",
+      "romaji": "kisoku",
+      "pt": "regra",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-youji",
+      "kanji": "用事",
+      "kana": "ようじ",
+      "romaji": "youji",
+      "pt": "compromisso / afazer",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-tsugou",
+      "kanji": "都合",
+      "kana": "つごう",
+      "romaji": "tsugou",
+      "pt": "conveniência / disponibilidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-hataraku",
+      "kanji": "働く",
+      "kana": "はたらく",
+      "romaji": "hataraku",
+      "pt": "trabalhar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-yasumu",
+      "kanji": "休む",
+      "kana": "やすむ",
+      "romaji": "yasumu",
+      "pt": "descansar / faltar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-hajimeru",
+      "kanji": "始める",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar (algo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-tsuzukeru",
+      "kanji": "続ける",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-yameru",
+      "kanji": "辞める",
+      "kana": "やめる",
+      "romaji": "yameru",
+      "pt": "pedir demissão / largar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-tetsudau",
+      "kanji": "手伝う",
+      "kana": "てつだう",
+      "romaji": "tetsudau",
+      "pt": "ajudar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-tanomu",
+      "kanji": "頼む",
+      "kana": "たのむ",
+      "romaji": "tanomu",
+      "pt": "pedir (um favor)",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-kimeru",
+      "kanji": "決める",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-atsumeru",
+      "kanji": "集める",
+      "kana": "あつめる",
+      "romaji": "atsumeru",
+      "pt": "juntar / reunir",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    },
+    {
+      "id": "tbl-shiraberu",
+      "kanji": "調べる",
+      "kana": "しらべる",
+      "romaji": "shiraberu",
+      "pt": "pesquisar / verificar",
+      "nivel": "N4",
+      "tags": [
+        "n4-trabalho"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "tbl-frase-1",
+      "template": "このペンを{0}もいいですか。",
+      "furigana": "このペンを{0}もいいですか。",
+      "resposta": "使って",
+      "opcoes": [
+        "使って",
+        "使います",
+        "使った",
+        "使う"
+      ],
+      "pt": "Posso usar esta caneta?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "tbl-frase-2",
+      "template": "会議中に電話を{0}はいけません。",
+      "furigana": "会議中（かいぎちゅう）に電話（でんわ）を{0}はいけません。",
+      "resposta": "かけて",
+      "opcoes": [
+        "かける",
+        "かけます",
+        "かけた",
+        "かけて"
+      ],
+      "pt": "Não pode telefonar durante a reunião.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "tbl-frase-3",
+      "template": "明日、会社を{0}もいいですか。",
+      "furigana": "明日（あした）、会社（かいしゃ）を{0}もいいですか。",
+      "resposta": "休んで",
+      "opcoes": [
+        "休みます",
+        "休んだ",
+        "休む",
+        "休んで"
+      ],
+      "pt": "Posso faltar ao trabalho amanhã?",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "Permissão e proibição",
+    "explicacao_pt": "Forma て + もいいです pede ou dá permissão: 座ってもいいですか (posso me sentar?). Forma て + はいけません proíbe: ここでたばこを吸ってはいけません (não pode fumar aqui). Na fala, ～てはいけない vira ～ちゃだめ.",
+    "exemplos": [
+      "tbl-frase-1",
+      "tbl-frase-2",
+      "tbl-frase-3"
+    ]
+  }
+}

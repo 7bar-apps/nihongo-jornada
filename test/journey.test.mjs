@@ -128,11 +128,12 @@ const concluirModulos = (state, ids) =>
   stopsReais.filter((s) => ids.includes(s.moduloId)).reduce((s, stop) => recordStop(s, stop.id, 100), state);
 const statusReal = (state) => stopStatus(curriculoReal, stopsReais, state);
 
-test('tronco real termina em kanji-n5, na ordem N5 esperada', () => {
-  assert.deepEqual(troncoIds, [
+test('tronco real começa pelo N5 na ordem esperada e segue para o N4', () => {
+  assert.deepEqual(troncoIds.slice(0, 11), [
     'hiragana', 'katakana', 'apresentacoes', 'pessoas', 'familia',
     'coisas', 'numeros', 'rotina', 'lugares', 'descrevendo', 'kanji-n5',
   ]);
+  assert.equal(troncoIds[11], 'n4-transporte');
 });
 
 test('concluir o Desafio de familia abre coisas e mantém numeros bloqueado', () => {

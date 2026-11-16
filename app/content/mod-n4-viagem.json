@@ -1,0 +1,459 @@
+{
+  "id": "n4-viagem",
+  "licoes": [
+    {
+      "id": "n4-viagem-1",
+      "titulo": "Preparativos",
+      "vocab": [
+        "via-ryokou",
+        "via-ryokan",
+        "via-yoyaku",
+        "via-chihou",
+        "via-kankou",
+        "via-annaijo",
+        "via-nimotsu",
+        "via-ryoken",
+        "via-ryougae",
+        "via-keikaku"
+      ],
+      "frases": [
+        "via-frase-1"
+      ]
+    },
+    {
+      "id": "n4-viagem-2",
+      "titulo": "Lugares de viagem",
+      "vocab": [
+        "via-keshiki",
+        "via-onsen",
+        "via-minato",
+        "via-shiro",
+        "via-matsuri",
+        "via-meisho",
+        "via-inaka",
+        "via-kokusai",
+        "via-gaikoku",
+        "via-bunka"
+      ],
+      "frases": [
+        "via-frase-2"
+      ]
+    },
+    {
+      "id": "n4-viagem-3",
+      "titulo": "Verbos de viagem",
+      "vocab": [
+        "via-tomaru",
+        "via-yoyakusuru",
+        "via-shuppatsusuru",
+        "via-touchakusuru",
+        "via-modoru",
+        "via-yoru",
+        "via-kenbutsusuru",
+        "via-mayou",
+        "via-tanoshimu",
+        "via-junbisuru"
+      ],
+      "frases": [
+        "via-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "via-ryokou",
+      "kanji": "旅行",
+      "kana": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "🧳"
+    },
+    {
+      "id": "via-ryokan",
+      "kanji": "旅館",
+      "kana": "りょかん",
+      "romaji": "ryokan",
+      "pt": "pousada japonesa",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-yoyaku",
+      "kanji": "予約",
+      "kana": "よやく",
+      "romaji": "yoyaku",
+      "pt": "reserva",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-chihou",
+      "kanji": "地方",
+      "kana": "ちほう",
+      "romaji": "chihou",
+      "pt": "região / interior",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-kankou",
+      "kanji": "観光",
+      "kana": "かんこう",
+      "romaji": "kankou",
+      "pt": "turismo",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "via-annaijo",
+      "kanji": "案内所",
+      "kana": "あんないじょ",
+      "romaji": "annaijo",
+      "pt": "posto de informações",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-nimotsu",
+      "kanji": "荷物",
+      "kana": "にもつ",
+      "romaji": "nimotsu",
+      "pt": "bagagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-ryoken",
+      "kanji": "旅券",
+      "kana": "りょけん",
+      "romaji": "ryoken",
+      "pt": "passaporte",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-ryougae",
+      "kanji": "両替",
+      "kana": "りょうがえ",
+      "romaji": "ryougae",
+      "pt": "câmbio",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-keikaku",
+      "kanji": "計画",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "plano",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-keshiki",
+      "kanji": "景色",
+      "kana": "けしき",
+      "romaji": "keshiki",
+      "pt": "paisagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "via-onsen",
+      "kanji": "温泉",
+      "kana": "おんせん",
+      "romaji": "onsen",
+      "pt": "fonte termal",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "via-minato",
+      "kanji": "港",
+      "kana": "みなと",
+      "romaji": "minato",
+      "pt": "porto",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "⚓"
+    },
+    {
+      "id": "via-shiro",
+      "kanji": "城",
+      "kana": "しろ",
+      "romaji": "shiro",
+      "pt": "castelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "via-matsuri",
+      "kanji": "祭り",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ],
+      "emoji": "🏮"
+    },
+    {
+      "id": "via-meisho",
+      "kanji": "名所",
+      "kana": "めいしょ",
+      "romaji": "meisho",
+      "pt": "ponto turístico",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-inaka",
+      "kanji": "田舎",
+      "kana": "いなか",
+      "romaji": "inaka",
+      "pt": "interior / campo",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-kokusai",
+      "kanji": "国際",
+      "kana": "こくさい",
+      "romaji": "kokusai",
+      "pt": "internacional",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-gaikoku",
+      "kanji": "外国",
+      "kana": "がいこく",
+      "romaji": "gaikoku",
+      "pt": "país estrangeiro",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-bunka",
+      "kanji": "文化",
+      "kana": "ぶんか",
+      "romaji": "bunka",
+      "pt": "cultura",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-tomaru",
+      "kanji": "泊まる",
+      "kana": "とまる",
+      "romaji": "tomaru",
+      "pt": "hospedar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-yoyakusuru",
+      "kanji": "予約する",
+      "kana": "よやくする",
+      "romaji": "yoyakusuru",
+      "pt": "reservar",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-shuppatsusuru",
+      "kanji": "出発する",
+      "kana": "しゅっぱつする",
+      "romaji": "shuppatsusuru",
+      "pt": "partir",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-touchakusuru",
+      "kanji": "到着する",
+      "kana": "とうちゃくする",
+      "romaji": "touchakusuru",
+      "pt": "chegar",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-modoru",
+      "kanji": "戻る",
+      "kana": "もどる",
+      "romaji": "modoru",
+      "pt": "voltar",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-yoru",
+      "kanji": "寄る",
+      "kana": "よる",
+      "romaji": "yoru",
+      "pt": "dar uma passada",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-kenbutsusuru",
+      "kanji": "見物する",
+      "kana": "けんぶつする",
+      "romaji": "kenbutsusuru",
+      "pt": "passear vendo",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-mayou",
+      "kanji": "迷う",
+      "kana": "まよう",
+      "romaji": "mayou",
+      "pt": "perder-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-tanoshimu",
+      "kanji": "楽しむ",
+      "kana": "たのしむ",
+      "romaji": "tanoshimu",
+      "pt": "aproveitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    },
+    {
+      "id": "via-junbisuru",
+      "kanji": "準備する",
+      "kana": "じゅんびする",
+      "romaji": "junbisuru",
+      "pt": "preparar",
+      "nivel": "N4",
+      "tags": [
+        "n4-viagem"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "via-frase-1",
+      "template": "夏休みに京都へ行く{0}です。",
+      "furigana": "夏休（なつやす）みに京都（きょうと）へ行（い）く{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "ほう",
+        "予定",
+        "こと",
+        "つもり"
+      ],
+      "pt": "Pretendo ir a Kyoto nas férias de verão.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "via-frase-2",
+      "template": "今夜は温泉の旅館に{0}。",
+      "furigana": "今夜（こんや）は温泉（おんせん）の旅館（りょかん）に{0}。",
+      "resposta": "泊まります",
+      "opcoes": [
+        "泊まらない",
+        "泊まった",
+        "泊まります",
+        "泊まって"
+      ],
+      "pt": "Esta noite vou me hospedar numa pousada com fonte termal.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "via-frase-3",
+      "template": "飛行機は十時に{0}予定です。",
+      "furigana": "飛行機（ひこうき）は十時（じゅうじ）に{0}予定（よてい）です。",
+      "resposta": "出発する",
+      "opcoes": [
+        "出発する",
+        "出発して",
+        "出発した",
+        "出発しない"
+      ],
+      "pt": "O avião está previsto para partir às dez.",
+      "nivel": "N4",
+      "usa": [
+        "via-shuppatsusuru"
+      ]
+    }
+  ],
+  "gramatica": {
+    "titulo": "Planos e intenções",
+    "explicacao_pt": "Forma de dicionário + つもりです = pretendo fazer: 来年、日本へ行くつもりです. Negativa + つもり = não pretendo: 行かないつもりです. Para algo já marcado, use dicionário/substantivo + 予定です: 三時に着く予定です (está previsto chegar às 3). Com ～ようと思う fala de uma decisão recente: 旅行しようと思います.",
+    "exemplos": [
+      "via-frase-1",
+      "via-frase-2",
+      "via-frase-3"
+    ]
+  }
+}

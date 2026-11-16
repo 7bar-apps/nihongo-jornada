@@ -1,0 +1,47 @@
+id: n4-escola
+titulo: Escola e estudo
+tema: forma potencial
+cenario: vila
+prefixo: esc
+gramatica: Forma potencial (conseguir / poder) | Grupo 2: る → られる (食べる → 食べられる). Grupo 1: u → e + る (書く → 書ける, 話す → 話せる, 読む → 読める). Irregulares: する → できる, 来る → こられる. O objeto costuma levar が: 漢字が読めます (consigo ler kanji). Outra forma: dicionário + ことができる (泳ぐことができる = sei nadar).
+
+## Na escola
+小学校|しょうがっこう|escola primária
+中学校|ちゅうがっこう|escola ginasial
+高校|こうこう|ensino médio
+大学生|だいがくせい|universitário
+教室|きょうしつ|sala de aula
+授業|じゅぎょう|aula
+試験|しけん|prova / exame|📝
+宿題|しゅくだい|lição de casa
+教科書|きょうかしょ|livro didático|📖
+留学生|りゅうがくせい|estudante estrangeiro
+
+## Matérias e saber
+数学|すうがく|matemática|➗
+科学|かがく|ciência|🔬
+歴史|れきし|história
+地理|ちり|geografia
+文学|ぶんがく|literatura
+文法|ぶんぽう|gramática
+発音|はつおん|pronúncia
+意味|いみ|significado
+答え|こたえ|resposta
+問題|もんだい|questão / problema
+
+## Estudar
+習う|ならう|aprender (com alguém)
+覚える|おぼえる|memorizar / lembrar
+忘れる|わすれる|esquecer
+復習する|ふくしゅうする|revisar
+予習する|よしゅうする|preparar a aula
+説明する|せつめいする|explicar
+質問する|しつもんする|perguntar
+合格する|ごうかくする|ser aprovado
+落ちる|おちる|reprovar / cair
+できる|できる|conseguir / saber fazer
+
+## frases
+私（わたし）は漢字（かんじ）が少（すこ）し{0}。|読めます|Consigo ler um pouco de kanji.|読みます,読んで,読まない
+日本語（にほんご）で{0}ことができますか。|説明する|Você consegue explicar em japonês?|説明して,説明した,説明しない
+試験（しけん）に{0}！|合格した|Passei na prova!|合格して,合格する,合格しない
