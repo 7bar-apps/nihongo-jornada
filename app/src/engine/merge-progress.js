@@ -27,6 +27,7 @@ export function mergeProgress(local = {}, nuvem = {}) {
     paradas[id] = {
       concluida: !!(a.concluida || b.concluida),
       melhorPct: Math.max(a.melhorPct || 0, b.melhorPct || 0),
+      vezes: Math.max(a.vezes || 0, b.vezes || 0),
     };
   }
 

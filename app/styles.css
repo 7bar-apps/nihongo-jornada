@@ -210,6 +210,15 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 .no.st-disponivel .no-base { fill: var(--brand); }
 .no.st-em-andamento .no-base { fill: var(--no-andamento); }
 .no.st-concluida .no-base { fill: var(--ok); }
+/* Domínio: o anel acende 1 arco por nível e a bolinha escurece até virar ouro no 5. */
+.fim-nivel { font-weight: 700; color: #b7791f; margin: 0.4rem 0; }
+.fim-estrelas { display: block; font-size: 1.6rem; letter-spacing: 0.15em; color: #e0a526; }
+.nivel-seg { fill: none; stroke: rgba(0, 0, 0, 0.14); stroke-width: 3.6; stroke-linecap: round; }
+.nivel-seg.on { stroke: #e0a526; }
+.no.nivel-3 .no-base { fill: #2b8a3e; }
+.no.nivel-4 .no-base { fill: #1f6e33; }
+.no.nivel-5 .no-base { fill: #d4a017; }
+.no.nivel-5 .nivel-seg.on { stroke: #b8860b; }
 .no-halo { fill: none; stroke: transparent; stroke-width: 3; }
 .no.no-proxima .no-halo { stroke: var(--brand); animation: pulsar 1.6s ease-in-out infinite; }
 .no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: transparent; animation: none; }
@@ -351,6 +360,20 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
 .opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
 .opcoes-kana .opcao { min-height: 76px; }
+.pares { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+.pares-col { display: flex; flex-direction: column; gap: 10px; }
+.par-item { min-height: 56px; padding: 10px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+.par-item.par-jp { font-size: 1.6rem; font-weight: 500; }
+.par-item:hover:not(:disabled) { border-color: var(--brand); }
+.par-item.par-sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.par-item.par-ok { border-color: #2f9e44; background: color-mix(in srgb, #2f9e44 14%, var(--card)); opacity: 0.55; cursor: default; }
+.par-item.par-erro { border-color: #d64545; animation: par-tremer 0.35s; }
+@keyframes par-tremer { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .par-item.par-erro { animation: none; } }
+.opcao .rotulo-jp { font-size: 1.9rem; font-weight: 600; line-height: 1.3; }
+.opcao.com-figura .rotulo-jp { font-size: 1.7rem; }
+.opcao:not(.com-figura) .opcao-rotulo.rotulo-jp { font-size: 2rem; font-weight: 600; }
+.revelado .rev-resposta { color: var(--brand); font-size: 2rem; font-weight: 600; }
 .opcoes-kana .opcao .opcao-rotulo { font-size: 2.4rem; font-weight: 500; line-height: 1.2; }
 
 /* Romaji no hover/toque: balão com a leitura em letras latinas. */
@@ -459,3 +482,54 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
   .escrita-feito { stroke: #e8eaee; }
   .escrita-vivo { stroke: #37c07e; }
 }
+
+/* ---------- Laterais do site ---------- */
+.lateral { position: fixed; top: 0; bottom: 0; width: 270px; overflow-y: auto; padding: 14px 12px 24px; z-index: 30;
+  background: color-mix(in srgb, var(--card) 94%, transparent); border: 1px solid var(--line); box-sizing: border-box; }
+.lateral-esq { left: max(8px, calc(50% - 270px - 335px)); border-width: 0 1px; }
+.lateral-dir { right: max(8px, calc(50% - 270px - 335px)); border-width: 0 1px; }
+.lateral-fechar { display: none; position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 1.6rem; color: var(--muted); cursor: pointer; }
+.lat-bloco { padding: 12px 4px; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+.lat-bloco:last-child { border-bottom: 0; }
+.lat-bloco h3 { margin: 0 0 6px; font-size: 1rem; }
+.lat-bloco p { margin: 4px 0 8px; color: var(--muted); }
+.lat-bloco .btn { width: 100%; }
+.lat-perfil { display: flex; gap: 10px; align-items: center; }
+.lat-boneco { width: 52px; height: 68px; flex: none; }
+.lat-nome { display: block; word-break: break-all; margin-bottom: 4px; }
+.lat-link { color: var(--brand); }
+.lat-eq { display: flex; gap: 8px; margin-bottom: 6px; }
+.lat-eq-slot { display: grid; place-items: center; width: 40px; height: 40px; border: 1px dashed var(--line); border-radius: 10px; font-size: 1.4rem; }
+.lat-stat { margin: 2px 0 !important; }
+.lat-msg { font-size: 0.85rem; }
+#sugestao textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 10px; padding: 8px; font: inherit; background: var(--bg); color: var(--fg); margin-bottom: 6px; }
+body[data-tela="sessao"] .lateral { display: none; }
+.so-estreito { display: none; background: none; border: 0; cursor: pointer; }
+@media (max-width: 1239px) {
+  .lateral { width: min(320px, 88vw); left: auto; right: auto; transform: translateX(-110%); transition: transform 0.25s; box-shadow: 0 0 30px rgba(0,0,0,.25); }
+  .lateral-esq { left: 0; }
+  .lateral-dir { right: 0; transform: translateX(110%); }
+  .lateral.aberta { transform: none; }
+  .lateral-fechar { display: block; }
+  .so-estreito { display: inline-block; }
+}
+
+/* ---------- Loja e inventário ---------- */
+.abas { display: flex; gap: 8px; margin: 8px 0 4px; }
+.abas a { flex: 1; text-align: center; padding: 8px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; color: var(--fg); font-weight: 600; }
+.abas a.ativa { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.loja-slot { font-size: 1.05rem; margin: 18px 0 8px; }
+.loja-grade { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.item-card { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-align: center; }
+.item-card.item-eq { border-color: #2f9e44; }
+.item-icone { font-size: 2.4rem; line-height: 1.2; }
+.item-nome { font-weight: 700; font-size: 0.95rem; }
+.item-preco { font-size: 0.85rem; color: #8a5a2b; font-weight: 600; }
+.item-preco.koban { color: #b8860b; }
+.item-card .btn { width: 100%; padding: 6px 8px; font-size: 0.85rem; margin-top: 4px; }
+.equipados { display: flex; gap: 10px; justify-content: center; margin: 10px 0; }
+.eq-slot { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.8rem; color: var(--muted); }
+.eq-icone { display: grid; place-items: center; width: 56px; height: 56px; border: 1px dashed var(--line); border-radius: 14px; font-size: 2rem; }
+.aviso-loja { text-align: center; font-weight: 600; color: #2f9e44; }
+.loja-nota { margin-top: 16px; }
+.topo .saldo { margin-left: auto; }

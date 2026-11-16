@@ -3,23 +3,44 @@
   "licoes": [
     {
       "id": "kanji-n4a-1",
-      "titulo": "Lugares e coisas",
+      "titulo": "Lugares e coisas (1/4)",
       "vocab": [
         "kn4a-kai",
         "kn4a-sha",
         "kn4a-mise",
         "kn4a-eki",
-        "kn4a-michi",
+        "kn4a-michi"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-2",
+      "titulo": "Lugares e coisas (2/4)",
+      "vocab": [
         "kn4a-machi",
         "kn4a-mura",
         "kn4a-ya",
         "kn4a-kan",
-        "kn4a-dou",
+        "kn4a-dou"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-3",
+      "titulo": "Lugares e coisas (3/4)",
+      "vocab": [
         "kn4a-in",
         "kn4a-ba",
         "kn4a-tokoro",
         "kn4a-shitsu",
-        "kn4a-hou",
+        "kn4a-hou"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-4",
+      "titulo": "Lugares e coisas (4/4)",
+      "vocab": [
         "kn4a-chi",
         "kn4a-zu",
         "kn4a-se",
@@ -28,24 +49,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4a-2",
-      "titulo": "Pessoas e família",
+      "id": "kanji-n4a-5",
+      "titulo": "Pessoas e família (1/4)",
       "vocab": [
         "kn4a-watashi",
         "kn4a-ji",
         "kn4a-shu",
         "kn4a-sha2",
-        "kn4a-in2",
+        "kn4a-in2"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-6",
+      "titulo": "Pessoas e família (2/4)",
+      "vocab": [
         "kn4a-oya",
         "kn4a-ani",
         "kn4a-ane",
         "kn4a-otouto",
-        "kn4a-imouto",
+        "kn4a-imouto"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-7",
+      "titulo": "Pessoas e família (3/4)",
+      "vocab": [
         "kn4a-otto",
         "kn4a-tsuma",
         "kn4a-ie",
         "kn4a-zoku",
-        "kn4a-i",
+        "kn4a-i"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-8",
+      "titulo": "Pessoas e família (4/4)",
+      "vocab": [
         "kn4a-sama",
         "kn4a-shi",
         "kn4a-shi2"
@@ -53,24 +95,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4a-3",
-      "titulo": "Ações",
+      "id": "kanji-n4a-9",
+      "titulo": "Ações (1/4)",
       "vocab": [
         "kn4a-hajimeru",
         "kn4a-owaru",
         "kn4a-tsukau",
         "kn4a-tsukuru",
-        "kn4a-okuru",
+        "kn4a-okuru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-10",
+      "titulo": "Ações (2/4)",
+      "vocab": [
         "kn4a-kariru",
         "kn4a-kasu",
         "kn4a-matsu",
         "kn4a-motsu",
-        "kn4a-noru",
+        "kn4a-noru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-11",
+      "titulo": "Ações (3/4)",
+      "vocab": [
         "kn4a-hakobu",
         "kn4a-ugoku",
         "kn4a-hataraku",
         "kn4a-isogu",
-        "kn4a-tomaru",
+        "kn4a-tomaru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-12",
+      "titulo": "Ações (4/4)",
+      "vocab": [
         "kn4a-hashiru",
         "kn4a-aruku",
         "kn4a-tsuku",

@@ -1,11 +1,11 @@
-// Baixa do KanjiVG os traços dos kanji usados no módulo kanji-n5 e grava
+// Baixa do KanjiVG os traços dos kanji dos módulos de kanji (kanji-*) e dos kana e grava
 // app/content/strokes.json. Script de DESENVOLVIMENTO (usa rede); o app em si
 // é offline e lê apenas o strokes.json versionado.
 //
 // Uso: node scripts/fetch-strokes.mjs
 // Fonte: https://github.com/KanjiVG/kanjivg (CC BY-SA, Ulrich Apel).
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseKanjiSvg } from './kanjivg.mjs';
@@ -18,19 +18,23 @@ const arquivoDe = (kanji) => `${kanji.codePointAt(0).toString(16).padStart(5, '0
 const umCodepoint = (ch) => [...ch].length === 1;
 
 async function main() {
-  const mod = JSON.parse(readFileSync(join(raiz, 'app/content/mod-kanji-n5.json'), 'utf8'));
-  const kanjis = (mod.vocab || []).map((v) => v.kanji).filter(Boolean);
+  const dir = join(raiz, 'app/content');
+  const kanjis = readdirSync(dir).filter((n) => /^mod-kanji-.*.json$/.test(n))
+    .flatMap((n) => JSON.parse(readFileSync(join(dir, n), 'utf8')).vocab || [])
+    .map((v) => v.kanji).filter((k) => k && umCodepoint(k));
   // Kana de 1 codepoint (os combos きゃ etc. são 2 caracteres e não têm arquivo único).
   const kana = JSON.parse(readFileSync(join(raiz, 'app/content/kana.json'), 'utf8'))
     .map((k) => k.char)
     .filter(umCodepoint);
 
   const chars = [...new Set([...kanjis, ...kana])];
-  const saida = {
-    _licenca: 'Traços de KanjiVG (https://kanjivg.tagaini.net), © Ulrich Apel, CC BY-SA 3.0.',
-  };
+  // Mantém o que já foi baixado; só busca os que faltam.
+  let saida;
+  try { saida = JSON.parse(readFileSync(join(dir, 'strokes.json'), 'utf8')); } catch { saida = {}; }
+  saida._licenca = 'Traços de KanjiVG (https://kanjivg.tagaini.net), © Ulrich Apel, CC BY-SA 3.0.';
   let ok = 0;
   for (const c of chars) {
+    if (saida[c]) continue;
     const url = `${BASE}/${arquivoDe(c)}`;
     const res = await fetch(url);
     if (!res.ok) { console.warn(`  (pulado) ${c} — HTTP ${res.status}`); continue; }
@@ -41,7 +45,7 @@ async function main() {
   }
 
   writeFileSync(join(raiz, 'app/content/strokes.json'), JSON.stringify(saida, null, 2) + '\n');
-  console.log(`OK — ${ok} caracteres (kanji + kana) em app/content/strokes.json`);
+  console.log(`OK — ${ok} caracteres novos; total ${Object.keys(saida).length - 1} em app/content/strokes.json`);
 }
 
 main().catch((e) => {

@@ -8,48 +8,511 @@
   "licoes": [
     {
       "id": "kanji-n5-1",
-      "titulo": "Céu e natureza",
-      "vocab": ["kn5-hi", "kn5-tsuki", "kn5-mizu", "kn5-yama", "kn5-sora", "kn5-ame", "kn5-shiro", "kn5-ao"],
+      "titulo": "Céu e natureza (1/2)",
+      "vocab": [
+        "kn5-hi",
+        "kn5-tsuki",
+        "kn5-mizu",
+        "kn5-yama"
+      ],
       "frases": []
     },
     {
       "id": "kanji-n5-2",
-      "titulo": "Corpo",
-      "vocab": ["kn5-kuchi", "kn5-me", "kn5-te", "kn5-ashi", "kn5-mimi", "kn5-kokoro", "kn5-chikara", "kn5-karada"],
+      "titulo": "Céu e natureza (2/2)",
+      "vocab": [
+        "kn5-sora",
+        "kn5-ame",
+        "kn5-shiro",
+        "kn5-ao"
+      ],
       "frases": []
     },
     {
       "id": "kanji-n5-3",
-      "titulo": "Mundo e coisas",
-      "vocab": ["kn5-kawa", "kn5-ta", "kn5-ishi", "kn5-take", "kn5-ito", "kn5-kuruma", "kn5-ki", "kn5-na"],
+      "titulo": "Corpo (1/2)",
+      "vocab": [
+        "kn5-kuchi",
+        "kn5-me",
+        "kn5-te",
+        "kn5-ashi"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n5-4",
+      "titulo": "Corpo (2/2)",
+      "vocab": [
+        "kn5-mimi",
+        "kn5-kokoro",
+        "kn5-chikara",
+        "kn5-karada"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n5-5",
+      "titulo": "Mundo e coisas (1/2)",
+      "vocab": [
+        "kn5-kawa",
+        "kn5-ta",
+        "kn5-ishi",
+        "kn5-take"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n5-6",
+      "titulo": "Mundo e coisas (2/2)",
+      "vocab": [
+        "kn5-ito",
+        "kn5-kuruma",
+        "kn5-ki",
+        "kn5-na"
+      ],
       "frases": []
     }
   ],
   "vocab": [
-    { "id": "kn5-hi", "kanji": "日", "kana": "ひ", "romaji": "hi", "pt": "sol / dia", "onyomi": ["ニチ", "ジツ"], "kunyomi": ["ひ", "か"], "nivel": "N5", "tags": ["kanji"], "emoji": "☀️" },
-    { "id": "kn5-tsuki", "kanji": "月", "kana": "つき", "romaji": "tsuki", "pt": "lua / mês", "onyomi": ["ゲツ", "ガツ"], "kunyomi": ["つき"], "nivel": "N5", "tags": ["kanji"], "emoji": "🌙" },
-    { "id": "kn5-mizu", "kanji": "水", "kana": "みず", "romaji": "mizu", "pt": "água", "onyomi": ["スイ"], "kunyomi": ["みず"], "nivel": "N5", "tags": ["kanji"], "emoji": "💧" },
-    { "id": "kn5-yama", "kanji": "山", "kana": "やま", "romaji": "yama", "pt": "montanha", "onyomi": ["サン"], "kunyomi": ["やま"], "nivel": "N5", "tags": ["kanji"], "emoji": "⛰️" },
-    { "id": "kn5-sora", "kanji": "空", "kana": "そら", "romaji": "sora", "pt": "céu", "onyomi": ["クウ"], "kunyomi": ["そら", "あ"], "nivel": "N5", "tags": ["kanji"], "emoji": "🌌" },
-    { "id": "kn5-ame", "kanji": "雨", "kana": "あめ", "romaji": "ame", "pt": "chuva", "onyomi": ["ウ"], "kunyomi": ["あめ"], "nivel": "N5", "tags": ["kanji"], "emoji": "🌧️" },
-    { "id": "kn5-shiro", "kanji": "白", "kana": "しろ", "romaji": "shiro", "pt": "branco", "onyomi": ["ハク"], "kunyomi": ["しろ", "しろい"], "nivel": "N5", "tags": ["kanji"], "emoji": "⚪" },
-    { "id": "kn5-ao", "kanji": "青", "kana": "あお", "romaji": "ao", "pt": "azul", "onyomi": ["セイ"], "kunyomi": ["あお", "あおい"], "nivel": "N5", "tags": ["kanji"], "emoji": "🔵" },
-    { "id": "kn5-kuchi", "kanji": "口", "kana": "くち", "romaji": "kuchi", "pt": "boca", "onyomi": ["コウ"], "kunyomi": ["くち"], "nivel": "N5", "tags": ["kanji"], "emoji": "👄" },
-    { "id": "kn5-me", "kanji": "目", "kana": "め", "romaji": "me", "pt": "olho", "onyomi": ["モク"], "kunyomi": ["め"], "nivel": "N5", "tags": ["kanji"], "emoji": "👁️" },
-    { "id": "kn5-te", "kanji": "手", "kana": "て", "romaji": "te", "pt": "mão", "onyomi": ["シュ"], "kunyomi": ["て"], "nivel": "N5", "tags": ["kanji"], "emoji": "✋" },
-    { "id": "kn5-ashi", "kanji": "足", "kana": "あし", "romaji": "ashi", "pt": "pé / perna", "onyomi": ["ソク"], "kunyomi": ["あし"], "nivel": "N5", "tags": ["kanji"], "emoji": "🦶" },
-    { "id": "kn5-mimi", "kanji": "耳", "kana": "みみ", "romaji": "mimi", "pt": "orelha", "onyomi": ["ジ"], "kunyomi": ["みみ"], "nivel": "N5", "tags": ["kanji"], "emoji": "👂" },
-    { "id": "kn5-kokoro", "kanji": "心", "kana": "こころ", "romaji": "kokoro", "pt": "coração / mente", "onyomi": ["シン"], "kunyomi": ["こころ"], "nivel": "N5", "tags": ["kanji"], "emoji": "❤️" },
-    { "id": "kn5-chikara", "kanji": "力", "kana": "ちから", "romaji": "chikara", "pt": "força", "onyomi": ["リョク", "リキ"], "kunyomi": ["ちから"], "nivel": "N5", "tags": ["kanji"], "emoji": "💪" },
-    { "id": "kn5-karada", "kanji": "体", "kana": "からだ", "romaji": "karada", "pt": "corpo", "onyomi": ["タイ"], "kunyomi": ["からだ"], "nivel": "N5", "tags": ["kanji"], "emoji": "🧍" },
-    { "id": "kn5-kawa", "kanji": "川", "kana": "かわ", "romaji": "kawa", "pt": "rio", "onyomi": ["セン"], "kunyomi": ["かわ"], "nivel": "N5", "tags": ["kanji"], "emoji": "🏞️" },
-    { "id": "kn5-ta", "kanji": "田", "kana": "た", "romaji": "ta", "pt": "arrozal / campo", "onyomi": ["デン"], "kunyomi": ["た"], "nivel": "N5", "tags": ["kanji"], "emoji": "🌾" },
-    { "id": "kn5-ishi", "kanji": "石", "kana": "いし", "romaji": "ishi", "pt": "pedra", "onyomi": ["セキ"], "kunyomi": ["いし"], "nivel": "N5", "tags": ["kanji"], "emoji": "🪨" },
-    { "id": "kn5-take", "kanji": "竹", "kana": "たけ", "romaji": "take", "pt": "bambu", "onyomi": ["チク"], "kunyomi": ["たけ"], "nivel": "N5", "tags": ["kanji"], "emoji": "🎋" },
-    { "id": "kn5-ito", "kanji": "糸", "kana": "いと", "romaji": "ito", "pt": "linha / fio", "onyomi": ["シ"], "kunyomi": ["いと"], "nivel": "N5", "tags": ["kanji"], "emoji": "🧵" },
-    { "id": "kn5-kuruma", "kanji": "車", "kana": "くるま", "romaji": "kuruma", "pt": "carro", "onyomi": ["シャ"], "kunyomi": ["くるま"], "nivel": "N5", "tags": ["kanji"], "emoji": "🚗" },
-    { "id": "kn5-ki", "kanji": "気", "kana": "き", "romaji": "ki", "pt": "espírito / ânimo", "onyomi": ["キ", "ケ"], "kunyomi": [], "nivel": "N5", "tags": ["kanji"], "emoji": "🌬️" },
-    { "id": "kn5-na", "kanji": "名", "kana": "な", "romaji": "na", "pt": "nome", "onyomi": ["メイ", "ミョウ"], "kunyomi": ["な"], "nivel": "N5", "tags": ["kanji"], "emoji": "🏷️" }
+    {
+      "id": "kn5-hi",
+      "kanji": "日",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "sol / dia",
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "か"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "kn5-tsuki",
+      "kanji": "月",
+      "kana": "つき",
+      "romaji": "tsuki",
+      "pt": "lua / mês",
+      "onyomi": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "kn5-mizu",
+      "kanji": "水",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "みず"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "kn5-yama",
+      "kanji": "山",
+      "kana": "やま",
+      "romaji": "yama",
+      "pt": "montanha",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "やま"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "⛰️"
+    },
+    {
+      "id": "kn5-sora",
+      "kanji": "空",
+      "kana": "そら",
+      "romaji": "sora",
+      "pt": "céu",
+      "onyomi": [
+        "クウ"
+      ],
+      "kunyomi": [
+        "そら",
+        "あ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🌌"
+    },
+    {
+      "id": "kn5-ame",
+      "kanji": "雨",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [
+        "あめ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🌧️"
+    },
+    {
+      "id": "kn5-shiro",
+      "kanji": "白",
+      "kana": "しろ",
+      "romaji": "shiro",
+      "pt": "branco",
+      "onyomi": [
+        "ハク"
+      ],
+      "kunyomi": [
+        "しろ",
+        "しろい"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "⚪"
+    },
+    {
+      "id": "kn5-ao",
+      "kanji": "青",
+      "kana": "あお",
+      "romaji": "ao",
+      "pt": "azul",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "あお",
+        "あおい"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "kn5-kuchi",
+      "kanji": "口",
+      "kana": "くち",
+      "romaji": "kuchi",
+      "pt": "boca",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "くち"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "👄"
+    },
+    {
+      "id": "kn5-me",
+      "kanji": "目",
+      "kana": "め",
+      "romaji": "me",
+      "pt": "olho",
+      "onyomi": [
+        "モク"
+      ],
+      "kunyomi": [
+        "め"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "👁️"
+    },
+    {
+      "id": "kn5-te",
+      "kanji": "手",
+      "kana": "て",
+      "romaji": "te",
+      "pt": "mão",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "て"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "✋"
+    },
+    {
+      "id": "kn5-ashi",
+      "kanji": "足",
+      "kana": "あし",
+      "romaji": "ashi",
+      "pt": "pé / perna",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🦶"
+    },
+    {
+      "id": "kn5-mimi",
+      "kanji": "耳",
+      "kana": "みみ",
+      "romaji": "mimi",
+      "pt": "orelha",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "みみ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "kn5-kokoro",
+      "kanji": "心",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração / mente",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "こころ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "kn5-chikara",
+      "kanji": "力",
+      "kana": "ちから",
+      "romaji": "chikara",
+      "pt": "força",
+      "onyomi": [
+        "リョク",
+        "リキ"
+      ],
+      "kunyomi": [
+        "ちから"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "kn5-karada",
+      "kanji": "体",
+      "kana": "からだ",
+      "romaji": "karada",
+      "pt": "corpo",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "からだ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "kn5-kawa",
+      "kanji": "川",
+      "kana": "かわ",
+      "romaji": "kawa",
+      "pt": "rio",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "kn5-ta",
+      "kanji": "田",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "arrozal / campo",
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🌾"
+    },
+    {
+      "id": "kn5-ishi",
+      "kanji": "石",
+      "kana": "いし",
+      "romaji": "ishi",
+      "pt": "pedra",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "いし"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🪨"
+    },
+    {
+      "id": "kn5-take",
+      "kanji": "竹",
+      "kana": "たけ",
+      "romaji": "take",
+      "pt": "bambu",
+      "onyomi": [
+        "チク"
+      ],
+      "kunyomi": [
+        "たけ"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🎋"
+    },
+    {
+      "id": "kn5-ito",
+      "kanji": "糸",
+      "kana": "いと",
+      "romaji": "ito",
+      "pt": "linha / fio",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いと"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🧵"
+    },
+    {
+      "id": "kn5-kuruma",
+      "kanji": "車",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "くるま"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "kn5-ki",
+      "kanji": "気",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "espírito / ânimo",
+      "onyomi": [
+        "キ",
+        "ケ"
+      ],
+      "kunyomi": [],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🌬️"
+    },
+    {
+      "id": "kn5-na",
+      "kanji": "名",
+      "kana": "な",
+      "romaji": "na",
+      "pt": "nome",
+      "onyomi": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunyomi": [
+        "な"
+      ],
+      "nivel": "N5",
+      "tags": [
+        "kanji"
+      ],
+      "emoji": "🏷️"
+    }
   ],
   "frases": []
 }

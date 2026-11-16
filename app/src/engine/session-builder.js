@@ -60,6 +60,27 @@ function escreverChallenge(item, strokes, rng) {
   return { kind: 'escrever', itemId: item.id, kanji: glifo, vb: s.vb, tracos: s.tracos, modo };
 }
 
+// Ligar pares: kana ↔ romaji ou palavra ↔ tradução (3 a 5 pares). As duas
+// colunas vêm embaralhadas de forma independente.
+export function paresChallenge(items, rng = Math.random) {
+  const lado = (it) => (ehKana(it) ? [it.char, it.romaji] : [palavra(it), it.pt]);
+  const vistosEsq = new Set(), vistosDir = new Set();
+  const pares = [];
+  for (const it of shuffle(items, rng)) {
+    const [esq, dir] = lado(it);
+    if (!esq || !dir || vistosEsq.has(esq) || vistosDir.has(dir)) continue;
+    vistosEsq.add(esq); vistosDir.add(dir);
+    pares.push({ id: it.id, esq, dir });
+    if (pares.length === 5) break;
+  }
+  if (pares.length < 3) return null;
+  return {
+    kind: 'pares', itemId: pares[0].id, pares,
+    esquerda: shuffle(pares.map((p) => p.id), rng),
+    direita: shuffle(pares.map((p) => p.id), rng),
+  };
+}
+
 function fillChallenge(f, rng) {
   if (!Array.isArray(f.opcoes) || !f.opcoes.includes(f.resposta)) return null;
   return {
@@ -128,7 +149,7 @@ export function sessionPct(acertos, total) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false } = {}) {
+export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false } = {}) {
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
 
   // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
@@ -147,21 +168,40 @@ export function buildStopSession({ novos, revisao, frases }, state, now, { lengt
 
   // Lição de kana na trilha: teste mais longo — cada kana novo nos DOIS sentidos
   // (kana→romaji e romaji→kana) + revisão dos já aprendidos, para não acabar rápido.
+  // Lição de kana na trilha: mista. O foco continua nas letras (cada kana novo
+  // nos dois sentidos), mas entram também: ligar pares, escrita de 2 kana novos e
+  // palavras formadas só com sílabas já estudadas (desta lição e das anteriores).
   if (kanaLicao) {
     const novosK = ordenarPorSrs(foco.filter(ehKana), state);
+    const extras = [];
+    const parK = paresChallenge(novosK.length >= 3 ? novosK : [...novosK, ...resto.filter(ehKana)], rng);
+    if (parK) extras.push(parK);
+    extras.push(...shuffle(novosK, rng).slice(0, 2).map((it) => escreverChallenge(it, strokes, rng)).filter(Boolean));
+    const ws = palavras.filter(valido);
+    if (ws.length) {
+      const poolW = [...ws, ...pool.filter((o) => !ehKana(o))];
+      extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, rng() < 0.5 ? 'jp-pt' : 'pt-jp', rng)).filter(Boolean));
+      const parW = paresChallenge(ws, rng);
+      if (parW) extras.push(parW);
+    }
     const ambos = novosK.flatMap((it) => [
       mcqChallenge(it, pool, 'kana-romaji', rng),
       mcqChallenge(it, pool, 'romaji-kana', rng),
-    ]);
+    ]).filter(Boolean);
     const rev = ordenarPorSrs(resto.filter(ehKana), state)
-      .map((it) => mcqChallenge(it, pool, rng() < 0.5 ? 'kana-romaji' : 'romaji-kana', rng));
-    return shuffle([...ambos, ...rev].filter(Boolean).slice(0, length), rng);
+      .map((it) => mcqChallenge(it, pool, rng() < 0.5 ? 'kana-romaji' : 'romaji-kana', rng)).filter(Boolean);
+    const letras = [...ambos, ...rev].slice(0, Math.max(0, length - extras.length));
+    return shuffle([...letras, ...extras], rng);
   }
 
   const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
   const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
-  const escolhidos = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
+  const base = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
+  // Em sessões de bom tamanho, um exercício de ligar pares com as palavras já
+  // escolhidas (as mais prioritárias), no lugar de uma pergunta.
+  const par = length >= 6 ? paresChallenge(base.filter((it) => !ehKana(it)).slice(0, 5), rng) : null;
+  const escolhidos = par ? base.slice(0, -1) : base;
 
   const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes)).filter(Boolean);
-  return shuffle([...desafios, ...fills.slice(0, nFill)], rng);
+  return shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
 }

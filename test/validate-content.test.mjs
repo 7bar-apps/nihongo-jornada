@@ -68,10 +68,10 @@ test('rejeita lição que cita vocab fora do módulo', () => {
   assert.match(erros(b), /outro-id/);
 });
 
-test('rejeita módulo temático sem exatamente 3 lições', () => {
+test('rejeita módulo temático com menos de 3 lições', () => {
   const b = validBundle();
   b.modulos.apresentacoes.licoes.pop();
-  assert.match(erros(b), /3 lições/);
+  assert.match(erros(b), /3 a 12 lições/);
 });
 
 test('rejeita resposta fora de opcoes', () => {

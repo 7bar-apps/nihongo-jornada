@@ -3,23 +3,44 @@
   "licoes": [
     {
       "id": "kanji-n4c-1",
-      "titulo": "Estudo e cultura",
+      "titulo": "Estudo e cultura (1/4)",
       "vocab": [
         "kn4c-bun",
         "kn4c-ji",
         "kn4c-kan",
         "kn4c-ei",
-        "kn4c-oshieru",
+        "kn4c-oshieru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-2",
+      "titulo": "Estudo e cultura (2/4)",
+      "vocab": [
         "kn4c-narau",
         "kn4c-ben",
         "kn4c-ken",
         "kn4c-kyuu",
-        "kn4c-mon",
+        "kn4c-mon"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-3",
+      "titulo": "Estudo e cultura (3/4)",
+      "vocab": [
         "kn4c-dai",
         "kn4c-kotae",
         "kn4c-tamesu",
         "kn4c-ken2",
-        "kn4c-shitsu",
+        "kn4c-shitsu"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-4",
+      "titulo": "Estudo e cultura (4/4)",
+      "vocab": [
         "kn4c-setsu",
         "kn4c-i",
         "kn4c-aji",
@@ -28,24 +49,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4c-2",
-      "titulo": "Sociedade e coisas",
+      "id": "kanji-n4c-5",
+      "titulo": "Sociedade e coisas (1/4)",
       "vocab": [
         "kn4c-shiru",
         "kn4c-omou",
         "kn4c-kei",
         "kn4c-ga",
-        "kn4c-utsusu",
+        "kn4c-utsusu"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-6",
+      "titulo": "Sociedade e coisas (2/4)",
+      "vocab": [
         "kn4c-ma",
         "kn4c-ei2",
         "kn4c-oto",
         "kn4c-tanoshii",
-        "kn4c-uta",
+        "kn4c-uta"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-7",
+      "titulo": "Sociedade e coisas (3/4)",
+      "vocab": [
         "kn4c-ryou",
         "kn4c-ri",
         "kn4c-dai2",
         "kn4c-gyou",
-        "kn4c-shina",
+        "kn4c-shina"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-8",
+      "titulo": "Sociedade e coisas (4/4)",
+      "vocab": [
         "kn4c-mono",
         "kn4c-san",
         "kn4c-kou",
@@ -54,24 +96,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4c-3",
-      "titulo": "Verbos",
+      "id": "kanji-n4c-9",
+      "titulo": "Verbos (1/4)",
       "vocab": [
         "kn4c-akeru",
         "kn4c-shimeru",
         "kn4c-atsumeru",
         "kn4c-kimeru",
-        "kn4c-tooru",
+        "kn4c-tooru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-10",
+      "titulo": "Verbos (2/4)",
+      "vocab": [
         "kn4c-arau",
         "kn4c-kaeru",
         "kn4c-uru",
         "kn4c-kau",
-        "kn4c-saru",
+        "kn4c-saru"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-11",
+      "titulo": "Verbos (3/4)",
+      "vocab": [
         "kn4c-hatsu",
         "kn4c-ten",
         "kn4c-mawaru",
         "kn4c-chigau",
-        "kn4c-hiku",
+        "kn4c-hiku"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4c-12",
+      "titulo": "Verbos (4/4)",
+      "vocab": [
         "kn4c-chuu",
         "kn4c-you",
         "kn4c-fuku",
