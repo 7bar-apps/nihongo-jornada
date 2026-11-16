@@ -45,3 +45,10 @@ export async function pedidosPendentes(userId) {
   const { data } = await getSupabase().from('pedidos').select('id, item_id, status').eq('user_id', userId).eq('status', 'pendente').gte('criado_em', desde);
   return data || [];
 }
+
+// Doação (qualquer pessoa): devolve a URL do checkout do Mercado Pago.
+export async function doar(centavos) {
+  const { data, error } = await getSupabase().functions.invoke('criar-pagamento', { body: { doacao: centavos, origem: location.origin } });
+  if (error || !data || !data.url) return { ok: false, erro: (data && data.erro) || (error && error.message) || 'erro' };
+  return { ok: true, url: data.url };
+}

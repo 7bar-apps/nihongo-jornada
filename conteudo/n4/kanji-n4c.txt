@@ -68,3 +68,17 @@ gramatica: Mesma leitura, kanji diferente | O japonês tem muitas leituras iguai
 用|よう|uso / tarefa|ヨウ|もち
 服|ふく|roupa|フク|
 洋|よう|ocidental / oceano|ヨウ|
+
+## frases
+{0}字（じ）を勉強（べんきょう）します。|漢|Estudo kanji.
+ピアノを{0}っています。|習|Estou aprendendo piano.
+{0}えを書（か）いてください。|答|Escreva a resposta, por favor.
+この言葉（ことば）の{0}味（み）は何（なん）ですか。|意|Qual é o significado desta palavra?
+明日（あした）は雨（あめ）だと{0}います。|思|Acho que amanhã vai chover.
+{0}楽（がく）が好（す）きです。|音|Gosto de música.
+母（はは）の{0}理（り）はおいしいです。|料|A comida da minha mãe é gostosa.
+買（か）い{0}に行（い）きます。|物|Vou fazer compras.
+窓（まど）を{0}けてください。|開|Abra a janela, por favor.
+六時（ろくじ）に家（いえ）へ{0}ります。|帰|Volto para casa às seis.
+一週間（いっしゅうかん）に三{0}、運動（うんどう）します。|回|Faço exercício três vezes por semana.
+新（あたら）しい{0}を買（か）いました。|服|Comprei roupas novas.

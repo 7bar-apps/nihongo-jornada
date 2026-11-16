@@ -2,6 +2,8 @@
 // (import dinâmico), para o app educacional não depender do Supabase no boot.
 import { signInGoogle, signInEmail, signUpEmail, resetPassword, signOut } from '../auth/session.js';
 import { escapeHtml } from './ruby.js';
+import { nomeDoUsuario } from './laterais.js';
+import { personagemSvg, equipDe } from './samurai.js';
 
 function traduzErro(m = '') {
   if (/invalid login credentials/i.test(m)) return 'E-mail ou senha incorretos.';
@@ -15,12 +17,23 @@ function traduzErro(m = '') {
 export function mountAuth(container, _params, deps) {
   // Já logado: mostra a conta e a opção de sair.
   if (deps.ctx && deps.ctx.user) {
-    const email = deps.ctx.user.email || 'sua conta';
+    const { ctx } = deps;
+    const email = ctx.user.email || '';
+    const nome = nomeDoUsuario(ctx.user);
+    const carteira = ctx.carteira
+      ? `<span class="saldo"><span class="moeda moeda-mon">文</span>${ctx.carteira.mon}<span class="moeda moeda-koban">金</span>${ctx.carteira.koban}</span>` : '';
     container.innerHTML = `
       <header class="topo"><a class="voltar" href="#/">‹ Mapa</a><p class="sub">Conta</p></header>
-      <div class="auth">
-        <h1 class="auth-titulo">Sua conta</h1>
-        <p class="auth-msg">Conectado como <strong>${escapeHtml(email)}</strong>.<br>Seu progresso é salvo na nuvem.</p>
+      <div class="auth conta">
+        <svg viewBox="-26 -62 52 68" class="conta-boneco" aria-hidden="true">${personagemSvg(ctx.personagem, equipDe(ctx.inventario, ctx.catalogo))}</svg>
+        <h1 class="auth-titulo">${escapeHtml(nome)}</h1>
+        <p class="sub">${escapeHtml(email)}</p>
+        ${carteira}
+        <dl class="conta-dados">
+          <dt>Personagem</dt><dd>${ctx.personagem === 'geisha' ? 'Geisha' : 'Samurai'} · <a href="#/personagem">trocar</a></dd>
+          <dt>Progresso</dt><dd>salvo na nuvem · <a href="#/progresso">ver</a></dd>
+          <dt>Itens</dt><dd>${(ctx.inventario || []).length} na sacola · <a href="#/inventario">inventário</a></dd>
+        </dl>
         <button class="btn secundario" id="sair">Sair</button>
       </div>`;
     container.querySelector('#sair').addEventListener('click', async () => {

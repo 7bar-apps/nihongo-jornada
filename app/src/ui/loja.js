@@ -12,6 +12,8 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
   if (!ctx.catalogo) ctx.catalogo = await carregarCatalogo();
   if (ctx.user && !ctx.inventario) ctx.inventario = await carregarInventario(ctx.user.id);
   let msg = '';
+  // Aba de tipo da loja (Especiais, Cabeça, Tronco…), em vez de uma lista enorme.
+  let tipo = ctx.catalogo.some((i) => i.moeda === 'brl') ? 'especiais' : SLOTS[0].id;
 
   const saldoHtml = () => (ctx.carteira
     ? `<span class="saldo"><span class="moeda moeda-mon">文</span>${ctx.carteira.mon}<span class="moeda moeda-koban">金</span>${ctx.carteira.koban}</span>` : '');
@@ -34,11 +36,12 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
         ${botao}</li>`;
     };
     const especiais = ctx.catalogo.filter((i) => i.moeda === 'brl');
-    const comuns = ctx.catalogo.filter((i) => i.moeda !== 'brl');
-    return (especiais.length ? `<h2 class="loja-slot">✨ Itens especiais</h2>
-      <p class="sub">Companheiros míticos e peças lendárias. Pagamento seguro pelo Mercado Pago (Pix, cartão ou boleto); o item entra na sua sacola assim que o pagamento for confirmado.</p>
-      <ul class="loja-grade especiais">${especiais.map(card).join('')}</ul>` : '')
-      + porSlot(comuns).map((g) => `<h2 class="loja-slot">${g.nome}</h2><ul class="loja-grade">${g.itens.map(card).join('')}</ul>`).join('');
+    const comuns = porSlot(ctx.catalogo.filter((i) => i.moeda !== 'brl'));
+    const abas = [...(especiais.length ? [{ id: 'especiais', nome: '✨ Especiais' }] : []), ...comuns.map((g) => ({ id: g.slot, nome: g.nome }))];
+    const lista = tipo === 'especiais' ? especiais : (comuns.find((g) => g.slot === tipo) || comuns[0] || { itens: [] }).itens;
+    return `<nav class="loja-tipos" role="tablist">${abas.map((a) => `<button role="tab" class="loja-tipo${a.id === tipo ? ' ativa' : ''}" aria-selected="${a.id === tipo}" data-tipo="${a.id}">${a.nome}</button>`).join('')}</nav>
+      ${tipo === 'especiais' ? '<p class="sub">Companheiros míticos e peças lendárias. Pagamento seguro pelo Mercado Pago (Pix, cartão ou boleto); o item entra na sua sacola assim que o pagamento for confirmado.</p>' : ''}
+      <ul class="loja-grade${tipo === 'especiais' ? ' especiais' : ''}">${lista.map(card).join('')}</ul>`;
   }
 
   function inventarioHtml(inv) {
@@ -76,6 +79,7 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
       ${msg ? `<p class="aviso-loja" role="status">${escapeHtml(msg)}</p>` : ''}
       ${aba === 'loja' ? lojaHtml(inv) : inventarioHtml(inv)}`;
 
+    container.querySelectorAll('[data-tipo]').forEach((b) => b.addEventListener('click', () => { tipo = b.dataset.tipo; msg = ''; render(); }));
     container.querySelectorAll('[data-acao]').forEach((b) => b.addEventListener('click', async () => {
       b.disabled = true;
       const id = b.dataset.id;

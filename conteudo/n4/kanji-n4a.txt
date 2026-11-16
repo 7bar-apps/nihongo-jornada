@@ -67,3 +67,17 @@ gramatica: Kanji em palavras compostas | No N4 os kanji aparecem quase sempre co
 歩|あるく|andar|ホ,ブ|ある
 着|つく|chegar / vestir|チャク|き,つ
 起|おきる|levantar / acordar|キ|お
+
+## frases
+毎朝（まいあさ）、{0}社（しゃ）へ行（い）きます。|会|Toda manhã vou à empresa.
+この{0}は静（しず）かです。|町|Esta cidade é tranquila.
+駐車（ちゅうしゃ）{0}はどこですか。|場|Onde é o estacionamento?
+地{0}を見（み）てください。|図|Olhe o mapa, por favor.
+{0}は学生（がくせい）です。|私|Eu sou estudante.
+{0}は医者（いしゃ）です。|兄|Meu irmão mais velho é médico.
+{0}族（ぞく）は四人（よにん）です。|家|Minha família tem quatro pessoas.
+{0}事（ごと）は楽（たの）しいです。|仕|O trabalho é divertido.
+授業（じゅぎょう）は九時（くじ）に{0}まります。|始|A aula começa às nove.
+駅（えき）で友達（ともだち）を{0}っています。|待|Estou esperando um amigo na estação.
+このエレベーターは{0}きません。|動|Este elevador não funciona.
+毎日（まいにち）、公園（こうえん）を{0}きます。|歩|Ando no parque todos os dias.

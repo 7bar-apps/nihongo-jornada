@@ -562,3 +562,39 @@ body[data-tela="sessao"] .lateral { display: none; }
 .lat-boneco { width: 60px; height: 78px; }
 .btn-reais { background: #009ee3; border-color: #009ee3; }
 .loja-grade.especiais .item-card { border-color: #e3a008; background: color-mix(in srgb, #e3a008 7%, var(--card)); }
+
+/* Lateral reorganizada: logo inteiro em vermelho; Inventário+Loja, Progresso e
+   Ajustes viram blocos com título clicável; conta no boneco/nome. */
+.lat-logo { font-size: 1.75rem; letter-spacing: -0.01em; }
+.lat-bloco h3 a { color: var(--fg); text-decoration: none; }
+.lat-bloco h3 a:hover { color: var(--brand); }
+.lat-titulo-duplo { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.lat-titulo-duplo a:last-child { font-size: 0.92rem; color: #c8442f; }
+.lat-bloco.lat-ativo { background: color-mix(in srgb, var(--brand) 8%, transparent); border-radius: 12px; padding-left: 8px; padding-right: 8px; }
+.lat-eq { text-decoration: none; }
+.lat-nome { color: var(--fg); text-decoration: none; font-weight: 700; display: block; margin-bottom: 4px; word-break: break-word; }
+.lat-nome:hover { color: var(--brand); text-decoration: underline; }
+.lat-boneco-link { position: relative; display: block; flex: none; }
+.lat-boneco-link.conta-logada::after { right: 4px; bottom: 6px; }
+.lat-ajustes { border-bottom: 0; }
+.lat-ajustes h3 { margin: 0; }
+.conta { text-align: center; }
+.conta-boneco { width: 120px; height: 157px; }
+.conta .saldo { justify-content: center; margin: 4px 0 10px; }
+.conta-dados { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; text-align: left; margin: 12px auto 18px; max-width: 300px; }
+.conta-dados dt { color: var(--muted); font-size: 0.85rem; }
+.conta-dados dd { margin: 0; font-size: 0.9rem; }
+/* Loja: abas por tipo e cartões com o botão sempre no rodapé (alinhados). */
+.loja-tipos { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px; margin-top: 6px; }
+.loja-tipo { flex: none; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--fg); font-weight: 600; font-size: 0.88rem; cursor: pointer; white-space: nowrap; }
+.loja-tipo.ativa { border-color: var(--brand); background: var(--brand); color: #fff; }
+.loja-grade { align-items: stretch; }
+.item-card .item-nome { min-height: 2.5em; display: flex; align-items: center; justify-content: center; }
+.item-card .btn { margin-top: auto; }
+.doar-valores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+.doar-valores .btn { width: 100%; padding: 6px 4px; }
+.doar-outro { display: flex; gap: 6px; align-items: flex-end; }
+.doar-outro label { flex: 1; display: flex; flex-direction: column; gap: 2px; font-size: 0.8rem; color: var(--muted); }
+.doar-outro input { width: 100%; box-sizing: border-box; padding: 7px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: inherit; }
+.doar-outro .btn { width: auto; padding: 7px 14px; }
+.obrigado-icone { font-size: 3rem; color: #c8442f; margin: 0.5rem 0 0; }

@@ -67,3 +67,17 @@ gramatica: Radicais que dão pistas | Muitos kanji têm uma parte (radical) que 
 悪|わるい|ruim|アク|わる
 便|べん|conveniência|ベン,ビン|たよ
 利|り|benefício|リ|き
+
+## frases
+{0}になると、桜（さくら）が咲（さ）きます。|春|Quando chega a primavera, as cerejeiras florescem.
+{0}、星（ほし）がきれいです。|夜|À noite as estrelas são bonitas.
+冬（ふゆ）はとても{0}いです。|寒|O inverno é muito frio.
+夏休（なつやす）みに{0}へ行（い）きます。|海|Nas férias de verão vou à praia.
+{0}が痛（いた）いです。|頭|Estou com dor de cabeça.
+猫（ねこ）の{0}は大（おお）きいです。|目|Os olhos do gato são grandes.
+この{0}を飲（の）んでください。|薬|Tome este remédio, por favor.
+明日（あした）は{0}みです。|休|Amanhã é folga.
+{0}いりんごを買（か）いました。|赤|Comprei uma maçã vermelha.
+彼（かれ）はとても{0}いです。|強|Ele é muito forte.
+駅（えき）はここから{0}いです。|近|A estação é perto daqui.
+この町（まち）は{0}利（り）です。|便|Esta cidade é prática.

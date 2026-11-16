@@ -28,13 +28,40 @@ Deno.serve(async (req) => {
     const base = Deno.env.get('SUPABASE_URL')!;
     const sb = createClient(base, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
 
-    // Quem está comprando (pelo token de login enviado pelo app).
+    // Quem está comprando (pelo token de login enviado pelo app; visitante = null).
     const jwt = (req.headers.get('Authorization') ?? '').replace(/^Bearer /, '');
-    const { data: { user } } = await sb.auth.getUser(jwt);
-    if (!user) return resposta({ erro: 'é preciso estar logado' }, 401);
+    const { data: { user } } = await sb.auth.getUser(jwt).catch(() => ({ data: { user: null } }));
 
-    const { item, origem } = await req.json();
+    const { item, origem, doacao } = await req.json();
     const voltar = ORIGENS.includes(origem) ? origem : SITE;
+
+    // Doação: qualquer pessoa, valor livre entre R$ 2 e R$ 500; sem item a entregar.
+    if (doacao !== undefined) {
+      const centavos = Math.round(Number(doacao));
+      if (!Number.isInteger(centavos) || centavos < 200 || centavos > 50000) return resposta({ erro: 'valor inválido' }, 400);
+      const { data: ped, error: e1 } = await sb.from('pedidos')
+        .insert({ user_id: user?.id ?? null, tipo: 'doacao', item_id: null, valor_centavos: centavos }).select('id').single();
+      if (e1) throw e1;
+      const rd = await fetch('https://api.mercadopago.com/checkout/preferences', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          items: [{ id: 'doacao', title: 'Doação — Nihongo no tabi', quantity: 1, unit_price: centavos / 100, currency_id: 'BRL' }],
+          external_reference: ped.id,
+          notification_url: `${base}/functions/v1/webhook-mercadopago`,
+          back_urls: { success: `${voltar}/#/obrigado`, pending: `${voltar}/#/obrigado`, failure: `${voltar}/#/` },
+          ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
+          ...(user?.email ? { payer: { email: user.email } } : {}),
+          statement_descriptor: 'NIHONGO NO TABI',
+        }),
+      });
+      const prefD = await rd.json();
+      if (!rd.ok) throw new Error(prefD.message ?? 'erro no Mercado Pago');
+      await sb.from('pedidos').update({ mp_preferencia: prefD.id }).eq('id', ped.id);
+      return resposta({ url: token.startsWith('TEST-') ? prefD.sandbox_init_point : prefD.init_point, pedido: ped.id });
+    }
+
+    if (!user) return resposta({ erro: 'é preciso estar logado' }, 401);
 
     const { data: it } = await sb.from('itens').select('id, nome, moeda, preco, ativo').eq('id', item).maybeSingle();
     if (!it || !it.ativo || it.moeda !== 'brl') return resposta({ erro: 'item inválido' }, 400);
