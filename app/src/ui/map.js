@@ -176,6 +176,7 @@ export function mountMap(container, _params, deps) {
   container.classList.add('tela-mapa');
   container.innerHTML = `
     <header class="mapa-topo">
+      <button class="engrenagem so-estreito" data-lateral="esq" aria-label="Perfil e inventário">☰</button>
       <h1>${escapeHtml(curriculo.titulo || 'Nihongo')}</h1>
       <nav class="topo-acoes">
         ${deps.ctx.carteira ? `<span class="saldo" title="Suas moedas">
@@ -186,7 +187,9 @@ export function mountMap(container, _params, deps) {
           aria-label="${deps.ctx.user ? 'Conta (conectado)' : 'Entrar'}"
           title="${deps.ctx.user ? 'Conectado' : 'Entrar para salvar progresso e ganhar Mon'}">👤</a>
         <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
+        <a class="engrenagem" href="#/loja" aria-label="Loja" title="Loja">🏮</a>
         <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
+        <button class="engrenagem so-estreito" data-lateral="dir" aria-label="Premium e contato">♡</button>
       </nav>
     </header>
     <svg class="mapa" viewBox="0 0 ${mapa.width} ${mapa.height}" role="group" aria-label="Mapa da jornada">
@@ -200,6 +203,8 @@ export function mountMap(container, _params, deps) {
     </svg>
     <div class="painel-parada oculto" id="painel" role="dialog" aria-live="polite"></div>`;
 
+  container.querySelectorAll('[data-lateral]').forEach((b) =>
+    b.addEventListener('click', () => document.getElementById(`lateral-${b.dataset.lateral}`)?.classList.add('aberta')));
   const samurai = container.querySelector('#samurai');
   const painel = container.querySelector('#painel');
   const posicionar = (stopId) => {
