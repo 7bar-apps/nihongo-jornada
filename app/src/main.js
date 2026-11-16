@@ -38,6 +38,15 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
     return;
   }
+  // Cartão (flash): 1º Enter vira o cartão; 2º Enter continua (conta como "lembrei").
+  const flash = app.querySelector('#flash');
+  if (e.key === 'Enter' && flash) {
+    const verso = flash.querySelector('.flash-verso');
+    if (verso && verso.classList.contains('oculto')) flash.click();
+    else app.querySelector('#acertei')?.click();
+    e.preventDefault();
+    return;
+  }
   if (e.key === 'Enter' && app.querySelector('.fim')) {
     // Tela de resultado: Enter = voltar ao mapa.
     location.hash = '#/';
