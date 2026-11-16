@@ -59,6 +59,7 @@ export function mountAuth(container, _params, deps) {
           ${modo === 'cadastrar' ? `<a href="#" data-modo="entrar">Já tenho conta</a>` : ''}
           ${modo === 'recuperar' ? `<a href="#" data-modo="entrar">Voltar a entrar</a>` : ''}
         </nav>
+        <p class="auth-legal">Ao criar uma conta você concorda com os <a href="termos.html">Termos de Uso</a> e a <a href="privacidade.html">Política de Privacidade</a>.</p>
       </div>`;
     liga();
   }
