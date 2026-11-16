@@ -30,10 +30,17 @@ document.addEventListener('keydown', (e) => {
   if (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) && grade) {
     const ops = [...grade.querySelectorAll('.opcao')];
     if (!ops.length) return;
-    let i = ops.findIndex((o) => o.classList.contains('focado'));
-    if (i < 0) i = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? ops.length - 1 : 0;
-    else i = (i + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1) + ops.length) % ops.length;
-    ops.forEach((o, k) => o.classList.toggle('focado', k === i));
+    const atual = ops.find((o) => o.classList.contains('focado'));
+    // Sem foco ainda: a primeira opção. Com foco: a opção vizinha NA DIREÇÃO da
+    // seta (pela posição na tela); se não houver vizinha, fica onde está.
+    const alvo = atual ? vizinha(ops, atual, e.key) || atual : ops[0];
+    ops.forEach((o) => o.classList.toggle('focado', o === alvo));
+    e.preventDefault();
+    return;
+  }
+  if (e.key === 'Enter' && app.querySelector('.fim')) {
+    // Tela de resultado: Enter = voltar ao mapa.
+    location.hash = '#/';
     e.preventDefault();
     return;
   }
@@ -46,6 +53,24 @@ document.addEventListener('keydown', (e) => {
     if (cont && cont.offsetParent !== null) { cont.click(); e.preventDefault(); }
   }
 });
+
+// Opção mais próxima na direção da seta, pelo centro de cada botão na tela.
+function vizinha(ops, de, tecla) {
+  const c = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; };
+  const a = c(de);
+  let melhor = null, dist = Infinity;
+  for (const o of ops) {
+    if (o === de) continue;
+    const b = c(o), dx = b.x - a.x, dy = b.y - a.y;
+    const ok = tecla === 'ArrowRight' ? dx > 5 && Math.abs(dy) < Math.abs(dx)
+      : tecla === 'ArrowLeft' ? dx < -5 && Math.abs(dy) < Math.abs(dx)
+      : tecla === 'ArrowDown' ? dy > 5 && Math.abs(dx) < Math.abs(dy)
+      : dy < -5 && Math.abs(dx) < Math.abs(dy);
+    const d = dx * dx + dy * dy;
+    if (ok && d < dist) { dist = d; melhor = o; }
+  }
+  return melhor;
+}
 
 // Estado global simples da sessão.
 const ctx = {

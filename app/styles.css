@@ -212,7 +212,15 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 .no.st-concluida .no-base { fill: var(--ok); }
 .no-halo { fill: none; stroke: transparent; stroke-width: 3; }
 .no.no-proxima .no-halo { stroke: var(--brand); animation: pulsar 1.6s ease-in-out infinite; }
-.no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: var(--fg); animation: none; opacity: 1; }
+.no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: transparent; animation: none; }
+/* Seleção = sol nascente discreto (vermelhão), girando bem devagar. */
+.no-sol { display: none; }
+.no.no-sel .no-sol, .no:focus-visible .no-sol { display: inline; }
+.no-sol circle { fill: none; stroke: #c8442f; stroke-width: 2; }
+.no-sol-raios { fill: #c8442f; animation: sol-girar 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes sol-girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .no-sol-raios { animation: none; } }
+.no:focus { outline: none; }
 @keyframes pulsar { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
 .no-texto { fill: #fff; font-size: 18px; font-weight: 800; text-anchor: middle; pointer-events: none; }
 .no-cadeado rect { fill: #64748b; } .no-cadeado path { stroke: #64748b; stroke-width: 2.2; }
