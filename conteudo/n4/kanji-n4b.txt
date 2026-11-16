@@ -3,6 +3,7 @@ titulo: Kanji N4 · II
 tema: kanji de tempo, corpo e qualidades
 cenario: dojo
 prefixo: kn4b
+dividir: 5
 gramatica: Radicais que dão pistas | Muitos kanji têm uma parte (radical) que indica o tema: 日 (sol/dia) em 曜, 晩, 暑, 暗; 氵 (água) em 洗, 池, 海; 亻 (pessoa) em 体, 仕, 働; 月 (carne/corpo) em 肉, 胸, 腕. Reconhecer o radical ajuda a lembrar o significado e a chutar palavras novas.
 
 ## Tempo e natureza

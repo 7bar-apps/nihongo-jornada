@@ -53,3 +53,11 @@ test('módulo gerado passa no validador', () => {
   const r = validateContent({ curriculo: { modulos: [curriculo] }, modulos: { [curriculo.id]: modulo }, kana: [] });
   assert.deepEqual(r.errors, []);
 });
+
+test('dividir: quebra seções grandes em lições equilibradas', () => {
+  const linhas = (n, p) => Array.from({ length: n }, (_, i) => `${p}${i}|か${'あいうえおかきくけこさしすせそたちつてと'[i]}|x${p}${i}`).join('\n');
+  const { modulo } = montarModulo(`id: kd\ntitulo: K\nprefixo: kd\ndividir: 5\n## A\n${linhas(12, 'a')}\n## B\n${linhas(3, 'b')}\n## C\n${linhas(4, 'c')}\n`);
+  assert.deepEqual(modulo.licoes.map((l) => l.vocab.length), [4, 4, 4, 3, 4]);
+  assert.equal(modulo.licoes[0].titulo, 'A (1/3)');
+  assert.equal(modulo.licoes[3].titulo, 'B');
+});

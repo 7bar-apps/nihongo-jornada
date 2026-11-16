@@ -3,23 +3,44 @@
   "licoes": [
     {
       "id": "kanji-n4b-1",
-      "titulo": "Tempo e natureza",
+      "titulo": "Tempo e natureza (1/4)",
       "vocab": [
         "kn4b-haru",
         "kn4b-natsu",
         "kn4b-aki",
         "kn4b-fuyu",
-        "kn4b-asa",
+        "kn4b-asa"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-2",
+      "titulo": "Tempo e natureza (2/4)",
+      "vocab": [
         "kn4b-hiru",
         "kn4b-yuu",
         "kn4b-yoru",
         "kn4b-ban",
-        "kn4b-shuu",
+        "kn4b-shuu"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-3",
+      "titulo": "Tempo e natureza (3/4)",
+      "vocab": [
         "kn4b-you",
         "kn4b-hayai",
         "kn4b-atsui",
         "kn4b-samui",
-        "kn4b-kaze",
+        "kn4b-kaze"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-4",
+      "titulo": "Tempo e natureza (4/4)",
+      "vocab": [
         "kn4b-sora",
         "kn4b-umi",
         "kn4b-ike",
@@ -28,24 +49,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4b-2",
-      "titulo": "Corpo e saúde",
+      "id": "kanji-n4b-5",
+      "titulo": "Corpo e saúde (1/4)",
       "vocab": [
         "kn4b-karada",
         "kn4b-atama",
         "kn4b-kao",
         "kn4b-kubi",
-        "kn4b-ashi",
+        "kn4b-ashi"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-6",
+      "titulo": "Corpo e saúde (2/4)",
+      "vocab": [
         "kn4b-kuchi",
         "kn4b-me",
         "kn4b-mimi",
         "kn4b-koe",
-        "kn4b-byou",
+        "kn4b-byou"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-7",
+      "titulo": "Corpo e saúde (3/4)",
+      "vocab": [
         "kn4b-ki",
         "kn4b-kusuri",
         "kn4b-kokoro",
         "kn4b-chikara",
-        "kn4b-niku",
+        "kn4b-niku"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-8",
+      "titulo": "Corpo e saúde (4/4)",
+      "vocab": [
         "kn4b-shinu",
         "kn4b-yasumu",
         "kn4b-moto"
@@ -53,24 +95,45 @@
       "frases": []
     },
     {
-      "id": "kanji-n4b-3",
-      "titulo": "Qualidades",
+      "id": "kanji-n4b-9",
+      "titulo": "Qualidades (1/4)",
       "vocab": [
         "kn4b-akai",
         "kn4b-kuroi",
         "kn4b-aoi",
         "kn4b-iro",
-        "kn4b-akarui",
+        "kn4b-akarui"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-10",
+      "titulo": "Qualidades (2/4)",
+      "vocab": [
         "kn4b-kurai",
         "kn4b-tsuyoi",
         "kn4b-yowai",
         "kn4b-omoi",
-        "kn4b-karui",
+        "kn4b-karui"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-11",
+      "titulo": "Qualidades (3/4)",
+      "vocab": [
         "kn4b-ooi",
         "kn4b-sukoshi",
         "kn4b-hiroi",
         "kn4b-hikui",
-        "kn4b-chikai",
+        "kn4b-chikai"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4b-12",
+      "titulo": "Qualidades (4/4)",
+      "vocab": [
         "kn4b-tooi",
         "kn4b-warui",
         "kn4b-ben",
