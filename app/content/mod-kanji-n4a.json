@@ -1,0 +1,1037 @@
+{
+  "id": "kanji-n4a",
+  "licoes": [
+    {
+      "id": "kanji-n4a-1",
+      "titulo": "Lugares e coisas",
+      "vocab": [
+        "kn4a-kai",
+        "kn4a-sha",
+        "kn4a-mise",
+        "kn4a-eki",
+        "kn4a-michi",
+        "kn4a-machi",
+        "kn4a-mura",
+        "kn4a-ya",
+        "kn4a-kan",
+        "kn4a-dou",
+        "kn4a-in",
+        "kn4a-ba",
+        "kn4a-tokoro",
+        "kn4a-shitsu",
+        "kn4a-hou",
+        "kn4a-chi",
+        "kn4a-zu",
+        "kn4a-se",
+        "kn4a-kai2"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-2",
+      "titulo": "Pessoas e família",
+      "vocab": [
+        "kn4a-watashi",
+        "kn4a-ji",
+        "kn4a-shu",
+        "kn4a-sha2",
+        "kn4a-in2",
+        "kn4a-oya",
+        "kn4a-ani",
+        "kn4a-ane",
+        "kn4a-otouto",
+        "kn4a-imouto",
+        "kn4a-otto",
+        "kn4a-tsuma",
+        "kn4a-ie",
+        "kn4a-zoku",
+        "kn4a-i",
+        "kn4a-sama",
+        "kn4a-shi",
+        "kn4a-shi2"
+      ],
+      "frases": []
+    },
+    {
+      "id": "kanji-n4a-3",
+      "titulo": "Ações",
+      "vocab": [
+        "kn4a-hajimeru",
+        "kn4a-owaru",
+        "kn4a-tsukau",
+        "kn4a-tsukuru",
+        "kn4a-okuru",
+        "kn4a-kariru",
+        "kn4a-kasu",
+        "kn4a-matsu",
+        "kn4a-motsu",
+        "kn4a-noru",
+        "kn4a-hakobu",
+        "kn4a-ugoku",
+        "kn4a-hataraku",
+        "kn4a-isogu",
+        "kn4a-tomaru",
+        "kn4a-hashiru",
+        "kn4a-aruku",
+        "kn4a-tsuku",
+        "kn4a-okiru"
+      ],
+      "frases": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "kn4a-kai",
+      "kanji": "会",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "encontrar / reunião",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "カイ",
+        "エ"
+      ],
+      "kunyomi": [
+        "あ"
+      ]
+    },
+    {
+      "id": "kn4a-sha",
+      "kanji": "社",
+      "kana": "しゃ",
+      "romaji": "sha",
+      "pt": "empresa / santuário",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "やしろ"
+      ]
+    },
+    {
+      "id": "kn4a-mise",
+      "kanji": "店",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "みせ"
+      ]
+    },
+    {
+      "id": "kn4a-eki",
+      "kanji": "駅",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "estação",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-michi",
+      "kanji": "道",
+      "kana": "みち",
+      "romaji": "michi",
+      "pt": "caminho",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "みち"
+      ]
+    },
+    {
+      "id": "kn4a-machi",
+      "kanji": "町",
+      "kana": "まち",
+      "romaji": "machi",
+      "pt": "cidade",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "まち"
+      ]
+    },
+    {
+      "id": "kn4a-mura",
+      "kanji": "村",
+      "kana": "むら",
+      "romaji": "mura",
+      "pt": "aldeia",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "むら"
+      ]
+    },
+    {
+      "id": "kn4a-ya",
+      "kanji": "屋",
+      "kana": "や",
+      "romaji": "ya",
+      "pt": "loja / telhado",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [
+        "や"
+      ]
+    },
+    {
+      "id": "kn4a-kan",
+      "kanji": "館",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "edifício público",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-dou",
+      "kanji": "堂",
+      "kana": "どう",
+      "romaji": "dou",
+      "pt": "salão",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-in",
+      "kanji": "院",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "instituição",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-ba",
+      "kanji": "場",
+      "kana": "ば",
+      "romaji": "ba",
+      "pt": "lugar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "ば"
+      ]
+    },
+    {
+      "id": "kn4a-tokoro",
+      "kanji": "所",
+      "kana": "ところ",
+      "romaji": "tokoro",
+      "pt": "lugar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ"
+      ]
+    },
+    {
+      "id": "kn4a-shitsu",
+      "kanji": "室",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "sala",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": [
+        "むろ"
+      ]
+    },
+    {
+      "id": "kn4a-hou",
+      "kanji": "方",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "direção / pessoa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "かた"
+      ]
+    },
+    {
+      "id": "kn4a-chi",
+      "kanji": "地",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "terra / chão",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "チ",
+        "ジ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-zu",
+      "kanji": "図",
+      "kana": "ず",
+      "romaji": "zu",
+      "pt": "desenho / mapa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ズ",
+        "ト"
+      ],
+      "kunyomi": [
+        "はか"
+      ]
+    },
+    {
+      "id": "kn4a-se",
+      "kanji": "世",
+      "kana": "せ",
+      "romaji": "se",
+      "pt": "mundo / geração",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "セイ",
+        "セ"
+      ],
+      "kunyomi": [
+        "よ"
+      ]
+    },
+    {
+      "id": "kn4a-kai2",
+      "kanji": "界",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "mundo / limite",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-watashi",
+      "kanji": "私",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "pt": "eu",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたし"
+      ]
+    },
+    {
+      "id": "kn4a-ji",
+      "kanji": "自",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "si mesmo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "みずか"
+      ]
+    },
+    {
+      "id": "kn4a-shu",
+      "kanji": "主",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "principal / dono",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "ぬし",
+        "おも"
+      ]
+    },
+    {
+      "id": "kn4a-sha2",
+      "kanji": "者",
+      "kana": "しゃ",
+      "romaji": "sha",
+      "pt": "pessoa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "もの"
+      ]
+    },
+    {
+      "id": "kn4a-in2",
+      "kanji": "員",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "membro",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-oya",
+      "kanji": "親",
+      "kana": "おや",
+      "romaji": "oya",
+      "pt": "pais / íntimo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "おや",
+        "した"
+      ]
+    },
+    {
+      "id": "kn4a-ani",
+      "kanji": "兄",
+      "kana": "あに",
+      "romaji": "ani",
+      "pt": "irmão mais velho",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "あに"
+      ]
+    },
+    {
+      "id": "kn4a-ane",
+      "kanji": "姉",
+      "kana": "あね",
+      "romaji": "ane",
+      "pt": "irmã mais velha",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "あね"
+      ]
+    },
+    {
+      "id": "kn4a-otouto",
+      "kanji": "弟",
+      "kana": "おとうと",
+      "romaji": "otouto",
+      "pt": "irmão mais novo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ダイ",
+        "テイ"
+      ],
+      "kunyomi": [
+        "おとうと"
+      ]
+    },
+    {
+      "id": "kn4a-imouto",
+      "kanji": "妹",
+      "kana": "いもうと",
+      "romaji": "imouto",
+      "pt": "irmã mais nova",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [
+        "いもうと"
+      ]
+    },
+    {
+      "id": "kn4a-otto",
+      "kanji": "夫",
+      "kana": "おっと",
+      "romaji": "otto",
+      "pt": "marido",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "おっと"
+      ]
+    },
+    {
+      "id": "kn4a-tsuma",
+      "kanji": "妻",
+      "kana": "つま",
+      "romaji": "tsuma",
+      "pt": "esposa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "つま"
+      ]
+    },
+    {
+      "id": "kn4a-ie",
+      "kanji": "家",
+      "kana": "いえ",
+      "romaji": "ie",
+      "pt": "casa / família",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "いえ",
+        "や"
+      ]
+    },
+    {
+      "id": "kn4a-zoku",
+      "kanji": "族",
+      "kana": "ぞく",
+      "romaji": "zoku",
+      "pt": "clã / família",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ゾク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-i",
+      "kanji": "医",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "medicina",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-sama",
+      "kanji": "様",
+      "kana": "さま",
+      "romaji": "sama",
+      "pt": "senhor(a) / modo",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "さま"
+      ]
+    },
+    {
+      "id": "kn4a-shi",
+      "kanji": "士",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "samurai / profissional",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "kn4a-shi2",
+      "kanji": "仕",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "servir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ",
+        "ジ"
+      ],
+      "kunyomi": [
+        "つか"
+      ]
+    },
+    {
+      "id": "kn4a-hajimeru",
+      "kanji": "始",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "はじ"
+      ]
+    },
+    {
+      "id": "kn4a-owaru",
+      "kanji": "終",
+      "kana": "おわる",
+      "romaji": "owaru",
+      "pt": "terminar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "お"
+      ]
+    },
+    {
+      "id": "kn4a-tsukau",
+      "kanji": "使",
+      "kana": "つかう",
+      "romaji": "tsukau",
+      "pt": "usar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "つか"
+      ]
+    },
+    {
+      "id": "kn4a-tsukuru",
+      "kanji": "作",
+      "kana": "つくる",
+      "romaji": "tsukuru",
+      "pt": "fazer",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "サク",
+        "サ"
+      ],
+      "kunyomi": [
+        "つく"
+      ]
+    },
+    {
+      "id": "kn4a-okuru",
+      "kanji": "送",
+      "kana": "おくる",
+      "romaji": "okuru",
+      "pt": "enviar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "おく"
+      ]
+    },
+    {
+      "id": "kn4a-kariru",
+      "kanji": "借",
+      "kana": "かりる",
+      "romaji": "kariru",
+      "pt": "pedir emprestado",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シャク"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "kn4a-kasu",
+      "kanji": "貸",
+      "kana": "かす",
+      "romaji": "kasu",
+      "pt": "emprestar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "kn4a-matsu",
+      "kanji": "待",
+      "kana": "まつ",
+      "romaji": "matsu",
+      "pt": "esperar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "ま"
+      ]
+    },
+    {
+      "id": "kn4a-motsu",
+      "kanji": "持",
+      "kana": "もつ",
+      "romaji": "motsu",
+      "pt": "segurar / ter",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "も"
+      ]
+    },
+    {
+      "id": "kn4a-noru",
+      "kanji": "乗",
+      "kana": "のる",
+      "romaji": "noru",
+      "pt": "embarcar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
+      "id": "kn4a-hakobu",
+      "kanji": "運",
+      "kana": "はこぶ",
+      "romaji": "hakobu",
+      "pt": "transportar / sorte",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ウン"
+      ],
+      "kunyomi": [
+        "はこ"
+      ]
+    },
+    {
+      "id": "kn4a-ugoku",
+      "kanji": "動",
+      "kana": "うごく",
+      "romaji": "ugoku",
+      "pt": "mover",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "うご"
+      ]
+    },
+    {
+      "id": "kn4a-hataraku",
+      "kanji": "働",
+      "kana": "はたらく",
+      "romaji": "hataraku",
+      "pt": "trabalhar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "はたら"
+      ]
+    },
+    {
+      "id": "kn4a-isogu",
+      "kanji": "急",
+      "kana": "いそぐ",
+      "romaji": "isogu",
+      "pt": "urgente / pressa",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "いそ"
+      ]
+    },
+    {
+      "id": "kn4a-tomaru",
+      "kanji": "止",
+      "kana": "とまる",
+      "romaji": "tomaru",
+      "pt": "parar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "kn4a-hashiru",
+      "kanji": "走",
+      "kana": "はしる",
+      "romaji": "hashiru",
+      "pt": "correr",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はし"
+      ]
+    },
+    {
+      "id": "kn4a-aruku",
+      "kanji": "歩",
+      "kana": "あるく",
+      "romaji": "aruku",
+      "pt": "andar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "ホ",
+        "ブ"
+      ],
+      "kunyomi": [
+        "ある"
+      ]
+    },
+    {
+      "id": "kn4a-tsuku",
+      "kanji": "着",
+      "kana": "つく",
+      "romaji": "tsuku",
+      "pt": "chegar / vestir",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "チャク"
+      ],
+      "kunyomi": [
+        "き",
+        "つ"
+      ]
+    },
+    {
+      "id": "kn4a-okiru",
+      "kanji": "起",
+      "kana": "おきる",
+      "romaji": "okiru",
+      "pt": "levantar / acordar",
+      "nivel": "N4",
+      "tags": [
+        "kanji-n4a"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "お"
+      ]
+    }
+  ],
+  "frases": [],
+  "gramatica": {
+    "titulo": "Kanji em palavras compostas",
+    "explicacao_pt": "No N4 os kanji aparecem quase sempre combinados. A leitura on (katakana) costuma valer nas palavras compostas: 会 (カイ) em 会社 e 会議; a leitura kun (hiragana) vale quando o kanji está sozinho ou com okurigana: 会う (あう). Aprender o kanji pelo significado ajuda a adivinhar palavras novas.",
+    "exemplos": []
+  }
+}

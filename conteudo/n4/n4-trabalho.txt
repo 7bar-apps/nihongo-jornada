@@ -1,0 +1,47 @@
+id: n4-trabalho
+titulo: Trabalho
+tema: ～てもいい / ～てはいけない
+cenario: cidade
+prefixo: tbl
+gramatica: Permissão e proibição | Forma て + もいいです pede ou dá permissão: 座ってもいいですか (posso me sentar?). Forma て + はいけません proíbe: ここでたばこを吸ってはいけません (não pode fumar aqui). Na fala, ～てはいけない vira ～ちゃだめ.
+
+## No escritório
+会社員|かいしゃいん|funcionário de empresa
+社長|しゃちょう|presidente da empresa
+部長|ぶちょう|chefe de departamento
+課長|かちょう|chefe de seção
+同僚|どうりょう|colega de trabalho
+受付|うけつけ|recepção
+会議|かいぎ|reunião
+資料|しりょう|documentos / material
+予定|よてい|plano / agenda|📅
+仕事|しごと|trabalho
+
+## Rotina de trabalho
+給料|きゅうりょう|salário|💴
+残業|ざんぎょう|hora extra
+出張|しゅっちょう|viagem a trabalho
+休み|やすみ|folga / férias
+書類|しょるい|papéis / formulários
+連絡|れんらく|contato / aviso
+経験|けいけん|experiência
+規則|きそく|regra
+用事|ようじ|compromisso / afazer
+都合|つごう|conveniência / disponibilidade
+
+## Verbos de trabalho
+働く|はたらく|trabalhar
+休む|やすむ|descansar / faltar
+始める|はじめる|começar (algo)
+続ける|つづける|continuar
+辞める|やめる|pedir demissão / largar
+手伝う|てつだう|ajudar
+頼む|たのむ|pedir (um favor)
+決める|きめる|decidir
+集める|あつめる|juntar / reunir
+調べる|しらべる|pesquisar / verificar
+
+## frases
+このペンを{0}もいいですか。|使って|Posso usar esta caneta?|使う,使った,使います
+会議中（かいぎちゅう）に電話（でんわ）を{0}はいけません。|かけて|Não pode telefonar durante a reunião.|かける,かけた,かけます
+明日（あした）、会社（かいしゃ）を{0}もいいですか。|休んで|Posso faltar ao trabalho amanhã?|休む,休んだ,休みます

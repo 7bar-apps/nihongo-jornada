@@ -6,9 +6,8 @@ export function mountEscolha(container, _params, deps) {
   if (!deps.ctx.user) { deps.go('/entrar'); return; }
 
   const card = (tipo, nome) => `
-    <button class="escolha-card" data-tipo="${tipo}">
+    <button class="escolha-card" data-tipo="${tipo}" aria-label="${nome}">
       <svg viewBox="-20 -60 40 66" class="escolha-svg" aria-hidden="true">${personagemSvg(tipo)}</svg>
-      <span>${nome}</span>
     </button>`;
 
   container.innerHTML = `

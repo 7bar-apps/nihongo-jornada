@@ -1,0 +1,459 @@
+{
+  "id": "n4-presentes",
+  "licoes": [
+    {
+      "id": "n4-presentes-1",
+      "titulo": "Ocasiões",
+      "vocab": [
+        "pre-okurimono",
+        "pre-oiwai",
+        "pre-tanjoubi",
+        "pre-kekkonshiki",
+        "pre-orei",
+        "pre-shoutai",
+        "pre-omimai",
+        "pre-kinen",
+        "pre-kansha",
+        "pre-aisatsu"
+      ],
+      "frases": [
+        "pre-frase-1"
+      ]
+    },
+    {
+      "id": "n4-presentes-2",
+      "titulo": "Coisas para dar",
+      "vocab": [
+        "pre-hanataba",
+        "pre-ningyou",
+        "pre-okashi",
+        "pre-tegami",
+        "pre-ehagaki",
+        "pre-kousui",
+        "pre-omocha",
+        "pre-houseki",
+        "pre-honmono",
+        "pre-nisemono"
+      ],
+      "frases": [
+        "pre-frase-2"
+      ]
+    },
+    {
+      "id": "n4-presentes-3",
+      "titulo": "Verbos de dar e receber",
+      "vocab": [
+        "pre-ageru",
+        "pre-kureru",
+        "pre-morau",
+        "pre-sashiageru",
+        "pre-itadaku",
+        "pre-watasu",
+        "pre-todokeru",
+        "pre-kaesu",
+        "pre-moraimono",
+        "pre-yorokobaseru"
+      ],
+      "frases": [
+        "pre-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "pre-okurimono",
+      "kanji": "贈り物",
+      "kana": "おくりもの",
+      "romaji": "okurimono",
+      "pt": "presente",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "pre-oiwai",
+      "kanji": "お祝い",
+      "kana": "おいわい",
+      "romaji": "oiwai",
+      "pt": "comemoração / presente",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-tanjoubi",
+      "kanji": "誕生日",
+      "kana": "たんじょうび",
+      "romaji": "tanjoubi",
+      "pt": "aniversário",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "id": "pre-kekkonshiki",
+      "kanji": "結婚式",
+      "kana": "けっこんしき",
+      "romaji": "kekkonshiki",
+      "pt": "casamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "💒"
+    },
+    {
+      "id": "pre-orei",
+      "kanji": "お礼",
+      "kana": "おれい",
+      "romaji": "orei",
+      "pt": "agradecimento / retribuição",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-shoutai",
+      "kanji": "招待",
+      "kana": "しょうたい",
+      "romaji": "shoutai",
+      "pt": "convite",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-omimai",
+      "kanji": "お見舞い",
+      "kana": "おみまい",
+      "romaji": "omimai",
+      "pt": "visita a doente",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-kinen",
+      "kanji": "記念",
+      "kana": "きねん",
+      "romaji": "kinen",
+      "pt": "lembrança / comemoração",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-kansha",
+      "kanji": "感謝",
+      "kana": "かんしゃ",
+      "romaji": "kansha",
+      "pt": "gratidão",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-aisatsu",
+      "kanji": "挨拶",
+      "kana": "あいさつ",
+      "romaji": "aisatsu",
+      "pt": "cumprimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-hanataba",
+      "kanji": "花束",
+      "kana": "はなたば",
+      "romaji": "hanataba",
+      "pt": "buquê",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "💐"
+    },
+    {
+      "id": "pre-ningyou",
+      "kanji": "人形",
+      "kana": "にんぎょう",
+      "romaji": "ningyou",
+      "pt": "boneca",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "🪆"
+    },
+    {
+      "id": "pre-okashi",
+      "kanji": "お菓子",
+      "kana": "おかし",
+      "romaji": "okashi",
+      "pt": "doces",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "pre-tegami",
+      "kanji": "手紙",
+      "kana": "てがみ",
+      "romaji": "tegami",
+      "pt": "carta",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "✉️"
+    },
+    {
+      "id": "pre-ehagaki",
+      "kanji": "絵葉書",
+      "kana": "えはがき",
+      "romaji": "ehagaki",
+      "pt": "cartão-postal",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-kousui",
+      "kanji": "香水",
+      "kana": "こうすい",
+      "romaji": "kousui",
+      "pt": "perfume",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-omocha",
+      "kanji": "おもちゃ",
+      "kana": "おもちゃ",
+      "romaji": "omocha",
+      "pt": "brinquedo",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "🧸"
+    },
+    {
+      "id": "pre-houseki",
+      "kanji": "宝石",
+      "kana": "ほうせき",
+      "romaji": "houseki",
+      "pt": "joia",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "pre-honmono",
+      "kanji": "本物",
+      "kana": "ほんもの",
+      "romaji": "honmono",
+      "pt": "autêntico",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-nisemono",
+      "kanji": "偽物",
+      "kana": "にせもの",
+      "romaji": "nisemono",
+      "pt": "falsificação",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-ageru",
+      "kanji": "あげる",
+      "kana": "あげる",
+      "romaji": "ageru",
+      "pt": "dar (para outro)",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-kureru",
+      "kanji": "くれる",
+      "kana": "くれる",
+      "romaji": "kureru",
+      "pt": "dar (para mim)",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-morau",
+      "kanji": "もらう",
+      "kana": "もらう",
+      "romaji": "morau",
+      "pt": "receber",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-sashiageru",
+      "kanji": "差し上げる",
+      "kana": "さしあげる",
+      "romaji": "sashiageru",
+      "pt": "dar (humilde)",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-itadaku",
+      "kanji": "いただく",
+      "kana": "いただく",
+      "romaji": "itadaku",
+      "pt": "receber (humilde)",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-watasu",
+      "kanji": "渡す",
+      "kana": "わたす",
+      "romaji": "watasu",
+      "pt": "entregar",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-todokeru",
+      "kanji": "届ける",
+      "kana": "とどける",
+      "romaji": "todokeru",
+      "pt": "entregar / levar",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-kaesu",
+      "kanji": "返す",
+      "kana": "かえす",
+      "romaji": "kaesu",
+      "pt": "devolver",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-moraimono",
+      "kanji": "貰い物",
+      "kana": "もらいもの",
+      "romaji": "moraimono",
+      "pt": "presente recebido",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    },
+    {
+      "id": "pre-yorokobaseru",
+      "kanji": "喜ばせる",
+      "kana": "よろこばせる",
+      "romaji": "yorokobaseru",
+      "pt": "agradar",
+      "nivel": "N4",
+      "tags": [
+        "n4-presentes"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "pre-frase-1",
+      "template": "誕生日に父が時計を{0}。",
+      "furigana": "誕生日（たんじょうび）に父（ちち）が時計（とけい）を{0}。",
+      "resposta": "くれました",
+      "opcoes": [
+        "もらいました",
+        "渡しました",
+        "あげました",
+        "くれました"
+      ],
+      "pt": "No meu aniversário meu pai me deu um relógio.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "pre-frase-2",
+      "template": "友達に宿題を手伝って{0}。",
+      "furigana": "友達（ともだち）に宿題（しゅくだい）を手伝（てつだ）って{0}。",
+      "resposta": "もらいました",
+      "opcoes": [
+        "くれました",
+        "もらいました",
+        "あげました",
+        "渡しました"
+      ],
+      "pt": "Um amigo me ajudou com a lição.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "pre-frase-3",
+      "template": "妹に人形を{0}。",
+      "furigana": "妹（いもうと）に人形（にんぎょう）を{0}。",
+      "resposta": "あげました",
+      "opcoes": [
+        "返しました",
+        "あげました",
+        "くれました",
+        "もらいました"
+      ],
+      "pt": "Dei uma boneca para minha irmã.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "Dar e receber",
+    "explicacao_pt": "あげる = eu (ou alguém) dou para outra pessoa: 友達に花をあげました. くれる = alguém dá para MIM (ou para minha família): 友達が花をくれました. もらう = recebo de alguém: 友達に花をもらいました. Com a forma て viram favores: 手伝ってくれた (me ajudou), 教えてもらった (alguém me ensinou), 貸してあげた (emprestei para ele).",
+    "exemplos": [
+      "pre-frase-1",
+      "pre-frase-2",
+      "pre-frase-3"
+    ]
+  }
+}

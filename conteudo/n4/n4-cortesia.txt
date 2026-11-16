@@ -1,0 +1,47 @@
+id: n4-cortesia
+titulo: Linguagem respeitosa
+tema: 敬語 (keigo básico)
+cenario: dojo
+prefixo: cor
+gramatica: Keigo básico | 尊敬語 (respeitoso) eleva o outro: いらっしゃる (estar / ir / vir), おっしゃる (dizer), 召し上がる (comer), ご覧になる (ver); e お + radical + になる (お帰りになる). 謙譲語 (humilde) rebaixa a si: 参る (ir / vir), 申す (dizer), いただく (comer / receber), 拝見する (ver); e お + radical + する (お持ちします = eu levo para o senhor).
+
+## Verbos respeitosos
+いらっしゃる|いらっしゃる|estar / ir / vir (resp.)
+おっしゃる|おっしゃる|dizer (resp.)
+召し上がる|めしあがる|comer / beber (resp.)
+ご覧になる|ごらんになる|ver (resp.)
+なさる|なさる|fazer (resp.)
+くださる|くださる|dar a mim (resp.)
+ご存知|ごぞんじ|saber (resp.)
+お休みになる|おやすみになる|dormir (resp.)
+お越しになる|おこしになる|vir (resp.)
+お待ちになる|おまちになる|esperar (resp.)
+
+## Verbos humildes
+参る|まいる|ir / vir (hum.)
+申す|もうす|dizer / chamar-se (hum.)
+伺う|うかがう|visitar / perguntar (hum.)
+拝見する|はいけんする|ver (hum.)
+存じる|ぞんじる|saber (hum.)
+致す|いたす|fazer (hum.)
+おる|おる|estar (hum.)
+お目にかかる|おめにかかる|encontrar (hum.)
+申し上げる|もうしあげる|dizer (hum., formal)
+お持ちする|おもちする|levar para alguém (hum.)
+
+## Palavras formais
+お客様|おきゃくさま|cliente / visita
+失礼|しつれい|falta de educação / licença
+遠慮|えんりょ|cerimônia / reserva
+丁寧|ていねい|educado / cuidadoso
+敬語|けいご|linguagem respeitosa
+目上|めうえ|superior (pessoa)
+先輩|せんぱい|veterano
+後輩|こうはい|novato
+お辞儀|おじぎ|reverência (curvar-se)
+恐れ入ります|おそれいります|desculpe o incômodo
+
+## frases
+先生（せんせい）は何時（なんじ）に{0}か。|いらっしゃいます|A que horas o professor vem?|参ります,おります,伺います
+私（わたし）はブラジルから{0}。|参りました|Eu vim do Brasil.|いらっしゃいました,おっしゃいました,召し上がりました
+どうぞ{0}ください。|召し上がって|Sirva-se, por favor.|いただいて,参って,申して

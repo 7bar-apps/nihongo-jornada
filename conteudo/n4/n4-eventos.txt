@@ -1,0 +1,47 @@
+id: n4-eventos
+titulo: Eventos e festas
+tema: ～と e ～なら
+cenario: vila
+prefixo: eve
+gramatica: ～と e ～なら | Forma de dicionário + と = sempre que / consequência natural: 春になると、桜が咲きます (quando chega a primavera, as cerejeiras florescem); 右に曲がると、駅があります (virando à direita, há a estação). ～なら = "se for o caso de...", reagindo ao que o outro disse: 京都に行くなら、お寺を見てください (se você vai a Kyoto, veja os templos).
+
+## Festas e eventos
+お正月|おしょうがつ|Ano-Novo|🎍
+花火|はなび|fogos de artifício|🎆
+盆踊り|ぼんおどり|dança do Obon
+七夕|たなばた|Tanabata|🎋
+成人式|せいじんしき|cerimônia da maioridade
+卒業式|そつぎょうしき|formatura|🎓
+入学式|にゅうがくしき|cerimônia de ingresso
+会場|かいじょう|local do evento
+行事|ぎょうじ|evento / cerimônia
+休日|きゅうじつ|feriado
+
+## Na festa
+飲み会|のみかい|happy hour / bebedeira
+乾杯|かんぱい|brinde|🥂
+屋台|やたい|barraca de comida
+浴衣|ゆかた|yukata
+提灯|ちょうちん|lanterna de papel|🏮
+太鼓|たいこ|tambor japonês|🥁
+人込み|ひとごみ|multidão
+行列|ぎょうれつ|fila / desfile
+司会|しかい|apresentador (evento)
+景品|けいひん|brinde / prêmio
+
+## Verbos
+祝う|いわう|celebrar
+招く|まねく|convidar
+開く|ひらく|abrir / realizar
+咲く|さく|florescer|🌸
+並ぶ|ならぶ|fazer fila
+騒ぐ|さわぐ|fazer barulho
+盛り上がる|もりあがる|animar-se
+飾り付ける|かざりつける|enfeitar
+片付く|かたづく|ficar arrumado
+見送る|みおくる|despedir-se (de quem parte)
+
+## frases
+春（はる）になる{0}、桜（さくら）が咲（さ）きます。|と|Quando chega a primavera, as cerejeiras florescem.|なら,ても,たり
+花火（はなび）を見（み）る{0}、川（かわ）の近（ちか）くがいいですよ。|なら|Se for ver os fogos, perto do rio é melhor.|と,たら,ながら
+お祭（まつ）りの屋台（やたい）に人（ひと）が{0}います。|並んで|As pessoas estão em fila nas barracas do festival.|並ぶ,並んだ,並ばない

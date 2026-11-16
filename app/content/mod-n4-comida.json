@@ -1,0 +1,458 @@
+{
+  "id": "n4-comida",
+  "licoes": [
+    {
+      "id": "n4-comida-1",
+      "titulo": "Ingredientes",
+      "vocab": [
+        "coz-zairyou",
+        "coz-kome",
+        "coz-toufu",
+        "coz-miso",
+        "coz-shouyu",
+        "coz-satou",
+        "coz-shio",
+        "coz-abura",
+        "coz-gyuuniku",
+        "coz-yasai"
+      ],
+      "frases": [
+        "coz-frase-1"
+      ]
+    },
+    {
+      "id": "n4-comida-2",
+      "titulo": "Sabores e pratos",
+      "vocab": [
+        "coz-aji",
+        "coz-amai",
+        "coz-karai",
+        "coz-nigai",
+        "coz-suppai",
+        "coz-ryouri",
+        "coz-bentou",
+        "coz-shokuji",
+        "coz-tabehoudai",
+        "coz-okazu"
+      ],
+      "frases": [
+        "coz-frase-2"
+      ]
+    },
+    {
+      "id": "n4-comida-3",
+      "titulo": "Na cozinha",
+      "vocab": [
+        "coz-yaku",
+        "coz-niru",
+        "coz-itameru",
+        "coz-kiru",
+        "coz-mazeru",
+        "coz-waru",
+        "coz-hiyasu",
+        "coz-atatameru",
+        "coz-ajimisuru",
+        "coz-kobosu"
+      ],
+      "frases": [
+        "coz-frase-3"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "coz-zairyou",
+      "kanji": "材料",
+      "kana": "ざいりょう",
+      "romaji": "zairyou",
+      "pt": "ingredientes",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-kome",
+      "kanji": "米",
+      "kana": "こめ",
+      "romaji": "kome",
+      "pt": "arroz (cru)",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🌾"
+    },
+    {
+      "id": "coz-toufu",
+      "kanji": "豆腐",
+      "kana": "とうふ",
+      "romaji": "toufu",
+      "pt": "tofu",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-miso",
+      "kanji": "味噌",
+      "kana": "みそ",
+      "romaji": "miso",
+      "pt": "missô",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-shouyu",
+      "kanji": "醤油",
+      "kana": "しょうゆ",
+      "romaji": "shouyu",
+      "pt": "shoyu",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-satou",
+      "kanji": "砂糖",
+      "kana": "さとう",
+      "romaji": "satou",
+      "pt": "açúcar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-shio",
+      "kanji": "塩",
+      "kana": "しお",
+      "romaji": "shio",
+      "pt": "sal",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🧂"
+    },
+    {
+      "id": "coz-abura",
+      "kanji": "油",
+      "kana": "あぶら",
+      "romaji": "abura",
+      "pt": "óleo",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-gyuuniku",
+      "kanji": "牛肉",
+      "kana": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "pt": "carne bovina",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🥩"
+    },
+    {
+      "id": "coz-yasai",
+      "kanji": "野菜",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "pt": "verdura / legume",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "coz-aji",
+      "kanji": "味",
+      "kana": "あじ",
+      "romaji": "aji",
+      "pt": "sabor",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-amai",
+      "kanji": "甘い",
+      "kana": "あまい",
+      "romaji": "amai",
+      "pt": "doce",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-karai",
+      "kanji": "辛い",
+      "kana": "からい",
+      "romaji": "karai",
+      "pt": "apimentado",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "coz-nigai",
+      "kanji": "苦い",
+      "kana": "にがい",
+      "romaji": "nigai",
+      "pt": "amargo",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-suppai",
+      "kanji": "酸っぱい",
+      "kana": "すっぱい",
+      "romaji": "suppai",
+      "pt": "azedo",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🍋"
+    },
+    {
+      "id": "coz-ryouri",
+      "kanji": "料理",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária / prato",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-bentou",
+      "kanji": "弁当",
+      "kana": "べんとう",
+      "romaji": "bentou",
+      "pt": "marmita",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "coz-shokuji",
+      "kanji": "食事",
+      "kana": "しょくじ",
+      "romaji": "shokuji",
+      "pt": "refeição",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-tabehoudai",
+      "kanji": "食べ放題",
+      "kana": "たべほうだい",
+      "romaji": "tabehoudai",
+      "pt": "rodízio",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-okazu",
+      "kanji": "おかず",
+      "kana": "おかず",
+      "romaji": "okazu",
+      "pt": "acompanhamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-yaku",
+      "kanji": "焼く",
+      "kana": "やく",
+      "romaji": "yaku",
+      "pt": "assar / grelhar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-niru",
+      "kanji": "煮る",
+      "kana": "にる",
+      "romaji": "niru",
+      "pt": "cozinhar (em caldo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-itameru",
+      "kanji": "炒める",
+      "kana": "いためる",
+      "romaji": "itameru",
+      "pt": "refogar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-kiru",
+      "kanji": "切る",
+      "kana": "きる",
+      "romaji": "kiru",
+      "pt": "cortar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ],
+      "emoji": "🔪"
+    },
+    {
+      "id": "coz-mazeru",
+      "kanji": "混ぜる",
+      "kana": "まぜる",
+      "romaji": "mazeru",
+      "pt": "misturar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-waru",
+      "kanji": "割る",
+      "kana": "わる",
+      "romaji": "waru",
+      "pt": "quebrar / partir",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-hiyasu",
+      "kanji": "冷やす",
+      "kana": "ひやす",
+      "romaji": "hiyasu",
+      "pt": "gelar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-atatameru",
+      "kanji": "温める",
+      "kana": "あたためる",
+      "romaji": "atatameru",
+      "pt": "esquentar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-ajimisuru",
+      "kanji": "味見する",
+      "kana": "あじみする",
+      "romaji": "ajimisuru",
+      "pt": "provar o tempero",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    },
+    {
+      "id": "coz-kobosu",
+      "kanji": "こぼす",
+      "kana": "こぼす",
+      "romaji": "kobosu",
+      "pt": "derramar",
+      "nivel": "N4",
+      "tags": [
+        "n4-comida"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "coz-frase-1",
+      "template": "日本の料理を作って{0}。",
+      "furigana": "日本（にほん）の料理（りょうり）を作（つく）って{0}。",
+      "resposta": "みました",
+      "opcoes": [
+        "しまいました",
+        "みました",
+        "いました",
+        "おきました"
+      ],
+      "pt": "Experimentei fazer comida japonesa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "coz-frase-2",
+      "template": "ケーキを全部食べて{0}。",
+      "furigana": "ケーキを全部（ぜんぶ）食（た）べて{0}。",
+      "resposta": "しまいました",
+      "opcoes": [
+        "あげました",
+        "おきました",
+        "みました",
+        "しまいました"
+      ],
+      "pt": "Acabei comendo o bolo inteiro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "coz-frase-3",
+      "template": "卵を二つ{0}ください。",
+      "furigana": "卵（たまご）を二（ふた）つ{0}ください。",
+      "resposta": "割って",
+      "opcoes": [
+        "割った",
+        "割って",
+        "割らない",
+        "割る"
+      ],
+      "pt": "Quebre dois ovos, por favor.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "gramatica": {
+    "titulo": "～てみる e ～てしまう",
+    "explicacao_pt": "Forma て + みる = experimentar fazer: 納豆を食べてみました (provei natto). Forma て + しまう = terminar de vez ou fazer sem querer (com pena): 全部食べてしまった (comi tudo); 皿を割ってしまった (quebrei o prato, que pena). Na fala: ～ちゃう / ～じゃう (食べちゃった).",
+    "exemplos": [
+      "coz-frase-1",
+      "coz-frase-2",
+      "coz-frase-3"
+    ]
+  }
+}

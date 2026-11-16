@@ -1,0 +1,68 @@
+id: kanji-n4b
+titulo: Kanji N4 · II
+tema: kanji de tempo, corpo e qualidades
+cenario: dojo
+prefixo: kn4b
+gramatica: Radicais que dão pistas | Muitos kanji têm uma parte (radical) que indica o tema: 日 (sol/dia) em 曜, 晩, 暑, 暗; 氵 (água) em 洗, 池, 海; 亻 (pessoa) em 体, 仕, 働; 月 (carne/corpo) em 肉, 胸, 腕. Reconhecer o radical ajuda a lembrar o significado e a chutar palavras novas.
+
+## Tempo e natureza
+春|はる|primavera|シュン|はる
+夏|なつ|verão|カ,ゲ|なつ
+秋|あき|outono|シュウ|あき
+冬|ふゆ|inverno|トウ|ふゆ
+朝|あさ|manhã|チョウ|あさ
+昼|ひる|meio-dia / dia|チュウ|ひる
+夕|ゆう|tarde / entardecer|セキ|ゆう
+夜|よる|noite|ヤ|よる,よ
+晩|ばん|noite|バン|
+週|しゅう|semana|シュウ|
+曜|よう|dia da semana|ヨウ|
+早|はやい|cedo / rápido|ソウ|はや
+暑|あつい|quente (clima)|ショ|あつ
+寒|さむい|frio|カン|さむ
+風|かぜ|vento|フウ,フ|かぜ
+空|そら|céu / vazio|クウ|そら,あ
+海|うみ|mar|カイ|うみ
+池|いけ|lago|チ|いけ
+野|の|campo|ヤ|の
+
+## Corpo e saúde
+体|からだ|corpo|タイ|からだ
+頭|あたま|cabeça|トウ,ズ|あたま
+顔|かお|rosto|ガン|かお
+首|くび|pescoço|シュ|くび
+足|あし|pé / perna|ソク|あし,た
+口|くち|boca|コウ|くち
+目|め|olho|モク|め
+耳|みみ|orelha|ジ|みみ
+声|こえ|voz|セイ|こえ
+病|びょう|doença|ビョウ|や
+気|き|espírito / ar|キ,ケ|
+薬|くすり|remédio|ヤク|くすり
+心|こころ|coração|シン|こころ
+力|ちから|força|リョク,リキ|ちから
+肉|にく|carne|ニク|
+死|しぬ|morrer|シ|し
+休|やすむ|descansar|キュウ|やす
+元|もと|origem|ゲン,ガン|もと
+
+## Qualidades
+赤|あかい|vermelho|セキ|あか
+黒|くろい|preto|コク|くろ
+青|あおい|azul|セイ|あお
+色|いろ|cor|ショク|いろ
+明|あかるい|claro / brilhante|メイ|あか,あ
+暗|くらい|escuro|アン|くら
+強|つよい|forte|キョウ|つよ
+弱|よわい|fraco|ジャク|よわ
+重|おもい|pesado|ジュウ|おも,かさ
+軽|かるい|leve|ケイ|かる
+多|おおい|muito|タ|おお
+少|すこし|pouco|ショウ|すく,すこ
+広|ひろい|amplo|コウ|ひろ
+低|ひくい|baixo|テイ|ひく
+近|ちかい|perto|キン|ちか
+遠|とおい|longe|エン|とお
+悪|わるい|ruim|アク|わる
+便|べん|conveniência|ベン,ビン|たよ
+利|り|benefício|リ|き

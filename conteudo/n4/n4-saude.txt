@@ -1,0 +1,47 @@
+id: n4-saude
+titulo: Saúde
+tema: forma ない e ～ないでください
+cenario: cidade
+prefixo: sau
+gramatica: Forma ない | A forma ない é a negativa simples. Grupo 2: tira る e põe ない (食べる → 食べない). Grupo 1: a terminação u vira a + ない (飲む → 飲まない, 行く → 行かない; う → わない: 買う → 買わない). Irregulares: する → しない, 来る → こない. Para pedir que alguém NÃO faça algo: ない + でください (無理しないでください = não se esforce demais).
+
+## Corpo
+体|からだ|corpo
+頭|あたま|cabeça
+顔|かお|rosto
+首|くび|pescoço
+背中|せなか|costas
+胸|むね|peito
+お腹|おなか|barriga
+腕|うで|braço
+指|ゆび|dedo
+骨|ほね|osso
+
+## No médico
+病院|びょういん|hospital|🏥
+医者|いしゃ|médico|🩺
+看護師|かんごし|enfermeiro(a)
+病気|びょうき|doença
+風邪|かぜ|resfriado|🤧
+熱|ねつ|febre|🤒
+薬|くすり|remédio|💊
+注射|ちゅうしゃ|injeção|💉
+怪我|けが|ferimento
+入院|にゅういん|internação
+
+## Como se sente
+痛い|いたい|dolorido
+具合|ぐあい|estado (de saúde)
+気分|きぶん|disposição / humor
+元気|げんき|bem disposto
+疲れる|つかれる|cansar-se
+治る|なおる|sarar
+倒れる|たおれる|desmaiar / cair
+吐く|はく|vomitar
+無理|むり|impossível / forçar
+大切|たいせつ|importante
+
+## frases
+お酒（さけ）を{0}でください。|飲まない|Não beba álcool, por favor.|飲む,飲んで,飲みます
+熱（ねつ）があるので、学校（がっこう）に{0}。|行かない|Como estou com febre, não vou à escola.|行く,行って,行った
+早（はや）く{0}といいですね。|治る|Que bom seria sarar logo.

@@ -1,0 +1,47 @@
+id: n4-clima
+titulo: Clima e natureza
+tema: ～でしょう e ～と思う
+cenario: arrozal
+prefixo: cli
+gramatica: Suposição e opinião | Forma simples + でしょう indica previsão ou suposição: 明日は雨でしょう (amanhã deve chover). Forma simples + と思います dá opinião: 明日は寒くなると思います (acho que amanhã vai esfriar). Com substantivo ou adjetivo な no presente, use だ: 静かだと思います.
+
+## Tempo
+天気予報|てんきよほう|previsão do tempo
+台風|たいふう|tufão|🌀
+地震|じしん|terremoto
+雷|かみなり|trovão|⚡
+晴れ|はれ|tempo bom|☀️
+曇り|くもり|nublado|☁️
+空気|くうき|ar
+気温|きおん|temperatura
+湿気|しっけ|umidade
+季節|きせつ|estação do ano
+
+## Natureza
+自然|しぜん|natureza
+森|もり|floresta|🌲
+林|はやし|bosque
+島|しま|ilha|🏝️
+湖|みずうみ|lago
+海岸|かいがん|litoral
+火山|かざん|vulcão|🌋
+石|いし|pedra
+砂|すな|areia
+草|くさ|grama / capim
+
+## Mudanças
+降る|ふる|cair (chuva, neve)
+止む|やむ|parar (chuva)
+吹く|ふく|soprar
+光る|ひかる|brilhar
+冷える|ひえる|esfriar
+晴れる|はれる|abrir (o tempo)
+増える|ふえる|aumentar
+減る|へる|diminuir
+変わる|かわる|mudar
+暖かい|あたたかい|morno / agradável
+
+## frases
+明日（あした）は雨（あめ）が{0}でしょう。|降る|Amanhã deve chover.|降って,降った,降らない
+夜（よる）は{0}と思（おも）います。|冷える|Acho que à noite vai esfriar.|冷えて,冷えた,冷えない
+風（かぜ）が強（つよ）く{0}います。|吹いて|O vento está soprando forte.|吹く,吹いた,吹かない
