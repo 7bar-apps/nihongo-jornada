@@ -3,7 +3,10 @@ import { personagemSvg } from './samurai.js';
 import { definirPersonagem } from '../auth/profile.js';
 
 export function mountEscolha(container, _params, deps) {
-  if (!deps.ctx.user) { deps.go('/entrar'); return; }
+  // Sessão ainda não carregada (ou visitante): volta ao mapa; o app traz de
+  // volta para cá se, com o perfil lido, faltar o personagem.
+  if (!deps.ctx.user) { deps.go('/'); return; }
+  const jaTem = !!deps.ctx.personagem;
 
   const card = (tipo, nome) => `
     <button class="escolha-card" data-tipo="${tipo}" aria-label="${nome}">
@@ -11,7 +14,7 @@ export function mountEscolha(container, _params, deps) {
     </button>`;
 
   container.innerHTML = `
-    <header class="topo"><p class="sub">Sua jornada</p></header>
+    <header class="topo">${jaTem ? '<a class="voltar" href="#/">‹ Mapa</a>' : ''}<p class="sub">Sua jornada</p></header>
     <div class="escolha">
       <h1 class="auth-titulo">Escolha seu personagem</h1>
       <p class="sub centro">Será a sua figura ao longo da jornada. Dá para trocar depois.</p>
