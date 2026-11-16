@@ -54,6 +54,7 @@ const ctx = {
   progress: null, // ProgressState
   user: null, // usuário logado (ou null = visitante)
   personagem: null, // 'samurai' | 'geisha' | null
+  carteira: null, // { mon, koban } quando logado; null = visitante
   save() { return salvar(); },
 };
 
@@ -122,12 +123,22 @@ async function boot() {
           const { carregarPerfil } = await import('./auth/profile.js');
           const perfil = await carregarPerfil(uid);
           ctx.personagem = perfil.personagem || null;
+          const { carregarCarteira, recompensar } = await import('./auth/carteira.js');
+          ctx.carteira = await carregarCarteira(uid);
+          // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
+          let pendente = null;
+          try { pendente = JSON.parse(sessionStorage.getItem('recompensaPendente')); sessionStorage.removeItem('recompensaPendente'); } catch { /* sem storage */ }
+          if (pendente) {
+            const res = await recompensar(pendente);
+            if (res) ctx.carteira = { mon: res.mon, koban: res.koban };
+          }
         } catch (e) {
           console.warn('nuvem indisponível:', e && e.message);
         }
       } else if (!user) {
         sincronizado = null;
         ctx.personagem = null;
+        ctx.carteira = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
       const mudou = uid !== antesUid;
