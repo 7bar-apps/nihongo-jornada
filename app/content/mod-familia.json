@@ -1,487 +1,576 @@
 {
   "id": "familia",
-  "gramatica": {
-    "titulo": "と, も e を",
-    "explicacao_pt": "と indica companhia ('com'), liga substantivos numa lista completa ('e'), marca citação (「...」と言いました) e resultado natural (…と, quando X então Y). も substitui は/を para dizer 'também'. Pode combinar com に/へ/で (にも, へも, でも). Atenção: でも no início de frase é conjunção ('mas'). を marca o objeto direto da ação (本を読みます). Também indica percurso (公園を歩きます) e ponto de saída (家を出ます).",
-    "exemplos": [
-      "a3-frase-to",
-      "a3-frase-mo",
-      "a3-frase-o"
-    ]
-  },
   "licoes": [
     {
       "id": "familia-1",
       "titulo": "Minha família",
       "vocab": [
-        "a2-kazoku",
-        "a3-chichi",
-        "a3-haha",
-        "a3-ani",
-        "a3-ane",
-        "a3-otouto",
-        "a3-imouto",
-        "a3-sofu",
-        "a3-sobo"
+        "fam-kazoku",
+        "fam-chichi",
+        "fam-haha",
+        "fam-ani",
+        "fam-ane",
+        "fam-otouto",
+        "fam-imouto"
       ],
       "frases": [
-        "a3-frase-familia"
+        "fam-frase-1",
+        "fam-frase-2"
       ]
     },
     {
       "id": "familia-2",
       "titulo": "A família dos outros",
       "vocab": [
-        "a3-otousan",
-        "a3-okaasan",
-        "a3-oniisan",
-        "a3-oneesan",
-        "a3-otto",
-        "a3-tsuma",
-        "a3-ie",
-        "a3-gakkou"
+        "fam-otousan",
+        "fam-okaasan",
+        "fam-oniisan",
+        "fam-oneesan",
+        "fam-gokazoku",
+        "fam-ryoushin",
+        "fam-kyoudai"
       ],
       "frases": [
-        "a3-frase-mo"
+        "fam-frase-4",
+        "fam-frase-5"
       ]
     },
     {
       "id": "familia-3",
-      "titulo": "O dia em família",
+      "titulo": "Quantos são?",
       "vocab": [
-        "a3-gohan",
-        "a3-mainichi",
-        "a3-ikimasu",
-        "a3-mimasu",
-        "a3-isshoni",
-        "a3-tanoshii",
-        "a3-jikan",
-        "a3-shuumatsu",
-        "a3-taisetsu"
+        "fam-futari",
+        "fam-sannin",
+        "fam-nannin",
+        "fam-imasu",
+        "fam-sofu",
+        "fam-sobo",
+        "fam-akachan"
       ],
       "frases": [
-        "a3-frase-to",
-        "a3-frase-o"
+        "fam-frase-3",
+        "fam-frase-6",
+        "fam-frase-7"
+      ]
+    },
+    {
+      "id": "familia-4",
+      "titulo": "Vida em família",
+      "vocab": [
+        "fam-ie",
+        "fam-isshoni",
+        "fam-mainichi",
+        "fam-shuumatsu",
+        "fam-tanoshii",
+        "fam-taisetsu",
+        "fam-otto"
+      ],
+      "frases": [
+        "fam-frase-8",
+        "fam-frase-9"
       ]
     }
   ],
   "vocab": [
     {
-      "id": "a2-kazoku",
+      "id": "fam-kazoku",
       "kanji": "家族",
       "kana": "かぞく",
       "romaji": "kazoku",
       "pt": "família",
       "nivel": "N5",
-      "aula": 2,
       "tags": [
         "familia"
       ],
-      "emoji": "👨‍👩‍👧‍👦"
+      "emoji": "👨‍👩‍👧"
     },
     {
-      "id": "a3-chichi",
+      "id": "fam-chichi",
       "kanji": "父",
       "kana": "ちち",
       "romaji": "chichi",
-      "pt": "pai (humilde)",
+      "pt": "meu pai",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
       "emoji": "👨"
     },
     {
-      "id": "a3-haha",
+      "id": "fam-haha",
       "kanji": "母",
       "kana": "はは",
       "romaji": "haha",
-      "pt": "mãe (humilde)",
+      "pt": "minha mãe",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
       "emoji": "👩"
     },
     {
-      "id": "a3-ani",
+      "id": "fam-ani",
       "kanji": "兄",
       "kana": "あに",
       "romaji": "ani",
-      "pt": "irmão mais velho (humilde)",
+      "pt": "meu irmão mais velho",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
-      "emoji": "👦"
+      "emoji": "🧑"
     },
     {
-      "id": "a3-ane",
+      "id": "fam-ane",
       "kanji": "姉",
       "kana": "あね",
       "romaji": "ane",
-      "pt": "irmã mais velha (humilde)",
+      "pt": "minha irmã mais velha",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
-      "emoji": "👧"
+      "emoji": "👩"
     },
     {
-      "id": "a3-otouto",
+      "id": "fam-otouto",
       "kanji": "弟",
       "kana": "おとうと",
       "romaji": "otouto",
-      "pt": "irmão mais novo",
+      "pt": "meu irmão mais novo",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
       "emoji": "👦"
     },
     {
-      "id": "a3-imouto",
+      "id": "fam-imouto",
       "kanji": "妹",
       "kana": "いもうと",
       "romaji": "imouto",
-      "pt": "irmã mais nova",
+      "pt": "minha irmã mais nova",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
       "emoji": "👧"
     },
     {
-      "id": "a3-sofu",
+      "id": "fam-otousan",
+      "kanji": "お父さん",
+      "kana": "おとうさん",
+      "romaji": "otousan",
+      "pt": "pai (de alguém)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "fam-okaasan",
+      "kanji": "お母さん",
+      "kana": "おかあさん",
+      "romaji": "okaasan",
+      "pt": "mãe (de alguém)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "fam-oniisan",
+      "kanji": "お兄さん",
+      "kana": "おにいさん",
+      "romaji": "oniisan",
+      "pt": "irmão mais velho (de alguém)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "fam-oneesan",
+      "kanji": "お姉さん",
+      "kana": "おねえさん",
+      "romaji": "oneesan",
+      "pt": "irmã mais velha (de alguém)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "fam-gokazoku",
+      "kanji": "ご家族",
+      "kana": "ごかぞく",
+      "romaji": "gokazoku",
+      "pt": "família (de alguém)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🏡"
+    },
+    {
+      "id": "fam-ryoushin",
+      "kanji": "両親",
+      "kana": "りょうしん",
+      "romaji": "ryoushin",
+      "pt": "pais (pai e mãe)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👫"
+    },
+    {
+      "id": "fam-kyoudai",
+      "kanji": "兄弟",
+      "kana": "きょうだい",
+      "romaji": "kyoudai",
+      "pt": "irmãos",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "fam-futari",
+      "kanji": "二人",
+      "kana": "ふたり",
+      "romaji": "futari",
+      "pt": "duas pessoas",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "✌️"
+    },
+    {
+      "id": "fam-sannin",
+      "kanji": "三人",
+      "kana": "さんにん",
+      "romaji": "sannin",
+      "pt": "três pessoas",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "👪"
+    },
+    {
+      "id": "fam-nannin",
+      "kanji": "何人",
+      "kana": "なんにん",
+      "romaji": "nannin",
+      "pt": "quantas pessoas",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "fam-imasu",
+      "kanji": "います",
+      "kana": "います",
+      "romaji": "imasu",
+      "pt": "ter / haver (pessoas, animais)",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "fam-sofu",
       "kanji": "祖父",
       "kana": "そふ",
       "romaji": "sofu",
-      "pt": "avô (humilde)",
-      "nivel": "N4",
-      "aula": 3,
+      "pt": "meu avô",
+      "nivel": "N5",
       "tags": [
         "familia"
       ],
       "emoji": "👴"
     },
     {
-      "id": "a3-sobo",
+      "id": "fam-sobo",
       "kanji": "祖母",
       "kana": "そぼ",
       "romaji": "sobo",
-      "pt": "avó (humilde)",
-      "nivel": "N4",
-      "aula": 3,
+      "pt": "minha avó",
+      "nivel": "N5",
       "tags": [
         "familia"
       ],
       "emoji": "👵"
     },
     {
-      "id": "a3-otousan",
-      "kanji": "お父さん",
-      "kana": "おとうさん",
-      "romaji": "otousan",
-      "pt": "pai (respeitoso)",
+      "id": "fam-akachan",
+      "kanji": "赤ちゃん",
+      "kana": "あかちゃん",
+      "romaji": "akachan",
+      "pt": "bebê",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
         "familia"
       ],
-      "emoji": "👨"
+      "emoji": "👶"
     },
     {
-      "id": "a3-okaasan",
-      "kanji": "お母さん",
-      "kana": "おかあさん",
-      "romaji": "okaasan",
-      "pt": "mãe (respeitosa)",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "familia"
-      ],
-      "emoji": "👩"
-    },
-    {
-      "id": "a3-oniisan",
-      "kanji": "お兄さん",
-      "kana": "おにいさん",
-      "romaji": "oniisan",
-      "pt": "irmão mais velho (respeitoso)",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "familia"
-      ],
-      "emoji": "👦"
-    },
-    {
-      "id": "a3-oneesan",
-      "kanji": "お姉さん",
-      "kana": "おねえさん",
-      "romaji": "oneesan",
-      "pt": "irmã mais velha (respeitosa)",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "familia"
-      ],
-      "emoji": "👧"
-    },
-    {
-      "id": "a3-otto",
-      "kanji": "夫",
-      "kana": "おっと",
-      "romaji": "otto",
-      "pt": "marido",
-      "nivel": "N3",
-      "aula": 3,
-      "tags": [
-        "familia"
-      ],
-      "emoji": "🤵"
-    },
-    {
-      "id": "a3-tsuma",
-      "kanji": "妻",
-      "kana": "つま",
-      "romaji": "tsuma",
-      "pt": "esposa",
-      "nivel": "N3",
-      "aula": 3,
-      "tags": [
-        "familia"
-      ],
-      "emoji": "👰"
-    },
-    {
-      "id": "a3-ie",
+      "id": "fam-ie",
       "kanji": "家",
       "kana": "いえ",
       "romaji": "ie",
       "pt": "casa",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
-        "cotidiano"
+        "familia"
       ],
       "emoji": "🏠"
     },
     {
-      "id": "a3-gakkou",
-      "kanji": "学校",
-      "kana": "がっこう",
-      "romaji": "gakkou",
-      "pt": "escola",
+      "id": "fam-isshoni",
+      "kanji": "一緒に",
+      "kana": "いっしょに",
+      "romaji": "isshoni",
+      "pt": "juntos",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
-        "cotidiano"
+        "familia"
       ],
-      "emoji": "🏫"
+      "emoji": "🤝"
     },
     {
-      "id": "a3-gohan",
-      "kanji": "ご飯",
-      "kana": "ごはん",
-      "romaji": "gohan",
-      "pt": "refeição / arroz",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "cotidiano"
-      ],
-      "emoji": "🍚"
-    },
-    {
-      "id": "a3-mainichi",
+      "id": "fam-mainichi",
       "kanji": "毎日",
       "kana": "まいにち",
       "romaji": "mainichi",
       "pt": "todos os dias",
       "nivel": "N5",
-      "aula": 3,
       "tags": [
-        "cotidiano"
+        "familia"
       ],
       "emoji": "📅"
     },
     {
-      "id": "a3-ikimasu",
-      "kanji": "行きます",
-      "kana": "いきます",
-      "romaji": "ikimasu",
-      "pt": "ir",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "verbos"
-      ],
-      "emoji": "🚶"
-    },
-    {
-      "id": "a3-mimasu",
-      "kanji": "見ます",
-      "kana": "みます",
-      "romaji": "mimasu",
-      "pt": "ver",
-      "nivel": "N5",
-      "aula": 3,
-      "tags": [
-        "verbos"
-      ],
-      "emoji": "👀"
-    },
-    {
-      "id": "a3-isshoni",
-      "kanji": "一緒に",
-      "kana": "いっしょに",
-      "romaji": "isshoni",
-      "pt": "junto(s)",
-      "nivel": "N4",
-      "aula": 3,
-      "tags": [
-        "cotidiano"
-      ],
-      "emoji": "🤝"
-    },
-    {
-      "id": "a3-tanoshii",
-      "kanji": "楽しい",
-      "kana": "たのしい",
-      "romaji": "tanoshii",
-      "pt": "divertido",
-      "nivel": "N4",
-      "aula": 3,
-      "tags": [
-        "adjetivos"
-      ],
-      "emoji": "😄"
-    },
-    {
-      "id": "a3-jikan",
-      "kanji": "時間",
-      "kana": "じかん",
-      "romaji": "jikan",
-      "pt": "tempo / hora",
-      "nivel": "N4",
-      "aula": 3,
-      "tags": [
-        "tempo"
-      ],
-      "emoji": "⏰"
-    },
-    {
-      "id": "a3-shuumatsu",
+      "id": "fam-shuumatsu",
       "kanji": "週末",
       "kana": "しゅうまつ",
       "romaji": "shuumatsu",
       "pt": "fim de semana",
-      "nivel": "N3",
-      "aula": 3,
+      "nivel": "N5",
       "tags": [
-        "tempo"
+        "familia"
       ],
-      "emoji": "📆"
+      "emoji": "🗓️"
     },
     {
-      "id": "a3-taisetsu",
+      "id": "fam-tanoshii",
+      "kanji": "楽しい",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "fam-taisetsu",
       "kanji": "大切",
       "kana": "たいせつ",
       "romaji": "taisetsu",
       "pt": "importante / precioso",
-      "nivel": "N3",
-      "aula": 3,
+      "nivel": "N5",
       "tags": [
-        "adjetivos"
+        "familia"
       ],
-      "emoji": "💎"
+      "emoji": "💝"
+    },
+    {
+      "id": "fam-otto",
+      "kanji": "夫",
+      "kana": "おっと",
+      "romaji": "otto",
+      "pt": "meu marido",
+      "nivel": "N5",
+      "tags": [
+        "familia"
+      ],
+      "emoji": "🤵"
     }
   ],
   "frases": [
     {
-      "id": "a3-frase-familia",
-      "template": "私の家族は{0}です。",
-      "furigana": "わたしのかぞくは{0}です。",
-      "resposta": "五人",
+      "id": "fam-frase-1",
+      "template": "これは私の{0}の写真です。",
+      "furigana": "これは私（わたし）の{0}の写真（しゃしん）です。",
+      "resposta": "家族",
       "opcoes": [
-        "五人",
-        "学校",
-        "毎日",
-        "家"
+        "妹",
+        "姉",
+        "家族",
+        "父"
       ],
-      "pt": "Minha família tem cinco pessoas.",
-      "romaji": "Watashi no kazoku wa gonin desu.",
-      "aula": 3,
+      "pt": "Esta é a foto da minha família.",
+      "nivel": "N5",
       "usa": [
-        "a2-watashi",
-        "a2-kazoku"
+        "fam-kazoku"
       ]
     },
     {
-      "id": "a3-frase-to",
-      "template": "私は友達{0}学校へ行きます。",
-      "furigana": "わたしはともだち{0}がっこうへいきます。",
-      "resposta": "と",
+      "id": "fam-frase-2",
+      "template": "{0}は先生です。",
+      "furigana": "{0}は先生（せんせい）です。",
+      "resposta": "母",
       "opcoes": [
-        "と",
-        "も",
-        "を",
-        "は"
+        "家族",
+        "弟",
+        "妹",
+        "母"
       ],
-      "pt": "Vou à escola com um amigo.",
-      "romaji": "Watashi wa tomodachi to gakkou e ikimasu.",
-      "aula": 3,
+      "pt": "Minha mãe é professora.",
+      "nivel": "N5",
       "usa": [
-        "a2-watashi",
-        "a2-tomodachi",
-        "a3-gakkou",
-        "a3-ikimasu"
+        "fam-haha"
       ]
     },
     {
-      "id": "a3-frase-mo",
-      "template": "私{0}学生です。",
-      "furigana": "わたし{0}がくせいです。",
-      "resposta": "も",
+      "id": "fam-frase-3",
+      "template": "私は妹が一人{0}。",
+      "furigana": "私（わたし）は妹（いもうと）が一人（ひとり）{0}。",
+      "resposta": "います",
       "opcoes": [
-        "も",
-        "と",
-        "を",
-        "か"
+        "います",
+        "あります",
+        "じゃありません",
+        "です"
       ],
-      "pt": "Eu também sou estudante.",
-      "romaji": "Watashi mo gakusei desu.",
-      "aula": 3,
+      "pt": "Tenho uma irmã mais nova.",
+      "nivel": "N5",
       "usa": [
-        "a2-watashi",
-        "a2-gakusei"
+        "fam-imasu"
       ]
     },
     {
-      "id": "a3-frase-o",
-      "template": "本{0}読みます。",
-      "furigana": "ほん{0}よみます。",
-      "resposta": "を",
+      "id": "fam-frase-4",
+      "template": "{0}はお元気ですか。",
+      "furigana": "{0}はお元気（げんき）ですか。",
+      "resposta": "お母さん",
       "opcoes": [
-        "を",
-        "と",
-        "も",
-        "が"
+        "両親",
+        "お父さん",
+        "兄弟",
+        "お母さん"
       ],
-      "pt": "Leio um livro.",
-      "romaji": "Hon o yomimasu.",
-      "aula": 3,
+      "pt": "Sua mãe está bem?",
+      "nivel": "N5",
       "usa": [
-        "a1-hon"
+        "fam-okaasan"
+      ]
+    },
+    {
+      "id": "fam-frase-5",
+      "template": "田中さんの{0}は医者です。",
+      "furigana": "田中（たなか）さんの{0}は医者（いしゃ）です。",
+      "resposta": "お父さん",
+      "opcoes": [
+        "両親",
+        "お兄さん",
+        "兄弟",
+        "お父さん"
+      ],
+      "pt": "O pai do sr. Tanaka é médico.",
+      "nivel": "N5",
+      "usa": [
+        "fam-otousan"
+      ]
+    },
+    {
+      "id": "fam-frase-6",
+      "template": "{0}家族ですか。",
+      "furigana": "{0}家族（かぞく）ですか。",
+      "resposta": "何人",
+      "opcoes": [
+        "います",
+        "三人",
+        "何人",
+        "祖母"
+      ],
+      "pt": "Quantas pessoas há na sua família?",
+      "nivel": "N5",
+      "usa": [
+        "fam-nannin"
+      ]
+    },
+    {
+      "id": "fam-frase-7",
+      "template": "兄弟は{0}います。",
+      "furigana": "兄弟（きょうだい）は{0}います。",
+      "resposta": "二人",
+      "opcoes": [
+        "います",
+        "祖父",
+        "二人",
+        "三人"
+      ],
+      "pt": "Tenho dois irmãos.",
+      "nivel": "N5",
+      "usa": [
+        "fam-futari"
+      ]
+    },
+    {
+      "id": "fam-frase-8",
+      "template": "週末は家族と{0}映画を見ます。",
+      "furigana": "週末（しゅうまつ）は家族（かぞく）と{0}映画（えいが）を見（み）ます。",
+      "resposta": "一緒に",
+      "opcoes": [
+        "一緒に",
+        "大切",
+        "夫",
+        "週末"
+      ],
+      "pt": "No fim de semana vejo filmes com a família.",
+      "nivel": "N5",
+      "usa": [
+        "fam-isshoni"
+      ]
+    },
+    {
+      "id": "fam-frase-9",
+      "template": "家族はとても{0}です。",
+      "furigana": "家族（かぞく）はとても{0}です。",
+      "resposta": "大切",
+      "opcoes": [
+        "大切",
+        "一緒に",
+        "週末",
+        "毎日"
+      ],
+      "pt": "A família é muito importante.",
+      "nivel": "N5",
+      "usa": [
+        "fam-taisetsu"
       ]
     }
-  ]
+  ],
+  "gramatica": {
+    "titulo": "Família: falar da sua e da dos outros",
+    "explicacao_pt": "Para a SUA família use as palavras simples: 父 (meu pai), 母 (minha mãe). Para a família dos OUTROS, as respeitosas: お父さん (o seu pai), お母さん. Para pessoas e animais, \"ter / haver\" é います: 兄が一人います (tenho um irmão mais velho). Para contar pessoas: 一人 (ひとり), 二人 (ふたり), 三人 (さんにん)… e 何人 (なんにん) = quantas pessoas: 何人家族ですか (quantas pessoas há na sua família?).",
+    "exemplos": [
+      "fam-frase-1",
+      "fam-frase-2",
+      "fam-frase-3"
+    ]
+  }
 }

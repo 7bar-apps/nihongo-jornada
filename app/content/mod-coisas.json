@@ -1,14 +1,5 @@
 {
   "id": "coisas",
-  "gramatica": {
-    "titulo": "これ・それ・あれ / この・その・あの",
-    "explicacao_pt": "Para apontar coisas: これ = isto (perto de mim), それ = isso (perto de você), あれ = aquilo (longe dos dois). Sozinhos, significam \"isto/isso/aquilo\". Antes de um substantivo, usa-se この/その/あの: この本 = este livro, その傘 = esse guarda-chuva, あの時計 = aquele relógio.",
-    "exemplos": [
-      "co-frase-isto",
-      "co-frase-isso",
-      "co-frase-aquilo"
-    ]
-  },
   "licoes": [
     {
       "id": "coisas-1",
@@ -17,109 +8,567 @@
         "co-kore",
         "co-sore",
         "co-are",
-        "co-kono",
-        "co-sono",
-        "co-ano",
-        "co-kagi",
-        "co-kasa"
+        "co-dore",
+        "co-nani",
+        "co-pen",
+        "co-nooto"
       ],
       "frases": [
-        "co-frase-isto",
-        "co-frase-isso"
+        "co-frase-1",
+        "co-frase-2"
       ]
     },
     {
       "id": "coisas-2",
-      "titulo": "Coisas da casa",
+      "titulo": "Este, esse, aquele",
       "vocab": [
-        "co-isu",
-        "co-tsukue",
-        "co-mado",
-        "co-doa",
-        "co-terebi",
-        "co-denwa",
-        "co-tokei",
-        "co-hondana"
+        "co-kono",
+        "co-sono",
+        "co-ano",
+        "co-dono",
+        "co-kasa",
+        "co-kagi",
+        "co-kaban"
       ],
       "frases": [
-        "co-frase-aquilo"
+        "co-frase-3",
+        "co-frase-5"
       ]
     },
     {
       "id": "coisas-3",
-      "titulo": "Coisas pessoais",
+      "titulo": "Na sala",
       "vocab": [
-        "co-keitai",
+        "co-tsukue",
+        "co-isu",
+        "co-mado",
+        "co-doa",
+        "co-terebi",
+        "co-tokei",
+        "co-denwa"
+      ],
+      "frases": [
+        "co-frase-6",
+        "co-frase-7"
+      ]
+    },
+    {
+      "id": "coisas-4",
+      "titulo": "Coisas minhas",
+      "vocab": [
         "co-saifu",
         "co-megane",
-        "co-kaban",
         "co-kutsu",
         "co-boushi",
-        "co-nooto",
-        "co-pen"
+        "co-keitai",
+        "co-jisho",
+        "co-atarashii"
       ],
-      "frases": []
+      "frases": [
+        "co-frase-4",
+        "co-frase-8",
+        "co-frase-9"
+      ]
     }
   ],
   "vocab": [
-    { "id": "co-kore", "kana": "これ", "romaji": "kore", "pt": "isto", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "👉" },
-    { "id": "co-sore", "kana": "それ", "romaji": "sore", "pt": "isso", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "👉" },
-    { "id": "co-are", "kana": "あれ", "romaji": "are", "pt": "aquilo", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "👉" },
-    { "id": "co-kono", "kana": "この", "romaji": "kono", "pt": "este/esta (+ substantivo)", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "☝️" },
-    { "id": "co-sono", "kana": "その", "romaji": "sono", "pt": "esse/essa (+ substantivo)", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "☝️" },
-    { "id": "co-ano", "kana": "あの", "romaji": "ano", "pt": "aquele/aquela (+ substantivo)", "nivel": "N5", "tags": ["demonstrativos"], "emoji": "☝️" },
-    { "id": "co-kagi", "kanji": "鍵", "kana": "かぎ", "romaji": "kagi", "pt": "chave", "nivel": "N4", "tags": ["objetos"], "emoji": "🔑" },
-    { "id": "co-kasa", "kanji": "傘", "kana": "かさ", "romaji": "kasa", "pt": "guarda-chuva", "nivel": "N4", "tags": ["objetos"], "emoji": "☂️" },
-    { "id": "co-isu", "kanji": "椅子", "kana": "いす", "romaji": "isu", "pt": "cadeira", "nivel": "N5", "tags": ["casa"], "emoji": "🪑" },
-    { "id": "co-tsukue", "kanji": "机", "kana": "つくえ", "romaji": "tsukue", "pt": "escrivaninha", "nivel": "N5", "tags": ["casa"], "emoji": "🪵" },
-    { "id": "co-mado", "kanji": "窓", "kana": "まど", "romaji": "mado", "pt": "janela", "nivel": "N4", "tags": ["casa"], "emoji": "🪟" },
-    { "id": "co-doa", "kana": "ドア", "romaji": "doa", "pt": "porta", "nivel": "N5", "tags": ["casa"], "emoji": "🚪" },
-    { "id": "co-terebi", "kana": "テレビ", "romaji": "terebi", "pt": "televisão", "nivel": "N5", "tags": ["casa"], "emoji": "📺" },
-    { "id": "co-denwa", "kanji": "電話", "kana": "でんわ", "romaji": "denwa", "pt": "telefone", "nivel": "N5", "tags": ["casa"], "emoji": "☎️" },
-    { "id": "co-tokei", "kanji": "時計", "kana": "とけい", "romaji": "tokei", "pt": "relógio", "nivel": "N5", "tags": ["casa"], "emoji": "🕐" },
-    { "id": "co-hondana", "kanji": "本棚", "kana": "ほんだな", "romaji": "hondana", "pt": "estante de livros", "nivel": "N4", "tags": ["casa"], "emoji": "📚" },
-    { "id": "co-keitai", "kanji": "携帯", "kana": "けいたい", "romaji": "keitai", "pt": "celular", "nivel": "N4", "tags": ["pessoais"], "emoji": "📱" },
-    { "id": "co-saifu", "kanji": "財布", "kana": "さいふ", "romaji": "saifu", "pt": "carteira", "nivel": "N4", "tags": ["pessoais"], "emoji": "👛" },
-    { "id": "co-megane", "kanji": "眼鏡", "kana": "めがね", "romaji": "megane", "pt": "óculos", "nivel": "N4", "tags": ["pessoais"], "emoji": "👓" },
-    { "id": "co-kaban", "kana": "かばん", "romaji": "kaban", "pt": "bolsa", "nivel": "N5", "tags": ["pessoais"], "emoji": "👜" },
-    { "id": "co-kutsu", "kanji": "靴", "kana": "くつ", "romaji": "kutsu", "pt": "sapatos", "nivel": "N4", "tags": ["pessoais"], "emoji": "👟" },
-    { "id": "co-boushi", "kanji": "帽子", "kana": "ぼうし", "romaji": "boushi", "pt": "chapéu", "nivel": "N4", "tags": ["pessoais"], "emoji": "🧢" },
-    { "id": "co-nooto", "kana": "ノート", "romaji": "nooto", "pt": "caderno", "nivel": "N5", "tags": ["pessoais"], "emoji": "📓" },
-    { "id": "co-pen", "kana": "ペン", "romaji": "pen", "pt": "caneta", "nivel": "N5", "tags": ["pessoais"], "emoji": "🖊️" }
+    {
+      "id": "co-kore",
+      "kanji": "これ",
+      "kana": "これ",
+      "romaji": "kore",
+      "pt": "isto",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "co-sore",
+      "kanji": "それ",
+      "kana": "それ",
+      "romaji": "sore",
+      "pt": "isso",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "co-are",
+      "kanji": "あれ",
+      "kana": "あれ",
+      "romaji": "are",
+      "pt": "aquilo",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👆"
+    },
+    {
+      "id": "co-dore",
+      "kanji": "どれ",
+      "kana": "どれ",
+      "romaji": "dore",
+      "pt": "qual",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "co-nani",
+      "kanji": "何",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "co-pen",
+      "kanji": "ペン",
+      "kana": "ペン",
+      "romaji": "pen",
+      "pt": "caneta",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🖊️"
+    },
+    {
+      "id": "co-nooto",
+      "kanji": "ノート",
+      "kana": "ノート",
+      "romaji": "nooto",
+      "pt": "caderno",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "📓"
+    },
+    {
+      "id": "co-kono",
+      "kanji": "この",
+      "kana": "この",
+      "romaji": "kono",
+      "pt": "este / esta",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "co-sono",
+      "kanji": "その",
+      "kana": "その",
+      "romaji": "sono",
+      "pt": "esse / essa",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "co-ano",
+      "kanji": "あの",
+      "kana": "あの",
+      "romaji": "ano",
+      "pt": "aquele / aquela",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👆"
+    },
+    {
+      "id": "co-dono",
+      "kanji": "どの",
+      "kana": "どの",
+      "romaji": "dono",
+      "pt": "qual (+ substantivo)",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "co-kasa",
+      "kanji": "傘",
+      "kana": "かさ",
+      "romaji": "kasa",
+      "pt": "guarda-chuva",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "☂️"
+    },
+    {
+      "id": "co-kagi",
+      "kanji": "鍵",
+      "kana": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "co-kaban",
+      "kanji": "かばん",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "pt": "bolsa",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "co-tsukue",
+      "kanji": "机",
+      "kana": "つくえ",
+      "romaji": "tsukue",
+      "pt": "mesa / escrivaninha",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🗄️"
+    },
+    {
+      "id": "co-isu",
+      "kanji": "椅子",
+      "kana": "いす",
+      "romaji": "isu",
+      "pt": "cadeira",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "co-mado",
+      "kanji": "窓",
+      "kana": "まど",
+      "romaji": "mado",
+      "pt": "janela",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🪟"
+    },
+    {
+      "id": "co-doa",
+      "kanji": "ドア",
+      "kana": "ドア",
+      "romaji": "doa",
+      "pt": "porta",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "co-terebi",
+      "kanji": "テレビ",
+      "kana": "テレビ",
+      "romaji": "terebi",
+      "pt": "televisão",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "📺"
+    },
+    {
+      "id": "co-tokei",
+      "kanji": "時計",
+      "kana": "とけい",
+      "romaji": "tokei",
+      "pt": "relógio",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🕰️"
+    },
+    {
+      "id": "co-denwa",
+      "kanji": "電話",
+      "kana": "でんわ",
+      "romaji": "denwa",
+      "pt": "telefone",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "☎️"
+    },
+    {
+      "id": "co-saifu",
+      "kanji": "財布",
+      "kana": "さいふ",
+      "romaji": "saifu",
+      "pt": "carteira",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👛"
+    },
+    {
+      "id": "co-megane",
+      "kanji": "眼鏡",
+      "kana": "めがね",
+      "romaji": "megane",
+      "pt": "óculos",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👓"
+    },
+    {
+      "id": "co-kutsu",
+      "kanji": "靴",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "pt": "sapatos",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "co-boushi",
+      "kanji": "帽子",
+      "kana": "ぼうし",
+      "romaji": "boushi",
+      "pt": "chapéu / boné",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "🧢"
+    },
+    {
+      "id": "co-keitai",
+      "kanji": "携帯",
+      "kana": "けいたい",
+      "romaji": "keitai",
+      "pt": "celular",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "📱"
+    },
+    {
+      "id": "co-jisho",
+      "kanji": "辞書",
+      "kana": "じしょ",
+      "romaji": "jisho",
+      "pt": "dicionário",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "📘"
+    },
+    {
+      "id": "co-atarashii",
+      "kanji": "新しい",
+      "kana": "あたらしい",
+      "romaji": "atarashii",
+      "pt": "novo",
+      "nivel": "N5",
+      "tags": [
+        "coisas"
+      ],
+      "emoji": "✨"
+    }
   ],
   "frases": [
     {
-      "id": "co-frase-isto",
-      "template": "これは{0}です。",
-      "furigana": "これは{0}です。",
-      "resposta": "傘",
-      "opcoes": ["傘", "鍵", "時計", "靴"],
-      "pt": "Isto é um guarda-chuva.",
-      "romaji": "Kore wa kasa desu.",
+      "id": "co-frase-1",
+      "template": "{0}は本です。",
+      "furigana": "{0}は本（ほん）です。",
+      "resposta": "これ",
+      "opcoes": [
+        "あれ",
+        "何",
+        "それ",
+        "これ"
+      ],
+      "pt": "Isto é um livro.",
       "nivel": "N5",
-      "usa": ["co-kore", "co-kasa"]
+      "usa": [
+        "co-kore"
+      ]
     },
     {
-      "id": "co-frase-isso",
-      "template": "それは{0}ですか。",
-      "furigana": "それは{0}ですか。",
-      "resposta": "時計",
-      "opcoes": ["時計", "鍵", "窓", "椅子"],
-      "pt": "Isso é um relógio?",
-      "romaji": "Sore wa tokei desu ka.",
+      "id": "co-frase-2",
+      "template": "{0}は何ですか。",
+      "furigana": "{0}は何（なん）ですか。",
+      "resposta": "それ",
+      "opcoes": [
+        "何",
+        "それ",
+        "これ",
+        "どれ"
+      ],
+      "pt": "O que é isso?",
       "nivel": "N5",
-      "usa": ["co-sore", "co-tokei"]
+      "usa": [
+        "co-sore"
+      ]
     },
     {
-      "id": "co-frase-aquilo",
-      "template": "あれは{0}です。",
-      "furigana": "あれは{0}です。",
-      "resposta": "椅子",
-      "opcoes": ["椅子", "机", "ドア", "テレビ"],
-      "pt": "Aquilo é uma cadeira.",
-      "romaji": "Are wa isu desu.",
+      "id": "co-frase-3",
+      "template": "{0}傘は私のです。",
+      "furigana": "{0}傘（かさ）は私（わたし）のです。",
+      "resposta": "この",
+      "opcoes": [
+        "この",
+        "傘",
+        "どの",
+        "かばん"
+      ],
+      "pt": "Este guarda-chuva é meu.",
       "nivel": "N5",
-      "usa": ["co-are", "co-isu"]
+      "usa": [
+        "co-kono"
+      ]
+    },
+    {
+      "id": "co-frase-4",
+      "template": "これは{0}の傘ですか。",
+      "furigana": "これは{0}の傘（かさ）ですか。",
+      "resposta": "誰",
+      "opcoes": [
+        "誰",
+        "どれ",
+        "どの",
+        "何"
+      ],
+      "pt": "De quem é este guarda-chuva?",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "co-frase-5",
+      "template": "あの{0}は先生のです。",
+      "furigana": "あの{0}は先生（せんせい）のです。",
+      "resposta": "かばん",
+      "opcoes": [
+        "かばん",
+        "傘",
+        "あの",
+        "どの"
+      ],
+      "pt": "Aquela bolsa é do professor.",
+      "nivel": "N5",
+      "usa": [
+        "co-kaban"
+      ]
+    },
+    {
+      "id": "co-frase-6",
+      "template": "{0}の上に時計があります。",
+      "furigana": "{0}の上（うえ）に時計（とけい）があります。",
+      "resposta": "机",
+      "opcoes": [
+        "電話",
+        "椅子",
+        "机",
+        "テレビ"
+      ],
+      "pt": "Há um relógio em cima da mesa.",
+      "nivel": "N5",
+      "usa": [
+        "co-tsukue"
+      ]
+    },
+    {
+      "id": "co-frase-7",
+      "template": "{0}を開けてください。",
+      "furigana": "{0}を開（あ）けてください。",
+      "resposta": "窓",
+      "opcoes": [
+        "ドア",
+        "机",
+        "窓",
+        "時計"
+      ],
+      "pt": "Abra a janela, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "co-mado"
+      ]
+    },
+    {
+      "id": "co-frase-8",
+      "template": "私の{0}はどこですか。",
+      "furigana": "私（わたし）の{0}はどこですか。",
+      "resposta": "財布",
+      "opcoes": [
+        "靴",
+        "帽子",
+        "新しい",
+        "財布"
+      ],
+      "pt": "Onde está a minha carteira?",
+      "nivel": "N5",
+      "usa": [
+        "co-saifu"
+      ]
+    },
+    {
+      "id": "co-frase-9",
+      "template": "これは{0}携帯です。",
+      "furigana": "これは{0}携帯（けいたい）です。",
+      "resposta": "新しい",
+      "opcoes": [
+        "眼鏡",
+        "辞書",
+        "帽子",
+        "新しい"
+      ],
+      "pt": "Este é um celular novo.",
+      "nivel": "N5",
+      "usa": [
+        "co-atarashii"
+      ]
     }
-  ]
+  ],
+  "gramatica": {
+    "titulo": "Isto, isso, aquilo",
+    "explicacao_pt": "これ (perto de mim), それ (perto de você), あれ (longe dos dois) funcionam sozinhos: これは本です. この, その, あの vêm grudados num substantivo: この本は私のです (este livro é meu). Para perguntar: どれ (qual?), どの本 (qual livro?), 誰の (de quem?): これは誰の傘ですか (de quem é este guarda-chuva?).",
+    "exemplos": [
+      "co-frase-1",
+      "co-frase-2",
+      "co-frase-3"
+    ]
+  }
 }

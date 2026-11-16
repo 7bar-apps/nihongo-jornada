@@ -1,0 +1,53 @@
+id: coisas
+titulo: Coisas ao redor
+tema: これ/それ/あれ, この/その/あの, 誰の
+prefixo: co
+nivel: N5
+gramatica: Isto, isso, aquilo | これ (perto de mim), それ (perto de você), あれ (longe dos dois) funcionam sozinhos: これは本です. この, その, あの vêm grudados num substantivo: この本は私のです (este livro é meu). Para perguntar: どれ (qual?), どの本 (qual livro?), 誰の (de quem?): これは誰の傘ですか (de quem é este guarda-chuva?).
+
+## Isto, isso, aquilo
+これ|これ|isto|👇
+それ|それ|isso|👉
+あれ|あれ|aquilo|👆
+どれ|どれ|qual|🤔
+何|なに|o quê|❓
+ペン|ペン|caneta|🖊️
+ノート|ノート|caderno|📓
+
+## Este, esse, aquele
+この|この|este / esta|👇
+その|その|esse / essa|👉
+あの|あの|aquele / aquela|👆
+どの|どの|qual (+ substantivo)|🤔
+傘|かさ|guarda-chuva|☂️
+鍵|かぎ|chave|🔑
+かばん|かばん|bolsa|👜
+
+## Na sala
+机|つくえ|mesa / escrivaninha|🗄️
+椅子|いす|cadeira|🪑
+窓|まど|janela|🪟
+ドア|ドア|porta|🚪
+テレビ|テレビ|televisão|📺
+時計|とけい|relógio|🕰️
+電話|でんわ|telefone|☎️
+
+## Coisas minhas
+財布|さいふ|carteira|👛
+眼鏡|めがね|óculos|👓
+靴|くつ|sapatos|👟
+帽子|ぼうし|chapéu / boné|🧢
+携帯|けいたい|celular|📱
+辞書|じしょ|dicionário|📘
+新しい|あたらしい|novo|✨
+
+## frases
+{0}は本（ほん）です。|これ|Isto é um livro.
+{0}は何（なん）ですか。|それ|O que é isso?
+{0}傘（かさ）は私（わたし）のです。|この|Este guarda-chuva é meu.
+これは{0}の傘（かさ）ですか。|誰|De quem é este guarda-chuva?|何,どれ,どの
+あの{0}は先生（せんせい）のです。|かばん|Aquela bolsa é do professor.
+{0}の上（うえ）に時計（とけい）があります。|机|Há um relógio em cima da mesa.
+{0}を開（あ）けてください。|窓|Abra a janela, por favor.
+私（わたし）の{0}はどこですか。|財布|Onde está a minha carteira?
+これは{0}携帯（けいたい）です。|新しい|Este é um celular novo.
