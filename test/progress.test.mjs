@@ -53,18 +53,18 @@ test('emptyProgress inclui paradas vazias', () => {
 
 test('recordStop com 85% conclui a parada', () => {
   const s = recordStop(emptyProgress(), 'pessoas-1', 85);
-  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 85, tentada: true });
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 85, tentada: true, vezes: 1 });
 });
 
 test('recordStop com 60% não conclui, mas marca como tentada', () => {
   const s = recordStop(emptyProgress(), 'pessoas-1', 60);
-  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: false, melhorPct: 60, tentada: true });
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: false, melhorPct: 60, tentada: true, vezes: 0 });
 });
 
 test('refazer parada concluída com nota menor mantém concluída e o melhor resultado', () => {
   let s = recordStop(emptyProgress(), 'pessoas-1', 90);
   s = recordStop(s, 'pessoas-1', 40);
-  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 90, tentada: true });
+  assert.deepEqual(stopInfo(s, 'pessoas-1'), { concluida: true, melhorPct: 90, tentada: true, vezes: 1 });
 });
 
 test('com 100% mas sem ter visto todos os itens, a parada não conclui', () => {
@@ -75,7 +75,7 @@ test('com 100% mas sem ter visto todos os itens, a parada não conclui', () => {
 
 test('stopInfo em estado antigo (sem paradas) não lança', () => {
   const antigo = { cards: { x: { box: 2, dueAt: 0 } }, settings: { romaji: true } };
-  assert.deepEqual(stopInfo(antigo, 'qualquer'), { concluida: false, melhorPct: 0, tentada: false });
+  assert.deepEqual(stopInfo(antigo, 'qualquer'), { concluida: false, melhorPct: 0, tentada: false, vezes: 0 });
   assert.equal(stopInfo(recordStop(antigo, 'a-1', 80), 'a-1').concluida, true);
 });
 
@@ -83,4 +83,28 @@ test('recordStop não muta o estado anterior', () => {
   const s0 = emptyProgress();
   recordStop(s0, 'a-1', 100);
   assert.deepEqual(s0.paradas, {});
+});
+
+import { nivelDe, NIVEL_MAX } from '../app/src/progress.js';
+
+test('domínio: cada sessão aprovada sobe o nível, até 5', () => {
+  let s = emptyProgress();
+  s = recordStop(s, 'p', 90);
+  assert.equal(nivelDe(stopInfo(s, 'p')), 1);
+  s = recordStop(s, 'p', 50); // reprovado: não sobe
+  assert.equal(nivelDe(stopInfo(s, 'p')), 1);
+  for (let i = 0; i < 10; i++) s = recordStop(s, 'p', 85);
+  assert.equal(nivelDe(stopInfo(s, 'p')), NIVEL_MAX);
+});
+
+test('domínio: não conta enquanto a parada não foi concluída', () => {
+  const s = recordStop(emptyProgress(), 'p', 90, false);
+  assert.equal(nivelDe(stopInfo(s, 'p')), 0);
+});
+
+test('domínio: estado antigo concluído sem contagem vale nível 1 e continua subindo', () => {
+  let s = { ...emptyProgress(), paradas: { p: { concluida: true, melhorPct: 90 } } };
+  assert.equal(nivelDe(stopInfo(s, 'p')), 1);
+  s = recordStop(s, 'p', 90);
+  assert.equal(nivelDe(stopInfo(s, 'p')), 2);
 });
