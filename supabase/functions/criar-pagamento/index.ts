@@ -53,7 +53,9 @@ Deno.serve(async (req) => {
         external_reference: pedido.id,
         notification_url: `${base}/functions/v1/webhook-mercadopago`,
         back_urls: { success: `${voltar}/#/inventario`, pending: `${voltar}/#/inventario`, failure: `${voltar}/#/loja` },
-        auto_return: 'approved',
+        // O Mercado Pago só aceita retorno automático para https (no localhost
+        // o checkout mostra o botão "voltar ao site").
+        ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
         payer: { email: user.email },
         statement_descriptor: 'NIHONGO NO TABI',
       }),
