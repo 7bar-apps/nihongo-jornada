@@ -1,0 +1,12 @@
+# Ordem do tronco N4 (cada módulo requer o anterior)
+n4-transporte
+n4-cidade
+n4-trabalho
+kanji-n4a
+n4-saude
+n4-compras
+n4-casa
+n4-escola
+n4-clima
+n4-sentimentos
+n4-viagem

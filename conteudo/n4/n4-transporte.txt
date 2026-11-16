@@ -1,0 +1,47 @@
+id: n4-transporte
+titulo: Transporte
+tema: forma て e ～てください
+cenario: estrada
+prefixo: tra
+gramatica: Forma て e ～てください | A forma て liga ações e faz pedidos. Verbos do grupo 2 trocam る por て: 食べる → 食べて. No grupo 1 a terminação muda: う/つ/る → って (乗る → 乗って), む/ぶ/ぬ → んで (読む → 読んで), く → いて (書く → 書いて), ぐ → いで (急ぐ → 急いで), す → して (押す → 押して). Exceções: 行く → 行って, する → して, 来る → 来て. Para pedir com educação: forma て + ください (待ってください = espere, por favor).
+
+## Veículos
+乗り物|のりもの|meio de transporte|🚌
+地下鉄|ちかてつ|metrô|🚇
+新幹線|しんかんせん|trem-bala|🚄
+飛行機|ひこうき|avião|✈️
+船|ふね|navio / barco|🚢
+自転車|じてんしゃ|bicicleta|🚲
+特急|とっきゅう|trem expresso
+急行|きゅうこう|trem rápido
+タクシー|タクシー|táxi|🚕
+バス停|バスてい|ponto de ônibus|🚏
+
+## Na estação
+空港|くうこう|aeroporto|🛫
+駅員|えきいん|funcionário da estação
+切符|きっぷ|bilhete / passagem|🎫
+改札|かいさつ|catraca da estação
+席|せき|assento
+運転手|うんてんしゅ|motorista
+交通|こうつう|trânsito / transporte
+事故|じこ|acidente
+道|みち|caminho / rua
+信号|しんごう|semáforo|🚦
+
+## Verbos de viagem
+乗る|のる|embarcar / andar de
+降りる|おりる|descer (do veículo)
+乗り換える|のりかえる|fazer baldeação
+運転する|うんてんする|dirigir
+急ぐ|いそぐ|ter pressa
+間に合う|まにあう|chegar a tempo
+遅れる|おくれる|atrasar
+着く|つく|chegar
+止まる|とまる|parar
+送る|おくる|levar (alguém) / enviar
+
+## frases
+次（つぎ）の駅（えき）で{0}ください。|降りて|Desça na próxima estação, por favor.|降りる,降ります,降りた
+東京（とうきょう）駅（えき）で{0}。|乗り換える|Faço baldeação na estação de Tóquio.
+会議（かいぎ）に{0}ように急（いそ）ぎます。|間に合う|Corro para chegar a tempo da reunião.

@@ -1,5 +1,5 @@
 -- GERADO por scripts/gen-catalogo-sql.mjs — não editar à mão.
--- Paradas do currículo que valem moedas (129 paradas).
+-- Paradas do currículo que valem moedas (173 paradas).
 begin;
 delete from public.catalogo_paradas;
 insert into public.catalogo_paradas (id, modulo, tipo) values
@@ -131,5 +131,49 @@ insert into public.catalogo_paradas (id, modulo, tipo) values
   ('kanji-n5-1', 'kanji-n5', 'licao'),
   ('kanji-n5-2', 'kanji-n5', 'licao'),
   ('kanji-n5-3', 'kanji-n5', 'licao'),
-  ('kanji-n5-desafio', 'kanji-n5', 'desafio');
+  ('kanji-n5-desafio', 'kanji-n5', 'desafio'),
+  ('n4-transporte-1', 'n4-transporte', 'licao'),
+  ('n4-transporte-2', 'n4-transporte', 'licao'),
+  ('n4-transporte-3', 'n4-transporte', 'licao'),
+  ('n4-transporte-desafio', 'n4-transporte', 'desafio'),
+  ('n4-cidade-1', 'n4-cidade', 'licao'),
+  ('n4-cidade-2', 'n4-cidade', 'licao'),
+  ('n4-cidade-3', 'n4-cidade', 'licao'),
+  ('n4-cidade-desafio', 'n4-cidade', 'desafio'),
+  ('n4-trabalho-1', 'n4-trabalho', 'licao'),
+  ('n4-trabalho-2', 'n4-trabalho', 'licao'),
+  ('n4-trabalho-3', 'n4-trabalho', 'licao'),
+  ('n4-trabalho-desafio', 'n4-trabalho', 'desafio'),
+  ('kanji-n4a-1', 'kanji-n4a', 'licao'),
+  ('kanji-n4a-2', 'kanji-n4a', 'licao'),
+  ('kanji-n4a-3', 'kanji-n4a', 'licao'),
+  ('kanji-n4a-desafio', 'kanji-n4a', 'desafio'),
+  ('n4-saude-1', 'n4-saude', 'licao'),
+  ('n4-saude-2', 'n4-saude', 'licao'),
+  ('n4-saude-3', 'n4-saude', 'licao'),
+  ('n4-saude-desafio', 'n4-saude', 'desafio'),
+  ('n4-compras-1', 'n4-compras', 'licao'),
+  ('n4-compras-2', 'n4-compras', 'licao'),
+  ('n4-compras-3', 'n4-compras', 'licao'),
+  ('n4-compras-desafio', 'n4-compras', 'desafio'),
+  ('n4-casa-1', 'n4-casa', 'licao'),
+  ('n4-casa-2', 'n4-casa', 'licao'),
+  ('n4-casa-3', 'n4-casa', 'licao'),
+  ('n4-casa-desafio', 'n4-casa', 'desafio'),
+  ('n4-escola-1', 'n4-escola', 'licao'),
+  ('n4-escola-2', 'n4-escola', 'licao'),
+  ('n4-escola-3', 'n4-escola', 'licao'),
+  ('n4-escola-desafio', 'n4-escola', 'desafio'),
+  ('n4-clima-1', 'n4-clima', 'licao'),
+  ('n4-clima-2', 'n4-clima', 'licao'),
+  ('n4-clima-3', 'n4-clima', 'licao'),
+  ('n4-clima-desafio', 'n4-clima', 'desafio'),
+  ('n4-sentimentos-1', 'n4-sentimentos', 'licao'),
+  ('n4-sentimentos-2', 'n4-sentimentos', 'licao'),
+  ('n4-sentimentos-3', 'n4-sentimentos', 'licao'),
+  ('n4-sentimentos-desafio', 'n4-sentimentos', 'desafio'),
+  ('n4-viagem-1', 'n4-viagem', 'licao'),
+  ('n4-viagem-2', 'n4-viagem', 'licao'),
+  ('n4-viagem-3', 'n4-viagem', 'licao'),
+  ('n4-viagem-desafio', 'n4-viagem', 'desafio');
 commit;

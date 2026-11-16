@@ -108,6 +108,105 @@
       "requer": "descrevendo",
       "cenario": "dojo",
       "arquivo": "mod-kanji-n5.json"
+    },
+    {
+      "id": "n4-transporte",
+      "titulo": "Transporte",
+      "tema": "forma て e ～てください",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-transporte.json",
+      "requer": "kanji-n5"
+    },
+    {
+      "id": "n4-cidade",
+      "titulo": "Na cidade",
+      "tema": "～ています",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-cidade.json",
+      "requer": "n4-transporte"
+    },
+    {
+      "id": "n4-trabalho",
+      "titulo": "Trabalho",
+      "tema": "～てもいい / ～てはいけない",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-trabalho.json",
+      "requer": "n4-cidade"
+    },
+    {
+      "id": "kanji-n4a",
+      "titulo": "Kanji N4 · I",
+      "tema": "kanji de lugares, pessoas e ações",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-kanji-n4a.json",
+      "requer": "n4-trabalho"
+    },
+    {
+      "id": "n4-saude",
+      "titulo": "Saúde",
+      "tema": "forma ない e ～ないでください",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-saude.json",
+      "requer": "kanji-n4a"
+    },
+    {
+      "id": "n4-compras",
+      "titulo": "Compras",
+      "tema": "passado simples e ～たことがある",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-compras.json",
+      "requer": "n4-saude"
+    },
+    {
+      "id": "n4-casa",
+      "titulo": "Em casa",
+      "tema": "～たり～たりする",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-casa.json",
+      "requer": "n4-compras"
+    },
+    {
+      "id": "n4-escola",
+      "titulo": "Escola e estudo",
+      "tema": "forma potencial",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-escola.json",
+      "requer": "n4-casa"
+    },
+    {
+      "id": "n4-clima",
+      "titulo": "Clima e natureza",
+      "tema": "～でしょう e ～と思う",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n4-clima.json",
+      "requer": "n4-escola"
+    },
+    {
+      "id": "n4-sentimentos",
+      "titulo": "Sentimentos",
+      "tema": "～たい e ～がほしい",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-sentimentos.json",
+      "requer": "n4-clima"
+    },
+    {
+      "id": "n4-viagem",
+      "titulo": "Viagem",
+      "tema": "～つもり e ～予定",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-viagem.json",
+      "requer": "n4-sentimentos"
     }
   ]
 }
