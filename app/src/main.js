@@ -147,6 +147,9 @@ async function boot() {
         import('./ui/auth-screen.js')
           .then((m) => m.mountAuth(c, p, d))
           .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
+      { pattern: '/obrigado', handler: (c) => {
+        c.innerHTML = '<header class="topo"><a class="voltar" href="#/">‹ Mapa</a></header><div class="auth"><p class="obrigado-icone">♡</p><h1 class="auth-titulo">Muito obrigado pelo apoio!</h1><p class="sub">Sua doação ajuda a manter o Nihongo no tabi no ar e a criar novas lições. どうもありがとうございます！</p><p><a class="btn" href="#/">Voltar à jornada</a></p></div>';
+      } },
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
       { pattern: '/personagem', handler: (c, p, d) =>

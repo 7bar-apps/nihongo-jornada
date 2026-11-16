@@ -3,7 +3,11 @@
   "gramatica": {
     "titulo": "Kanji: leituras on e kun",
     "explicacao_pt": "Cada kanji costuma ter duas famílias de leitura: a on'yomi (de origem chinesa, usada em palavras compostas) e a kun'yomi (japonesa, usada com o kanji sozinho). Ex.: 水 lê-se みず (água) sozinho, mas スイ em 水曜日. Aqui o foco é reconhecer o caractere e sua leitura mais comum.",
-    "exemplos": []
+    "exemplos": [
+      "kn5-frase-1",
+      "kn5-frase-2",
+      "kn5-frase-3"
+    ]
   },
   "licoes": [
     {
@@ -15,7 +19,9 @@
         "kn5-mizu",
         "kn5-yama"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-1"
+      ]
     },
     {
       "id": "kanji-n5-2",
@@ -26,7 +32,9 @@
         "kn5-shiro",
         "kn5-ao"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-2"
+      ]
     },
     {
       "id": "kanji-n5-3",
@@ -37,7 +45,9 @@
         "kn5-te",
         "kn5-ashi"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-3"
+      ]
     },
     {
       "id": "kanji-n5-4",
@@ -48,7 +58,9 @@
         "kn5-chikara",
         "kn5-karada"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-4"
+      ]
     },
     {
       "id": "kanji-n5-5",
@@ -59,7 +71,9 @@
         "kn5-ishi",
         "kn5-take"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-5"
+      ]
     },
     {
       "id": "kanji-n5-6",
@@ -70,7 +84,9 @@
         "kn5-ki",
         "kn5-na"
       ],
-      "frases": []
+      "frases": [
+        "kn5-frase-6"
+      ]
     }
   ],
   "vocab": [
@@ -514,5 +530,108 @@
       "emoji": "🏷️"
     }
   ],
-  "frases": []
+  "frases": [
+    {
+      "id": "kn5-frase-1",
+      "template": "富士{0}は高いです。",
+      "furigana": "富士（ふじ）{0}は高（たか）いです。",
+      "resposta": "山",
+      "opcoes": [
+        "日",
+        "月",
+        "水",
+        "山"
+      ],
+      "pt": "O Monte Fuji é alto.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-yama"
+      ]
+    },
+    {
+      "id": "kn5-frase-2",
+      "template": "今日は{0}です。",
+      "furigana": "今日（きょう）は{0}です。",
+      "resposta": "雨",
+      "opcoes": [
+        "空",
+        "雨",
+        "白",
+        "青"
+      ],
+      "pt": "Hoje está chovendo.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-ame"
+      ]
+    },
+    {
+      "id": "kn5-frase-3",
+      "template": "{0}を洗ってください。",
+      "furigana": "{0}を洗（あら）ってください。",
+      "resposta": "手",
+      "opcoes": [
+        "口",
+        "目",
+        "手",
+        "足"
+      ],
+      "pt": "Lave as mãos, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-te"
+      ]
+    },
+    {
+      "id": "kn5-frase-4",
+      "template": "{0}が優しい人です。",
+      "furigana": "{0}が優（やさ）しい人（ひと）です。",
+      "resposta": "心",
+      "opcoes": [
+        "耳",
+        "心",
+        "力",
+        "体"
+      ],
+      "pt": "É uma pessoa de bom coração.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-kokoro"
+      ]
+    },
+    {
+      "id": "kn5-frase-5",
+      "template": "この{0}はきれいです。",
+      "furigana": "この{0}はきれいです。",
+      "resposta": "川",
+      "opcoes": [
+        "川",
+        "田",
+        "石",
+        "竹"
+      ],
+      "pt": "Este rio é limpo.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-kawa"
+      ]
+    },
+    {
+      "id": "kn5-frase-6",
+      "template": "父の{0}は赤いです。",
+      "furigana": "父（ちち）の{0}は赤（あか）いです。",
+      "resposta": "車",
+      "opcoes": [
+        "糸",
+        "車",
+        "気",
+        "名"
+      ],
+      "pt": "O carro do meu pai é vermelho.",
+      "nivel": "N5",
+      "usa": [
+        "kn5-kuruma"
+      ]
+    }
+  ]
 }
