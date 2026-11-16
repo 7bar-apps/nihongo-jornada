@@ -10,7 +10,7 @@ export function mountEscolha(container, _params, deps) {
 
   const card = (tipo, nome) => `
     <button class="escolha-card" data-tipo="${tipo}" aria-label="${nome}">
-      <svg viewBox="-20 -60 40 66" class="escolha-svg" aria-hidden="true">${personagemSvg(tipo)}</svg>
+      <svg viewBox="-26 -62 52 68" class="escolha-svg" aria-hidden="true">${personagemSvg(tipo)}</svg>
     </button>`;
 
   container.innerHTML = `

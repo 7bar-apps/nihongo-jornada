@@ -4,7 +4,7 @@ import { listStops, stopStatus, nextStop, samuraiStop } from '../engine/journey.
 import { layoutMap } from '../engine/map-layout.js';
 import { stopInfo, nivelDe, NIVEL_MAX } from '../progress.js';
 import { escapeHtml } from './ruby.js';
-import { personagemSvg } from './samurai.js';
+import { personagemSvg, equipDe } from './samurai.js';
 import { sceneryHtml, portalHtml } from './scenery.js';
 
 const BOTAO = { disponivel: 'Começar', 'em-andamento': 'Continuar', concluida: 'Refazer', bloqueada: null };
@@ -187,7 +187,7 @@ export function mountMap(container, _params, deps) {
       ${trilhasHtml}
       ${rotulos}
       ${nos}
-      <g class="samurai" id="samurai">${personagemSvg(deps.ctx.personagem)}</g>
+      <g class="samurai" id="samurai">${personagemSvg(deps.ctx.personagem, equipDe(deps.ctx.inventario, deps.ctx.catalogo))}</g>
     </svg>
     <div class="painel-parada oculto" id="painel" role="dialog" aria-live="polite"></div>`;
 

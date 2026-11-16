@@ -545,3 +545,18 @@ body[data-tela="sessao"] .lateral { display: none; }
 .lat-menu-item.ativo { border-color: color-mix(in srgb, var(--brand) 55%, transparent); background: color-mix(in srgb, var(--brand) 12%, transparent); color: var(--brand); }
 .lat-menu-item.conta-logada::after { right: auto; left: 30px; bottom: 6px; }
 @media (min-width: 1240px) { .mapa-topo { display: none; } }
+
+/* ---------- Inventário (estilo Tibia) ---------- */
+.inv { display: flex; gap: 18px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 12px 0; }
+.inv-boneco { width: 150px; height: 196px; background: color-mix(in srgb, var(--brand) 6%, var(--card)); border: 1px solid var(--line); border-radius: 18px; }
+.inv-grade { display: grid; grid-template-columns: repeat(3, 66px); grid-template-rows: repeat(4, 66px); gap: 6px; padding: 8px; border-radius: 14px; background: #3a3530; }
+.inv-slot { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px solid #5c554d; border-radius: 10px; background: #2a2622; color: #cfc6b8; cursor: default; padding: 2px; }
+.inv-slot.cheio { cursor: pointer; background: #4a3f33; border-color: #e3a008; }
+.inv-slot.cheio:hover { filter: brightness(1.15); }
+.inv-icone { font-size: 1.8rem; line-height: 1; min-height: 1.8rem; }
+.inv-rotulo { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.8; }
+.sacola { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+.sacola-item { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--fg); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.sacola-item:hover { border-color: var(--brand); }
+.item-preview { width: 70px; height: 92px; }
+.lat-boneco { width: 60px; height: 78px; }

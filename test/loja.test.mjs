@@ -4,7 +4,7 @@ import { estadoItem, porSlot, equipados, SLOTS } from '../app/src/engine/loja.js
 
 const kasa = { id: 'kasa', slot: 'cabeca', moeda: 'mon', preco: 60, ordem: 2 };
 const kabuto = { id: 'kabuto', slot: 'cabeca', moeda: 'mon', preco: 150, ordem: 1 };
-const dragao = { id: 'dragao', slot: 'acessorio', moeda: 'koban', preco: 4, ordem: 1 };
+const dragao = { id: 'dragao', slot: 'companheiro', moeda: 'koban', preco: 4, ordem: 1 };
 
 test('estado do item: visitante, sem saldo, pode comprar, tem e equipado', () => {
   assert.equal(estadoItem(kasa, [], null), 'entrar');
@@ -17,7 +17,7 @@ test('estado do item: visitante, sem saldo, pode comprar, tem e equipado', () =>
 
 test('porSlot agrupa na ordem dos slots e do catálogo', () => {
   const g = porSlot([kasa, dragao, kabuto]);
-  assert.deepEqual(g.map((s) => s.slot), SLOTS.map((s) => s.id).filter((id) => id !== 'roupa'));
+  assert.deepEqual(g.map((s) => s.slot), ['cabeca', 'companheiro']);
   assert.deepEqual(g[0].itens.map((i) => i.id), ['kabuto', 'kasa']);
 });
 
