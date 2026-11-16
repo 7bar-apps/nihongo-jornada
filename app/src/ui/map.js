@@ -148,7 +148,13 @@ export function mountMap(container, _params, deps) {
     <header class="mapa-topo">
       <h1>${escapeHtml(curriculo.titulo || 'Nihongo')}</h1>
       <nav class="topo-acoes">
-        <a class="engrenagem" href="#/entrar" aria-label="Conta">👤</a>
+        ${deps.ctx.carteira ? `<span class="saldo" title="Suas moedas">
+          <span class="moeda moeda-mon" aria-label="Mon">文</span>${deps.ctx.carteira.mon}
+          <span class="moeda moeda-koban" aria-label="Koban">金</span>${deps.ctx.carteira.koban}
+        </span>` : ''}
+        <a class="engrenagem${deps.ctx.user ? ' conta-logada' : ''}" href="#/entrar"
+          aria-label="${deps.ctx.user ? 'Conta (conectado)' : 'Entrar'}"
+          title="${deps.ctx.user ? 'Conectado' : 'Entrar para salvar progresso e ganhar Mon'}">👤</a>
         <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
         <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
       </nav>

@@ -8,6 +8,7 @@ import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
+import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -348,6 +349,7 @@ export function mountSession(container, { stopId }, deps) {
         <h1>${titulo}</h1>
         <p class="fim-pct">${pct}%</p>
         <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
+        <p class="ganho oculto" id="ganho" aria-live="polite"></p>
         <p>
           <a class="btn" href="#/">Voltar ao mapa</a>
           ${botao ? `<button class="btn secundario" id="denovo">${botao}</button>` : ''}
@@ -357,6 +359,32 @@ export function mountSession(container, { stopId }, deps) {
       container.innerHTML = '';
       mountSession(container, { stopId }, deps);
     });
+    moedas(pedidoRecompensa({ stop, pct, jaConcluida, concluida }));
+  }
+
+  // Moedas: logado → pede ao servidor e mostra o ganho; visitante → convite.
+  function moedas(pedido) {
+    const el = container.querySelector('#ganho');
+    if (!pedido || !el) return;
+    if (!deps.ctx.user) {
+      // Guarda o pedido: se a pessoa entrar agora, recebe por esta lição.
+      try { sessionStorage.setItem('recompensaPendente', JSON.stringify(pedido)); } catch { /* sem storage */ }
+      el.innerHTML = 'Entre na sua conta para ganhar <strong>Mon</strong> a cada lição. <a href="#/entrar">Entrar</a>';
+      el.classList.remove('oculto');
+      return;
+    }
+    import('../auth/carteira.js')
+      .then(({ recompensar }) => recompensar(pedido))
+      .then((res) => {
+        if (!res) return;
+        deps.ctx.carteira = { mon: res.mon, koban: res.koban };
+        const txt = textoGanho(res);
+        if (!txt) return;
+        el.textContent = txt;
+        el.classList.add('ganho-novo');
+        el.classList.remove('oculto');
+      })
+      .catch(() => {});
   }
 
   gramatica();
