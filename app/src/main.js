@@ -39,6 +39,19 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
     return;
   }
+  // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
+  const pares = app.querySelector('.pares');
+  if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
+    const itens = [...pares.querySelectorAll('.par-item:not(:disabled)')];
+    if (!itens.length) return;
+    const atual = itens.find((b) => b.classList.contains('par-foco'));
+    if (e.key === 'Enter') { if (atual) atual.click(); e.preventDefault(); return; }
+    const alvo = atual ? vizinha(itens, atual, e.key) || atual : itens[0];
+    pares.querySelectorAll('.par-foco').forEach((b) => b.classList.remove('par-foco'));
+    alvo.classList.add('par-foco');
+    e.preventDefault();
+    return;
+  }
   // Cartão (flash): 1º Enter vira o cartão; 2º Enter continua (conta como "lembrei").
   const flash = app.querySelector('#flash');
   if (e.key === 'Enter' && flash) {
@@ -134,6 +147,9 @@ async function boot() {
         import('./ui/auth-screen.js')
           .then((m) => m.mountAuth(c, p, d))
           .catch(() => { c.innerHTML = '<p class="aviso">Não foi possível carregar a tela de conta (sem conexão?).</p><p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>'; }) },
+      { pattern: '/obrigado', handler: (c) => {
+        c.innerHTML = '<header class="topo"><a class="voltar" href="#/">‹ Mapa</a></header><div class="auth"><p class="obrigado-icone">♡</p><h1 class="auth-titulo">Muito obrigado pelo apoio!</h1><p class="sub">Sua doação ajuda a manter o Nihongo no tabi no ar e a criar novas lições. どうもありがとうございます！</p><p><a class="btn" href="#/">Voltar à jornada</a></p></div>';
+      } },
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
       { pattern: '/personagem', handler: (c, p, d) =>

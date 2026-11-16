@@ -62,7 +62,6 @@
   "vocab": [
     {
       "id": "cor-irassharu",
-      "kanji": "いらっしゃる",
       "kana": "いらっしゃる",
       "romaji": "irassharu",
       "pt": "estar / ir / vir (resp.)",
@@ -73,7 +72,6 @@
     },
     {
       "id": "cor-ossharu",
-      "kanji": "おっしゃる",
       "kana": "おっしゃる",
       "romaji": "ossharu",
       "pt": "dizer (resp.)",
@@ -106,7 +104,6 @@
     },
     {
       "id": "cor-nasaru",
-      "kanji": "なさる",
       "kana": "なさる",
       "romaji": "nasaru",
       "pt": "fazer (resp.)",
@@ -117,7 +114,6 @@
     },
     {
       "id": "cor-kudasaru",
-      "kanji": "くださる",
       "kana": "くださる",
       "romaji": "kudasaru",
       "pt": "dar a mim (resp.)",
@@ -238,7 +234,6 @@
     },
     {
       "id": "cor-oru",
-      "kanji": "おる",
       "kana": "おる",
       "romaji": "oru",
       "pt": "estar (hum.)",

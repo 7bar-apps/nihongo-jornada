@@ -206,7 +206,6 @@
     },
     {
       "id": "de-oishii",
-      "kanji": "おいしい",
       "kana": "おいしい",
       "romaji": "oishii",
       "pt": "gostoso",
@@ -242,7 +241,6 @@
     },
     {
       "id": "de-kirei",
-      "kanji": "きれい",
       "kana": "きれい",
       "romaji": "kirei",
       "pt": "bonito / limpo",
@@ -266,7 +264,6 @@
     },
     {
       "id": "de-nigiyaka",
-      "kanji": "にぎやか",
       "kana": "にぎやか",
       "romaji": "nigiyaka",
       "pt": "movimentado",
@@ -314,7 +311,6 @@
     },
     {
       "id": "de-ii",
-      "kanji": "いい",
       "kana": "いい",
       "romaji": "ii",
       "pt": "bom",

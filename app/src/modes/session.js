@@ -24,6 +24,7 @@ export function mountSession(container, { stopId }, deps) {
     return;
   }
 
+  deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
   const modulo = content.curriculo.modulos.find((m) => m.id === stop.moduloId);
   const itens = content.stopItems(stop);
   const pool = [...itens.novos, ...itens.revisao];
@@ -228,10 +229,7 @@ export function mountSession(container, { stopId }, deps) {
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado"><div class="pergunta">Ligue os pares</div></div>
-      <div class="pares">
-        <div class="pares-col">${d.esquerda.map((id) => botao(id, 'esq')).join('')}</div>
-        <div class="pares-col">${d.direita.map((id) => botao(id, 'dir')).join('')}</div>
-      </div>`;
+      <div class="pares">${d.esquerda.map((id, i) => botao(id, 'esq') + botao(d.direita[i], 'dir')).join('')}</div>`;
     const erros = {};
     let sel = null;
     let feitos = 0;

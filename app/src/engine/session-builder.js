@@ -104,7 +104,7 @@ function tiposPara(item, strokes) {
   const temTracos = !!(glifo && strokes && strokes[glifo] && (strokes[glifo].tracos || []).length);
   if (ehKana(item)) return temTracos ? ['kana-romaji', 'romaji-kana', 'escrever'] : ['kana-romaji', 'romaji-kana'];
   const t = ['jp-pt', 'pt-jp', 'flash'];
-  if (item.kanji) t.push('reading');
+  if (item.kanji && item.kanji !== item.kana && /[一-鿿]/.test(item.kanji)) t.push('reading'); // só se houver kanji para ler
   if (temTracos) t.push('escrever');
   return t;
 }
