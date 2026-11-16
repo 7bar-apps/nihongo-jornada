@@ -569,7 +569,7 @@ body[data-tela="sessao"] .lateral { display: none; }
 .lat-bloco h3 a { color: var(--fg); text-decoration: none; }
 .lat-bloco h3 a:hover { color: var(--brand); }
 .lat-titulo-duplo { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.lat-titulo-duplo a:last-child { font-size: 0.92rem; color: #c8442f; }
+.lat-titulo-duplo a:last-child { color: #c8442f; }
 .lat-bloco.lat-ativo { background: color-mix(in srgb, var(--brand) 8%, transparent); border-radius: 12px; padding-left: 8px; padding-right: 8px; }
 .lat-eq { text-decoration: none; }
 .lat-nome { color: var(--fg); text-decoration: none; font-weight: 700; display: block; margin-bottom: 4px; word-break: break-word; }
@@ -598,3 +598,15 @@ body[data-tela="sessao"] .lateral { display: none; }
 .doar-outro input { width: 100%; box-sizing: border-box; padding: 7px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: inherit; }
 .doar-outro .btn { width: auto; padding: 7px 14px; }
 .obrigado-icone { font-size: 3rem; color: #c8442f; margin: 0.5rem 0 0; }
+
+/* Lateral direita compacta: tudo cabe na tela, sem barra de rolagem. */
+.lateral-dir { padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+.lateral-dir::-webkit-scrollbar { display: none; }
+.lateral-dir .lat-bloco { padding: 9px 4px; font-size: 0.86rem; }
+.lateral-dir .lat-bloco h3 { margin-bottom: 4px; }
+.lateral-dir .lat-bloco p { margin: 2px 0 6px; line-height: 1.35; }
+.lateral-dir .btn { padding: 7px 10px; font-size: 0.9rem; }
+.doar-valores .btn { min-width: 0; padding: 6px 0; font-size: 0.85rem; }
+.doar-outro input { padding: 6px 8px; }
+.lateral-dir #sugestao textarea { min-height: 0; resize: vertical; margin-bottom: 4px; }
+.lateral-dir .lat-msg { margin: 2px 0 0; font-size: 0.78rem; }

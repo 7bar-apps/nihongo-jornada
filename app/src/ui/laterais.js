@@ -85,7 +85,7 @@ export function montarLaterais(deps) {
     <section class="lat-bloco">
       <h3>💡 Sugestões</h3>
       ${ctx.user ? `<form id="sugestao">
-          <textarea id="sug-texto" rows="3" maxlength="2000" placeholder="O que podemos melhorar?" required></textarea>
+          <textarea id="sug-texto" rows="2" maxlength="2000" placeholder="O que podemos melhorar?" required></textarea>
           <button class="btn secundario" type="submit">Enviar</button>
           <p class="lat-msg" id="sug-msg" role="status"></p>
         </form>`
