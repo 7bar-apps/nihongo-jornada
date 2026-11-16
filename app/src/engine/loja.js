@@ -1,10 +1,17 @@
 // Loja e inventário — lógica pura (sem DOM nem rede). Preços e posse vêm do
 // banco; aqui só se decide o que mostrar.
 
+// Espaços do corpo (como no Tibia). `pos` é a célula na grade do inventário
+// (coluna 1–3, linha 1–4): companheiro | cabeça | —; ataque | tronco | defesa;
+// — | pernas | —; — | pés | —.
 export const SLOTS = [
-  { id: 'cabeca', nome: 'Cabeça' },
-  { id: 'roupa', nome: 'Roupa' },
-  { id: 'acessorio', nome: 'Acessório' },
+  { id: 'cabeca', nome: 'Cabeça', pos: [2, 1] },
+  { id: 'tronco', nome: 'Tronco', pos: [2, 2] },
+  { id: 'pernas', nome: 'Pernas', pos: [2, 3] },
+  { id: 'pes', nome: 'Pés', pos: [2, 4] },
+  { id: 'ataque', nome: 'Ataque', pos: [1, 2] },
+  { id: 'defesa', nome: 'Defesa', pos: [3, 2] },
+  { id: 'companheiro', nome: 'Companheiro', pos: [1, 1] },
 ];
 
 // Botão de cada item: 'entrar' (visitante) | 'sem-saldo' | 'comprar' | 'possui' | 'equipado'.

@@ -3,7 +3,7 @@
 // lado do app; em telas estreitas abrem como gaveta pelos botões ☰ e ♡ do mapa.
 import { statsModel } from './stats.js';
 import { equipados, SLOTS } from '../engine/loja.js';
-import { personagemSvg } from './samurai.js';
+import { personagemSvg, equipDe } from './samurai.js';
 import { escapeHtml } from './ruby.js';
 
 const CONTATO = 'edu.franca13@gmail.com';
@@ -34,7 +34,7 @@ export function montarLaterais(deps) {
       ${item('/entrar', '👤', ctx.user ? 'Conta' : 'Entrar', ctx.user ? ' conta-logada' : '')}
     </nav>
     <section class="lat-bloco lat-perfil">
-      <svg viewBox="-20 -60 40 66" class="lat-boneco" aria-hidden="true">${personagemSvg(ctx.personagem)}</svg>
+      <svg viewBox="-26 -62 52 68" class="lat-boneco" aria-hidden="true">${personagemSvg(ctx.personagem, equipDe(ctx.inventario, ctx.catalogo))}</svg>
       <div>
         <strong class="lat-nome">${nome}</strong>
         ${ctx.carteira ? `<div class="saldo"><span class="moeda moeda-mon">文</span>${ctx.carteira.mon}<span class="moeda moeda-koban">金</span>${ctx.carteira.koban}</div>`
