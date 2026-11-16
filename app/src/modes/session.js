@@ -57,11 +57,14 @@ export function mountSession(container, { stopId }, deps) {
       : tipo === 'texto' && temKana(op) ? leituraHint(op, {})
       : escapeHtml(op);
     botao.dataset.valor = op;
+    // Japonês (kanji/kana) nas opções em letra maior, para ler bem o kanji.
+    const jp = tipo === 'jp' || (tipo === 'texto' && /[぀-ヿ一-鿿]/.test(op));
+    const cls = jp ? 'opcao-rotulo rotulo-jp' : 'opcao-rotulo';
     if (it && it.emoji) {
       botao.classList.add('com-figura');
-      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="opcao-rotulo">${rotulo}</span>`;
+      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="${cls}">${rotulo}</span>`;
     } else {
-      botao.innerHTML = `<span class="opcao-rotulo">${rotulo}</span>`;
+      botao.innerHTML = `<span class="${cls}">${rotulo}</span>`;
     }
   }
 
@@ -214,7 +217,7 @@ export function mountSession(container, { stopId }, deps) {
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
-      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1300); },
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1000); },
     });
   }
 
@@ -242,6 +245,9 @@ export function mountSession(container, { stopId }, deps) {
   function reveladoHtml(d) {
     const it = byId(d.itemId);
     if (!it) return '';
+    // Kana: nunca repete o romaji. Quando a pergunta é "qual é o caractere?",
+    // revela o próprio caractere em azul; no sentido kana→romaji não há o que revelar.
+    if (it.char) return d.lado === 'romaji-kana' ? `<span class="rev-kana rev-resposta">${escapeHtml(it.char)}</span>` : '';
     const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
     const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
     const partes = [
@@ -283,7 +289,7 @@ export function mountSession(container, { stopId }, deps) {
           [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
         }
         container.querySelector('#revelado')?.classList.remove('oculto');
-        setTimeout(proximo, correct ? 1300 : 2000);
+        setTimeout(proximo, correct ? 1000 : 1700);
       });
       grade.appendChild(b);
     });

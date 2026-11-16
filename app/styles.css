@@ -351,6 +351,10 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
 .opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
 .opcoes-kana .opcao { min-height: 76px; }
+.opcao .rotulo-jp { font-size: 1.9rem; font-weight: 600; line-height: 1.3; }
+.opcao.com-figura .rotulo-jp { font-size: 1.7rem; }
+.opcao:not(.com-figura) .opcao-rotulo.rotulo-jp { font-size: 2rem; font-weight: 600; }
+.revelado .rev-resposta { color: var(--brand); font-size: 2rem; font-weight: 600; }
 .opcoes-kana .opcao .opcao-rotulo { font-size: 2.4rem; font-weight: 500; line-height: 1.2; }
 
 /* Romaji no hover/toque: balão com a leitura em letras latinas. */
