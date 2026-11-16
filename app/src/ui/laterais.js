@@ -18,7 +18,21 @@ export function montarLaterais(deps) {
   const nome = ctx.user ? escapeHtml(ctx.user.email || 'Sua conta') : 'Visitante';
   const fechar = '<button class="lateral-fechar" data-fechar aria-label="Fechar">×</button>';
 
+  const rota = location.hash.replace(/^#/, '') || '/';
+  const item = (href, icone, rotulo, extra = '') => {
+    const ativo = href === '/' ? rota === '/' || rota.startsWith('/parada') : rota.startsWith(href);
+    return `<a class="lat-menu-item${ativo ? ' ativo' : ''}${extra}" href="#${href}"><span aria-hidden="true">${icone}</span>${rotulo}</a>`;
+  };
   esq.innerHTML = `${fechar}
+    <a class="lat-logo" href="#/">Nihongo <span>no tabi</span></a>
+    <nav class="lat-menu" aria-label="Menu principal">
+      ${item('/', '🗺️', 'Jornada')}
+      ${item('/loja', '🏮', 'Loja')}
+      ${item('/inventario', '🎒', 'Inventário')}
+      ${item('/progresso', '📊', 'Progresso')}
+      ${item('/ajustes', '⚙️', 'Ajustes')}
+      ${item('/entrar', '👤', ctx.user ? 'Conta' : 'Entrar', ctx.user ? ' conta-logada' : '')}
+    </nav>
     <section class="lat-bloco lat-perfil">
       <svg viewBox="-20 -60 40 66" class="lat-boneco" aria-hidden="true">${personagemSvg(ctx.personagem)}</svg>
       <div>
@@ -38,11 +52,7 @@ export function montarLaterais(deps) {
       <p class="lat-stat"><strong>${st.dominados}</strong> de ${st.totalItens} itens dominados</p>
       <div class="barra"><div class="barra-fill" style="width:${Math.round(st.pctGeral * 100)}%"></div></div>
       <a class="lat-link" href="#/progresso">Ver progresso completo</a>
-    </section>` : ''}
-    <section class="lat-bloco">
-      <h3>⚙ Ajustes</h3>
-      <a class="lat-link" href="#/ajustes">Romaji, som e preferências</a>
-    </section>`;
+    </section>` : ''}`;
 
   dir.innerHTML = `${fechar}
     <section class="lat-bloco lat-premium">

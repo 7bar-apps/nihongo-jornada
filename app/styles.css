@@ -360,9 +360,10 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 /* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
 .opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
 .opcoes-kana .opcao { min-height: 76px; }
-.pares { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
-.pares-col { display: flex; flex-direction: column; gap: 10px; }
-.par-item { min-height: 56px; padding: 10px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+/* Uma grade só (esquerda/direita por linha), todas as linhas da mesma altura. */
+.pares { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 10px 12px; margin-top: 8px; }
+.par-item.par-foco { outline: 3px solid var(--brand); outline-offset: 2px; }
+.par-item { min-height: 64px; padding: 10px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; }
 .par-item.par-jp { font-size: 1.6rem; font-weight: 500; }
 .par-item:hover:not(:disabled) { border-color: var(--brand); }
 .par-item.par-sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
@@ -533,3 +534,14 @@ body[data-tela="sessao"] .lateral { display: none; }
 .aviso-loja { text-align: center; font-weight: 600; color: #2f9e44; }
 .loja-nota { margin-top: 16px; }
 .topo .saldo { margin-left: auto; }
+
+/* Logo e menu (lateral esquerda, à moda do Duolingo); no desktop o mapa fica sem cabeçalho. */
+.lat-logo { display: block; margin: 4px 6px 14px; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; color: #c8442f; text-decoration: none; line-height: 1; }
+.lat-logo span { color: var(--fg); font-weight: 600; font-size: 1.15rem; margin-left: 2px; }
+.lat-menu { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+.lat-menu-item { position: relative; display: flex; align-items: center; gap: 12px; padding: 9px 12px; border: 2px solid transparent; border-radius: 12px; color: var(--fg); text-decoration: none; font-weight: 700; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.lat-menu-item span { font-size: 1.3rem; width: 26px; text-align: center; }
+.lat-menu-item:hover { background: color-mix(in srgb, var(--brand) 8%, transparent); }
+.lat-menu-item.ativo { border-color: color-mix(in srgb, var(--brand) 55%, transparent); background: color-mix(in srgb, var(--brand) 12%, transparent); color: var(--brand); }
+.lat-menu-item.conta-logada::after { right: auto; left: 30px; bottom: 6px; }
+@media (min-width: 1240px) { .mapa-topo { display: none; } }

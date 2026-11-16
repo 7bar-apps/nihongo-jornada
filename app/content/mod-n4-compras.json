@@ -143,7 +143,6 @@
     },
     {
       "id": "com-reji",
-      "kanji": "レジ",
       "kana": "レジ",
       "romaji": "reji",
       "pt": "caixa (registradora)",
@@ -154,7 +153,6 @@
     },
     {
       "id": "com-kaado",
-      "kanji": "カード",
       "kana": "カード",
       "romaji": "kaado",
       "pt": "cartão",
@@ -273,7 +271,6 @@
     },
     {
       "id": "com-saizu",
-      "kanji": "サイズ",
       "kana": "サイズ",
       "romaji": "saizu",
       "pt": "tamanho",

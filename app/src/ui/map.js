@@ -178,19 +178,7 @@ export function mountMap(container, _params, deps) {
     <header class="mapa-topo">
       <button class="engrenagem so-estreito" data-lateral="esq" aria-label="Perfil e inventário">☰</button>
       <h1>${escapeHtml(curriculo.titulo || 'Nihongo')}</h1>
-      <nav class="topo-acoes">
-        ${deps.ctx.carteira ? `<span class="saldo" title="Suas moedas">
-          <span class="moeda moeda-mon" aria-label="Mon">文</span>${deps.ctx.carteira.mon}
-          <span class="moeda moeda-koban" aria-label="Koban">金</span>${deps.ctx.carteira.koban}
-        </span>` : ''}
-        <a class="engrenagem${deps.ctx.user ? ' conta-logada' : ''}" href="#/entrar"
-          aria-label="${deps.ctx.user ? 'Conta (conectado)' : 'Entrar'}"
-          title="${deps.ctx.user ? 'Conectado' : 'Entrar para salvar progresso e ganhar Mon'}">👤</a>
-        <a class="engrenagem" href="#/progresso" aria-label="Progresso">📊</a>
-        <a class="engrenagem" href="#/loja" aria-label="Loja" title="Loja">🏮</a>
-        <a class="engrenagem" href="#/ajustes" aria-label="Ajustes">⚙</a>
-        <button class="engrenagem so-estreito" data-lateral="dir" aria-label="Premium e contato">♡</button>
-      </nav>
+      <button class="engrenagem so-estreito" data-lateral="dir" aria-label="Premium e contato">♡</button>
     </header>
     <svg class="mapa" viewBox="0 0 ${mapa.width} ${mapa.height}" role="group" aria-label="Mapa da jornada">
       ${faixas}
@@ -242,7 +230,10 @@ export function mountMap(container, _params, deps) {
     });
   }
 
-  let atual = proxima || samuraiEm;
+  // Ao voltar de uma lição, o personagem fica onde você parou (e não pula para
+  // a próxima pendente); na primeira abertura, vai para a próxima a fazer.
+  const voltou = deps.ctx.ultimaParada;
+  let atual = voltou && noDe[voltou] && status[voltou] !== 'bloqueada' ? voltou : proxima || samuraiEm;
   function tocar(stopId) {
     atual = stopId;
     if (status[stopId] !== 'bloqueada') posicionar(stopId); // o samurai caminha até a parada

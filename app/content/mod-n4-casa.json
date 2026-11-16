@@ -252,7 +252,6 @@
     },
     {
       "id": "cas-gomi",
-      "kanji": "ごみ",
       "kana": "ごみ",
       "romaji": "gomi",
       "pt": "lixo",
@@ -276,7 +275,6 @@
     },
     {
       "id": "cas-kaaten",
-      "kanji": "カーテン",
       "kana": "カーテン",
       "romaji": "kaaten",
       "pt": "cortina",
