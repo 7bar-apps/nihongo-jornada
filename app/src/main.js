@@ -63,11 +63,16 @@ let salvar = async () => { await saveProgress(ctx.progress); };
 const deps = { ctx, go: (path) => (location.hash = '#' + path) };
 
 function render(handler, params) {
+  const rota = location.hash.replace(/^#/, '') || '/';
+  // Logado mas ainda sem personagem → a escolha vem antes de qualquer tela.
+  if (ctx.user && !ctx.personagem && rota !== '/personagem') {
+    location.hash = '#/personagem';
+    return;
+  }
   app.className = '';
   app.innerHTML = '';
   window.scrollTo(0, 0);
   // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
-  const rota = location.hash.replace(/^#/, '');
   document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
 }
@@ -128,9 +133,9 @@ async function boot() {
       const mudou = uid !== antesUid;
       antesUid = uid;
       if (!mudou) return;
-      // Primeiro login sem personagem escolhido → tela de escolha; senão re-renderiza.
-      if (user && !ctx.personagem) location.hash = '#/personagem';
-      else router.start();
+      // Re-renderiza a rota atual; o guard em render() leva à escolha de
+      // personagem quando está logado e ainda não escolheu.
+      router.start();
     });
   }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
