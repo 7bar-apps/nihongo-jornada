@@ -1,4 +1,5 @@
 // Conteúdo do currículo: indexação (pura) + carregamento via fetch (navegador).
+import { kanjiPermitidos } from './engine/kanji-gate.js';
 
 // Indexa um bundle { curriculo, modulos, kana } já carregado.
 //   modulo(id)            -> módulo cru | undefined
@@ -70,7 +71,8 @@ export function indexContent(bundle) {
     modulos,
     strokes: bundle.strokes || {},
     modulo: (id) => modulos[id],
-    stopItems,
+    // Itens da parada + os kanji já ensinados até ela (porta de kanji).
+    stopItems: (stop) => ({ ...stopItems(stop), permitidos: kanjiPermitidos(bundle.curriculo, modulos, stop) }),
     moduleItems,
     byId: (id) => porId[id],
     gramatica: (moduloId) => modulos[moduloId] && modulos[moduloId].gramatica,

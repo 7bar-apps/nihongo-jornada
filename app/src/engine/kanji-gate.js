@@ -38,3 +38,32 @@ export function kanjiPermitidos(curriculo, modulos, stop) {
   }
   return permitidos;
 }
+
+// Uma alternativa/resposta de frase: com furigana (降（お）りる) usa escritaFrase;
+// texto simples usa o kanji se ensinado, senão a leitura do mapa `leituras`.
+function escritaOpcao(texto, leituras, permitidos) {
+  if (typeof texto !== 'string') return texto;
+  if (texto.includes('（')) return escritaFrase(texto, permitidos);
+  if (todosPermitidos(texto, permitidos)) return texto;
+  return (leituras && leituras[texto]) || texto;
+}
+
+// Cópia dos itens de uma parada com a escrita ajustada aos kanji permitidos.
+export function aplicarEscrita(itens, permitidos) {
+  const palavra = (it) => (typeof it.char === 'string' || !it.kanji ? it
+    : escritaPalavra(it, permitidos) === it.kanji ? it : { ...it, kanji: undefined });
+  const frase = (f) => ({
+    ...f,
+    template: f.furigana ? escritaFrase(f.furigana, permitidos) : f.template,
+    furigana: f.furigana,
+    resposta: escritaOpcao(f.resposta, f.leituras, permitidos),
+    opcoes: (f.opcoes || []).map((o) => escritaOpcao(o, f.leituras, permitidos)),
+  });
+  return {
+    ...itens,
+    novos: (itens.novos || []).map(palavra),
+    revisao: (itens.revisao || []).map(palavra),
+    palavras: (itens.palavras || []).map(palavra),
+    frases: (itens.frases || []).map(frase),
+  };
+}

@@ -37,6 +37,7 @@ test('frase: template sem furigana, resposta entre as opções, na lição da re
   const f = modulo.frases[0];
   assert.equal(f.template, '食堂で{0}。');
   assert.ok(f.opcoes.includes('急ぐ'));
+  assert.equal(f.leituras['急ぐ'], 'いそぐ');
   assert.equal(f.opcoes.length, 3); // resposta + 2 colegas de lição
   assert.ok(modulo.licoes[1].frases.includes(f.id));
   assert.deepEqual(modulo.gramatica.exemplos, [f.id]);

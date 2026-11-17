@@ -9,6 +9,7 @@ import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
+import { aplicarEscrita } from '../engine/kanji-gate.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -26,7 +27,13 @@ export function mountSession(container, { stopId }, deps) {
 
   deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
   const modulo = content.curriculo.modulos.find((m) => m.id === stop.moduloId);
-  const itens = content.stopItems(stop);
+  // Palavras e frases já com a escrita ajustada: kanji só depois de ensinado.
+  const brutos = content.stopItems(stop);
+  const itens = aplicarEscrita(brutos, brutos.permitidos);
+  const fraseVisivel = (id) => {
+    const f = content.byId(id);
+    return f && f.template ? aplicarEscrita({ frases: [f] }, brutos.permitidos).frases[0] : f;
+  };
   const pool = [...itens.novos, ...itens.revisao];
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
@@ -81,7 +88,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
   function gramatica() {
-    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), byId) : '';
+    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
       <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;

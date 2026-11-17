@@ -33,3 +33,30 @@ test('kanjiPermitidos acumula as aulas do tronco até a parada', () => {
   assert.deepEqual([...kanjiPermitidos(curriculo, modulos, { moduloId: 'b', tipo: 'desafio', indice: 2 })].sort(), ['人', '日', '月'].sort());
   assert.deepEqual([...kanjiPermitidos(curriculo, modulos, { moduloId: 'k', tipo: 'licao', indice: 0 })], []);
 });
+
+import { aplicarEscrita } from '../app/src/engine/kanji-gate.js';
+
+test('aplicarEscrita: frase e alternativas viram kana quando o kanji não foi ensinado', () => {
+  const frase = { id: 'f', furigana: '駅（えき）で{0}。', template: '駅で{0}。', resposta: '降（お）りる', opcoes: ['降（お）りる', '乗（の）る', '急ぐ'], leituras: { 急ぐ: 'いそぐ' } };
+  const r = aplicarEscrita({ novos: [], revisao: [], frases: [frase], palavras: [] }, new Set());
+  const f = r.frases[0];
+  assert.equal(f.template, 'えきで{0}。');
+  assert.equal(f.resposta, 'おりる');
+  assert.deepEqual(f.opcoes, ['おりる', 'のる', 'いそぐ']);
+  assert.ok(f.opcoes.includes(f.resposta));
+  assert.equal(frase.resposta, '降（お）りる', 'não altera o original');
+});
+
+test('aplicarEscrita: com o kanji ensinado, mantém o kanji sem furigana', () => {
+  const frase = { id: 'f', furigana: '駅（えき）で{0}。', resposta: '降（お）りる', opcoes: ['降（お）りる'], leituras: {} };
+  const f = aplicarEscrita({ novos: [], revisao: [], frases: [frase] }, new Set(['駅', '降'])).frases[0];
+  assert.equal(f.template, '駅で{0}。');
+  assert.equal(f.resposta, '降りる');
+});
+
+test('aplicarEscrita: palavra com kanji não ensinado perde o kanji (sem pergunta de leitura)', () => {
+  const r = aplicarEscrita({ novos: [{ id: 'n', kanji: '猫', kana: 'ねこ', pt: 'gato' }], revisao: [{ id: 'k', char: 'か', romaji: 'ka' }], frases: [] }, new Set());
+  assert.equal(r.novos[0].kanji, undefined);
+  assert.equal(r.novos[0].kana, 'ねこ');
+  assert.equal(r.revisao[0].char, 'か');
+});
