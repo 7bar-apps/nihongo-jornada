@@ -1,0 +1,449 @@
+{
+  "id": "n5-22-ne-yo",
+  "licoes": [
+    {
+      "id": "n5-22-ne-yo-1",
+      "titulo": "Né? Viu!",
+      "vocab": [
+        "p22-ne",
+        "p22-yo",
+        "p22-yone",
+        "p22-soudesune",
+        "p22-soudesuka"
+      ],
+      "frases": [
+        "p22-frase-1",
+        "p22-frase-2",
+        "p22-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-22-ne-yo-2",
+      "titulo": "Reações",
+      "vocab": [
+        "p22-sugoi",
+        "p22-hontouni",
+        "p22-yokatta",
+        "p22-zannen",
+        "p22-daijoubu"
+      ],
+      "frases": [
+        "p22-frase-4",
+        "p22-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-22-ne-yo-3",
+      "titulo": "Conversa",
+      "vocab": [
+        "p22-mochiron",
+        "p22-tabun",
+        "p22-chotto",
+        "p22-zehi",
+        "p22-mata"
+      ],
+      "frases": [
+        "p22-frase-6"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-22-ne-yo-4",
+      "titulo": "Despedida",
+      "vocab": [
+        "p22-omedetou",
+        "p22-ganbarimasu",
+        "p22-otsukaresama",
+        "p22-jaane",
+        "p22-kiwotsukete"
+      ],
+      "frases": [
+        "p22-frase-5",
+        "p22-frase-7"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p22-ne",
+      "kana": "ね",
+      "romaji": "ne",
+      "pt": "né? (concordância)",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p22-yo",
+      "kana": "よ",
+      "romaji": "yo",
+      "pt": "viu! (informação nova)",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "📢"
+    },
+    {
+      "id": "p22-yone",
+      "kana": "よね",
+      "romaji": "yone",
+      "pt": "é assim, né?",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "p22-soudesune",
+      "kana": "そうですね",
+      "romaji": "soudesune",
+      "pt": "é mesmo / pois é",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "p22-soudesuka",
+      "kana": "そうですか",
+      "romaji": "soudesuka",
+      "pt": "ah, é? / entendi",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "p22-sugoi",
+      "kana": "すごい",
+      "romaji": "sugoi",
+      "pt": "incrível",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🤩"
+    },
+    {
+      "id": "p22-hontouni",
+      "kana": "ほんとうに",
+      "romaji": "hontouni",
+      "pt": "de verdade",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "p22-yokatta",
+      "kana": "よかった",
+      "romaji": "yokatta",
+      "pt": "que bom!",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "p22-zannen",
+      "kana": "ざんねん",
+      "romaji": "zannen",
+      "pt": "que pena",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "😞"
+    },
+    {
+      "id": "p22-daijoubu",
+      "kana": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "pt": "tudo bem / sem problema",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "👌"
+    },
+    {
+      "id": "p22-mochiron",
+      "kana": "もちろん",
+      "romaji": "mochiron",
+      "pt": "claro",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p22-tabun",
+      "kana": "たぶん",
+      "romaji": "tabun",
+      "pt": "talvez / provavelmente",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "p22-chotto",
+      "kana": "ちょっと",
+      "romaji": "chotto",
+      "pt": "um pouco / é que... (recusa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🤏"
+    },
+    {
+      "id": "p22-zehi",
+      "kana": "ぜひ",
+      "romaji": "zehi",
+      "pt": "com certeza / sem falta",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🙌"
+    },
+    {
+      "id": "p22-mata",
+      "kana": "また",
+      "romaji": "mata",
+      "pt": "de novo",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p22-omedetou",
+      "kana": "おめでとう",
+      "romaji": "omedetou",
+      "pt": "parabéns",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "p22-ganbarimasu",
+      "kana": "がんばります",
+      "romaji": "ganbarimasu",
+      "pt": "vou me esforçar",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p22-otsukaresama",
+      "kana": "おつかれさま",
+      "romaji": "otsukaresama",
+      "pt": "bom trabalho (você se esforçou)",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "p22-jaane",
+      "kana": "じゃあね",
+      "romaji": "jaane",
+      "pt": "tchau (informal)",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p22-kiwotsukete",
+      "kana": "きをつけて",
+      "romaji": "kiwotsukete",
+      "pt": "cuide-se",
+      "nivel": "N5",
+      "tags": [
+        "n5-22-ne-yo"
+      ],
+      "emoji": "🛡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p22-frase-1",
+      "template": "いいてんきです{0}。",
+      "furigana": "いいてんきです{0}。",
+      "resposta": "ね",
+      "opcoes": [
+        "の",
+        "か",
+        "ね",
+        "よ"
+      ],
+      "leituras": {},
+      "pt": "Que tempo bom, né?",
+      "nivel": "N5",
+      "usa": [
+        "p22-ne"
+      ]
+    },
+    {
+      "id": "p22-frase-2",
+      "template": "このみせはおいしいです{0}。",
+      "furigana": "このみせはおいしいです{0}。",
+      "resposta": "よ",
+      "opcoes": [
+        "の",
+        "よ",
+        "か",
+        "ね"
+      ],
+      "leituras": {},
+      "pt": "Este restaurante é gostoso, viu!",
+      "nivel": "N5",
+      "usa": [
+        "p22-yo"
+      ]
+    },
+    {
+      "id": "p22-frase-3",
+      "template": "にほんごはむずかしいです{0}。",
+      "furigana": "にほんごはむずかしいです{0}。",
+      "resposta": "よね",
+      "opcoes": [
+        "を",
+        "か",
+        "よね",
+        "の"
+      ],
+      "leituras": {},
+      "pt": "Japonês é difícil, né?",
+      "nivel": "N5",
+      "usa": [
+        "p22-yone"
+      ]
+    },
+    {
+      "id": "p22-frase-4",
+      "template": "え、{0}。それはよかった。",
+      "furigana": "え、{0}。それはよかった。",
+      "resposta": "ほんとうに",
+      "opcoes": [
+        "ほんとうに",
+        "すごい",
+        "だいじょうぶ",
+        "よかった"
+      ],
+      "leituras": {},
+      "pt": "Ah, de verdade? Que bom.",
+      "nivel": "N5",
+      "usa": [
+        "p22-hontouni"
+      ]
+    },
+    {
+      "id": "p22-frase-5",
+      "template": "N5ごうかく、{0}！",
+      "furigana": "N5ごうかく、{0}！",
+      "resposta": "おめでとう",
+      "opcoes": [
+        "じゃあね",
+        "おつかれさま",
+        "おめでとう",
+        "がんばります"
+      ],
+      "leituras": {},
+      "pt": "Parabéns por passar no N5!",
+      "nivel": "N5",
+      "usa": [
+        "p22-omedetou"
+      ]
+    },
+    {
+      "id": "p22-frase-6",
+      "template": "あした、{0}きてください。",
+      "furigana": "あした、{0}きてください。",
+      "resposta": "ぜひ",
+      "opcoes": [
+        "また",
+        "ちょっと",
+        "もちろん",
+        "ぜひ"
+      ],
+      "leituras": {},
+      "pt": "Venha amanhã sem falta.",
+      "nivel": "N5",
+      "usa": [
+        "p22-zehi"
+      ]
+    },
+    {
+      "id": "p22-frase-7",
+      "template": "これからも{0}。",
+      "furigana": "これからも{0}。",
+      "resposta": "がんばります",
+      "opcoes": [
+        "きをつけて",
+        "がんばります",
+        "じゃあね",
+        "おめでとう"
+      ],
+      "leituras": {},
+      "pt": "Vou continuar me esforçando.",
+      "nivel": "N5",
+      "usa": [
+        "p22-ganbarimasu"
+      ]
+    },
+    {
+      "id": "p22-frase-8",
+      "template": "{0}ですか。はい、だいじょうぶです。",
+      "furigana": "{0}ですか。はい、だいじょうぶです。",
+      "resposta": "だいじょうぶ",
+      "opcoes": [
+        "ざんねん",
+        "すごい",
+        "ほんとうに",
+        "だいじょうぶ"
+      ],
+      "leituras": {},
+      "pt": "Está tudo bem? Sim, tudo bem.",
+      "nivel": "N5",
+      "usa": [
+        "p22-daijoubu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Fim do N5! Você conversa com os amigos da vila como um nativo.",
+  "gramatica": {
+    "titulo": "ね e よ",
+    "explicacao_pt": "Vão no fim da frase e dão tom de conversa. ね busca concordância, como o \"né?\": いいてんきですね (que tempo bom, né?). よ informa algo que o outro não sabe, como \"viu!\": このみせはおいしいですよ (este restaurante é gostoso, viu!). Juntos, よね confirma: \"é assim, né?\".",
+    "exemplos": [
+      "p22-frase-1",
+      "p22-frase-2",
+      "p22-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-ne/"
+  }
+}

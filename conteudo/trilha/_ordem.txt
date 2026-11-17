@@ -9,3 +9,14 @@ n5-08-aru-iru
 n5-09-numeros
 n5-10-tempo
 n5-11-masu
+n5-12-ir-vir
+n5-13-de
+n5-14-to
+n5-15-adj-i
+n5-16-adj-na
+n5-17-passado
+n5-18-te-kudasai
+n5-19-teiru
+n5-20-tai
+n5-21-kara-made
+n5-22-ne-yo

@@ -1,0 +1,47 @@
+id: n5-22-ne-yo
+titulo: Né? Viu!
+tema: ね・よ
+cenario: vila
+prefixo: p22
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-ne/
+cena: Fim do N5! Você conversa com os amigos da vila como um nativo.
+gramatica: ね e よ | Vão no fim da frase e dão tom de conversa. ね busca concordância, como o "né?": いいてんきですね (que tempo bom, né?). よ informa algo que o outro não sabe, como "viu!": このみせはおいしいですよ (este restaurante é gostoso, viu!). Juntos, よね confirma: "é assim, né?".
+
+## Né? Viu!
+ね|ね|né? (concordância)|🤝
+よ|よ|viu! (informação nova)|📢
+よね|よね|é assim, né?|🙂
+そうですね|そうですね|é mesmo / pois é|👍
+そうですか|そうですか|ah, é? / entendi|🤔
+
+## Reações
+すごい|すごい|incrível|🤩
+ほんとうに|ほんとうに|de verdade|💯
+よかった|よかった|que bom!|😊
+ざんねん|ざんねん|que pena|😞
+だいじょうぶ|だいじょうぶ|tudo bem / sem problema|👌
+
+## Conversa
+もちろん|もちろん|claro|✅
+たぶん|たぶん|talvez / provavelmente|🤷
+ちょっと|ちょっと|um pouco / é que... (recusa)|🤏
+ぜひ|ぜひ|com certeza / sem falta|🙌
+また|また|de novo|🔁
+
+## Despedida
+おめでとう|おめでとう|parabéns|🎉
+がんばります|がんばります|vou me esforçar|💪
+おつかれさま|おつかれさま|bom trabalho (você se esforçou)|🍵
+じゃあね|じゃあね|tchau (informal)|👋
+きをつけて|きをつけて|cuide-se|🛡️
+
+## frases
+いいてんきです{0}。|ね|Que tempo bom, né?|よ,か,の
+このみせはおいしいです{0}。|よ|Este restaurante é gostoso, viu!|ね,か,の
+にほんごはむずかしいです{0}。|よね|Japonês é difícil, né?|か,の,を
+え、{0}。それはよかった。|ほんとうに|Ah, de verdade? Que bom.
+N5ごうかく、{0}！|おめでとう|Parabéns por passar no N5!
+あした、{0}きてください。|ぜひ|Venha amanhã sem falta.
+これからも{0}。|がんばります|Vou continuar me esforçando.
+{0}ですか。はい、だいじょうぶです。|だいじょうぶ|Está tudo bem? Sim, tudo bem.

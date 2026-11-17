@@ -1,0 +1,463 @@
+{
+  "id": "n5-16-adj-na",
+  "licoes": [
+    {
+      "id": "n5-16-adj-na-1",
+      "titulo": "Bonito e famoso",
+      "vocab": [
+        "p16-ki",
+        "p16-na",
+        "p16-kirei",
+        "p16-yuumei",
+        "p16-shizuka"
+      ],
+      "frases": [
+        "p16-frase-1",
+        "p16-frase-2",
+        "p16-frase-3",
+        "p16-frase-5"
+      ],
+      "kanji": [
+        "気"
+      ]
+    },
+    {
+      "id": "n5-16-adj-na-2",
+      "titulo": "Como é a cidade?",
+      "vocab": [
+        "p16-nigiyaka",
+        "p16-benri",
+        "p16-fuben",
+        "p16-taihen",
+        "p16-kantan"
+      ],
+      "frases": [
+        "p16-frase-6"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-16-adj-na-3",
+      "titulo": "Como é a pessoa?",
+      "vocab": [
+        "p16-genki",
+        "p16-shinsetsu",
+        "p16-hima",
+        "p16-jouzu",
+        "p16-heta"
+      ],
+      "frases": [
+        "p16-frase-4",
+        "p16-frase-7",
+        "p16-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-16-adj-na-4",
+      "titulo": "Lugares famosos",
+      "vocab": [
+        "p16-otera",
+        "p16-jinja",
+        "p16-oshiro",
+        "p16-niwa",
+        "p16-tawaa"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p16-ki",
+      "kanji": "気",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "ânimo / energia",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "onyomi": [
+        "キ",
+        "ケ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "p16-na",
+      "kana": "な",
+      "romaji": "na",
+      "pt": "(liga adjetivo な)",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "p16-kirei",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito / limpo",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "p16-yuumei",
+      "kana": "ゆうめい",
+      "romaji": "yuumei",
+      "pt": "famoso",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "p16-shizuka",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "pt": "silencioso / calmo",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "p16-nigiyaka",
+      "kana": "にぎやか",
+      "romaji": "nigiyaka",
+      "pt": "animado / movimentado",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "p16-benri",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático / conveniente",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "👌"
+    },
+    {
+      "id": "p16-fuben",
+      "kana": "ふべん",
+      "romaji": "fuben",
+      "pt": "inconveniente",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "p16-taihen",
+      "kana": "たいへん",
+      "romaji": "taihen",
+      "pt": "difícil / puxado",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "😰"
+    },
+    {
+      "id": "p16-kantan",
+      "kana": "かんたん",
+      "romaji": "kantan",
+      "pt": "simples",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "p16-genki",
+      "kana": "げんき",
+      "romaji": "genki",
+      "pt": "saudável / animado",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p16-shinsetsu",
+      "kana": "しんせつ",
+      "romaji": "shinsetsu",
+      "pt": "gentil / prestativo",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🤗"
+    },
+    {
+      "id": "p16-hima",
+      "kana": "ひま",
+      "romaji": "hima",
+      "pt": "desocupado / livre",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🛋️"
+    },
+    {
+      "id": "p16-jouzu",
+      "kana": "じょうず",
+      "romaji": "jouzu",
+      "pt": "habilidoso / bom em",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "p16-heta",
+      "kana": "へた",
+      "romaji": "heta",
+      "pt": "ruim em",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "😅"
+    },
+    {
+      "id": "p16-otera",
+      "kana": "おてら",
+      "romaji": "otera",
+      "pt": "templo budista",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🛕"
+    },
+    {
+      "id": "p16-jinja",
+      "kana": "じんじゃ",
+      "romaji": "jinja",
+      "pt": "santuário xintoísta",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "⛩️"
+    },
+    {
+      "id": "p16-oshiro",
+      "kana": "おしろ",
+      "romaji": "oshiro",
+      "pt": "castelo",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "p16-niwa",
+      "kana": "にわ",
+      "romaji": "niwa",
+      "pt": "jardim",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🌿"
+    },
+    {
+      "id": "p16-tawaa",
+      "kana": "タワー",
+      "romaji": "tawaa",
+      "pt": "torre",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "emoji": "🗼"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p16-frase-1",
+      "template": "{0}なまちです。",
+      "furigana": "{0}なまちです。",
+      "resposta": "しずか",
+      "opcoes": [
+        "きれい",
+        "な",
+        "気",
+        "しずか"
+      ],
+      "leituras": {
+        "気": "き"
+      },
+      "pt": "É uma cidade tranquila.",
+      "nivel": "N5",
+      "usa": [
+        "p16-shizuka"
+      ]
+    },
+    {
+      "id": "p16-frase-2",
+      "template": "このおてらは{0}です。",
+      "furigana": "このおてらは{0}です。",
+      "resposta": "ゆうめい",
+      "opcoes": [
+        "な",
+        "ゆうめい",
+        "きれい",
+        "気"
+      ],
+      "leituras": {
+        "気": "き"
+      },
+      "pt": "Este templo é famoso.",
+      "nivel": "N5",
+      "usa": [
+        "p16-yuumei"
+      ]
+    },
+    {
+      "id": "p16-frase-3",
+      "template": "にわはとても{0}です。",
+      "furigana": "にわはとても{0}です。",
+      "resposta": "きれい",
+      "opcoes": [
+        "しずか",
+        "きれい",
+        "気",
+        "な"
+      ],
+      "leituras": {
+        "気": "き"
+      },
+      "pt": "O jardim é muito bonito.",
+      "nivel": "N5",
+      "usa": [
+        "p16-kirei"
+      ]
+    },
+    {
+      "id": "p16-frase-4",
+      "template": "おげんきですか。はい、{0}です。",
+      "furigana": "おげんきですか。はい、{0}です。",
+      "resposta": "げんき",
+      "opcoes": [
+        "へた",
+        "じょうず",
+        "げんき",
+        "ひま"
+      ],
+      "leituras": {},
+      "pt": "Tudo bem? Sim, estou bem.",
+      "nivel": "N5",
+      "usa": [
+        "p16-genki"
+      ]
+    },
+    {
+      "id": "p16-frase-5",
+      "template": "{0}をつけて。",
+      "furigana": "{0}をつけて。",
+      "resposta": "気",
+      "opcoes": [
+        "きれい",
+        "ゆうめい",
+        "気",
+        "しずか"
+      ],
+      "leituras": {
+        "気": "き"
+      },
+      "pt": "Tome cuidado.",
+      "nivel": "N5",
+      "usa": [
+        "p16-ki"
+      ]
+    },
+    {
+      "id": "p16-frase-6",
+      "template": "このまちは{0}じゃありません。",
+      "furigana": "このまちは{0}じゃありません。",
+      "resposta": "にぎやか",
+      "opcoes": [
+        "たいへん",
+        "かんたん",
+        "にぎやか",
+        "ふべん"
+      ],
+      "leituras": {},
+      "pt": "Esta cidade não é movimentada.",
+      "nivel": "N5",
+      "usa": [
+        "p16-nigiyaka"
+      ]
+    },
+    {
+      "id": "p16-frase-7",
+      "template": "ケンさんはサッカーが{0}です。",
+      "furigana": "ケンさんはサッカーが{0}です。",
+      "resposta": "じょうず",
+      "opcoes": [
+        "しんせつ",
+        "じょうず",
+        "ひま",
+        "げんき"
+      ],
+      "leituras": {},
+      "pt": "O Ken é bom de futebol.",
+      "nivel": "N5",
+      "usa": [
+        "p16-jouzu"
+      ]
+    },
+    {
+      "id": "p16-frase-8",
+      "template": "あのひとはとても{0}です。",
+      "furigana": "あのひとはとても{0}です。",
+      "resposta": "しんせつ",
+      "opcoes": [
+        "じょうず",
+        "ひま",
+        "しんせつ",
+        "へた"
+      ],
+      "leituras": {},
+      "pt": "Aquela pessoa é muito gentil.",
+      "nivel": "N5",
+      "usa": [
+        "p16-shinsetsu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Um guia turístico te leva pelos lugares mais famosos da cidade.",
+  "gramatica": {
+    "titulo": "Adjetivos な",
+    "explicacao_pt": "Antes do substantivo, ganham な: きれいなまち (cidade bonita). No fim da frase, ficam sem な: まちはきれいです. Para negar: きれいじゃありません. Cuidado: きれい e きらい terminam em い mas são adjetivos な!",
+    "exemplos": [
+      "p16-frase-1",
+      "p16-frase-2",
+      "p16-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/na-adjective/"
+  }
+}
