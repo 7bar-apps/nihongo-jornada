@@ -6,7 +6,7 @@ prefixo: q03
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/verb-plain-present-form/
 cena: Em casa, a família conversa à vontade: nada de ます entre parentes.
-gramatica: Forma de dicionário | É a forma "crua" do verbo, que aparece no dicionário e entre amigos: 食べる, 行く, する. Troque ます por ela: 食べます → 食べる, 書きます → 書く, 飲みます → 飲む. Com ことができる vira "consigo": 泳ぐことができる.
+gramatica: Forma de dicionário | É a forma "crua" do verbo, que aparece no dicionário e entre amigos: 食（た）べる, 行（い）く, する. Troque ます por ela: 食（た）べます → 食（た）べる, 書（か）きます → 書（か）く, 飲（の）みます → 飲（の）む. Com ことができる vira "consigo": 泳（およ）ぐことができる.
 
 ## Cômodos e móveis
 図|ず|desenho / mapa|ズ,ト|はか

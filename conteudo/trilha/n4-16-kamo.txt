@@ -6,7 +6,7 @@ prefixo: q16
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/kamoshirenai/
 cena: Você está nervoso com a prova: talvez dê certo, talvez não...
-gramatica: かもしれない = "talvez" | Vai depois da forma simples: 雨が降るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気かもしれない. Educado: かもしれません. Indica uns 50% de certeza.
+gramatica: かもしれない = "talvez" | Vai depois da forma simples: 雨（あめ）が降（ふ）るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気（びょうき）かもしれない. Educado: かもしれません. Indica uns 50% de certeza.
 
 ## Emoções
 考|かんがえる|pensar|コウ|かんが

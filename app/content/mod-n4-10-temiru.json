@@ -503,7 +503,7 @@
   "cena": "A cozinheira da vila te deixa provar tudo e preparar o jantar com antecedência.",
   "gramatica": {
     "titulo": "てみる e ておく",
-    "explicacao_pt": "Forma て + みる = \"experimentar fazer\": 食べてみる (provar). Forma て + おく = \"fazer de antemão / deixar feito\": ビールを買っておく (comprar cerveja antes). Na fala, ておく vira とく: 買っとく.",
+    "explicacao_pt": "Forma て + みる = \"experimentar fazer\": 食（た）べてみる (provar). Forma て + おく = \"fazer de antemão / deixar feito\": ビールを買（か）っておく (comprar cerveja antes). Na fala, ておく vira とく: 買（か）っとく.",
     "exemplos": [
       "q10-frase-1",
       "q10-frase-2",

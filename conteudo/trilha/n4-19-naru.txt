@@ -6,7 +6,7 @@ prefixo: q19
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/naru/
 cena: No ateliê, a argila vira vaso, e você vira artista.
-gramatica: なる e し | なる = "tornar-se / ficar". Substantivo e adjetivo な + に: 先生になる, 上手になる. Adjetivo い troca い por く: 寒くなる (fica frio). し lista motivos: 安いし、おいしいし、この店が好き (é barato, é gostoso... gosto deste lugar).
+gramatica: なる e し | なる = "tornar-se / ficar". Substantivo e adjetivo な + に: 先生（せんせい）になる, 上手（じょうず）になる. Adjetivo い troca い por く: 寒（さむ）くなる (fica frio). し lista motivos: 安（やす）いし、おいしいし、この店（みせ）が好（す）き (é barato, é gostoso... gosto deste lugar).
 
 ## Família e crianças
 通|とおる|passar|ツウ|とお,かよ

@@ -6,7 +6,7 @@ prefixo: q20
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/mada/
 cena: Última estação do N4! Você já chegou ou ainda está a caminho?
-gramatica: もう e まだ | もう = "já": もう食べました (já comi). Com negativo, "não mais": もう食べません. まだ = "ainda": まだ食べています (ainda estou comendo). Com negativo, "ainda não": まだ食べていません (ainda não comi).
+gramatica: もう e まだ | もう = "já": もう食（た）べました (já comi). Com negativo, "não mais": もう食（た）べません. まだ = "ainda": まだ食（た）べています (ainda estou comendo). Com negativo, "ainda não": まだ食（た）べていません (ainda não comi).
 
 ## Veículos
 回|まわる|girar / vez|カイ|まわ

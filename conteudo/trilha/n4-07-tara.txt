@@ -6,7 +6,7 @@ prefixo: q07
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/conditional-form-tara/
 cena: No mercado, você negocia: se baixar o preço, você leva.
-gramatica: たら e なら | たら = forma た + ら: "se / quando (isso acontecer)": 安かったら買う. Serve também para "depois que": 家に帰ったら電話する. なら responde ao que o outro disse: "se é assim, então...": 靴を買うなら、あの店がいい.
+gramatica: たら e なら | たら = forma た + ら: "se / quando (isso acontecer)": 安（やす）かったら買（か）う. Serve também para "depois que": 家（いえ）に帰（かえ）ったら電話（でんわ）する. なら responde ao que o outro disse: "se é assim, então...": 靴（くつ）を買（か）うなら、あの店（みせ）がいい.
 
 ## Na loja
 動|うごく|mover|ドウ|うご

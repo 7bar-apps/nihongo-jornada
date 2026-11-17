@@ -500,7 +500,7 @@
   "cena": "O jornal da cidade só traz notícias em que alguém \"foi\" alguma coisa.",
   "gramatica": {
     "titulo": "Forma passiva",
-    "explicacao_pt": "\"Ser (feito) por alguém\". Grupo 2: る → られる (見る → 見られる). Grupo 1: -u → -aれる (読む → 読まれる, 言う → 言われる). する → される, 来る → こられる. Quem faz a ação leva に: 先生にほめられた (fui elogiado pelo professor). Também expressa incômodo: 雨に降られた (peguei chuva).",
+    "explicacao_pt": "\"Ser (feito) por alguém\". Grupo 2: る → られる (見（み）る → 見（み）られる). Grupo 1: -u → -aれる (読（よ）む → 読（よ）まれる, 言（い）う → 言（い）われる). する → される, 来（く）る → こられる. Quem faz a ação leva に: 先生（せんせい）にほめられた (fui elogiado pelo professor). Também expressa incômodo: 雨（あめ）に降（ふ）られた (peguei chuva).",
     "exemplos": [
       "q08-frase-1",
       "q08-frase-2",

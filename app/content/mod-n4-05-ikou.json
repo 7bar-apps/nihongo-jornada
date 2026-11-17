@@ -498,7 +498,7 @@
   "cena": "A vila prepara o festival de verão. Vamos ajudar!",
   "gramatica": {
     "titulo": "Forma volitiva",
-    "explicacao_pt": "É o \"vamos\" informal. Grupo 2: る → よう (食べよう). Grupo 1: -u → -oう (行く → 行こう, 飲む → 飲もう). する → しよう, 来る → こよう. Com と思う vira intenção: 行こうと思う (penso em ir). A forma educada é ましょう.",
+    "explicacao_pt": "É o \"vamos\" informal. Grupo 2: る → よう (食（た）べよう). Grupo 1: -u → -oう (行（い）く → 行（い）こう, 飲（の）む → 飲（の）もう). する → しよう, 来（く）る → こよう. Com と思（おも）う vira intenção: 行（い）こうと思（おも）う (penso em ir). A forma educada é ましょう.",
     "exemplos": [
       "q05-frase-1",
       "q05-frase-2",

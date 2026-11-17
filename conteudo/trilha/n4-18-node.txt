@@ -6,7 +6,7 @@ prefixo: q18
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/conjunctive-particle-node/
 cena: Você precisa recusar um convite com educação, explicando o porquê.
-gramatica: ので, のに e けど | ので = "porque" (mais suave e educado que から): 熱があるので、休みます. Com substantivo/adjetivo な: 雨なので. のに = "apesar de" (com frustração): 勉強したのに、だめだった. けど = "mas": 行きたいけど、時間がない.
+gramatica: ので, のに e けど | ので = "porque" (mais suave e educado que から): 熱（ねつ）があるので、休（やす）みます. Com substantivo/adjetivo な: 雨（あめ）なので. のに = "apesar de" (com frustração): 勉強（べんきょう）したのに、だめだった. けど = "mas": 行（い）きたいけど、時間（じかん）がない.
 
 ## Verbos respeitosos
 物|もの|coisa|ブツ,モツ|もの

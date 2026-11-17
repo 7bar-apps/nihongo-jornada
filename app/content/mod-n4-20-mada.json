@@ -482,7 +482,7 @@
   "cena": "Última estação do N4! Você já chegou ou ainda está a caminho?",
   "gramatica": {
     "titulo": "もう e まだ",
-    "explicacao_pt": "もう = \"já\": もう食べました (já comi). Com negativo, \"não mais\": もう食べません. まだ = \"ainda\": まだ食べています (ainda estou comendo). Com negativo, \"ainda não\": まだ食べていません (ainda não comi).",
+    "explicacao_pt": "もう = \"já\": もう食（た）べました (já comi). Com negativo, \"não mais\": もう食（た）べません. まだ = \"ainda\": まだ食（た）べています (ainda estou comendo). Com negativo, \"ainda não\": まだ食（た）べていません (ainda não comi).",
     "exemplos": [
       "q20-frase-1",
       "q20-frase-2",

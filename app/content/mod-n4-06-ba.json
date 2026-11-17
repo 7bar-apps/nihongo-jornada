@@ -503,7 +503,7 @@
   "cena": "O fazendeiro olha o céu: se chover, o arroz cresce.",
   "gramatica": {
     "titulo": "Condicional ば",
-    "explicacao_pt": "\"Se (acontecer), então...\". Verbos: -u → -eば (行く → 行けば, 食べる → 食べれば). Adjetivo い: い → ければ (安い → 安ければ). Negativo: ない → なければ. Muito usado em conselhos: 早く寝れば、元気になるよ.",
+    "explicacao_pt": "\"Se (acontecer), então...\". Verbos: -u → -eば (行（い）く → 行（い）けば, 食（た）べる → 食（た）べれば). Adjetivo い: い → ければ (安（やす）い → 安（やす）ければ). Negativo: ない → なければ. Muito usado em conselhos: 早（はや）く寝（ね）れば、元気（げんき）になるよ.",
     "exemplos": [
       "q06-frase-1",
       "q06-frase-2",

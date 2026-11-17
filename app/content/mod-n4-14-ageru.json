@@ -497,7 +497,7 @@
   "cena": "Aniversário na vila: quem dá o quê para quem?",
   "gramatica": {
     "titulo": "あげる・くれる・もらう",
-    "explicacao_pt": "あげる = eu (ou alguém) dou para outro: 友だちに花をあげる. くれる = alguém me dá: 友だちが本をくれた. もらう = eu recebo de alguém: 友だちに本をもらった. Com forma て vira favor: 教えてくれる (me ensina).",
+    "explicacao_pt": "あげる = eu (ou alguém) dou para outro: 友（とも）だちに花（はな）をあげる. くれる = alguém me dá: 友（とも）だちが本（ほん）をくれた. もらう = eu recebo de alguém: 友（とも）だちに本（ほん）をもらった. Com forma て vira favor: 教（おし）えてくれる (me ensina).",
     "exemplos": [
       "q14-frase-1",
       "q14-frase-2",

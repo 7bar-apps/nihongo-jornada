@@ -39,3 +39,11 @@ for (const stop of trilha) {
     }
   });
 }
+
+test('texto de gramática: todo kanji vem com leitura 漢（よみ）', () => {
+  for (const [id, m] of Object.entries(modulos)) {
+    const g = (m.gramatica || {}).explicacao_pt || '';
+    const crus = g.replace(/[一-鿿々]+（[^）]*）/g, '').match(/[一-鿿々]/g);
+    assert.equal(crus, null, `${id}: kanji sem leitura no texto de gramática: ${crus}`);
+  }
+});

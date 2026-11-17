@@ -500,7 +500,7 @@
   "cena": "Na feira, tudo PARECE gostoso. Será que é mesmo?",
   "gramatica": {
     "titulo": "そう = \"parece\"",
-    "explicacao_pt": "Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨が降りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.",
+    "explicacao_pt": "Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨（あめ）が降（ふ）りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.",
     "exemplos": [
       "q12-frase-1",
       "q12-frase-2",

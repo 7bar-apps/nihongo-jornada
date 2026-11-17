@@ -6,7 +6,7 @@ prefixo: q17
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/toki/
 cena: Você lembra das vezes em que se perdeu na cidade grande.
-gramatica: とき e ことがある | とき = "quando": 子どものとき (quando criança), 暇なとき, 寒いとき, 日本へ行ったとき. Forma た + ことがある = "já fiz alguma vez": 富士山に登ったことがある. Negativo: ことがない (nunca fiz).
+gramatica: とき e ことがある | とき = "quando": 子（こ）どものとき (quando criança), 暇（ひま）なとき, 寒（さむ）いとき, 日本（にほん）へ行（い）ったとき. Forma た + ことがある = "já fiz alguma vez": 富士山（ふじさん）に登（のぼ）ったことがある. Negativo: ことがない (nunca fiz).
 
 ## Lugares
 音|おと|som|オン|おと,ね
