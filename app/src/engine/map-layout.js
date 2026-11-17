@@ -48,7 +48,10 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 
     const base = pos[s.parent];
     if (!base) continue;
     const esc = s.tipo === 'escrita';
-    const dy = VARY[hashId(s.id) % VARY.length];
+    // O nome do módulo fica entre a 1ª e a 2ª lição: a lateral da 1ª sai para
+    // baixo e a da 2ª para cima, para nenhuma ficar em cima do nome.
+    const v = VARY[hashId(s.id) % VARY.length];
+    const dy = s.indice === 0 ? Math.abs(v) : s.indice === 1 ? -Math.abs(v) : v;
     pos[s.id] = { x: base.x + (esc ? -OFFX : OFFX), y: base.y + dy };
     trilhas.push({ de: s.parent, para: s.id, tipo: 'lateral' });
   }
