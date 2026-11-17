@@ -6,6 +6,7 @@ import { stopInfo, nivelDe, NIVEL_MAX } from '../progress.js';
 import { escapeHtml } from './ruby.js';
 import { personagemSvg, equipDe } from './samurai.js';
 import { sceneryHtml, portalHtml } from './scenery.js';
+import { curriculoComCenarios, ROTULO_NIVEL } from '../engine/cenarios.js';
 
 const BOTAO = { disponivel: 'Começar', 'em-andamento': 'Continuar', concluida: 'Refazer', bloqueada: null };
 
@@ -95,7 +96,8 @@ export function mountMap(container, _params, deps) {
   const curriculo = content.curriculo;
   const stops = deps.ctx.stops || listStops(curriculo, content.modulos);
   const status = stopStatus(curriculo, stops, progress);
-  const mapa = layoutMap(curriculo, stops);
+  // Cenário de cada trecho pelo nível (interior no N5, cidade no N4…).
+  const mapa = layoutMap(curriculoComCenarios(curriculo, content.modulos), stops);
 
   const stopDe = Object.fromEntries(stops.map((s) => [s.id, s]));
   const noDe = Object.fromEntries(mapa.nodes.map((n) => [n.stopId, n]));
@@ -108,6 +110,20 @@ export function mountMap(container, _params, deps) {
   const faixas = mapa.faixas
     .map((f) => `<rect class="faixa cen-${f.cenario}" x="0" y="${f.y0}" width="${mapa.width}" height="${f.y1 - f.y0}"/>`)
     .join('');
+  // Marco no começo de cada nível do JLPT (onde o caminho entra na faixa).
+  const marcos = mapa.faixas.filter((f) => f.nivel && ROTULO_NIVEL[f.nivel]).map((f) => {
+    // No meio do vão livre entre a última parada do nível anterior (abaixo) e a
+    // primeira deste (acima), descontando o tamanho de cada bolinha.
+    const r = (n) => raio(stopDe[n.stopId]) + 7; // bolinha + halo
+    const tronco = mapa.nodes.filter((n) => !stopDe[n.stopId].lateral);
+    const abaixo = tronco.filter((n) => n.y >= f.y1).sort((a, b) => a.y - b.y)[0];
+    const acima = tronco.filter((n) => n.y < f.y1).sort((a, b) => b.y - a.y)[0];
+    const y = abaixo && acima ? Math.round((abaixo.y - r(abaixo) + acima.y + r(acima)) / 2) : f.y1;
+    return `<g class="marco-nivel" transform="translate(${mapa.width / 2} ${y})">
+      <rect x="-112" y="-11" width="224" height="22" rx="11" class="marco-fundo"/>
+      <text x="0" y="4" text-anchor="middle" class="marco-texto">⛩ ${escapeHtml(ROTULO_NIVEL[f.nivel])}</text>
+    </g>`;
+  }).join('');
 
   // Trilhas laterais só aparecem quando a bolinha está liberada (sem cadeado).
   const trilhas = mapa.trilhas
@@ -187,6 +203,7 @@ export function mountMap(container, _params, deps) {
       ${portalHtml(primeiro.x, Math.min(mapa.height - 8, primeiro.y + 62))}
       ${trilhasHtml}
       ${rotulos}
+      ${marcos}
       ${nos}
       <g class="samurai" id="samurai">${personagemSvg(deps.ctx.personagem, equipDe(deps.ctx.inventario, deps.ctx.catalogo))}</g>
     </svg>

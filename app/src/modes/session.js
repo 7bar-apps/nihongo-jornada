@@ -102,7 +102,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
   function gramatica() {
-    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
+    const html = stop.indice === 0 && !stop.lateral ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
       <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;
@@ -135,7 +135,7 @@ export function mountSession(container, { stopId }, deps) {
           ${kana ? escapeHtml(frente) : leituraHint(frente, { kana: it.kana })}
         </button>
         ${!kana && romajiOn && it.romaji ? `<div class="ensino-romaji espiar oculto">${escapeHtml(it.romaji)}</div>` : ''}
-        <div class="ensino-pt espiar oculto">${escapeHtml(correta)}</div>
+        <div class="ensino-pt oculto" id="ensino-pt">${escapeHtml(correta)}</div>
         <button class="btn secundario" id="ouvir">🔊 Ouvir</button>
       </div>
       <div class="opcoes-grade duas" id="opcoes"></div>
@@ -144,7 +144,8 @@ export function mountSession(container, { stopId }, deps) {
     falarJa(som);
     container.querySelector('#ouvir').addEventListener('click', () => falarJa(som));
 
-    // Romaji e tradução só aparecem ao passar por cima / tocar.
+    // Ao passar por cima / tocar aparece só a dica (romaji); a tradução é a
+    // resposta e só aparece depois de responder.
     const palavra = container.querySelector('#palavra');
     const espiaveis = [...container.querySelectorAll('.espiar')];
     const mostrar = () => espiaveis.forEach((el) => el.classList.remove('oculto'));
@@ -166,6 +167,7 @@ export function mountSession(container, { stopId }, deps) {
         // grava o SRS do item; o ensino não entra na nota da parada
         salvar(recordResult(deps.ctx.progress, it.id, correct, Date.now()));
         fixar();
+        container.querySelector('#ensino-pt')?.classList.remove('oculto');
         if (correct) b.classList.add('ok');
         else {
           b.classList.add('erro');
@@ -197,6 +199,7 @@ export function mountSession(container, { stopId }, deps) {
       opts.nivel = undefined; // a lateral de escrita é só escrita, em qualquer nível
       opts.strokes = content.strokes;
       opts.apenas = undefined;
+      if (!ehKanaMod) opts.length = 6; // trilha: escrever as palavras novas da aula
     } else if (stop.tipo === 'palavras') {
       // Bolinha lateral: só as palavras (reconhecimento/vocabulário).
     } else if (ehKanaMod) {
@@ -254,6 +257,7 @@ export function mountSession(container, { stopId }, deps) {
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     if (d.kind === 'escrever') return telaEscrever(d);
+    if (d.kind === 'escrever-palavra') return telaEscreverPalavra(d);
     if (d.kind === 'pares') return telaPares(d);
     return telaEscolha(d);
   }
@@ -313,6 +317,27 @@ export function mountSession(container, { stopId }, deps) {
     }));
   }
 
+  // Escrever uma palavra letra por letra: cada letra com traços é traçada na
+  // sequência; as sem traços (ex.: っ) já vêm prontas. Mostra a palavra montando.
+  function telaEscreverPalavra(d) {
+    const it = { pt: d.pt, kana: d.kana !== d.palavra ? d.kana : '' };
+    const aFazer = d.glifos.map((g, k) => (g.livre ? -1 : k)).filter((k) => k >= 0);
+    let passo = 0;
+    const palavraHtml = (atual) => `<p class="escrita-palavra" aria-label="Palavra: ${escapeHtml(d.palavra)}">${d.glifos.map((g, k) => {
+      const cls = g.livre ? 'pronta' : k === atual ? 'atual' : aFazer.indexOf(k) < passo ? 'feita' : 'falta';
+      return `<span class="ep-${cls}">${cls === 'falta' ? '・' : escapeHtml(g.glifo)}</span>`;
+    }).join('')}</p>`;
+    function proximaLetra() {
+      if (passo >= aFazer.length) { registrar(d.itemId, true); setTimeout(proximo, 900); return; }
+      const g = d.glifos[aFazer[passo]];
+      renderWrite(container, { kanji: g.glifo, vb: g.vb, tracos: g.tracos, modo: d.modo }, it, {
+        cabecalho: cabecalho() + palavraHtml(aFazer[passo]),
+        onConcluido: () => { passo += 1; setTimeout(proximaLetra, 500); },
+      });
+    }
+    proximaLetra();
+  }
+
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
@@ -320,10 +345,18 @@ export function mountSession(container, { stopId }, deps) {
     });
   }
 
+  // Frase com lacuna: ao passar o mouse, a leitura (se houver kanji) e o romaji da frase inteira.
+  function dicaFrase(d) {
+    const texto = renderPrompt(d.template);
+    if (!d.furigana) return leituraHint(texto, {});
+    const kanaFrase = renderPrompt(d.furigana).replace(/([一-鿿々]+)（([^）]*)）/g, '$2');
+    return leituraHint(texto, { kana: `${kanaFrase} · ${kanaToRomaji(kanaFrase)}` });
+  }
+
   function promptHtmlDe(d) {
     if (d.kind === 'fill') {
       // Leitura dos kanji da frase só ao passar o mouse.
-      return `<div class="frase-jp" id="frase">${d.furigana ? leituraHint(renderPrompt(d.template), { kana: renderPrompt(d.furigana) }) : escapeHtml(renderPrompt(d.template))}</div>
+      return `<div class="frase-jp" id="frase">${dicaFrase(d)}</div>
         ${d.pt ? `<div class="frase-pt">${escapeHtml(d.pt)}</div>` : ''}`;
     }
     let promptHtml;

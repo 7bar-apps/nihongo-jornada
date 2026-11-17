@@ -56,7 +56,8 @@ export function indexContent(bundle) {
     return {
       novos: itensDaLicao(mod, licao),
       revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
-      frases: frasesDaLicao(licao),
+      // Frases desta aula e, como revisão, as das aulas anteriores do módulo.
+      frases: [...frasesDaLicao(licao), ...licoes.slice(0, stop.indice).flatMap(frasesDaLicao)],
       palavras: mod.fonte === 'kana' ? licoes.slice(0, stop.indice + 1).flatMap(palavrasDaLicao) : [],
     };
   }
