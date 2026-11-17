@@ -64,3 +64,16 @@ test('Desafio no nível 0: traz frases (gramática) mas continua sem escrita', (
     assert.ok(!s.some((d) => d.kind === 'escrever'));
   }
 });
+
+test('lição de kana: palavras nunca ensinadas não entram em exercícios (pares/tradução)', () => {
+  const kanas = [k('ka', 'あ', 'a'), k('ki', 'い', 'i'), k('ku', 'う', 'u'), k('ke', 'え', 'e'), k('ko', 'お', 'o')];
+  const ws = [v('w1', null, 'うえ', 'em cima'), v('w2', null, 'あお', 'azul'), v('w3', null, 'いえ', 'casa')];
+  const temPalavra = (s) => s.some((d) => (d.kind === 'pares' && d.pares.some((p) => ['うえ', 'あお', 'いえ'].includes(p.esq))) || (d.kind === 'mcq' && ['w1', 'w2', 'w3'].includes(d.itemId)));
+  const ensinadas = (ids) => ({ ...emptyProgress(), cards: Object.fromEntries(ids.map((id) => [id, { box: 1, dueAt: 0 }])) });
+  for (let i = 0; i < 20; i++) {
+    const nada = buildStopSession({ novos: kanas, revisao: [], frases: [], palavras: ws }, ensinadas(kanas.map((x) => x.id)), 0, { kanaLicao: true, nivel: 0 });
+    assert.ok(!temPalavra(nada), 'palavra não ensinada apareceu');
+  }
+  const com = Array.from({ length: 20 }, () => buildStopSession({ novos: kanas, revisao: [], frases: [], palavras: ws }, ensinadas([...kanas, ...ws].map((x) => x.id)), 0, { kanaLicao: true, nivel: 0 }));
+  assert.ok(com.some(temPalavra), 'palavras ensinadas deveriam aparecer');
+});

@@ -98,7 +98,12 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   // ---------- FASE 1: ENSINO dos itens novos ----------
-  const aEnsinar = selectNewItems(itens.novos, deps.ctx.progress, TEACH_CAP);
+  // Na lição de kana, depois dos caracteres, ensina as palavras novas da lição
+  // (só depois disso elas entram nos exercícios de pares/tradução).
+  const aEnsinar = [
+    ...selectNewItems(itens.novos, deps.ctx.progress, TEACH_CAP),
+    ...(stop.tipo === 'licao' ? selectNewItems(itens.palavras || [], deps.ctx.progress, 5) : []),
+  ];
   let iEnsino = 0;
 
   function ensinar() {
