@@ -10,7 +10,7 @@ export const TIPOS_EXERCICIO = {
 export function tipoExercicio(d) {
   if (!d) return 'outro';
   if (d.kind === 'fill') return 'lacuna';
-  if (d.kind === 'escrever') return 'escrita';
+  if (d.kind === 'escrever' || d.kind === 'escrever-palavra') return 'escrita';
   if (d.kind === 'pares') return 'pares';
   if (d.kind === 'flash') return 'cartao';
   if (d.lado === 'reading') return 'leitura';

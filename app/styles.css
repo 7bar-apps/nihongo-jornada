@@ -690,3 +690,23 @@ body[data-tela="sessao"] .lateral { display: none; }
 .sim-revisao li.c-bom { border-left: 3px solid var(--ok); padding-left: 8px; }
 .sim-revisao li.c-ruim { border-left: 3px solid var(--err); padding-left: 8px; }
 .sim-rev-prompt { font-size: 1.1rem; font-weight: 600; }
+
+/* Escrever palavra letra por letra */
+.escrita-palavra { text-align: center; font-size: 2rem; letter-spacing: .15em; margin: .3rem 0; font-weight: 700; }
+.escrita-palavra .ep-feita { color: var(--ok); }
+.escrita-palavra .ep-atual { color: var(--brand); border-bottom: 3px solid var(--brand); }
+.escrita-palavra .ep-falta { color: var(--muted); }
+.escrita-palavra .ep-pronta { color: var(--fg); opacity: .7; }
+
+/* ---------- Mapa por nível: interior (N5) → cidade (N4) ---------- */
+:root { --cen-interior: #dcedc8; --cen-cidade: #dfe4ec; }
+@media (prefers-color-scheme: dark) { :root { --cen-interior: #1e2b1b; --cen-cidade: #1d2230; } }
+.faixa.cen-interior { fill: var(--cen-interior); }
+.faixa.cen-tokyo, .faixa.cen-osaka { fill: var(--cen-cidade); } .faixa.cen-interior-n1 { fill: var(--cen-interior); }
+.d-predio { fill: #b8c2d1; } .d-predio-topo { fill: #8795aa; } .d-janela { fill: #fdf6c8; stroke: #8795aa; stroke-width: .6; }
+.d-porta { fill: #6b4630; } .d-vitrine { fill: #cfe6f3; stroke: #7a8aa0; stroke-width: .8; }
+.d-noren { fill: #2b5c9e; } .d-noren-linha { fill: none; stroke: #fff; stroke-width: 1; }
+.d-placa { fill: #c0392b; } .d-placa-estacao { fill: #2f855a; } .d-placa-texto { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
+.d-poste { fill: #5a6575; } .d-poste-braco { fill: none; stroke: #5a6575; stroke-width: 2; }
+.marco-fundo { fill: var(--card); stroke: var(--ouro, #b7791f); stroke-width: 2; opacity: .95; }
+.marco-texto { font-size: 12px; font-weight: 800; fill: var(--fg); }

@@ -60,6 +60,20 @@ function escreverChallenge(item, strokes, rng) {
   return { kind: 'escrever', itemId: item.id, kanji: glifo, vb: s.vb, tracos: s.tracos, modo };
 }
 
+// Escrever uma PALAVRA letra por letra (kana, ou o kanji se já ensinado). Letra
+// sem dados de traço (ex.: っ, ー) vem pronta; sem nenhuma letra com traço → null.
+export function escreverPalavraChallenge(item, strokes, rng) {
+  const palavra = item.kanji || item.kana;
+  if (!palavra) return null;
+  const modo = rng() < 0.5 ? 'sombra' : 'faltantes';
+  const glifos = [...palavra].map((g) => {
+    const s = strokes && strokes[g];
+    return s && Array.isArray(s.tracos) && s.tracos.length ? { glifo: g, vb: s.vb, tracos: s.tracos } : { glifo: g, livre: true };
+  });
+  if (!glifos.some((g) => !g.livre)) return null;
+  return { kind: 'escrever-palavra', itemId: item.id, palavra, kana: item.kana, pt: item.pt, glifos, modo };
+}
+
 // Ligar pares: kana ↔ romaji ou palavra ↔ tradução (3 a 5 pares). As duas
 // colunas vêm embaralhadas de forma independente.
 export function paresChallenge(items, rng = Math.random) {
@@ -183,7 +197,7 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
   if (soEscrever) {
     const items = [...novos, ...revisao].filter(valido);
     const desafios = ordenarPorSrs(items, state)
-      .map((it) => escreverChallenge(it, strokes, rng))
+      .map((it) => (ehKana(it) ? escreverChallenge(it, strokes, rng) : escreverPalavraChallenge(it, strokes, rng)))
       .filter(Boolean)
       .slice(0, length);
     return shuffle(desafios, rng);
@@ -223,8 +237,10 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
   }
 
   // No Desafio a gramática (frases) entra sempre, mesmo na 1ª vez.
-  const fills = cfg && !cfg.frases && !desafio ? [] : shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
-  const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
+  // Frases (gramática): 1 já na 1ª vez; depois ~1/4 da sessão + 1. No Desafio, sempre o normal.
+  const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
+  const capFill = cfg && !cfg.frases && !desafio ? 1 : Math.max(1, Math.round(length / 4)) + 1;
+  const nFill = Math.min(fills.length, capFill);
   const base = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
   // Em sessões de bom tamanho, um exercício de ligar pares com as palavras já
   // escolhidas (as mais prioritárias), no lugar de uma pergunta.

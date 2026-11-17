@@ -58,7 +58,8 @@ test('lição 3: revisão traz os itens das lições anteriores do módulo', () 
   const r = c.stopItems(stop('pessoas-3', 'pessoas', 'licao', 2));
   assert.deepEqual(ids(r.novos), ['p4']);
   assert.deepEqual(ids(r.revisao), ['p1', 'p2', 'p3']);
-  assert.deepEqual(ids(r.frases), ['f2']);
+  // frases desta aula primeiro e, como revisão, as das aulas anteriores
+  assert.deepEqual(ids(r.frases), ['f2', 'f1']);
 });
 
 test('desafio: nada novo, revisão com o módulo inteiro e todas as frases', () => {
