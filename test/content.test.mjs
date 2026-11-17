@@ -125,6 +125,8 @@ test('lição de kana (trilha): só caracteres; laterais: escrita (kana) e palav
 });
 
 test('parada de módulo desconhecido devolve listas vazias', () => {
-  assert.deepEqual(c.stopItems(stop('x-1', 'x', 'licao', 0)), { novos: [], revisao: [], frases: [] });
+  const { permitidos, ...listas } = c.stopItems(stop('x-1', 'x', 'licao', 0));
+  assert.deepEqual(listas, { novos: [], revisao: [], frases: [] });
+  assert.ok(permitidos instanceof Set);
   assert.deepEqual(c.moduleItems('x'), []);
 });

@@ -106,7 +106,14 @@ export function montarModulo(texto) {
     for (let i = opcoes.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]]; }
     const id = `${meta.prefixo}-frase-${k + 1}`;
     licoesJson[lic].frases.push(id);
-    return { id, template: semFurigana(furi), furigana: furi, resposta, opcoes, pt, nivel, usa: alvo ? [alvo.v.id] : [] };
+    // Leitura em kana das alternativas que são palavras do vocabulário com
+    // kanji: o app mostra a kana enquanto o kanji não foi ensinado.
+    const leituras = {};
+    for (const o of opcoes) {
+      const w = vocab.find((v) => v.kanji === o);
+      if (w) leituras[o] = w.kana;
+    }
+    return { id, template: semFurigana(furi), furigana: furi, resposta, opcoes, leituras, pt, nivel, usa: alvo ? [alvo.v.id] : [] };
   });
 
   const modulo = { id: meta.id, licoes: licoesJson, vocab, frases: frasesJson };
