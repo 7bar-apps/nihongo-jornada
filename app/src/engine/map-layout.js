@@ -70,13 +70,14 @@ export function layoutMap(curriculo, stops, { width = 360, stepY = 84, margin = 
     const base = Math.max(...ysMod);
     const ultimo = grupos[grupos.length - 1];
     if (ultimo && ultimo.cenario === m.cenario) ultimo.topo = topo;
-    else grupos.push({ cenario: m.cenario, topo, base });
+    else grupos.push({ cenario: m.cenario, nivel: m.nivel, topo, base });
   }
   const faixas = grupos.map((g, i) => {
     const acima = grupos[i + 1];
     const abaixo = grupos[i - 1];
     return {
       cenario: g.cenario,
+      ...(g.nivel ? { nivel: g.nivel } : {}),
       y0: acima ? Math.round((g.topo + acima.base) / 2) : 0,
       y1: abaixo ? Math.round((abaixo.topo + g.base) / 2) : height,
     };

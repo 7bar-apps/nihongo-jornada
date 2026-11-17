@@ -18,8 +18,9 @@ test('nível 0: só reconhecimento, 4 alternativas, até 8 perguntas', () => {
   for (let i = 0; i < 20; i++) {
     const s = sessao(0);
     assert.ok(s.length <= 8);
+    assert.ok(s.filter((d) => d.kind === 'fill').length <= 1, 'no máximo 1 frase no nível 0');
     for (const d of s) {
-      assert.ok(!['fill', 'escrever'].includes(d.kind), d.kind);
+      assert.ok(d.kind !== 'escrever', d.kind);
       if (d.kind === 'mcq') { assert.ok(!['pt-jp', 'reading', 'romaji-kana'].includes(d.lado), d.lado); assert.equal(d.opcoes.length, 4); }
     }
   }
@@ -46,7 +47,8 @@ test('nível 3: pode haver leitura de kanji', () => {
 test('nível 0 com só 3 palavras ainda gera perguntas', () => {
   const s = buildStopSession({ novos: palavras.slice(0, 3), revisao: [], frases }, emptyProgress(), 0, { nivel: 0, strokes });
   assert.ok(s.length >= 3);
-  assert.ok(!s.some((d) => d.kind === 'fill' || d.kind === 'escrever'));
+  assert.ok(!s.some((d) => d.kind === 'escrever'));
+  assert.ok(s.filter((d) => d.kind === 'fill').length <= 1);
 });
 
 test('lição de kana nível 0: sem romaji→kana nem escrita', () => {
@@ -76,4 +78,11 @@ test('lição de kana: palavras nunca ensinadas não entram em exercícios (pare
   }
   const com = Array.from({ length: 20 }, () => buildStopSession({ novos: kanas, revisao: [], frases: [], palavras: ws }, ensinadas([...kanas, ...ws].map((x) => x.id)), 0, { kanaLicao: true, nivel: 0 }));
   assert.ok(com.some(temPalavra), 'palavras ensinadas deveriam aparecer');
+});
+
+test('nível 0 já traz 1 frase (gramática) quando a lição tem frases', () => {
+  assert.ok(Array.from({ length: 20 }, () => sessao(0)).every((s) => s.filter((d) => d.kind === 'fill').length === 1));
+});
+test('nível 1: uma frase a mais que antes (2 numa sessão de 10)', () => {
+  assert.ok(Array.from({ length: 20 }, () => sessao(1)).every((s) => s.filter((d) => d.kind === 'fill').length === 2));
 });

@@ -27,6 +27,9 @@ export function listStops(curriculo, modulos) {
         if ((l.palavras || []).length) {
           stops.push({ id: `${l.id}-palavras`, moduloId: m.id, tipo: 'palavras', indice: i, titulo: 'Palavras', parent: l.id, lateral: true });
         }
+      } else if (mod.nivel) {
+        // Lição da trilha: lateral para escrever as palavras novas da aula.
+        stops.push({ id: `${l.id}-escrita`, moduloId: m.id, tipo: 'escrita', indice: i, titulo: 'Escrita', parent: l.id, lateral: true });
       }
     });
     stops.push({ id: desafioId(m.id), moduloId: m.id, tipo: 'desafio', indice: licoes.length, titulo: 'Desafio' });
