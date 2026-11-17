@@ -1,0 +1,47 @@
+id: n5-21-kara-made
+titulo: De... até...
+tema: から・まで
+cenario: estrada
+prefixo: p21
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-kara/
+cena: Você planeja a rota da próxima viagem: de onde sai, até onde vai, quanto tempo leva.
+gramatica: から e まで | から = "de / a partir de" e まで = "até", para lugares e para horas: うちからえきまであるきます (ando de casa até a estação), くじからごじまではたらきます (trabalho das 9 às 5). Depois de uma frase, から também significa "porque": さむいですから、うちにいます.
+
+## De, até
+から|から|de / desde|🛫
+まで|まで|até|🛬
+ごろ|ごろ|por volta de|🕓
+ぐらい|ぐらい|mais ou menos|〰️
+かかります|かかります|levar (tempo / custo)|⏳
+
+## Horários
+じゅぎょう|じゅぎょう|aula|🏫
+しごと|しごと|trabalho|💼
+やすみ|やすみ|folga / férias|🏖️
+ひるやすみ|ひるやすみ|intervalo do almoço|🍱
+なつやすみ|なつやすみ|férias de verão|☀️
+
+## Distâncias
+ちかい|ちかい|perto|📍
+とおい|とおい|longe|🗺️
+じかん|じかん|tempo / horas|⌛
+みち|みち|caminho / rua|🛣️
+くうこう|くうこう|aeroporto|🛫
+
+## Por quê?
+だから|だから|por isso|➡️
+なぜ|なぜ|por quê|❔
+いそがしい|いそがしい|ocupado|🏃
+つかれました|つかれました|fiquei cansado|😩
+ねむい|ねむい|com sono|🥱
+
+## frases
+うち{0}えきまであるきます。|から|Ando de casa até a estação.|まで,に,で
+くじからごじ{0}はたらきます。|まで|Trabalho das 9 às 5.|から,に,で
+くうこうまでいちじかん{0}。|かかります|Leva uma hora até o aeroporto.
+じゅぎょうはくじ{0}はじまります。|から|A aula começa às 9.|まで,で,を
+さむいです{0}、うちにいます。|から|Fico em casa porque está frio.|まで,で,ね
+えきはとても{0}です。|ちかい|A estação é bem perto.
+{0}ですから、ねます。|ねむい|Vou dormir porque estou com sono.
+{0}はなんがつからですか。|なつやすみ|As férias de verão começam em que mês?

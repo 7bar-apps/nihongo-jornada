@@ -1,0 +1,445 @@
+{
+  "id": "n5-20-tai",
+  "licoes": [
+    {
+      "id": "n5-20-tai-1",
+      "titulo": "Querer",
+      "vocab": [
+        "p20-tai",
+        "p20-hoshii",
+        "p20-takunai",
+        "p20-tabetai",
+        "p20-ikitai"
+      ],
+      "frases": [
+        "p20-frase-1",
+        "p20-frase-2",
+        "p20-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-20-tai-2",
+      "titulo": "Sonhos",
+      "vocab": [
+        "p20-shourai",
+        "p20-yume",
+        "p20-sekai",
+        "p20-gaikoku",
+        "p20-fujisan"
+      ],
+      "frases": [
+        "p20-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-20-tai-3",
+      "titulo": "Coisas que quero",
+      "vocab": [
+        "p20-geemu",
+        "p20-kutsu",
+        "p20-fuku",
+        "p20-boushi",
+        "p20-katana"
+      ],
+      "frases": [
+        "p20-frase-3",
+        "p20-frase-6",
+        "p20-frase-7"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-20-tai-4",
+      "titulo": "Fazer",
+      "vocab": [
+        "p20-noborimasu",
+        "p20-naraimasu",
+        "p20-aitai",
+        "p20-yasumitai",
+        "p20-mitai"
+      ],
+      "frases": [
+        "p20-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p20-tai",
+      "kana": "たい",
+      "romaji": "tai",
+      "pt": "querer (fazer)",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🤩"
+    },
+    {
+      "id": "p20-hoshii",
+      "kana": "ほしい",
+      "romaji": "hoshii",
+      "pt": "querer (uma coisa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "p20-takunai",
+      "kana": "たくない",
+      "romaji": "takunai",
+      "pt": "não querer (fazer)",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "p20-tabetai",
+      "kana": "たべたい",
+      "romaji": "tabetai",
+      "pt": "quero comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "😋"
+    },
+    {
+      "id": "p20-ikitai",
+      "kana": "いきたい",
+      "romaji": "ikitai",
+      "pt": "quero ir",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "id": "p20-shourai",
+      "kana": "しょうらい",
+      "romaji": "shourai",
+      "pt": "futuro",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "p20-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "p20-sekai",
+      "kana": "せかい",
+      "romaji": "sekai",
+      "pt": "mundo",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": "p20-gaikoku",
+      "kana": "がいこく",
+      "romaji": "gaikoku",
+      "pt": "exterior (outro país)",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "p20-fujisan",
+      "kana": "ふじさん",
+      "romaji": "fujisan",
+      "pt": "monte Fuji",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🗻"
+    },
+    {
+      "id": "p20-geemu",
+      "kana": "ゲーム",
+      "romaji": "geemu",
+      "pt": "videogame / jogo",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🎮"
+    },
+    {
+      "id": "p20-kutsu",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "pt": "sapato",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "p20-fuku",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "roupa",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "p20-boushi",
+      "kana": "ぼうし",
+      "romaji": "boushi",
+      "pt": "chapéu / boné",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🧢"
+    },
+    {
+      "id": "p20-katana",
+      "kana": "かたな",
+      "romaji": "katana",
+      "pt": "katana",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "⚔️"
+    },
+    {
+      "id": "p20-noborimasu",
+      "kana": "のぼります",
+      "romaji": "noborimasu",
+      "pt": "subir / escalar",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🧗"
+    },
+    {
+      "id": "p20-naraimasu",
+      "kana": "ならいます",
+      "romaji": "naraimasu",
+      "pt": "aprender (com alguém)",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "p20-aitai",
+      "kana": "あいたい",
+      "romaji": "aitai",
+      "pt": "quero encontrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "🫂"
+    },
+    {
+      "id": "p20-yasumitai",
+      "kana": "やすみたい",
+      "romaji": "yasumitai",
+      "pt": "quero descansar",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "p20-mitai",
+      "kana": "みたい",
+      "romaji": "mitai",
+      "pt": "quero ver",
+      "nivel": "N5",
+      "tags": [
+        "n5-20-tai"
+      ],
+      "emoji": "👀"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p20-frase-1",
+      "template": "すしを{0}です。",
+      "furigana": "すしを{0}です。",
+      "resposta": "たべたい",
+      "opcoes": [
+        "たい",
+        "たべたい",
+        "たくない",
+        "ほしい"
+      ],
+      "leituras": {},
+      "pt": "Quero comer sushi.",
+      "nivel": "N5",
+      "usa": [
+        "p20-tabetai"
+      ]
+    },
+    {
+      "id": "p20-frase-2",
+      "template": "にほんへ{0}です。",
+      "furigana": "にほんへ{0}です。",
+      "resposta": "いきたい",
+      "opcoes": [
+        "たくない",
+        "たべたい",
+        "たい",
+        "いきたい"
+      ],
+      "leituras": {},
+      "pt": "Quero ir ao Japão.",
+      "nivel": "N5",
+      "usa": [
+        "p20-ikitai"
+      ]
+    },
+    {
+      "id": "p20-frase-3",
+      "template": "あたらしい{0}がほしいです。",
+      "furigana": "あたらしい{0}がほしいです。",
+      "resposta": "くつ",
+      "opcoes": [
+        "ふく",
+        "ぼうし",
+        "ゲーム",
+        "くつ"
+      ],
+      "leituras": {},
+      "pt": "Quero sapatos novos.",
+      "nivel": "N5",
+      "usa": [
+        "p20-kutsu"
+      ]
+    },
+    {
+      "id": "p20-frase-4",
+      "template": "ふじさんに{0}たいです。",
+      "furigana": "ふじさんに{0}たいです。",
+      "resposta": "のぼり",
+      "opcoes": [
+        "のぼる",
+        "のぼり",
+        "のぼって",
+        "のぼります"
+      ],
+      "leituras": {},
+      "pt": "Quero subir o monte Fuji.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p20-frase-5",
+      "template": "きょうはべんきょうし{0}です。",
+      "furigana": "きょうはべんきょうし{0}です。",
+      "resposta": "たくない",
+      "opcoes": [
+        "たい",
+        "たくない",
+        "ません",
+        "ほしい"
+      ],
+      "leituras": {},
+      "pt": "Hoje não quero estudar.",
+      "nivel": "N5",
+      "usa": [
+        "p20-takunai"
+      ]
+    },
+    {
+      "id": "p20-frase-6",
+      "template": "{0}がほしいです。",
+      "furigana": "{0}がほしいです。",
+      "resposta": "かたな",
+      "opcoes": [
+        "かたな",
+        "くつ",
+        "ふく",
+        "ぼうし"
+      ],
+      "leituras": {},
+      "pt": "Quero uma katana.",
+      "nivel": "N5",
+      "usa": [
+        "p20-katana"
+      ]
+    },
+    {
+      "id": "p20-frase-7",
+      "template": "からてを{0}たいです。",
+      "furigana": "からてを{0}たいです。",
+      "resposta": "ならい",
+      "opcoes": [
+        "ならい",
+        "ならいます",
+        "ならって",
+        "ならう"
+      ],
+      "leituras": {},
+      "pt": "Quero aprender caratê.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p20-frase-8",
+      "template": "しょうらいの{0}はなんですか。",
+      "furigana": "しょうらいの{0}はなんですか。",
+      "resposta": "ゆめ",
+      "opcoes": [
+        "ゆめ",
+        "ふじさん",
+        "せかい",
+        "がいこく"
+      ],
+      "leituras": {},
+      "pt": "Qual é o seu sonho para o futuro?",
+      "nivel": "N5",
+      "usa": [
+        "p20-yume"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Com as moedas da jornada, você pensa no que quer fazer e comprar.",
+  "gramatica": {
+    "titulo": "〜たい = \"quero (fazer)\"",
+    "explicacao_pt": "Tire o ます do verbo e ponha たい: たべます → たべたい (quero comer). Ele se comporta como adjetivo い: たべたいです, たべたくないです (não quero comer). Para querer uma COISA, use ほしい: くるまがほしいです (quero um carro).",
+    "exemplos": [
+      "p20-frase-1",
+      "p20-frase-2",
+      "p20-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/tai-form/"
+  }
+}

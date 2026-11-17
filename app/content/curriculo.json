@@ -127,6 +127,116 @@
       "arquivo": "mod-n5-11-masu.json",
       "cena": "Um dia comum na vila: o que você faz de manhã até a noite?",
       "requer": "n5-10-tempo"
+    },
+    {
+      "id": "n5-12-ir-vir",
+      "titulo": "Vou e venho",
+      "tema": "いく・くる + へ/に",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n5-12-ir-vir.json",
+      "cena": "Você pega a estrada para visitar as vilas vizinhas.",
+      "requer": "n5-11-masu"
+    },
+    {
+      "id": "n5-13-de",
+      "titulo": "Onde e com quê",
+      "tema": "partícula で",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n5-13-de.json",
+      "cena": "Na cidade grande, cada coisa se faz num lugar diferente.",
+      "requer": "n5-12-ir-vir"
+    },
+    {
+      "id": "n5-14-to",
+      "titulo": "Com você",
+      "tema": "partícula と",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-14-to.json",
+      "cena": "Dia de festival: todo mundo vai junto com alguém.",
+      "requer": "n5-13-de"
+    },
+    {
+      "id": "n5-15-adj-i",
+      "titulo": "Grande e pequeno",
+      "tema": "adjetivos い",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-15-adj-i.json",
+      "cena": "O pintor da vila quer descrever a paisagem com você.",
+      "requer": "n5-14-to"
+    },
+    {
+      "id": "n5-16-adj-na",
+      "titulo": "Bonito e famoso",
+      "tema": "adjetivos な",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n5-16-adj-na.json",
+      "cena": "Um guia turístico te leva pelos lugares mais famosos da cidade.",
+      "requer": "n5-15-adj-i"
+    },
+    {
+      "id": "n5-17-passado",
+      "titulo": "Ontem",
+      "tema": "passado",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n5-17-passado.json",
+      "cena": "Depois da viagem, você conta aos amigos como foi.",
+      "requer": "n5-16-adj-na"
+    },
+    {
+      "id": "n5-18-te-kudasai",
+      "titulo": "Por favor, faça",
+      "tema": "〜てください",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n5-18-te-kudasai.json",
+      "cena": "O mestre do dojo dá ordens gentis aos alunos novos.",
+      "requer": "n5-17-passado"
+    },
+    {
+      "id": "n5-19-teiru",
+      "titulo": "Profissões",
+      "tema": "〜ている",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n5-19-teiru.json",
+      "cena": "Você visita a cidade e vê todo mundo trabalhando. O que cada um faz?",
+      "requer": "n5-18-te-kudasai"
+    },
+    {
+      "id": "n5-20-tai",
+      "titulo": "Eu quero!",
+      "tema": "〜たい",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n5-20-tai.json",
+      "cena": "Com as moedas da jornada, você pensa no que quer fazer e comprar.",
+      "requer": "n5-19-teiru"
+    },
+    {
+      "id": "n5-21-kara-made",
+      "titulo": "De... até...",
+      "tema": "から・まで",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n5-21-kara-made.json",
+      "cena": "Você planeja a rota da próxima viagem: de onde sai, até onde vai, quanto tempo leva.",
+      "requer": "n5-20-tai"
+    },
+    {
+      "id": "n5-22-ne-yo",
+      "titulo": "Né? Viu!",
+      "tema": "ね・よ",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-22-ne-yo.json",
+      "cena": "Fim do N5! Você conversa com os amigos da vila como um nativo.",
+      "requer": "n5-21-kara-made"
     }
   ]
 }

@@ -1,0 +1,449 @@
+{
+  "id": "n5-18-te-kudasai",
+  "licoes": [
+    {
+      "id": "n5-18-te-kudasai-1",
+      "titulo": "Pedidos",
+      "vocab": [
+        "p18-kudasai",
+        "p18-mite",
+        "p18-kiite",
+        "p18-matte",
+        "p18-kite"
+      ],
+      "frases": [
+        "p18-frase-1",
+        "p18-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-18-te-kudasai-2",
+      "titulo": "No dojo",
+      "vocab": [
+        "p18-suwatte",
+        "p18-tatte",
+        "p18-haitte",
+        "p18-shizukanishite",
+        "p18-ganbatte"
+      ],
+      "frases": [
+        "p18-frase-3",
+        "p18-frase-7"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-18-te-kudasai-3",
+      "titulo": "Na aula",
+      "vocab": [
+        "p18-yonde",
+        "p18-kaite",
+        "p18-itte",
+        "p18-oshiete",
+        "p18-mouichido"
+      ],
+      "frases": [
+        "p18-frase-4",
+        "p18-frase-6",
+        "p18-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-18-te-kudasai-4",
+      "titulo": "Gentileza",
+      "vocab": [
+        "p18-yukkuri",
+        "p18-chotto",
+        "p18-hayaku",
+        "p18-kokoni",
+        "p18-douzo"
+      ],
+      "frases": [
+        "p18-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p18-kudasai",
+      "kana": "ください",
+      "romaji": "kudasai",
+      "pt": "por favor (faça)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "p18-mite",
+      "kana": "みて",
+      "romaji": "mite",
+      "pt": "olhe (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "p18-kiite",
+      "kana": "きいて",
+      "romaji": "kiite",
+      "pt": "escute (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "p18-matte",
+      "kana": "まって",
+      "romaji": "matte",
+      "pt": "espere (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "✋"
+    },
+    {
+      "id": "p18-kite",
+      "kana": "きて",
+      "romaji": "kite",
+      "pt": "venha (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p18-suwatte",
+      "kana": "すわって",
+      "romaji": "suwatte",
+      "pt": "sente-se (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "p18-tatte",
+      "kana": "たって",
+      "romaji": "tatte",
+      "pt": "levante-se (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "p18-haitte",
+      "kana": "はいって",
+      "romaji": "haitte",
+      "pt": "entre (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p18-shizukanishite",
+      "kana": "しずかにして",
+      "romaji": "shizukanishite",
+      "pt": "faça silêncio",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "p18-ganbatte",
+      "kana": "がんばって",
+      "romaji": "ganbatte",
+      "pt": "força! / esforce-se",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p18-yonde",
+      "kana": "よんで",
+      "romaji": "yonde",
+      "pt": "leia (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "p18-kaite",
+      "kana": "かいて",
+      "romaji": "kaite",
+      "pt": "escreva (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "p18-itte",
+      "kana": "いって",
+      "romaji": "itte",
+      "pt": "diga (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p18-oshiete",
+      "kana": "おしえて",
+      "romaji": "oshiete",
+      "pt": "ensine (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "p18-mouichido",
+      "kana": "もういちど",
+      "romaji": "mouichido",
+      "pt": "mais uma vez",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p18-yukkuri",
+      "kana": "ゆっくり",
+      "romaji": "yukkuri",
+      "pt": "devagar",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "id": "p18-chotto",
+      "kana": "ちょっと",
+      "romaji": "chotto",
+      "pt": "um pouco",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "🤏"
+    },
+    {
+      "id": "p18-hayaku",
+      "kana": "はやく",
+      "romaji": "hayaku",
+      "pt": "rápido / cedo",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "p18-kokoni",
+      "kana": "ここに",
+      "romaji": "kokoni",
+      "pt": "aqui (destino)",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "p18-douzo",
+      "kana": "どうぞ",
+      "romaji": "douzo",
+      "pt": "à vontade / por favor",
+      "nivel": "N5",
+      "tags": [
+        "n5-18-te-kudasai"
+      ],
+      "emoji": "👐"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p18-frase-1",
+      "template": "みて{0}。",
+      "furigana": "みて{0}。",
+      "resposta": "ください",
+      "opcoes": [
+        "ます",
+        "か",
+        "ください",
+        "です"
+      ],
+      "leituras": {},
+      "pt": "Olhe, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-kudasai"
+      ]
+    },
+    {
+      "id": "p18-frase-2",
+      "template": "ちょっと{0}ください。",
+      "furigana": "ちょっと{0}ください。",
+      "resposta": "まって",
+      "opcoes": [
+        "きいて",
+        "きて",
+        "まって",
+        "ください"
+      ],
+      "leituras": {},
+      "pt": "Espere um pouco, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-matte"
+      ]
+    },
+    {
+      "id": "p18-frase-3",
+      "template": "ここに{0}ください。",
+      "furigana": "ここに{0}ください。",
+      "resposta": "すわって",
+      "opcoes": [
+        "がんばって",
+        "すわって",
+        "はいって",
+        "しずかにして"
+      ],
+      "leituras": {},
+      "pt": "Sente-se aqui, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-suwatte"
+      ]
+    },
+    {
+      "id": "p18-frase-4",
+      "template": "もういちど{0}ください。",
+      "furigana": "もういちど{0}ください。",
+      "resposta": "いって",
+      "opcoes": [
+        "かいて",
+        "もういちど",
+        "おしえて",
+        "いって"
+      ],
+      "leituras": {},
+      "pt": "Diga mais uma vez, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-itte"
+      ]
+    },
+    {
+      "id": "p18-frase-5",
+      "template": "{0}はなしてください。",
+      "furigana": "{0}はなしてください。",
+      "resposta": "ゆっくり",
+      "opcoes": [
+        "ここに",
+        "ゆっくり",
+        "はやく",
+        "どうぞ"
+      ],
+      "leituras": {},
+      "pt": "Fale devagar, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-yukkuri"
+      ]
+    },
+    {
+      "id": "p18-frase-6",
+      "template": "なまえを{0}ください。",
+      "furigana": "なまえを{0}ください。",
+      "resposta": "かいて",
+      "opcoes": [
+        "かいて",
+        "おしえて",
+        "もういちど",
+        "よんで"
+      ],
+      "leituras": {},
+      "pt": "Escreva o nome, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-kaite"
+      ]
+    },
+    {
+      "id": "p18-frase-7",
+      "template": "どうぞ{0}ください。",
+      "furigana": "どうぞ{0}ください。",
+      "resposta": "はいって",
+      "opcoes": [
+        "はいって",
+        "たって",
+        "しずかにして",
+        "すわって"
+      ],
+      "leituras": {},
+      "pt": "Entre, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-haitte"
+      ]
+    },
+    {
+      "id": "p18-frase-8",
+      "template": "にほんごを{0}ください。",
+      "furigana": "にほんごを{0}ください。",
+      "resposta": "おしえて",
+      "opcoes": [
+        "おしえて",
+        "いって",
+        "もういちど",
+        "よんで"
+      ],
+      "leituras": {},
+      "pt": "Me ensine japonês, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p18-oshiete"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "O mestre do dojo dá ordens gentis aos alunos novos.",
+  "gramatica": {
+    "titulo": "〜てください",
+    "explicacao_pt": "Para pedir que alguém faça algo, use a forma て do verbo + ください: みてください (olhe, por favor). A forma て se monta a partir do ます: たべます → たべて, みます → みて, します → して, きます → きて. Verbos como かきます → かいて, よみます → よんで mudam um pouco; por enquanto, aprenda cada um como palavra.",
+    "exemplos": [
+      "p18-frase-1",
+      "p18-frase-2",
+      "p18-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/kudasai/"
+  }
+}

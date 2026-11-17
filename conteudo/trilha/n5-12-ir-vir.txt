@@ -1,0 +1,47 @@
+id: n5-12-ir-vir
+titulo: Vou e venho
+tema: いく・くる + へ/に
+cenario: estrada
+prefixo: p12
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/iku-kuru/
+cena: Você pega a estrada para visitar as vilas vizinhas.
+gramatica: いきます・きます・かえります + へ/に | Três verbos de movimento: いきます (ir), きます (vir) e かえります (voltar para casa). O destino leva へ (lê-se "e") ou に: がっこうへいきます (vou à escola). Para o meio de transporte, use で: バスでいきます.
+
+## Ir e vir
+田|た|arrozal|デン|た
+空|そら|céu|クウ|そら,から
+いきます|いきます|ir|🚶
+きます|きます|vir|👋
+かえります|かえります|voltar (para casa)|🏠
+
+## Para onde?
+へ|へ|para (destino)|➡️
+うみ|うみ|mar|🌊
+まち|まち|cidade|🏙️
+むら|むら|vila / aldeia|🏘️
+みせ|みせ|loja|🏪
+
+## Transportes
+バス|バス|ônibus|🚌
+でんしゃ|でんしゃ|trem|🚃
+じてんしゃ|じてんしゃ|bicicleta|🚲
+ひこうき|ひこうき|avião|✈️
+あるいて|あるいて|a pé|🚶
+
+## Quando vou?
+らいしゅう|らいしゅう|semana que vem|📆
+せんしゅう|せんしゅう|semana passada|🗓️
+こんしゅう|こんしゅう|esta semana|📅
+ひとりで|ひとりで|sozinho|🧍
+いっしょに|いっしょに|juntos|👫
+
+## frases
+がっこう{0}いきます。|へ|Vou para a escola.|を,も,の
+あした、うみへ{0}。|いきます|Amanhã vou ao mar.
+ともだちがうちへ{0}。|きます|Um amigo vem para minha casa.
+よじにうちへ{0}。|かえります|Volto para casa às quatro.
+{0}はきれいです。|田|O arrozal é bonito.
+{0}があおいです。|空|O céu está azul.
+{0}でまちへいきます。|バス|Vou à cidade de ônibus.
+ともだちと{0}いきます。|いっしょに|Vou junto com um amigo.

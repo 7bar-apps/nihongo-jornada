@@ -1,0 +1,480 @@
+{
+  "id": "n5-12-ir-vir",
+  "licoes": [
+    {
+      "id": "n5-12-ir-vir-1",
+      "titulo": "Ir e vir",
+      "vocab": [
+        "p12-ta",
+        "p12-sora",
+        "p12-ikimasu",
+        "p12-kimasu",
+        "p12-kaerimasu"
+      ],
+      "frases": [
+        "p12-frase-2",
+        "p12-frase-3",
+        "p12-frase-4",
+        "p12-frase-5",
+        "p12-frase-6"
+      ],
+      "kanji": [
+        "田",
+        "空"
+      ]
+    },
+    {
+      "id": "n5-12-ir-vir-2",
+      "titulo": "Para onde?",
+      "vocab": [
+        "p12-he",
+        "p12-umi",
+        "p12-machi",
+        "p12-mura",
+        "p12-mise"
+      ],
+      "frases": [
+        "p12-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-12-ir-vir-3",
+      "titulo": "Transportes",
+      "vocab": [
+        "p12-basu",
+        "p12-densha",
+        "p12-jitensha",
+        "p12-hikouki",
+        "p12-aruite"
+      ],
+      "frases": [
+        "p12-frase-7"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-12-ir-vir-4",
+      "titulo": "Quando vou?",
+      "vocab": [
+        "p12-raishuu",
+        "p12-senshuu",
+        "p12-konshuu",
+        "p12-hitoride",
+        "p12-isshoni"
+      ],
+      "frases": [
+        "p12-frase-8"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p12-ta",
+      "kanji": "田",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "arrozal",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ]
+    },
+    {
+      "id": "p12-sora",
+      "kanji": "空",
+      "kana": "そら",
+      "romaji": "sora",
+      "pt": "céu",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "onyomi": [
+        "クウ"
+      ],
+      "kunyomi": [
+        "そら",
+        "から"
+      ]
+    },
+    {
+      "id": "p12-ikimasu",
+      "kana": "いきます",
+      "romaji": "ikimasu",
+      "pt": "ir",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p12-kimasu",
+      "kana": "きます",
+      "romaji": "kimasu",
+      "pt": "vir",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p12-kaerimasu",
+      "kana": "かえります",
+      "romaji": "kaerimasu",
+      "pt": "voltar (para casa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "p12-he",
+      "kana": "へ",
+      "romaji": "he",
+      "pt": "para (destino)",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p12-umi",
+      "kana": "うみ",
+      "romaji": "umi",
+      "pt": "mar",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "p12-machi",
+      "kana": "まち",
+      "romaji": "machi",
+      "pt": "cidade",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🏙️"
+    },
+    {
+      "id": "p12-mura",
+      "kana": "むら",
+      "romaji": "mura",
+      "pt": "vila / aldeia",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🏘️"
+    },
+    {
+      "id": "p12-mise",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🏪"
+    },
+    {
+      "id": "p12-basu",
+      "kana": "バス",
+      "romaji": "basu",
+      "pt": "ônibus",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🚌"
+    },
+    {
+      "id": "p12-densha",
+      "kana": "でんしゃ",
+      "romaji": "densha",
+      "pt": "trem",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🚃"
+    },
+    {
+      "id": "p12-jitensha",
+      "kana": "じてんしゃ",
+      "romaji": "jitensha",
+      "pt": "bicicleta",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🚲"
+    },
+    {
+      "id": "p12-hikouki",
+      "kana": "ひこうき",
+      "romaji": "hikouki",
+      "pt": "avião",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "p12-aruite",
+      "kana": "あるいて",
+      "romaji": "aruite",
+      "pt": "a pé",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p12-raishuu",
+      "kana": "らいしゅう",
+      "romaji": "raishuu",
+      "pt": "semana que vem",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "p12-senshuu",
+      "kana": "せんしゅう",
+      "romaji": "senshuu",
+      "pt": "semana passada",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "p12-konshuu",
+      "kana": "こんしゅう",
+      "romaji": "konshuu",
+      "pt": "esta semana",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p12-hitoride",
+      "kana": "ひとりで",
+      "romaji": "hitoride",
+      "pt": "sozinho",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "p12-isshoni",
+      "kana": "いっしょに",
+      "romaji": "isshoni",
+      "pt": "juntos",
+      "nivel": "N5",
+      "tags": [
+        "n5-12-ir-vir"
+      ],
+      "emoji": "👫"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p12-frase-1",
+      "template": "がっこう{0}いきます。",
+      "furigana": "がっこう{0}いきます。",
+      "resposta": "へ",
+      "opcoes": [
+        "へ",
+        "も",
+        "を",
+        "の"
+      ],
+      "leituras": {},
+      "pt": "Vou para a escola.",
+      "nivel": "N5",
+      "usa": [
+        "p12-he"
+      ]
+    },
+    {
+      "id": "p12-frase-2",
+      "template": "あした、うみへ{0}。",
+      "furigana": "あした、うみへ{0}。",
+      "resposta": "いきます",
+      "opcoes": [
+        "かえります",
+        "田",
+        "空",
+        "いきます"
+      ],
+      "leituras": {
+        "田": "た",
+        "空": "そら"
+      },
+      "pt": "Amanhã vou ao mar.",
+      "nivel": "N5",
+      "usa": [
+        "p12-ikimasu"
+      ]
+    },
+    {
+      "id": "p12-frase-3",
+      "template": "ともだちがうちへ{0}。",
+      "furigana": "ともだちがうちへ{0}。",
+      "resposta": "きます",
+      "opcoes": [
+        "田",
+        "きます",
+        "かえります",
+        "空"
+      ],
+      "leituras": {
+        "田": "た",
+        "空": "そら"
+      },
+      "pt": "Um amigo vem para minha casa.",
+      "nivel": "N5",
+      "usa": [
+        "p12-kimasu"
+      ]
+    },
+    {
+      "id": "p12-frase-4",
+      "template": "よじにうちへ{0}。",
+      "furigana": "よじにうちへ{0}。",
+      "resposta": "かえります",
+      "opcoes": [
+        "田",
+        "きます",
+        "かえります",
+        "空"
+      ],
+      "leituras": {
+        "田": "た",
+        "空": "そら"
+      },
+      "pt": "Volto para casa às quatro.",
+      "nivel": "N5",
+      "usa": [
+        "p12-kaerimasu"
+      ]
+    },
+    {
+      "id": "p12-frase-5",
+      "template": "{0}はきれいです。",
+      "furigana": "{0}はきれいです。",
+      "resposta": "田",
+      "opcoes": [
+        "空",
+        "かえります",
+        "田",
+        "きます"
+      ],
+      "leituras": {
+        "空": "そら",
+        "田": "た"
+      },
+      "pt": "O arrozal é bonito.",
+      "nivel": "N5",
+      "usa": [
+        "p12-ta"
+      ]
+    },
+    {
+      "id": "p12-frase-6",
+      "template": "{0}があおいです。",
+      "furigana": "{0}があおいです。",
+      "resposta": "空",
+      "opcoes": [
+        "かえります",
+        "田",
+        "空",
+        "いきます"
+      ],
+      "leituras": {
+        "田": "た",
+        "空": "そら"
+      },
+      "pt": "O céu está azul.",
+      "nivel": "N5",
+      "usa": [
+        "p12-sora"
+      ]
+    },
+    {
+      "id": "p12-frase-7",
+      "template": "{0}でまちへいきます。",
+      "furigana": "{0}でまちへいきます。",
+      "resposta": "バス",
+      "opcoes": [
+        "でんしゃ",
+        "バス",
+        "じてんしゃ",
+        "ひこうき"
+      ],
+      "leituras": {},
+      "pt": "Vou à cidade de ônibus.",
+      "nivel": "N5",
+      "usa": [
+        "p12-basu"
+      ]
+    },
+    {
+      "id": "p12-frase-8",
+      "template": "ともだちと{0}いきます。",
+      "furigana": "ともだちと{0}いきます。",
+      "resposta": "いっしょに",
+      "opcoes": [
+        "こんしゅう",
+        "せんしゅう",
+        "ひとりで",
+        "いっしょに"
+      ],
+      "leituras": {},
+      "pt": "Vou junto com um amigo.",
+      "nivel": "N5",
+      "usa": [
+        "p12-isshoni"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você pega a estrada para visitar as vilas vizinhas.",
+  "gramatica": {
+    "titulo": "いきます・きます・かえります + へ/に",
+    "explicacao_pt": "Três verbos de movimento: いきます (ir), きます (vir) e かえります (voltar para casa). O destino leva へ (lê-se \"e\") ou に: がっこうへいきます (vou à escola). Para o meio de transporte, use で: バスでいきます.",
+    "exemplos": [
+      "p12-frase-1",
+      "p12-frase-2",
+      "p12-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/iku-kuru/"
+  }
+}

@@ -1,0 +1,47 @@
+id: n5-14-to
+titulo: Com você
+tema: partícula と
+cenario: vila
+prefixo: p14
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-to/
+cena: Dia de festival: todo mundo vai junto com alguém.
+gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista completa: パンとたまご (pão e ovo). Depois de uma pessoa, と é "com": ともだちとあそびます (brinco com um amigo). Para listas incompletas ("pão, ovo etc."), o japonês usa や, que veremos mais tarde.
+
+## E, com
+心|こころ|coração / mente|シン|こころ
+と|と|e / com|🤝
+まつり|まつり|festival|🏮
+はなび|はなび|fogos de artifício|🎆
+ゆかた|ゆかた|yukata (quimono leve)|👘
+
+## No festival
+おどります|おどります|dançar|💃
+うたいます|うたいます|cantar|🎤
+あいます|あいます|encontrar (alguém)|🫂
+とります|とります|tirar (foto) / pegar|📸
+たのしい|たのしい|divertido|😄
+
+## Pessoas
+かれし|かれし|namorado|💑
+かのじょ|かのじょ|namorada / ela|💏
+クラスメート|クラスメート|colega de classe|🧑‍🤝‍🧑
+となりのひと|となりのひと|vizinho|🏡
+みんな|みんな|todo mundo|👥
+
+## Comidas de festa
+やきそば|やきそば|yakisoba|🍜
+たこやき|たこやき|takoyaki|🐙
+わたあめ|わたあめ|algodão-doce|🍭
+かきごおり|かきごおり|raspadinha de gelo|🍧
+ジュース|ジュース|suco|🧃
+
+## frases
+パン{0}たまごをたべます。|と|Como pão e ovo.|を,で,に
+ともだちと{0}へいきます。|まつり|Vou ao festival com um amigo.
+みんなと{0}。|おどります|Danço com todo mundo.
+{0}とはなびをみます。|かのじょ|Vejo os fogos com a namorada.
+{0}をこめてつくります。|心|Faço com todo o coração.
+まつりはとても{0}です。|たのしい|O festival é muito divertido.
+{0}とたこやきをかいます。|やきそば|Compro yakisoba e takoyaki.
+えきでクラスメートと{0}。|あいます|Encontro um colega na estação.

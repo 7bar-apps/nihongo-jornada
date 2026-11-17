@@ -1,0 +1,47 @@
+id: n5-18-te-kudasai
+titulo: Por favor, faça
+tema: 〜てください
+cenario: dojo
+prefixo: p18
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/kudasai/
+cena: O mestre do dojo dá ordens gentis aos alunos novos.
+gramatica: 〜てください | Para pedir que alguém faça algo, use a forma て do verbo + ください: みてください (olhe, por favor). A forma て se monta a partir do ます: たべます → たべて, みます → みて, します → して, きます → きて. Verbos como かきます → かいて, よみます → よんで mudam um pouco; por enquanto, aprenda cada um como palavra.
+
+## Pedidos
+ください|ください|por favor (faça)|🙏
+みて|みて|olhe (forma て)|👀
+きいて|きいて|escute (forma て)|👂
+まって|まって|espere (forma て)|✋
+きて|きて|venha (forma て)|👋
+
+## No dojo
+すわって|すわって|sente-se (forma て)|🪑
+たって|たって|levante-se (forma て)|🧍
+はいって|はいって|entre (forma て)|🚪
+しずかにして|しずかにして|faça silêncio|🤫
+がんばって|がんばって|força! / esforce-se|💪
+
+## Na aula
+よんで|よんで|leia (forma て)|📖
+かいて|かいて|escreva (forma て)|✍️
+いって|いって|diga (forma て)|🗣️
+おしえて|おしえて|ensine (forma て)|🧑‍🏫
+もういちど|もういちど|mais uma vez|🔁
+
+## Gentileza
+ゆっくり|ゆっくり|devagar|🐢
+ちょっと|ちょっと|um pouco|🤏
+はやく|はやく|rápido / cedo|⚡
+ここに|ここに|aqui (destino)|👇
+どうぞ|どうぞ|à vontade / por favor|👐
+
+## frases
+みて{0}。|ください|Olhe, por favor.|です,ます,か
+ちょっと{0}ください。|まって|Espere um pouco, por favor.
+ここに{0}ください。|すわって|Sente-se aqui, por favor.
+もういちど{0}ください。|いって|Diga mais uma vez, por favor.
+{0}はなしてください。|ゆっくり|Fale devagar, por favor.
+なまえを{0}ください。|かいて|Escreva o nome, por favor.
+どうぞ{0}ください。|はいって|Entre, por favor.
+にほんごを{0}ください。|おしえて|Me ensine japonês, por favor.
