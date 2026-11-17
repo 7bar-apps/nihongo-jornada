@@ -1,0 +1,509 @@
+{
+  "id": "n4-05-ikou",
+  "licoes": [
+    {
+      "id": "n4-05-ikou-1",
+      "titulo": "Festas e eventos",
+      "vocab": [
+        "q05-zoku",
+        "q05-i",
+        "q05-oshougatsu",
+        "q05-hanabi",
+        "q05-bonodori",
+        "q05-tanabata"
+      ],
+      "frases": [
+        "q05-frase-1",
+        "q05-frase-5"
+      ],
+      "kanji": [
+        "族",
+        "医"
+      ]
+    },
+    {
+      "id": "n4-05-ikou-2",
+      "titulo": "Festas e eventos (2)",
+      "vocab": [
+        "q05-sama",
+        "q05-shi",
+        "q05-seijinshiki",
+        "q05-sotsugyoushiki",
+        "q05-nyuugakushiki",
+        "q05-kaijou"
+      ],
+      "frases": [
+        "q05-frase-2",
+        "q05-frase-6"
+      ],
+      "kanji": [
+        "様",
+        "士"
+      ]
+    },
+    {
+      "id": "n4-05-ikou-3",
+      "titulo": "Festas e eventos (3)",
+      "vocab": [
+        "q05-shi2",
+        "q05-hajimeru",
+        "q05-gyouji",
+        "q05-kyuujitsu",
+        "q05-nomikai",
+        "q05-kanpai"
+      ],
+      "frases": [
+        "q05-frase-3"
+      ],
+      "kanji": [
+        "仕",
+        "始"
+      ]
+    },
+    {
+      "id": "n4-05-ikou-4",
+      "titulo": "Na festa",
+      "vocab": [
+        "q05-owaru",
+        "q05-tsukau",
+        "q05-yatai",
+        "q05-yukata",
+        "q05-chouchin",
+        "q05-taiko"
+      ],
+      "frases": [
+        "q05-frase-4"
+      ],
+      "kanji": [
+        "終",
+        "使"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q05-zoku",
+      "kanji": "族",
+      "kana": "ぞく",
+      "romaji": "zoku",
+      "pt": "clã / família",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "ゾク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q05-i",
+      "kanji": "医",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "medicina",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q05-oshougatsu",
+      "kanji": "お正月",
+      "kana": "おしょうがつ",
+      "romaji": "oshougatsu",
+      "pt": "Ano-Novo",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🎍"
+    },
+    {
+      "id": "q05-hanabi",
+      "kanji": "花火",
+      "kana": "はなび",
+      "romaji": "hanabi",
+      "pt": "fogos de artifício",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🎆"
+    },
+    {
+      "id": "q05-bonodori",
+      "kanji": "盆踊り",
+      "kana": "ぼんおどり",
+      "romaji": "bonodori",
+      "pt": "dança do Obon",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-tanabata",
+      "kanji": "七夕",
+      "kana": "たなばた",
+      "romaji": "tanabata",
+      "pt": "Tanabata",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🎋"
+    },
+    {
+      "id": "q05-sama",
+      "kanji": "様",
+      "kana": "さま",
+      "romaji": "sama",
+      "pt": "senhor(a) / modo",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "さま"
+      ]
+    },
+    {
+      "id": "q05-shi",
+      "kanji": "士",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "samurai / profissional",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q05-seijinshiki",
+      "kanji": "成人式",
+      "kana": "せいじんしき",
+      "romaji": "seijinshiki",
+      "pt": "cerimônia da maioridade",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-sotsugyoushiki",
+      "kanji": "卒業式",
+      "kana": "そつぎょうしき",
+      "romaji": "sotsugyoushiki",
+      "pt": "formatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "q05-nyuugakushiki",
+      "kanji": "入学式",
+      "kana": "にゅうがくしき",
+      "romaji": "nyuugakushiki",
+      "pt": "cerimônia de ingresso",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-kaijou",
+      "kanji": "会場",
+      "kana": "かいじょう",
+      "romaji": "kaijou",
+      "pt": "local do evento",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-shi2",
+      "kanji": "仕",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "servir",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "シ",
+        "ジ"
+      ],
+      "kunyomi": [
+        "つか"
+      ]
+    },
+    {
+      "id": "q05-hajimeru",
+      "kanji": "始",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "はじ"
+      ]
+    },
+    {
+      "id": "q05-gyouji",
+      "kanji": "行事",
+      "kana": "ぎょうじ",
+      "romaji": "gyouji",
+      "pt": "evento / cerimônia",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-kyuujitsu",
+      "kanji": "休日",
+      "kana": "きゅうじつ",
+      "romaji": "kyuujitsu",
+      "pt": "feriado",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-nomikai",
+      "kanji": "飲み会",
+      "kana": "のみかい",
+      "romaji": "nomikai",
+      "pt": "happy hour / bebedeira",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-kanpai",
+      "kanji": "乾杯",
+      "kana": "かんぱい",
+      "romaji": "kanpai",
+      "pt": "brinde",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🥂"
+    },
+    {
+      "id": "q05-owaru",
+      "kanji": "終",
+      "kana": "おわる",
+      "romaji": "owaru",
+      "pt": "terminar",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "お"
+      ]
+    },
+    {
+      "id": "q05-tsukau",
+      "kanji": "使",
+      "kana": "つかう",
+      "romaji": "tsukau",
+      "pt": "usar",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "つか"
+      ]
+    },
+    {
+      "id": "q05-yatai",
+      "kanji": "屋台",
+      "kana": "やたい",
+      "romaji": "yatai",
+      "pt": "barraca de comida",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-yukata",
+      "kanji": "浴衣",
+      "kana": "ゆかた",
+      "romaji": "yukata",
+      "pt": "yukata",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ]
+    },
+    {
+      "id": "q05-chouchin",
+      "kanji": "提灯",
+      "kana": "ちょうちん",
+      "romaji": "chouchin",
+      "pt": "lanterna de papel",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🏮"
+    },
+    {
+      "id": "q05-taiko",
+      "kanji": "太鼓",
+      "kana": "たいこ",
+      "romaji": "taiko",
+      "pt": "tambor japonês",
+      "nivel": "N4",
+      "tags": [
+        "n4-05-ikou"
+      ],
+      "emoji": "🥁"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q05-frase-1",
+      "template": "いっしょに行{0}！",
+      "furigana": "いっしょに行（い）{0}！",
+      "resposta": "こう",
+      "opcoes": [
+        "く",
+        "こう",
+        "かない",
+        "って"
+      ],
+      "leituras": {},
+      "pt": "Vamos juntos!",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q05-frase-2",
+      "template": "ごはんを食べ{0}。",
+      "furigana": "ごはんを食（た）べ{0}。",
+      "resposta": "よう",
+      "opcoes": [
+        "よう",
+        "る",
+        "ない",
+        "て"
+      ],
+      "leituras": {},
+      "pt": "Vamos comer.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q05-frase-3",
+      "template": "ちょっと休{0}か。",
+      "furigana": "ちょっと休（やす）{0}か。",
+      "resposta": "もう",
+      "opcoes": [
+        "んで",
+        "む",
+        "もう",
+        "まない"
+      ],
+      "leituras": {},
+      "pt": "Vamos descansar um pouco?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q05-frase-4",
+      "template": "夏休みに旅行し{0}と思う。",
+      "furigana": "夏休（なつやす）みに旅行（りょこう）し{0}と思（おも）う。",
+      "resposta": "よう",
+      "opcoes": [
+        "た",
+        "ない",
+        "て",
+        "よう"
+      ],
+      "leituras": {},
+      "pt": "Penso em viajar nas férias de verão.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q05-frase-5",
+      "template": "いっしょに歌い{0}。",
+      "furigana": "いっしょに歌（うた）い{0}。",
+      "resposta": "ましょう",
+      "opcoes": [
+        "ません",
+        "ましょう",
+        "ました",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Vamos cantar juntos.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q05-frase-6",
+      "template": "お祭りの準備を{0}。",
+      "furigana": "お祭（まつ）りの準備（じゅんび）を{0}。",
+      "resposta": "しよう",
+      "opcoes": [
+        "して",
+        "しない",
+        "する",
+        "しよう"
+      ],
+      "leituras": {},
+      "pt": "Vamos preparar o festival.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "A vila prepara o festival de verão. Vamos ajudar!",
+  "gramatica": {
+    "titulo": "Forma volitiva",
+    "explicacao_pt": "É o \"vamos\" informal. Grupo 2: る → よう (食べよう). Grupo 1: -u → -oう (行く → 行こう, 飲む → 飲もう). する → しよう, 来る → こよう. Com と思う vira intenção: 行こうと思う (penso em ir). A forma educada é ましょう.",
+    "exemplos": [
+      "q05-frase-1",
+      "q05-frase-2",
+      "q05-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-volitional-form-you/"
+  }
+}

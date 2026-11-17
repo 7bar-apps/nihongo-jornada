@@ -1,0 +1,511 @@
+{
+  "id": "n4-16-kamo",
+  "licoes": [
+    {
+      "id": "n4-16-kamo-1",
+      "titulo": "Emoções",
+      "vocab": [
+        "q16-kangaeru",
+        "q16-shiru",
+        "q16-kimochi",
+        "q16-kokoro",
+        "q16-ai",
+        "q16-yume"
+      ],
+      "frases": [
+        "q16-frase-1",
+        "q16-frase-5"
+      ],
+      "kanji": [
+        "考",
+        "知"
+      ]
+    },
+    {
+      "id": "n4-16-kamo-2",
+      "titulo": "Emoções (2)",
+      "vocab": [
+        "q16-omou",
+        "q16-kei",
+        "q16-kibou",
+        "q16-kyoumi",
+        "q16-shinpai",
+        "q16-anzen"
+      ],
+      "frases": [
+        "q16-frase-2",
+        "q16-frase-6"
+      ],
+      "kanji": [
+        "思",
+        "計"
+      ]
+    },
+    {
+      "id": "n4-16-kamo-3",
+      "titulo": "Emoções (3)",
+      "vocab": [
+        "q16-ga",
+        "q16-utsusu",
+        "q16-hazukashii",
+        "q16-sabishii",
+        "q16-ureshii",
+        "q16-kanashii"
+      ],
+      "frases": [
+        "q16-frase-3"
+      ],
+      "kanji": [
+        "画",
+        "写"
+      ]
+    },
+    {
+      "id": "n4-16-kamo-4",
+      "titulo": "Adjetivos de sentimento",
+      "vocab": [
+        "q16-ma",
+        "q16-ei",
+        "q16-kowai",
+        "q16-mezurashii",
+        "q16-natsukashii",
+        "q16-yasashii"
+      ],
+      "frases": [
+        "q16-frase-4"
+      ],
+      "kanji": [
+        "真",
+        "映"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q16-kangaeru",
+      "kanji": "考",
+      "kana": "かんがえる",
+      "romaji": "kangaeru",
+      "pt": "pensar",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが"
+      ]
+    },
+    {
+      "id": "q16-shiru",
+      "kanji": "知",
+      "kana": "しる",
+      "romaji": "shiru",
+      "pt": "saber",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "し"
+      ]
+    },
+    {
+      "id": "q16-kimochi",
+      "kanji": "気持ち",
+      "kana": "きもち",
+      "romaji": "kimochi",
+      "pt": "sentimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "emoji": "💗"
+    },
+    {
+      "id": "q16-kokoro",
+      "kanji": "心",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração / mente",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-ai",
+      "kanji": "愛",
+      "kana": "あい",
+      "romaji": "ai",
+      "pt": "amor",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-yume",
+      "kanji": "夢",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-omou",
+      "kanji": "思",
+      "kana": "おもう",
+      "romaji": "omou",
+      "pt": "pensar / achar",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "おも"
+      ]
+    },
+    {
+      "id": "q16-kei",
+      "kanji": "計",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "medir / plano",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "はか"
+      ]
+    },
+    {
+      "id": "q16-kibou",
+      "kanji": "希望",
+      "kana": "きぼう",
+      "romaji": "kibou",
+      "pt": "esperança",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-kyoumi",
+      "kanji": "興味",
+      "kana": "きょうみ",
+      "romaji": "kyoumi",
+      "pt": "interesse",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-shinpai",
+      "kanji": "心配",
+      "kana": "しんぱい",
+      "romaji": "shinpai",
+      "pt": "preocupação",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-anzen",
+      "kanji": "安全",
+      "kana": "あんぜん",
+      "romaji": "anzen",
+      "pt": "segurança",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-ga",
+      "kanji": "画",
+      "kana": "が",
+      "romaji": "ga",
+      "pt": "imagem / plano",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "ガ",
+        "カク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q16-utsusu",
+      "kanji": "写",
+      "kana": "うつす",
+      "romaji": "utsusu",
+      "pt": "copiar / fotografar",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "うつ"
+      ]
+    },
+    {
+      "id": "q16-hazukashii",
+      "kanji": "恥ずかしい",
+      "kana": "はずかしい",
+      "romaji": "hazukashii",
+      "pt": "envergonhado",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-sabishii",
+      "kanji": "寂しい",
+      "kana": "さびしい",
+      "romaji": "sabishii",
+      "pt": "solitário",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "q16-ureshii",
+      "kanji": "嬉しい",
+      "kana": "うれしい",
+      "romaji": "ureshii",
+      "pt": "feliz",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "q16-kanashii",
+      "kanji": "悲しい",
+      "kana": "かなしい",
+      "romaji": "kanashii",
+      "pt": "triste",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-ma",
+      "kanji": "真",
+      "kana": "ま",
+      "romaji": "ma",
+      "pt": "verdade",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ま"
+      ]
+    },
+    {
+      "id": "q16-ei",
+      "kanji": "映",
+      "kana": "えい",
+      "romaji": "ei",
+      "pt": "projetar / refletir",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "うつ",
+        "は"
+      ]
+    },
+    {
+      "id": "q16-kowai",
+      "kanji": "怖い",
+      "kana": "こわい",
+      "romaji": "kowai",
+      "pt": "com medo / assustador",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ],
+      "emoji": "😱"
+    },
+    {
+      "id": "q16-mezurashii",
+      "kanji": "珍しい",
+      "kana": "めずらしい",
+      "romaji": "mezurashii",
+      "pt": "raro",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-natsukashii",
+      "kanji": "懐かしい",
+      "kana": "なつかしい",
+      "romaji": "natsukashii",
+      "pt": "nostálgico",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    },
+    {
+      "id": "q16-yasashii",
+      "kanji": "優しい",
+      "kana": "やさしい",
+      "romaji": "yasashii",
+      "pt": "gentil",
+      "nivel": "N4",
+      "tags": [
+        "n4-16-kamo"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q16-frase-1",
+      "template": "明日は雨が降る{0}。",
+      "furigana": "明日（あした）は雨（あめ）が降（ふ）る{0}。",
+      "resposta": "かもしれない",
+      "opcoes": [
+        "かもしれない",
+        "つもり",
+        "ことがある",
+        "そう"
+      ],
+      "leituras": {},
+      "pt": "Talvez chova amanhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q16-frase-2",
+      "template": "試験は難しい{0}。",
+      "furigana": "試験（しけん）は難（むずか）しい{0}。",
+      "resposta": "かもしれません",
+      "opcoes": [
+        "ことがあります",
+        "かもしれません",
+        "つもりです",
+        "ながら"
+      ],
+      "leituras": {},
+      "pt": "A prova talvez seja difícil.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q16-frase-3",
+      "template": "あの人は先生{0}。",
+      "furigana": "あの人（ひと）は先生（せんせい）{0}。",
+      "resposta": "かもしれない",
+      "opcoes": [
+        "すぎる",
+        "かもしれない",
+        "ながら",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Talvez aquela pessoa seja professora.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q16-frase-4",
+      "template": "かぎをなくした{0}。",
+      "furigana": "かぎをなくした{0}。",
+      "resposta": "かもしれない",
+      "opcoes": [
+        "すぎる",
+        "ながら",
+        "つもり",
+        "かもしれない"
+      ],
+      "leituras": {},
+      "pt": "Talvez eu tenha perdido a chave.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q16-frase-5",
+      "template": "彼は来ない{0}。",
+      "furigana": "彼（かれ）は来（こ）ない{0}。",
+      "resposta": "かもしれない",
+      "opcoes": [
+        "ながら",
+        "すぎる",
+        "かもしれない",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Talvez ele não venha.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q16-frase-6",
+      "template": "少しさびしい{0}。",
+      "furigana": "少（すこ）しさびしい{0}。",
+      "resposta": "かもしれない",
+      "opcoes": [
+        "つもり",
+        "すぎる",
+        "ながら",
+        "かもしれない"
+      ],
+      "leituras": {},
+      "pt": "Talvez eu esteja um pouco solitário.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você está nervoso com a prova: talvez dê certo, talvez não...",
+  "gramatica": {
+    "titulo": "かもしれない = \"talvez\"",
+    "explicacao_pt": "Vai depois da forma simples: 雨が降るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気かもしれない. Educado: かもしれません. Indica uns 50% de certeza.",
+    "exemplos": [
+      "q16-frase-1",
+      "q16-frase-2",
+      "q16-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/kamoshirenai/"
+  }
+}

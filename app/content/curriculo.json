@@ -237,6 +237,206 @@
       "arquivo": "mod-n5-22-ne-yo.json",
       "cena": "Fim do N5! Você conversa com os amigos da vila como um nativo.",
       "requer": "n5-21-kara-made"
+    },
+    {
+      "id": "n4-01-nai",
+      "titulo": "Não faço",
+      "tema": "forma ない",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-01-nai.json",
+      "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
+      "requer": "n5-22-ne-yo"
+    },
+    {
+      "id": "n4-02-ta",
+      "titulo": "Eu fiz",
+      "tema": "forma た",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-02-ta.json",
+      "cena": "Voltando de viagem, você conta para um amigo, sem formalidade, o que fez.",
+      "requer": "n4-01-nai"
+    },
+    {
+      "id": "n4-03-jisho",
+      "titulo": "Forma de dicionário",
+      "tema": "forma de dicionário",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-03-jisho.json",
+      "cena": "Em casa, a família conversa à vontade: nada de ます entre parentes.",
+      "requer": "n4-02-ta"
+    },
+    {
+      "id": "n4-04-kanou",
+      "titulo": "Eu consigo",
+      "tema": "forma potencial",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n4-04-kanou.json",
+      "cena": "No torneio do dojo, cada um diz o que consegue fazer.",
+      "requer": "n4-03-jisho"
+    },
+    {
+      "id": "n4-05-ikou",
+      "titulo": "Vamos!",
+      "tema": "forma volitiva",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-05-ikou.json",
+      "cena": "A vila prepara o festival de verão. Vamos ajudar!",
+      "requer": "n4-04-kanou"
+    },
+    {
+      "id": "n4-06-ba",
+      "titulo": "Se...",
+      "tema": "condicional ば",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n4-06-ba.json",
+      "cena": "O fazendeiro olha o céu: se chover, o arroz cresce.",
+      "requer": "n4-05-ikou"
+    },
+    {
+      "id": "n4-07-tara",
+      "titulo": "Quando / Se",
+      "tema": "たら e なら",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-07-tara.json",
+      "cena": "No mercado, você negocia: se baixar o preço, você leva.",
+      "requer": "n4-06-ba"
+    },
+    {
+      "id": "n4-08-ukemi",
+      "titulo": "Fui...",
+      "tema": "forma passiva",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-08-ukemi.json",
+      "cena": "O jornal da cidade só traz notícias em que alguém \"foi\" alguma coisa.",
+      "requer": "n4-07-tara"
+    },
+    {
+      "id": "n4-09-shieki",
+      "titulo": "Fazer fazer",
+      "tema": "forma causativa",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n4-09-shieki.json",
+      "cena": "Na escola, o professor faz os alunos estudarem... e deixa eles brincarem também.",
+      "requer": "n4-08-ukemi"
+    },
+    {
+      "id": "n4-10-temiru",
+      "titulo": "Vou experimentar",
+      "tema": "てみる e ておく",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-10-temiru.json",
+      "cena": "A cozinheira da vila te deixa provar tudo e preparar o jantar com antecedência.",
+      "requer": "n4-09-shieki"
+    },
+    {
+      "id": "n4-11-nagara",
+      "titulo": "Ao mesmo tempo",
+      "tema": "ながら",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-11-nagara.json",
+      "cena": "Na cidade moderna, todo mundo faz duas coisas ao mesmo tempo.",
+      "requer": "n4-10-temiru"
+    },
+    {
+      "id": "n4-12-sou",
+      "titulo": "Parece que...",
+      "tema": "そう (aparência)",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-12-sou.json",
+      "cena": "Na feira, tudo PARECE gostoso. Será que é mesmo?",
+      "requer": "n4-11-nagara"
+    },
+    {
+      "id": "n4-13-tsumori",
+      "titulo": "Pretendo...",
+      "tema": "つもり",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-13-tsumori.json",
+      "cena": "Primeiro dia no emprego novo: o chefe pergunta seus planos.",
+      "requer": "n4-12-sou"
+    },
+    {
+      "id": "n4-14-ageru",
+      "titulo": "Dar e receber",
+      "tema": "あげる・くれる・もらう",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-14-ageru.json",
+      "cena": "Aniversário na vila: quem dá o quê para quem?",
+      "requer": "n4-13-tsumori"
+    },
+    {
+      "id": "n4-15-sugiru",
+      "titulo": "Demais",
+      "tema": "すぎる e やすい・にくい",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-15-sugiru.json",
+      "cena": "No posto de saúde, o médico avisa: você está exagerando!",
+      "requer": "n4-14-ageru"
+    },
+    {
+      "id": "n4-16-kamo",
+      "titulo": "Talvez",
+      "tema": "かもしれない",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-16-kamo.json",
+      "cena": "Você está nervoso com a prova: talvez dê certo, talvez não...",
+      "requer": "n4-15-sugiru"
+    },
+    {
+      "id": "n4-17-toki",
+      "titulo": "Quando eu...",
+      "tema": "とき e ことがある",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-17-toki.json",
+      "cena": "Você lembra das vezes em que se perdeu na cidade grande.",
+      "requer": "n4-16-kamo"
+    },
+    {
+      "id": "n4-18-node",
+      "titulo": "Porque... mas...",
+      "tema": "ので・のに・けど",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-18-node.json",
+      "cena": "Você precisa recusar um convite com educação, explicando o porquê.",
+      "requer": "n4-17-toki"
+    },
+    {
+      "id": "n4-19-naru",
+      "titulo": "Tornar-se",
+      "tema": "なる e し",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n4-19-naru.json",
+      "cena": "No ateliê, a argila vira vaso, e você vira artista.",
+      "requer": "n4-18-node"
+    },
+    {
+      "id": "n4-20-mada",
+      "titulo": "Já e ainda",
+      "tema": "もう・まだ",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-20-mada.json",
+      "cena": "Última estação do N4! Você já chegou ou ainda está a caminho?",
+      "requer": "n4-19-naru"
     }
   ]
 }

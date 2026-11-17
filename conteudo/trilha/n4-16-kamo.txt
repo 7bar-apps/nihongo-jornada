@@ -1,0 +1,49 @@
+id: n4-16-kamo
+titulo: Talvez
+tema: かもしれない
+cenario: vila
+prefixo: q16
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/kamoshirenai/
+cena: Você está nervoso com a prova: talvez dê certo, talvez não...
+gramatica: かもしれない = "talvez" | Vai depois da forma simples: 雨が降るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気かもしれない. Educado: かもしれません. Indica uns 50% de certeza.
+
+## Emoções
+考|かんがえる|pensar|コウ|かんが
+知|しる|saber|チ|し
+気持ち|きもち|sentimento|💗
+心|こころ|coração / mente
+愛|あい|amor
+夢|ゆめ|sonho
+
+## Emoções (2)
+思|おもう|pensar / achar|シ|おも
+計|けい|medir / plano|ケイ|はか
+希望|きぼう|esperança
+興味|きょうみ|interesse
+心配|しんぱい|preocupação
+安全|あんぜん|segurança
+
+## Emoções (3)
+画|が|imagem / plano|ガ,カク|
+写|うつす|copiar / fotografar|シャ|うつ
+恥ずかしい|はずかしい|envergonhado
+寂しい|さびしい|solitário|😢
+嬉しい|うれしい|feliz|😊
+悲しい|かなしい|triste
+
+## Adjetivos de sentimento
+真|ま|verdade|シン|ま
+映|えい|projetar / refletir|エイ|うつ,は
+怖い|こわい|com medo / assustador|😱
+珍しい|めずらしい|raro
+懐かしい|なつかしい|nostálgico
+優しい|やさしい|gentil
+
+## frases
+明日（あした）は雨（あめ）が降（ふ）る{0}。|かもしれない|Talvez chova amanhã.|つもり,ことがある,そう
+試験（しけん）は難（むずか）しい{0}。|かもしれません|A prova talvez seja difícil.|つもりです,ことがあります,ながら
+あの人（ひと）は先生（せんせい）{0}。|かもしれない|Talvez aquela pessoa seja professora.|つもり,ながら,すぎる
+かぎをなくした{0}。|かもしれない|Talvez eu tenha perdido a chave.|つもり,ながら,すぎる
+彼（かれ）は来（こ）ない{0}。|かもしれない|Talvez ele não venha.|つもり,ながら,すぎる
+少（すこ）しさびしい{0}。|かもしれない|Talvez eu esteja um pouco solitário.|つもり,ながら,すぎる

@@ -1,0 +1,511 @@
+{
+  "id": "n4-08-ukemi",
+  "licoes": [
+    {
+      "id": "n4-08-ukemi-1",
+      "titulo": "Notícias",
+      "vocab": [
+        "q08-haru",
+        "q08-natsu",
+        "q08-shinbun",
+        "q08-kiji",
+        "q08-jiken",
+        "q08-hannin"
+      ],
+      "frases": [
+        "q08-frase-1",
+        "q08-frase-5"
+      ],
+      "kanji": [
+        "春",
+        "夏"
+      ]
+    },
+    {
+      "id": "n4-08-ukemi-2",
+      "titulo": "Notícias (2)",
+      "vocab": [
+        "q08-aki",
+        "q08-fuyu",
+        "q08-dorobou",
+        "q08-seiji",
+        "q08-keizai",
+        "q08-shakai"
+      ],
+      "frases": [
+        "q08-frase-2",
+        "q08-frase-6"
+      ],
+      "kanji": [
+        "秋",
+        "冬"
+      ]
+    },
+    {
+      "id": "n4-08-ukemi-3",
+      "titulo": "Notícias (3)",
+      "vocab": [
+        "q08-asa",
+        "q08-hiru",
+        "q08-sekai",
+        "q08-jinkou",
+        "q08-genin",
+        "q08-kekka"
+      ],
+      "frases": [
+        "q08-frase-3"
+      ],
+      "kanji": [
+        "朝",
+        "昼"
+      ]
+    },
+    {
+      "id": "n4-08-ukemi-4",
+      "titulo": "Fatos",
+      "vocab": [
+        "q08-yuu",
+        "q08-yoru",
+        "q08-riyuu",
+        "q08-chousa",
+        "q08-happyou",
+        "q08-iken"
+      ],
+      "frases": [
+        "q08-frase-4"
+      ],
+      "kanji": [
+        "夕",
+        "夜"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q08-haru",
+      "kanji": "春",
+      "kana": "はる",
+      "romaji": "haru",
+      "pt": "primavera",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "シュン"
+      ],
+      "kunyomi": [
+        "はる"
+      ]
+    },
+    {
+      "id": "q08-natsu",
+      "kanji": "夏",
+      "kana": "なつ",
+      "romaji": "natsu",
+      "pt": "verão",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "なつ"
+      ]
+    },
+    {
+      "id": "q08-shinbun",
+      "kanji": "新聞",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "pt": "jornal",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "q08-kiji",
+      "kanji": "記事",
+      "kana": "きじ",
+      "romaji": "kiji",
+      "pt": "artigo / matéria",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-jiken",
+      "kanji": "事件",
+      "kana": "じけん",
+      "romaji": "jiken",
+      "pt": "incidente / caso",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-hannin",
+      "kanji": "犯人",
+      "kana": "はんにん",
+      "romaji": "hannin",
+      "pt": "criminoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-aki",
+      "kanji": "秋",
+      "kana": "あき",
+      "romaji": "aki",
+      "pt": "outono",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あき"
+      ]
+    },
+    {
+      "id": "q08-fuyu",
+      "kanji": "冬",
+      "kana": "ふゆ",
+      "romaji": "fuyu",
+      "pt": "inverno",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ふゆ"
+      ]
+    },
+    {
+      "id": "q08-dorobou",
+      "kanji": "泥棒",
+      "kana": "どろぼう",
+      "romaji": "dorobou",
+      "pt": "ladrão",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-seiji",
+      "kanji": "政治",
+      "kana": "せいじ",
+      "romaji": "seiji",
+      "pt": "política",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-keizai",
+      "kanji": "経済",
+      "kana": "けいざい",
+      "romaji": "keizai",
+      "pt": "economia",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-shakai",
+      "kanji": "社会",
+      "kana": "しゃかい",
+      "romaji": "shakai",
+      "pt": "sociedade",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-asa",
+      "kanji": "朝",
+      "kana": "あさ",
+      "romaji": "asa",
+      "pt": "manhã",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "あさ"
+      ]
+    },
+    {
+      "id": "q08-hiru",
+      "kanji": "昼",
+      "kana": "ひる",
+      "romaji": "hiru",
+      "pt": "meio-dia / dia",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "ひる"
+      ]
+    },
+    {
+      "id": "q08-sekai",
+      "kanji": "世界",
+      "kana": "せかい",
+      "romaji": "sekai",
+      "pt": "mundo",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": "q08-jinkou",
+      "kanji": "人口",
+      "kana": "じんこう",
+      "romaji": "jinkou",
+      "pt": "população",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-genin",
+      "kanji": "原因",
+      "kana": "げんいん",
+      "romaji": "genin",
+      "pt": "causa",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-kekka",
+      "kanji": "結果",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-yuu",
+      "kanji": "夕",
+      "kana": "ゆう",
+      "romaji": "yuu",
+      "pt": "tarde / entardecer",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "ゆう"
+      ]
+    },
+    {
+      "id": "q08-yoru",
+      "kanji": "夜",
+      "kana": "よる",
+      "romaji": "yoru",
+      "pt": "noite",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ],
+      "onyomi": [
+        "ヤ"
+      ],
+      "kunyomi": [
+        "よる",
+        "よ"
+      ]
+    },
+    {
+      "id": "q08-riyuu",
+      "kanji": "理由",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-chousa",
+      "kanji": "調査",
+      "kana": "ちょうさ",
+      "romaji": "chousa",
+      "pt": "investigação / pesquisa",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-happyou",
+      "kanji": "発表",
+      "kana": "はっぴょう",
+      "romaji": "happyou",
+      "pt": "anúncio / divulgação",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    },
+    {
+      "id": "q08-iken",
+      "kanji": "意見",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N4",
+      "tags": [
+        "n4-08-ukemi"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q08-frase-1",
+      "template": "先生にほめ{0}。",
+      "furigana": "先生（せんせい）にほめ{0}。",
+      "resposta": "られた",
+      "opcoes": [
+        "たかった",
+        "られた",
+        "させられた",
+        "させた"
+      ],
+      "leituras": {},
+      "pt": "Fui elogiado pelo professor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q08-frase-2",
+      "template": "弟にケーキを食べ{0}。",
+      "furigana": "弟（おとうと）にケーキを食（た）べ{0}。",
+      "resposta": "られた",
+      "opcoes": [
+        "られた",
+        "ていた",
+        "たかった",
+        "させた"
+      ],
+      "leituras": {},
+      "pt": "Meu irmão comeu meu bolo (para meu azar).",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q08-frase-3",
+      "template": "この本はたくさんの人に読{0}います。",
+      "furigana": "この本（ほん）はたくさんの人（ひと）に読（よ）{0}います。",
+      "resposta": "まれて",
+      "opcoes": [
+        "んで",
+        "まれて",
+        "みたくて",
+        "ませて"
+      ],
+      "leituras": {},
+      "pt": "Este livro é lido por muita gente.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q08-frase-4",
+      "template": "犬にかま{0}。",
+      "furigana": "犬（いぬ）にかま{0}。",
+      "resposta": "れた",
+      "opcoes": [
+        "せた",
+        "れた",
+        "ない",
+        "なかった"
+      ],
+      "leituras": {},
+      "pt": "Fui mordido por um cachorro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q08-frase-5",
+      "template": "雨に降ら{0}。",
+      "furigana": "雨（あめ）に降（ふ）ら{0}。",
+      "resposta": "れた",
+      "opcoes": [
+        "れた",
+        "なかった",
+        "ない",
+        "せた"
+      ],
+      "leituras": {},
+      "pt": "Peguei chuva.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q08-frase-6",
+      "template": "母に怒ら{0}。",
+      "furigana": "母（はは）に怒（おこ）ら{0}。",
+      "resposta": "れた",
+      "opcoes": [
+        "なかった",
+        "れた",
+        "せた",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Levei bronca da minha mãe.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "O jornal da cidade só traz notícias em que alguém \"foi\" alguma coisa.",
+  "gramatica": {
+    "titulo": "Forma passiva",
+    "explicacao_pt": "\"Ser (feito) por alguém\". Grupo 2: る → られる (見る → 見られる). Grupo 1: -u → -aれる (読む → 読まれる, 言う → 言われる). する → される, 来る → こられる. Quem faz a ação leva に: 先生にほめられた (fui elogiado pelo professor). Também expressa incômodo: 雨に降られた (peguei chuva).",
+    "exemplos": [
+      "q08-frase-1",
+      "q08-frase-2",
+      "q08-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-passive-form-rareru/"
+  }
+}

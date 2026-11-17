@@ -1,0 +1,504 @@
+{
+  "id": "n4-15-sugiru",
+  "licoes": [
+    {
+      "id": "n4-15-sugiru-1",
+      "titulo": "Corpo",
+      "vocab": [
+        "q15-dai",
+        "q15-kotae",
+        "q15-karada",
+        "q15-atama",
+        "q15-kao",
+        "q15-kubi"
+      ],
+      "frases": [
+        "q15-frase-1",
+        "q15-frase-5"
+      ],
+      "kanji": [
+        "題",
+        "答"
+      ]
+    },
+    {
+      "id": "n4-15-sugiru-2",
+      "titulo": "Corpo (2)",
+      "vocab": [
+        "q15-tamesu",
+        "q15-ken",
+        "q15-senaka",
+        "q15-mune",
+        "q15-onaka",
+        "q15-ude"
+      ],
+      "frases": [
+        "q15-frase-2",
+        "q15-frase-6"
+      ],
+      "kanji": [
+        "試",
+        "験"
+      ]
+    },
+    {
+      "id": "n4-15-sugiru-3",
+      "titulo": "Corpo (3)",
+      "vocab": [
+        "q15-shitsu",
+        "q15-setsu",
+        "q15-yubi",
+        "q15-hone",
+        "q15-byouin",
+        "q15-isha"
+      ],
+      "frases": [
+        "q15-frase-3"
+      ],
+      "kanji": [
+        "質",
+        "説"
+      ]
+    },
+    {
+      "id": "n4-15-sugiru-4",
+      "titulo": "No médico",
+      "vocab": [
+        "q15-i",
+        "q15-aji",
+        "q15-kangoshi",
+        "q15-byouki",
+        "q15-kaze",
+        "q15-netsu"
+      ],
+      "frases": [
+        "q15-frase-4"
+      ],
+      "kanji": [
+        "意",
+        "味"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q15-dai",
+      "kanji": "題",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "tema / título",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q15-kotae",
+      "kanji": "答",
+      "kana": "こたえ",
+      "romaji": "kotae",
+      "pt": "resposta",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "こた"
+      ]
+    },
+    {
+      "id": "q15-karada",
+      "kanji": "体",
+      "kana": "からだ",
+      "romaji": "karada",
+      "pt": "corpo",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-atama",
+      "kanji": "頭",
+      "kana": "あたま",
+      "romaji": "atama",
+      "pt": "cabeça",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-kao",
+      "kanji": "顔",
+      "kana": "かお",
+      "romaji": "kao",
+      "pt": "rosto",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-kubi",
+      "kanji": "首",
+      "kana": "くび",
+      "romaji": "kubi",
+      "pt": "pescoço",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-tamesu",
+      "kanji": "試",
+      "kana": "ためす",
+      "romaji": "tamesu",
+      "pt": "testar",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ため",
+        "こころ"
+      ]
+    },
+    {
+      "id": "q15-ken",
+      "kanji": "験",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "verificação",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q15-senaka",
+      "kanji": "背中",
+      "kana": "せなか",
+      "romaji": "senaka",
+      "pt": "costas",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-mune",
+      "kanji": "胸",
+      "kana": "むね",
+      "romaji": "mune",
+      "pt": "peito",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-onaka",
+      "kanji": "お腹",
+      "kana": "おなか",
+      "romaji": "onaka",
+      "pt": "barriga",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-ude",
+      "kanji": "腕",
+      "kana": "うで",
+      "romaji": "ude",
+      "pt": "braço",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-shitsu",
+      "kanji": "質",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "qualidade / pergunta",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q15-setsu",
+      "kanji": "説",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "teoria / explicar",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "q15-yubi",
+      "kanji": "指",
+      "kana": "ゆび",
+      "romaji": "yubi",
+      "pt": "dedo",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-hone",
+      "kanji": "骨",
+      "kana": "ほね",
+      "romaji": "hone",
+      "pt": "osso",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-byouin",
+      "kanji": "病院",
+      "kana": "びょういん",
+      "romaji": "byouin",
+      "pt": "hospital",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "emoji": "🏥"
+    },
+    {
+      "id": "q15-isha",
+      "kanji": "医者",
+      "kana": "いしゃ",
+      "romaji": "isha",
+      "pt": "médico",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "emoji": "🩺"
+    },
+    {
+      "id": "q15-i",
+      "kanji": "意",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "intenção / sentido",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q15-aji",
+      "kanji": "味",
+      "kana": "あじ",
+      "romaji": "aji",
+      "pt": "sabor",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "onyomi": [
+        "ミ"
+      ],
+      "kunyomi": [
+        "あじ"
+      ]
+    },
+    {
+      "id": "q15-kangoshi",
+      "kanji": "看護師",
+      "kana": "かんごし",
+      "romaji": "kangoshi",
+      "pt": "enfermeiro(a)",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-byouki",
+      "kanji": "病気",
+      "kana": "びょうき",
+      "romaji": "byouki",
+      "pt": "doença",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ]
+    },
+    {
+      "id": "q15-kaze",
+      "kanji": "風邪",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "resfriado",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "emoji": "🤧"
+    },
+    {
+      "id": "q15-netsu",
+      "kanji": "熱",
+      "kana": "ねつ",
+      "romaji": "netsu",
+      "pt": "febre",
+      "nivel": "N4",
+      "tags": [
+        "n4-15-sugiru"
+      ],
+      "emoji": "🤒"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q15-frase-1",
+      "template": "ゆうべ食べ{0}。",
+      "furigana": "ゆうべ食（た）べ{0}。",
+      "resposta": "すぎた",
+      "opcoes": [
+        "やすい",
+        "たい",
+        "にくい",
+        "すぎた"
+      ],
+      "leituras": {},
+      "pt": "Comi demais ontem à noite.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q15-frase-2",
+      "template": "この靴は高{0}ます。",
+      "furigana": "この靴（くつ）は高（たか）{0}ます。",
+      "resposta": "すぎ",
+      "opcoes": [
+        "やすい",
+        "く",
+        "すぎ",
+        "にくい"
+      ],
+      "leituras": {},
+      "pt": "Este sapato é caro demais.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q15-frase-3",
+      "template": "この本は読み{0}です。",
+      "furigana": "この本（ほん）は読（よ）み{0}です。",
+      "resposta": "やすい",
+      "opcoes": [
+        "やすい",
+        "すぎ",
+        "たい",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Este livro é fácil de ler.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q15-frase-4",
+      "template": "このペンは書き{0}です。",
+      "furigana": "このペンは書（か）き{0}です。",
+      "resposta": "にくい",
+      "opcoes": [
+        "ます",
+        "たい",
+        "にくい",
+        "すぎ"
+      ],
+      "leituras": {},
+      "pt": "Esta caneta é difícil de escrever.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q15-frase-5",
+      "template": "お酒を飲み{0}ないでください。",
+      "furigana": "お酒（さけ）を飲（の）み{0}ないでください。",
+      "resposta": "すぎ",
+      "opcoes": [
+        "たく",
+        "すぎ",
+        "にくく",
+        "やすく"
+      ],
+      "leituras": {},
+      "pt": "Não beba demais, por favor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q15-frase-6",
+      "template": "この薬は飲み{0}です。",
+      "furigana": "この薬（くすり）は飲（の）み{0}です。",
+      "resposta": "やすい",
+      "opcoes": [
+        "やすい",
+        "たい",
+        "すぎ",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Este remédio é fácil de tomar.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No posto de saúde, o médico avisa: você está exagerando!",
+  "gramatica": {
+    "titulo": "すぎる, やすい, にくい",
+    "explicacao_pt": "すぎる = \"demais\": verbo sem ます + すぎる (食べすぎる = comer demais), adjetivo sem い + すぎる (高すぎる). やすい = \"fácil de\": 読みやすい. にくい = \"difícil de\": 読みにくい. Os dois últimos são adjetivos い.",
+    "exemplos": [
+      "q15-frase-1",
+      "q15-frase-2",
+      "q15-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/sugiru/"
+  }
+}

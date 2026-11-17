@@ -1,0 +1,507 @@
+{
+  "id": "n4-02-ta",
+  "licoes": [
+    {
+      "id": "n4-02-ta-1",
+      "titulo": "Preparativos",
+      "vocab": [
+        "q02-kan",
+        "q02-dou",
+        "q02-ryokou",
+        "q02-ryokan",
+        "q02-yoyaku",
+        "q02-chihou"
+      ],
+      "frases": [
+        "q02-frase-1",
+        "q02-frase-5"
+      ],
+      "kanji": [
+        "館",
+        "堂"
+      ]
+    },
+    {
+      "id": "n4-02-ta-2",
+      "titulo": "Preparativos (2)",
+      "vocab": [
+        "q02-in",
+        "q02-ba",
+        "q02-kankou",
+        "q02-annaijo",
+        "q02-nimotsu",
+        "q02-ryoken"
+      ],
+      "frases": [
+        "q02-frase-2",
+        "q02-frase-6"
+      ],
+      "kanji": [
+        "院",
+        "場"
+      ]
+    },
+    {
+      "id": "n4-02-ta-3",
+      "titulo": "Preparativos (3)",
+      "vocab": [
+        "q02-tokoro",
+        "q02-shitsu",
+        "q02-ryougae",
+        "q02-keikaku",
+        "q02-keshiki",
+        "q02-onsen"
+      ],
+      "frases": [
+        "q02-frase-3"
+      ],
+      "kanji": [
+        "所",
+        "室"
+      ]
+    },
+    {
+      "id": "n4-02-ta-4",
+      "titulo": "Lugares de viagem",
+      "vocab": [
+        "q02-hou",
+        "q02-chi",
+        "q02-minato",
+        "q02-shiro",
+        "q02-matsuri",
+        "q02-meisho"
+      ],
+      "frases": [
+        "q02-frase-4"
+      ],
+      "kanji": [
+        "方",
+        "地"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q02-kan",
+      "kanji": "館",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "edifício público",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q02-dou",
+      "kanji": "堂",
+      "kana": "どう",
+      "romaji": "dou",
+      "pt": "salão",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q02-ryokou",
+      "kanji": "旅行",
+      "kana": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "🧳"
+    },
+    {
+      "id": "q02-ryokan",
+      "kanji": "旅館",
+      "kana": "りょかん",
+      "romaji": "ryokan",
+      "pt": "pousada japonesa",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-yoyaku",
+      "kanji": "予約",
+      "kana": "よやく",
+      "romaji": "yoyaku",
+      "pt": "reserva",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-chihou",
+      "kanji": "地方",
+      "kana": "ちほう",
+      "romaji": "chihou",
+      "pt": "região / interior",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-in",
+      "kanji": "院",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "instituição",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q02-ba",
+      "kanji": "場",
+      "kana": "ば",
+      "romaji": "ba",
+      "pt": "lugar",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "ば"
+      ]
+    },
+    {
+      "id": "q02-kankou",
+      "kanji": "観光",
+      "kana": "かんこう",
+      "romaji": "kankou",
+      "pt": "turismo",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "q02-annaijo",
+      "kanji": "案内所",
+      "kana": "あんないじょ",
+      "romaji": "annaijo",
+      "pt": "posto de informações",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-nimotsu",
+      "kanji": "荷物",
+      "kana": "にもつ",
+      "romaji": "nimotsu",
+      "pt": "bagagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-ryoken",
+      "kanji": "旅券",
+      "kana": "りょけん",
+      "romaji": "ryoken",
+      "pt": "passaporte",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-tokoro",
+      "kanji": "所",
+      "kana": "ところ",
+      "romaji": "tokoro",
+      "pt": "lugar",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ"
+      ]
+    },
+    {
+      "id": "q02-shitsu",
+      "kanji": "室",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "sala",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": [
+        "むろ"
+      ]
+    },
+    {
+      "id": "q02-ryougae",
+      "kanji": "両替",
+      "kana": "りょうがえ",
+      "romaji": "ryougae",
+      "pt": "câmbio",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-keikaku",
+      "kanji": "計画",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "plano",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    },
+    {
+      "id": "q02-keshiki",
+      "kanji": "景色",
+      "kana": "けしき",
+      "romaji": "keshiki",
+      "pt": "paisagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "q02-onsen",
+      "kanji": "温泉",
+      "kana": "おんせん",
+      "romaji": "onsen",
+      "pt": "fonte termal",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "q02-hou",
+      "kanji": "方",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "direção / pessoa",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "かた"
+      ]
+    },
+    {
+      "id": "q02-chi",
+      "kanji": "地",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "terra / chão",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "onyomi": [
+        "チ",
+        "ジ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q02-minato",
+      "kanji": "港",
+      "kana": "みなと",
+      "romaji": "minato",
+      "pt": "porto",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "⚓"
+    },
+    {
+      "id": "q02-shiro",
+      "kanji": "城",
+      "kana": "しろ",
+      "romaji": "shiro",
+      "pt": "castelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "q02-matsuri",
+      "kanji": "祭り",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ],
+      "emoji": "🏮"
+    },
+    {
+      "id": "q02-meisho",
+      "kanji": "名所",
+      "kana": "めいしょ",
+      "romaji": "meisho",
+      "pt": "ponto turístico",
+      "nivel": "N4",
+      "tags": [
+        "n4-02-ta"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q02-frase-1",
+      "template": "京都へ行っ{0}。",
+      "furigana": "京都（きょうと）へ行（い）っ{0}。",
+      "resposta": "た",
+      "opcoes": [
+        "て",
+        "たい",
+        "た",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Fui a Quioto.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q02-frase-2",
+      "template": "おいしいすしを食べ{0}。",
+      "furigana": "おいしいすしを食（た）べ{0}。",
+      "resposta": "た",
+      "opcoes": [
+        "ない",
+        "た",
+        "て",
+        "る"
+      ],
+      "leituras": {},
+      "pt": "Comi um sushi gostoso.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q02-frase-3",
+      "template": "本を読ん{0}。",
+      "furigana": "本（ほん）を読（よ）ん{0}。",
+      "resposta": "だ",
+      "opcoes": [
+        "だ",
+        "だろう",
+        "で",
+        "た"
+      ],
+      "leituras": {},
+      "pt": "Li um livro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q02-frase-4",
+      "template": "写真をたくさん撮っ{0}。",
+      "furigana": "写真（しゃしん）をたくさん撮（と）っ{0}。",
+      "resposta": "た",
+      "opcoes": [
+        "て",
+        "たら",
+        "た",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Tirei muitas fotos.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q02-frase-5",
+      "template": "ホテルは高くな{0}。",
+      "furigana": "ホテルは高（たか）くな{0}。",
+      "resposta": "かった",
+      "opcoes": [
+        "い",
+        "くて",
+        "った",
+        "かった"
+      ],
+      "leituras": {},
+      "pt": "O hotel não foi caro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q02-frase-6",
+      "template": "電車に乗ら{0}。",
+      "furigana": "電車（でんしゃ）に乗（の）ら{0}。",
+      "resposta": "なかった",
+      "opcoes": [
+        "なかった",
+        "ない",
+        "なくて",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Não peguei o trem.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Voltando de viagem, você conta para um amigo, sem formalidade, o que fez.",
+  "gramatica": {
+    "titulo": "Forma た",
+    "explicacao_pt": "É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食べて → 食べた, 読んで → 読んだ, 行って → 行った. Negativo passado: ない → なかった (食べなかった).",
+    "exemplos": [
+      "q02-frase-1",
+      "q02-frase-2",
+      "q02-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-past-ta-form/"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "id": "n4-18-node",
+  "licoes": [
+    {
+      "id": "n4-18-node-1",
+      "titulo": "Verbos respeitosos",
+      "vocab": [
+        "q18-mono",
+        "q18-san",
+        "q18-irassharu",
+        "q18-ossharu",
+        "q18-meshiagaru",
+        "q18-goranninaru"
+      ],
+      "frases": [
+        "q18-frase-1",
+        "q18-frase-5"
+      ],
+      "kanji": [
+        "物",
+        "産"
+      ]
+    },
+    {
+      "id": "n4-18-node-2",
+      "titulo": "Verbos respeitosos (2)",
+      "vocab": [
+        "q18-kou",
+        "q18-to",
+        "q18-nasaru",
+        "q18-kudasaru",
+        "q18-gozonji",
+        "q18-oyasumininaru"
+      ],
+      "frases": [
+        "q18-frase-2",
+        "q18-frase-6"
+      ],
+      "kanji": [
+        "工",
+        "都"
+      ]
+    },
+    {
+      "id": "n4-18-node-3",
+      "titulo": "Verbos respeitosos (3)",
+      "vocab": [
+        "q18-akeru",
+        "q18-shimeru",
+        "q18-okoshininaru",
+        "q18-omachininaru",
+        "q18-mairu",
+        "q18-mousu"
+      ],
+      "frases": [
+        "q18-frase-3"
+      ],
+      "kanji": [
+        "開",
+        "閉"
+      ]
+    },
+    {
+      "id": "n4-18-node-4",
+      "titulo": "Verbos humildes",
+      "vocab": [
+        "q18-atsumeru",
+        "q18-kimeru",
+        "q18-ukagau",
+        "q18-haikensuru",
+        "q18-zonjiru",
+        "q18-itasu"
+      ],
+      "frases": [
+        "q18-frase-4"
+      ],
+      "kanji": [
+        "集",
+        "決"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q18-mono",
+      "kanji": "物",
+      "kana": "もの",
+      "romaji": "mono",
+      "pt": "coisa",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunyomi": [
+        "もの"
+      ]
+    },
+    {
+      "id": "q18-san",
+      "kanji": "産",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "produção",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "う"
+      ]
+    },
+    {
+      "id": "q18-irassharu",
+      "kana": "いらっしゃる",
+      "romaji": "irassharu",
+      "pt": "estar / ir / vir (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-ossharu",
+      "kana": "おっしゃる",
+      "romaji": "ossharu",
+      "pt": "dizer (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-meshiagaru",
+      "kanji": "召し上がる",
+      "kana": "めしあがる",
+      "romaji": "meshiagaru",
+      "pt": "comer / beber (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-goranninaru",
+      "kanji": "ご覧になる",
+      "kana": "ごらんになる",
+      "romaji": "goranninaru",
+      "pt": "ver (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-kou",
+      "kanji": "工",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "construção / obra",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q18-to",
+      "kanji": "都",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "capital / metrópole",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "ト",
+        "ツ"
+      ],
+      "kunyomi": [
+        "みやこ"
+      ]
+    },
+    {
+      "id": "q18-nasaru",
+      "kana": "なさる",
+      "romaji": "nasaru",
+      "pt": "fazer (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-kudasaru",
+      "kana": "くださる",
+      "romaji": "kudasaru",
+      "pt": "dar a mim (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-gozonji",
+      "kanji": "ご存知",
+      "kana": "ごぞんじ",
+      "romaji": "gozonji",
+      "pt": "saber (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-oyasumininaru",
+      "kanji": "お休みになる",
+      "kana": "おやすみになる",
+      "romaji": "oyasumininaru",
+      "pt": "dormir (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-akeru",
+      "kanji": "開",
+      "kana": "あける",
+      "romaji": "akeru",
+      "pt": "abrir",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あ",
+        "ひら"
+      ]
+    },
+    {
+      "id": "q18-shimeru",
+      "kanji": "閉",
+      "kana": "しめる",
+      "romaji": "shimeru",
+      "pt": "fechar",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "し",
+        "と"
+      ]
+    },
+    {
+      "id": "q18-okoshininaru",
+      "kanji": "お越しになる",
+      "kana": "おこしになる",
+      "romaji": "okoshininaru",
+      "pt": "vir (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-omachininaru",
+      "kanji": "お待ちになる",
+      "kana": "おまちになる",
+      "romaji": "omachininaru",
+      "pt": "esperar (resp.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-mairu",
+      "kanji": "参る",
+      "kana": "まいる",
+      "romaji": "mairu",
+      "pt": "ir / vir (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-mousu",
+      "kanji": "申す",
+      "kana": "もうす",
+      "romaji": "mousu",
+      "pt": "dizer / chamar-se (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-atsumeru",
+      "kanji": "集",
+      "kana": "あつめる",
+      "romaji": "atsumeru",
+      "pt": "juntar",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "あつ"
+      ]
+    },
+    {
+      "id": "q18-kimeru",
+      "kanji": "決",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ],
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
+      "id": "q18-ukagau",
+      "kanji": "伺う",
+      "kana": "うかがう",
+      "romaji": "ukagau",
+      "pt": "visitar / perguntar (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-haikensuru",
+      "kanji": "拝見する",
+      "kana": "はいけんする",
+      "romaji": "haikensuru",
+      "pt": "ver (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-zonjiru",
+      "kanji": "存じる",
+      "kana": "ぞんじる",
+      "romaji": "zonjiru",
+      "pt": "saber (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    },
+    {
+      "id": "q18-itasu",
+      "kanji": "致す",
+      "kana": "いたす",
+      "romaji": "itasu",
+      "pt": "fazer (hum.)",
+      "nivel": "N4",
+      "tags": [
+        "n4-18-node"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q18-frase-1",
+      "template": "熱がある{0}、休みます。",
+      "furigana": "熱（ねつ）がある{0}、休（やす）みます。",
+      "resposta": "ので",
+      "opcoes": [
+        "けど",
+        "のに",
+        "ので",
+        "ながら"
+      ],
+      "leituras": {},
+      "pt": "Como estou com febre, vou faltar.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q18-frase-2",
+      "template": "勉強した{0}、試験に落ちた。",
+      "furigana": "勉強（べんきょう）した{0}、試験（しけん）に落（お）ちた。",
+      "resposta": "のに",
+      "opcoes": [
+        "のに",
+        "ので",
+        "ながら",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Apesar de estudar, fui reprovado.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q18-frase-3",
+      "template": "行きたい{0}、時間がない。",
+      "furigana": "行（い）きたい{0}、時間（じかん）がない。",
+      "resposta": "けど",
+      "opcoes": [
+        "ので",
+        "ながら",
+        "から",
+        "けど"
+      ],
+      "leituras": {},
+      "pt": "Quero ir, mas não tenho tempo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q18-frase-4",
+      "template": "雨な{0}、家にいます。",
+      "furigana": "雨（あめ）な{0}、家（いえ）にいます。",
+      "resposta": "ので",
+      "opcoes": [
+        "のに",
+        "ながら",
+        "ので",
+        "けど"
+      ],
+      "leituras": {},
+      "pt": "Como está chovendo, fico em casa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q18-frase-5",
+      "template": "約束した{0}、彼は来なかった。",
+      "furigana": "約束（やくそく）した{0}、彼（かれ）は来（こ）なかった。",
+      "resposta": "のに",
+      "opcoes": [
+        "ながら",
+        "ので",
+        "から",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Apesar de prometer, ele não veio.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q18-frase-6",
+      "template": "すみません{0}、ちょっといいですか。",
+      "furigana": "すみません{0}、ちょっといいですか。",
+      "resposta": "けど",
+      "opcoes": [
+        "のに",
+        "けど",
+        "ながら",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Desculpe, mas tem um minutinho?",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você precisa recusar um convite com educação, explicando o porquê.",
+  "gramatica": {
+    "titulo": "ので, のに e けど",
+    "explicacao_pt": "ので = \"porque\" (mais suave e educado que から): 熱があるので、休みます. Com substantivo/adjetivo な: 雨なので. のに = \"apesar de\" (com frustração): 勉強したのに、だめだった. けど = \"mas\": 行きたいけど、時間がない.",
+    "exemplos": [
+      "q18-frase-1",
+      "q18-frase-2",
+      "q18-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/conjunctive-particle-node/"
+  }
+}

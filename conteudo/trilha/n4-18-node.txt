@@ -1,0 +1,49 @@
+id: n4-18-node
+titulo: Porque... mas...
+tema: ので・のに・けど
+cenario: vila
+prefixo: q18
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/conjunctive-particle-node/
+cena: Você precisa recusar um convite com educação, explicando o porquê.
+gramatica: ので, のに e けど | ので = "porque" (mais suave e educado que から): 熱があるので、休みます. Com substantivo/adjetivo な: 雨なので. のに = "apesar de" (com frustração): 勉強したのに、だめだった. けど = "mas": 行きたいけど、時間がない.
+
+## Verbos respeitosos
+物|もの|coisa|ブツ,モツ|もの
+産|さん|produção|サン|う
+いらっしゃる|いらっしゃる|estar / ir / vir (resp.)
+おっしゃる|おっしゃる|dizer (resp.)
+召し上がる|めしあがる|comer / beber (resp.)
+ご覧になる|ごらんになる|ver (resp.)
+
+## Verbos respeitosos (2)
+工|こう|construção / obra|コウ,ク|
+都|と|capital / metrópole|ト,ツ|みやこ
+なさる|なさる|fazer (resp.)
+くださる|くださる|dar a mim (resp.)
+ご存知|ごぞんじ|saber (resp.)
+お休みになる|おやすみになる|dormir (resp.)
+
+## Verbos respeitosos (3)
+開|あける|abrir|カイ|あ,ひら
+閉|しめる|fechar|ヘイ|し,と
+お越しになる|おこしになる|vir (resp.)
+お待ちになる|おまちになる|esperar (resp.)
+参る|まいる|ir / vir (hum.)
+申す|もうす|dizer / chamar-se (hum.)
+
+## Verbos humildes
+集|あつめる|juntar|シュウ|あつ
+決|きめる|decidir|ケツ|き
+伺う|うかがう|visitar / perguntar (hum.)
+拝見する|はいけんする|ver (hum.)
+存じる|ぞんじる|saber (hum.)
+致す|いたす|fazer (hum.)
+
+## frases
+熱（ねつ）がある{0}、休（やす）みます。|ので|Como estou com febre, vou faltar.|のに,けど,ながら
+勉強（べんきょう）した{0}、試験（しけん）に落（お）ちた。|のに|Apesar de estudar, fui reprovado.|ので,から,ながら
+行（い）きたい{0}、時間（じかん）がない。|けど|Quero ir, mas não tenho tempo.|ので,から,ながら
+雨（あめ）な{0}、家（いえ）にいます。|ので|Como está chovendo, fico em casa.|のに,けど,ながら
+約束（やくそく）した{0}、彼（かれ）は来（こ）なかった。|のに|Apesar de prometer, ele não veio.|ので,から,ながら
+すみません{0}、ちょっといいですか。|けど|Desculpe, mas tem um minutinho?|ので,のに,ながら

@@ -1,0 +1,49 @@
+id: n4-04-kanou
+titulo: Eu consigo
+tema: forma potencial
+cenario: dojo
+prefixo: q04
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-potential-form-reru/
+cena: No torneio do dojo, cada um diz o que consegue fazer.
+gramatica: Forma potencial | Diz "consigo / posso". Grupo 2: る → られる (食べる → 食べられる). Grupo 1: -u → -eる (泳ぐ → 泳げる, 書く → 書ける). する → できる, 来る → こられる. O objeto costuma levar が: 漢字が読めます.
+
+## Esportes
+親|おや|pais / íntimo|シン|おや,した
+兄|あに|irmão mais velho|キョウ,ケイ|あに
+運動|うんどう|exercício físico
+試合|しあい|partida / jogo
+選手|せんしゅ|atleta
+水泳|すいえい|natação|🏊
+
+## Esportes (2)
+姉|あね|irmã mais velha|シ|あね
+弟|おとうと|irmão mais novo|ダイ,テイ|おとうと
+柔道|じゅうどう|judô|🥋
+相撲|すもう|sumô
+野球|やきゅう|beisebol|⚾
+競争|きょうそう|competição
+
+## Esportes (3)
+妹|いもうと|irmã mais nova|マイ|いもうと
+夫|おっと|marido|フ|おっと
+優勝|ゆうしょう|vitória (campeonato)
+練習|れんしゅう|treino
+趣味|しゅみ|hobby
+釣り|つり|pesca|🎣
+
+## Lazer
+妻|つま|esposa|サイ|つま
+家|いえ|casa / família|カ,ケ|いえ,や
+登山|とざん|montanhismo|🧗
+花見|はなみ|ver as cerejeiras|🌸
+遊び|あそび|brincadeira / diversão
+漫画|まんが|mangá
+
+## frases
+百（ひゃく）メートル泳（およ）{0}。|げる|Consigo nadar cem metros.|ぐ,いで,がない
+漢字（かんじ）が読（よ）{0}ます。|め|Consigo ler kanji.|み,ん,ま
+さしみが食（た）べ{0}ます。|られ|Consigo comer sashimi.|させ,させられ,たく
+日本語（にほんご）が{0}ます。|でき|Sei falar japonês.|し,さ,せ
+速（はや）く走（はし）{0}ません。|れ|Não consigo correr rápido.|り,ら,ろ
+あしたは来（こ）{0}ます。|られ|Amanhã consigo vir.|させ,され,たく

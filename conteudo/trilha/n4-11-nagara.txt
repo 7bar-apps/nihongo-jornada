@@ -1,0 +1,49 @@
+id: n4-11-nagara
+titulo: Ao mesmo tempo
+tema: ながら
+cenario: cidade
+prefixo: q11
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/nagara/
+cena: Na cidade moderna, todo mundo faz duas coisas ao mesmo tempo.
+gramatica: ながら | "Enquanto (faz outra coisa)". Tire o ます e ponha ながら: 聞きます → 聞きながら. A ação principal vem no fim: 音楽を聞きながら勉強する (estudo ouvindo música). Os dois verbos têm o mesmo sujeito.
+
+## Aparelhos
+肉|にく|carne|ニク|
+死|しぬ|morrer|シ|し
+機械|きかい|máquina
+携帯電話|けいたいでんわ|celular|📱
+画面|がめん|tela
+電池|でんち|bateria / pilha|🔋
+
+## Aparelhos (2)
+休|やすむ|descansar|キュウ|やす
+元|もと|origem|ゲン,ガン|もと
+充電|じゅうでん|carregar (bateria)
+録音|ろくおん|gravação de áudio
+写真機|しゃしんき|câmera fotográfica|📷
+放送|ほうそう|transmissão
+
+## Aparelhos (3)
+赤|あかい|vermelho|セキ|あか
+黒|くろい|preto|コク|くろ
+番号|ばんごう|número
+音|おと|som|🔊
+情報|じょうほう|informação
+検索|けんさく|busca (internet)
+
+## Internet
+色|いろ|cor|ショク|いろ
+明|あかるい|claro / brilhante|メイ|あか,あ
+送信|そうしん|envio
+受信|じゅしん|recebimento
+保存|ほぞん|salvar (arquivo)
+設定|せってい|configuração
+
+## frases
+音楽（おんがく）を聞（き）き{0}勉強（べんきょう）する。|ながら|Estudo ouvindo música.|たら,ので,のに
+スマホを見（み）{0}歩（ある）かないで。|ながら|Não ande olhando o celular.|たら,ので,のに
+テレビを見（み）ながらご飯（はん）を食（た）べ{0}。|る|Como assistindo TV.|ながら,たら,ので
+歌（うた）い{0}おどる。|ながら|Danço cantando.|たら,ので,のに
+働（はたら）き{0}大学（だいがく）に通（かよ）う。|ながら|Faço faculdade trabalhando.|たら,ので,のに
+コーヒーを飲（の）み{0}メールを書（か）く。|ながら|Escrevo e-mails tomando café.|たら,ので,のに

@@ -1,0 +1,48 @@
+id: n4-20-mada
+titulo: Já e ainda
+tema: もう・まだ
+cenario: estrada
+prefixo: q20
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/mada/
+cena: Última estação do N4! Você já chegou ou ainda está a caminho?
+gramatica: もう e まだ | もう = "já": もう食べました (já comi). Com negativo, "não mais": もう食べません. まだ = "ainda": まだ食べています (ainda estou comendo). Com negativo, "ainda não": まだ食べていません (ainda não comi).
+
+## Veículos
+回|まわる|girar / vez|カイ|まわ
+違|ちがう|ser diferente / errado|イ|ちが
+乗り物|のりもの|meio de transporte|🚌
+地下鉄|ちかてつ|metrô|🚇
+新幹線|しんかんせん|trem-bala|🚄
+飛行機|ひこうき|avião|✈️
+
+## Veículos (2)
+引|ひく|puxar|イン|ひ
+注|ちゅう|despejar / atenção|チュウ|そそ
+船|ふね|navio / barco|🚢
+自転車|じてんしゃ|bicicleta|🚲
+特急|とっきゅう|trem expresso
+急行|きゅうこう|trem rápido
+
+## Veículos (3)
+用|よう|uso / tarefa|ヨウ|もち
+タクシー|タクシー|táxi|🚕
+バス停|バスてい|ponto de ônibus|🚏
+空港|くうこう|aeroporto|🛫
+駅員|えきいん|funcionário da estação
+
+## Na estação
+服|ふく|roupa|フク|
+洋|よう|ocidental / oceano|ヨウ|
+切符|きっぷ|bilhete / passagem|🎫
+改札|かいさつ|catraca da estação
+席|せき|assento
+運転手|うんてんしゅ|motorista
+
+## frases
+{0}昼（ひる）ご飯（はん）を食（た）べましたか。|もう|Você já almoçou?|まだ,ずっと,よく
+いいえ、{0}食（た）べていません。|まだ|Não, ainda não comi.|もう,ずっと,よく
+電車（でんしゃ）は{0}出（で）ました。|もう|O trem já partiu.|まだ,ずっと,よく
+{0}駅（えき）に着（つ）いていません。|まだ|Ainda não cheguei na estação.|もう,ずっと,よく
+たばこは{0}すいません。|もう|Não fumo mais.|まだ,ずっと,よく
+{0}時間（じかん）がありますよ。|まだ|Ainda tem tempo, viu.|もう,ずっと,よく

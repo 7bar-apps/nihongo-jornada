@@ -1,0 +1,49 @@
+id: n4-02-ta
+titulo: Eu fiz
+tema: forma た
+cenario: estrada
+prefixo: q02
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-past-ta-form/
+cena: Voltando de viagem, você conta para um amigo, sem formalidade, o que fez.
+gramatica: Forma た | É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食べて → 食べた, 読んで → 読んだ, 行って → 行った. Negativo passado: ない → なかった (食べなかった).
+
+## Preparativos
+館|かん|edifício público|カン|
+堂|どう|salão|ドウ|
+旅行|りょこう|viagem|🧳
+旅館|りょかん|pousada japonesa
+予約|よやく|reserva
+地方|ちほう|região / interior
+
+## Preparativos (2)
+院|いん|instituição|イン|
+場|ば|lugar|ジョウ|ば
+観光|かんこう|turismo|📸
+案内所|あんないじょ|posto de informações
+荷物|にもつ|bagagem
+旅券|りょけん|passaporte
+
+## Preparativos (3)
+所|ところ|lugar|ショ|ところ
+室|しつ|sala|シツ|むろ
+両替|りょうがえ|câmbio
+計画|けいかく|plano
+景色|けしき|paisagem|🏞️
+温泉|おんせん|fonte termal|♨️
+
+## Lugares de viagem
+方|ほう|direção / pessoa|ホウ|かた
+地|ち|terra / chão|チ,ジ|
+港|みなと|porto|⚓
+城|しろ|castelo|🏯
+祭り|まつり|festival|🏮
+名所|めいしょ|ponto turístico
+
+## frases
+京都（きょうと）へ行（い）っ{0}。|た|Fui a Quioto.|て,たい,ない
+おいしいすしを食（た）べ{0}。|た|Comi um sushi gostoso.|て,る,ない
+本（ほん）を読（よ）ん{0}。|だ|Li um livro.|で,た,だろう
+写真（しゃしん）をたくさん撮（と）っ{0}。|た|Tirei muitas fotos.|て,たら,ない
+ホテルは高（たか）くな{0}。|かった|O hotel não foi caro.|い,くて,った
+電車（でんしゃ）に乗（の）ら{0}。|なかった|Não peguei o trem.|ない,ます,なくて
