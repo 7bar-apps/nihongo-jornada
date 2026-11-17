@@ -493,7 +493,7 @@
   "cena": "No posto de saúde, o médico avisa: você está exagerando!",
   "gramatica": {
     "titulo": "すぎる, やすい, にくい",
-    "explicacao_pt": "すぎる = \"demais\": verbo sem ます + すぎる (食べすぎる = comer demais), adjetivo sem い + すぎる (高すぎる). やすい = \"fácil de\": 読みやすい. にくい = \"difícil de\": 読みにくい. Os dois últimos são adjetivos い.",
+    "explicacao_pt": "すぎる = \"demais\": verbo sem ます + すぎる (食（た）べすぎる = comer demais), adjetivo sem い + すぎる (高（たか）すぎる). やすい = \"fácil de\": 読（よ）みやすい. にくい = \"difícil de\": 読（よ）みにくい. Os dois últimos são adjetivos い.",
     "exemplos": [
       "q15-frase-1",
       "q15-frase-2",

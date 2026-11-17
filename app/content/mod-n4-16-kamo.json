@@ -500,7 +500,7 @@
   "cena": "Você está nervoso com a prova: talvez dê certo, talvez não...",
   "gramatica": {
     "titulo": "かもしれない = \"talvez\"",
-    "explicacao_pt": "Vai depois da forma simples: 雨が降るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気かもしれない. Educado: かもしれません. Indica uns 50% de certeza.",
+    "explicacao_pt": "Vai depois da forma simples: 雨（あめ）が降（ふ）るかもしれない (talvez chova). Com substantivo e adjetivo な, sem だ: 病気（びょうき）かもしれない. Educado: かもしれません. Indica uns 50% de certeza.",
     "exemplos": [
       "q16-frase-1",
       "q16-frase-2",

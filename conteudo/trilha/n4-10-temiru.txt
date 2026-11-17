@@ -6,7 +6,7 @@ prefixo: q10
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/temiru/
 cena: A cozinheira da vila te deixa provar tudo e preparar o jantar com antecedência.
-gramatica: てみる e ておく | Forma て + みる = "experimentar fazer": 食べてみる (provar). Forma て + おく = "fazer de antemão / deixar feito": ビールを買っておく (comprar cerveja antes). Na fala, ておく vira とく: 買っとく.
+gramatica: てみる e ておく | Forma て + みる = "experimentar fazer": 食（た）べてみる (provar). Forma て + おく = "fazer de antemão / deixar feito": ビールを買（か）っておく (comprar cerveja antes). Na fala, ておく vira とく: 買（か）っとく.
 
 ## Ingredientes
 池|いけ|lago|チ|いけ

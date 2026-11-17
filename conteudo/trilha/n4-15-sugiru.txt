@@ -6,7 +6,7 @@ prefixo: q15
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/sugiru/
 cena: No posto de saúde, o médico avisa: você está exagerando!
-gramatica: すぎる, やすい, にくい | すぎる = "demais": verbo sem ます + すぎる (食べすぎる = comer demais), adjetivo sem い + すぎる (高すぎる). やすい = "fácil de": 読みやすい. にくい = "difícil de": 読みにくい. Os dois últimos são adjetivos い.
+gramatica: すぎる, やすい, にくい | すぎる = "demais": verbo sem ます + すぎる (食（た）べすぎる = comer demais), adjetivo sem い + すぎる (高（たか）すぎる). やすい = "fácil de": 読（よ）みやすい. にくい = "difícil de": 読（よ）みにくい. Os dois últimos são adjetivos い.
 
 ## Corpo
 題|だい|tema / título|ダイ|

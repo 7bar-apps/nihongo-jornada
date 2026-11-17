@@ -6,7 +6,7 @@ prefixo: q12
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/adjective-sou/
 cena: Na feira, tudo PARECE gostoso. Será que é mesmo?
-gramatica: そう = "parece" | Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨が降りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.
+gramatica: そう = "parece" | Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨（あめ）が降（ふ）りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.
 
 ## Aparência
 暗|くらい|escuro|アン|くら

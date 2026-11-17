@@ -496,7 +496,7 @@
   "cena": "Voltando de viagem, você conta para um amigo, sem formalidade, o que fez.",
   "gramatica": {
     "titulo": "Forma た",
-    "explicacao_pt": "É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食べて → 食べた, 読んで → 読んだ, 行って → 行った. Negativo passado: ない → なかった (食べなかった).",
+    "explicacao_pt": "É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食（た）べて → 食（た）べた, 読（よ）んで → 読（よ）んだ, 行（い）って → 行（い）った. Negativo passado: ない → なかった (食（た）べなかった).",
     "exemplos": [
       "q02-frase-1",
       "q02-frase-2",

@@ -6,7 +6,7 @@ prefixo: q02
 nivel: N4
 tofugu: https://www.tofugu.com/japanese-grammar/verb-past-ta-form/
 cena: Voltando de viagem, você conta para um amigo, sem formalidade, o que fez.
-gramatica: Forma た | É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食べて → 食べた, 読んで → 読んだ, 行って → 行った. Negativo passado: ない → なかった (食べなかった).
+gramatica: Forma た | É o passado informal. Monte igual à forma て, trocando て por た e で por だ: 食（た）べて → 食（た）べた, 読（よ）んで → 読（よ）んだ, 行（い）って → 行（い）った. Negativo passado: ない → なかった (食（た）べなかった).
 
 ## Preparativos
 館|かん|edifício público|カン|

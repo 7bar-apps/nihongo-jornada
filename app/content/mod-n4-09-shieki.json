@@ -495,7 +495,7 @@
   "cena": "Na escola, o professor faz os alunos estudarem... e deixa eles brincarem também.",
   "gramatica": {
     "titulo": "Forma causativa",
-    "explicacao_pt": "\"Fazer / deixar alguém fazer\". Grupo 2: る → させる (食べる → 食べさせる). Grupo 1: -u → -aせる (書く → 書かせる, 行く → 行かせる). する → させる, 来る → こさせる. Quem é levado a agir leva に: 先生は学生に作文を書かせた.",
+    "explicacao_pt": "\"Fazer / deixar alguém fazer\". Grupo 2: る → させる (食（た）べる → 食（た）べさせる). Grupo 1: -u → -aせる (書（か）く → 書（か）かせる, 行（い）く → 行（い）かせる). する → させる, 来（く）る → こさせる. Quem é levado a agir leva に: 先生（せんせい）は学生（がくせい）に作文（さくぶん）を書（か）かせた.",
     "exemplos": [
       "q09-frase-1",
       "q09-frase-2",

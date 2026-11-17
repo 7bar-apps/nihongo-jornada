@@ -498,7 +498,7 @@
   "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
   "gramatica": {
     "titulo": "Forma ない",
-    "explicacao_pt": "É o negativo informal: 食べない (não como). Grupo 2: troque る por ない (見る → 見ない). Grupo 1: troque o som final -u por -a + ない (書く → 書かない, 飲む → 飲まない; う vira わ: 買う → 買わない). Irregulares: する → しない, 来る → こない. ある vira simplesmente ない.",
+    "explicacao_pt": "É o negativo informal: 食（た）べない (não como). Grupo 2: troque る por ない (見（み）る → 見（み）ない). Grupo 1: troque o som final -u por -a + ない (書（か）く → 書（か）かない, 飲（の）む → 飲（の）まない; う vira わ: 買（か）う → 買（か）わない). Irregulares: する → しない, 来（く）る → こない. ある vira simplesmente ない.",
     "exemplos": [
       "q01-frase-1",
       "q01-frase-2",
