@@ -32,5 +32,20 @@ export function mergeProgress(local = {}, nuvem = {}) {
   }
 
   const settings = { ...(local.settings || {}), ...(nuvem.settings || {}) };
-  return { cards, paradas, settings };
+
+  // Registro de uso: sessões e simulados unidos por instante (t), sem repetir;
+  // tempo por dia fica com o maior valor dos dois lados.
+  const unir = (xs, ys, max) => {
+    const porT = new Map();
+    for (const x of [...(xs || []), ...(ys || [])]) if (x && !porT.has(x.t)) porT.set(x.t, x);
+    return [...porT.values()].sort((a, b) => a.t - b.t).slice(-max);
+  };
+  const tempo = { ...(local.tempo || {}) };
+  for (const [dia, seg] of Object.entries(nuvem.tempo || {})) tempo[dia] = Math.max(tempo[dia] || 0, seg);
+
+  return {
+    cards, paradas, settings, tempo,
+    sessoes: unir(local.sessoes, nuvem.sessoes, 1000),
+    simulados: unir(local.simulados, nuvem.simulados, 200),
+  };
 }

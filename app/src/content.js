@@ -1,5 +1,6 @@
 // Conteúdo do currículo: indexação (pura) + carregamento via fetch (navegador).
 import { kanjiPermitidos } from './engine/kanji-gate.js';
+import { piores } from './engine/estatisticas.js';
 
 // Indexa um bundle { curriculo, modulos, kana } já carregado.
 //   modulo(id)            -> módulo cru | undefined
@@ -66,8 +67,28 @@ export function indexContent(bundle) {
     return (mod.licoes || []).flatMap((l) => itensDaLicao(mod, l));
   }
 
+  // Listas para as estatísticas, na ordem do currículo (módulos da trilha).
+  const daTrilha = () => (bundle.curriculo.modulos || []).map((m) => modulos[m.id]).filter((m) => m && m.nivel);
+  const itensKanji = () => daTrilha().flatMap((m) => (m.vocab || []).filter((v) => v.onyomi && v.kanji));
+  const itensVocab = () => daTrilha().flatMap((m) => (m.vocab || []).filter((v) => !v.onyomi));
+
+  // Treino dos erros: os itens que você mais erra (palavras, kanji e kana), com
+  // os kanji liberados até a parada mais avançada já concluída.
+  function treinoItems(progress, stops) {
+    const todos = [...kana, ...Object.values(modulos).flatMap((m) => m.vocab || [])];
+    const revisao = piores(progress.cards || {}, todos, 15);
+    const feitas = stops.filter((s) => !s.lateral && progress.paradas && progress.paradas[s.id] && progress.paradas[s.id].concluida);
+    const ate = feitas[feitas.length - 1];
+    const permitidos = ate ? kanjiPermitidos(bundle.curriculo, modulos, ate) : new Set();
+    return { novos: [], revisao, frases: [], palavras: [], permitidos };
+  }
+
   return {
     curriculo: bundle.curriculo,
+    kana,
+    itensKanji,
+    itensVocab,
+    treinoItems,
     modulos,
     strokes: bundle.strokes || {},
     modulo: (id) => modulos[id],

@@ -55,6 +55,7 @@ export function montarLaterais(deps) {
       <p class="lat-stat"><strong>${st.dominados}</strong> de ${st.totalItens} itens dominados</p>
       <div class="barra"><div class="barra-fill" style="width:${Math.round(st.pctGeral * 100)}%"></div></div>
       <a class="lat-link" href="#/progresso">Ver progresso completo</a>
+      ${prem && prem.ativo ? '<a class="lat-link" href="#/treino">🎯 Treinar meus erros</a>' : ''}
     </section>` : ''}
     <section class="lat-bloco lat-ajustes${ativo('/ajustes') ? ' lat-ativo' : ''}">
       <h3><a href="#/ajustes">⚙️ Ajustes</a></h3>
