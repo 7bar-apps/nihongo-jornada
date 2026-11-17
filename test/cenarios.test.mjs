@@ -29,3 +29,24 @@ test('mapa real: três faixas (vila, interior N5, cidade N4) na ordem do caminho
   const cidade = sceneryPlan(mapa.faixas, mapa.nodes, mapa.width).filter((p) => p.grande);
   assert.ok(cidade.some((p) => p.peca === 'predio'), 'a cidade tem prédios');
 });
+
+test('mapa real: nenhuma bolinha lateral fica em cima do nome do módulo', () => {
+  const dir = join(dirname(fileURLToPath(import.meta.url)), '../app/content');
+  const ler = (n) => JSON.parse(readFileSync(join(dir, n), 'utf8'));
+  const cur = ler('curriculo.json');
+  const mods = Object.fromEntries(cur.modulos.map((m) => [m.id, ler(m.arquivo)]));
+  const stops = listStops(cur, mods);
+  const mapa = layoutMap(cur, stops);
+  const lateral = new Set(stops.filter((s) => s.lateral).map((s) => s.id));
+  const titulo = Object.fromEntries(cur.modulos.map((m) => [m.id, m.titulo]));
+  for (const r of mapa.rotulos.filter((x) => x.lado === 'topo')) {
+    // caixa do texto (≈ 8 px por letra, 14 px de altura, base em y-36), com folga
+    const meia = (titulo[r.moduloId].length * 8) / 2 + 6;
+    const caixa = { x0: r.x - meia, x1: r.x + meia, y0: r.y - 36 - 16, y1: r.y - 36 + 6 };
+    for (const n of mapa.nodes.filter((x) => lateral.has(x.stopId))) {
+      const raio = 22; // bolinha lateral + halo
+      const dentro = n.x + raio > caixa.x0 && n.x - raio < caixa.x1 && n.y + raio > caixa.y0 && n.y - raio < caixa.y1;
+      assert.ok(!dentro, `${n.stopId} em cima do rótulo de ${r.moduloId}`);
+    }
+  }
+});
