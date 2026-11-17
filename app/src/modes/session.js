@@ -173,7 +173,7 @@ export function mountSession(container, { stopId }, deps) {
   function praticar() {
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
     const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
-    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao };
+    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio' };
     if (stop.tipo === 'escrita') {
       // Bolinha lateral: só desenhar os kana da lição.
       opts.soEscrever = true;

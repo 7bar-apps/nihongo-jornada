@@ -171,7 +171,7 @@ export function configNivel(nivel) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel } = {}) {
+export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
   const cfg = configNivel(nivel);
   const length = cfg ? cfg.length : lengthOpt;
   const perm = cfg ? cfg.tipos : null;
@@ -221,7 +221,8 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
     return shuffle([...letras, ...extras], rng);
   }
 
-  const fills = cfg && !cfg.frases ? [] : shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
+  // No Desafio a gramática (frases) entra sempre, mesmo na 1ª vez.
+  const fills = cfg && !cfg.frases && !desafio ? [] : shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
   const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
   const base = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
   // Em sessões de bom tamanho, um exercício de ligar pares com as palavras já
