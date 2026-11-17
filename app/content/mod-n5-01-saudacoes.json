@@ -1,0 +1,449 @@
+{
+  "id": "n5-01-saudacoes",
+  "licoes": [
+    {
+      "id": "n5-01-saudacoes-1",
+      "titulo": "Olá!",
+      "vocab": [
+        "p01-konnichiha",
+        "p01-ohayou",
+        "p01-konbanha",
+        "p01-sayounara",
+        "p01-matane"
+      ],
+      "frases": [
+        "p01-frase-1",
+        "p01-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-01-saudacoes-2",
+      "titulo": "Por favor e obrigado",
+      "vocab": [
+        "p01-arigatou",
+        "p01-sumimasen",
+        "p01-douzo",
+        "p01-hai",
+        "p01-iie"
+      ],
+      "frases": [
+        "p01-frase-3",
+        "p01-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-01-saudacoes-3",
+      "titulo": "Eu e você",
+      "vocab": [
+        "p01-watashi",
+        "p01-anata",
+        "p01-kare",
+        "p01-kanojo",
+        "p01-minasan"
+      ],
+      "frases": [
+        "p01-frase-5",
+        "p01-frase-6"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-01-saudacoes-4",
+      "titulo": "Prazer!",
+      "vocab": [
+        "p01-hajimemashite",
+        "p01-yoroshiku",
+        "p01-oyasumi",
+        "p01-itadakimasu",
+        "p01-gochisousama"
+      ],
+      "frases": [
+        "p01-frase-7",
+        "p01-frase-8"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p01-konnichiha",
+      "kana": "こんにちは",
+      "romaji": "konnichiha",
+      "pt": "olá / boa tarde",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p01-ohayou",
+      "kana": "おはよう",
+      "romaji": "ohayou",
+      "pt": "bom dia",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "id": "p01-konbanha",
+      "kana": "こんばんは",
+      "romaji": "konbanha",
+      "pt": "boa noite (ao chegar)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "p01-sayounara",
+      "kana": "さようなら",
+      "romaji": "sayounara",
+      "pt": "tchau / adeus",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p01-matane",
+      "kana": "またね",
+      "romaji": "matane",
+      "pt": "até logo",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙌"
+    },
+    {
+      "id": "p01-arigatou",
+      "kana": "ありがとう",
+      "romaji": "arigatou",
+      "pt": "obrigado(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "p01-sumimasen",
+      "kana": "すみません",
+      "romaji": "sumimasen",
+      "pt": "com licença / desculpe",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "p01-douzo",
+      "kana": "どうぞ",
+      "romaji": "douzo",
+      "pt": "por favor (oferecendo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p01-hai",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "sim",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "⭕"
+    },
+    {
+      "id": "p01-iie",
+      "kana": "いいえ",
+      "romaji": "iie",
+      "pt": "não",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "❌"
+    },
+    {
+      "id": "p01-watashi",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "pt": "eu",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "p01-anata",
+      "kana": "あなた",
+      "romaji": "anata",
+      "pt": "você",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🫵"
+    },
+    {
+      "id": "p01-kare",
+      "kana": "かれ",
+      "romaji": "kare",
+      "pt": "ele",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙋‍♂️"
+    },
+    {
+      "id": "p01-kanojo",
+      "kana": "かのじょ",
+      "romaji": "kanojo",
+      "pt": "ela",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙋‍♀️"
+    },
+    {
+      "id": "p01-minasan",
+      "kana": "みなさん",
+      "romaji": "minasan",
+      "pt": "todos (vocês)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "p01-hajimemashite",
+      "kana": "はじめまして",
+      "romaji": "hajimemashite",
+      "pt": "muito prazer (1º encontro)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p01-yoroshiku",
+      "kana": "よろしく",
+      "romaji": "yoroshiku",
+      "pt": "prazer / conto com você",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "p01-oyasumi",
+      "kana": "おやすみ",
+      "romaji": "oyasumi",
+      "pt": "boa noite (ao dormir)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "p01-itadakimasu",
+      "kana": "いただきます",
+      "romaji": "itadakimasu",
+      "pt": "bom apetite (antes de comer)",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "p01-gochisousama",
+      "kana": "ごちそうさま",
+      "romaji": "gochisousama",
+      "pt": "obrigado pela comida",
+      "nivel": "N5",
+      "tags": [
+        "n5-01-saudacoes"
+      ],
+      "emoji": "😋"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p01-frase-1",
+      "template": "{0}、せんせい。",
+      "furigana": "{0}、せんせい。",
+      "resposta": "おはよう",
+      "opcoes": [
+        "またね",
+        "こんばんは",
+        "おはよう",
+        "こんにちは"
+      ],
+      "leituras": {},
+      "pt": "Bom dia, professor.",
+      "nivel": "N5",
+      "usa": [
+        "p01-ohayou"
+      ]
+    },
+    {
+      "id": "p01-frase-2",
+      "template": "じゃあ、{0}。",
+      "furigana": "じゃあ、{0}。",
+      "resposta": "またね",
+      "opcoes": [
+        "こんばんは",
+        "またね",
+        "こんにちは",
+        "おはよう"
+      ],
+      "leituras": {},
+      "pt": "Então, até logo.",
+      "nivel": "N5",
+      "usa": [
+        "p01-matane"
+      ]
+    },
+    {
+      "id": "p01-frase-3",
+      "template": "どうも{0}。",
+      "furigana": "どうも{0}。",
+      "resposta": "ありがとう",
+      "opcoes": [
+        "はい",
+        "すみません",
+        "どうぞ",
+        "ありがとう"
+      ],
+      "leituras": {},
+      "pt": "Muito obrigado.",
+      "nivel": "N5",
+      "usa": [
+        "p01-arigatou"
+      ]
+    },
+    {
+      "id": "p01-frase-4",
+      "template": "{0}、えきはどこですか。",
+      "furigana": "{0}、えきはどこですか。",
+      "resposta": "すみません",
+      "opcoes": [
+        "ありがとう",
+        "いいえ",
+        "はい",
+        "すみません"
+      ],
+      "leituras": {},
+      "pt": "Com licença, onde fica a estação?",
+      "nivel": "N5",
+      "usa": [
+        "p01-sumimasen"
+      ]
+    },
+    {
+      "id": "p01-frase-5",
+      "template": "{0}はがくせいです。",
+      "furigana": "{0}はがくせいです。",
+      "resposta": "わたし",
+      "opcoes": [
+        "あなた",
+        "かれ",
+        "みなさん",
+        "わたし"
+      ],
+      "leituras": {},
+      "pt": "Eu sou estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p01-watashi"
+      ]
+    },
+    {
+      "id": "p01-frase-6",
+      "template": "{0}もがくせいですか。",
+      "furigana": "{0}もがくせいですか。",
+      "resposta": "あなた",
+      "opcoes": [
+        "みなさん",
+        "あなた",
+        "わたし",
+        "かのじょ"
+      ],
+      "leituras": {},
+      "pt": "Você também é estudante?",
+      "nivel": "N5",
+      "usa": [
+        "p01-anata"
+      ]
+    },
+    {
+      "id": "p01-frase-7",
+      "template": "{0}、マリアです。",
+      "furigana": "{0}、マリアです。",
+      "resposta": "はじめまして",
+      "opcoes": [
+        "はじめまして",
+        "ごちそうさま",
+        "いただきます",
+        "おやすみ"
+      ],
+      "leituras": {},
+      "pt": "Muito prazer, sou a Maria.",
+      "nivel": "N5",
+      "usa": [
+        "p01-hajimemashite"
+      ]
+    },
+    {
+      "id": "p01-frase-8",
+      "template": "{0}、ママ。",
+      "furigana": "{0}、ママ。",
+      "resposta": "おやすみ",
+      "opcoes": [
+        "おやすみ",
+        "よろしく",
+        "ごちそうさま",
+        "いただきます"
+      ],
+      "leituras": {},
+      "pt": "Boa noite, mamãe.",
+      "nivel": "N5",
+      "usa": [
+        "p01-oyasumi"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você acaba de chegar a uma vila no Japão e todo mundo te cumprimenta.",
+  "gramatica": {
+    "titulo": "Cumprimentos e pronomes",
+    "explicacao_pt": "Comece pelas frases prontas: こんにちは (olá), ありがとう (obrigado), すみません (com licença). Para falar de pessoas, わたし é \"eu\" e serve para todo mundo; あなた é \"você\", mas os japoneses preferem chamar a pessoa pelo nome. かれ é \"ele\" e かのじょ é \"ela\".",
+    "exemplos": [
+      "p01-frase-1",
+      "p01-frase-2",
+      "p01-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/personal-pronouns/"
+  }
+}

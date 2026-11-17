@@ -1,0 +1,509 @@
+{
+  "id": "n4-01-nai",
+  "licoes": [
+    {
+      "id": "n4-01-nai-1",
+      "titulo": "Etapas da vida",
+      "vocab": [
+        "q01-kai",
+        "q01-sha",
+        "q01-jinsei",
+        "q01-shourai",
+        "q01-mokuhyou",
+        "q01-doryoku"
+      ],
+      "frases": [
+        "q01-frase-1",
+        "q01-frase-5"
+      ],
+      "kanji": [
+        "会",
+        "社"
+      ]
+    },
+    {
+      "id": "n4-01-nai-2",
+      "titulo": "Etapas da vida (2)",
+      "vocab": [
+        "q01-mise",
+        "q01-eki",
+        "q01-seikou",
+        "q01-shippai",
+        "q01-kikai",
+        "q01-keikensha"
+      ],
+      "frases": [
+        "q01-frase-2",
+        "q01-frase-6"
+      ],
+      "kanji": [
+        "店",
+        "駅"
+      ]
+    },
+    {
+      "id": "n4-01-nai-3",
+      "titulo": "Etapas da vida (3)",
+      "vocab": [
+        "q01-michi",
+        "q01-machi",
+        "q01-shuushoku",
+        "q01-hikkoshi",
+        "q01-seikatsu",
+        "q01-kenkou"
+      ],
+      "frases": [
+        "q01-frase-3"
+      ],
+      "kanji": [
+        "道",
+        "町"
+      ]
+    },
+    {
+      "id": "n4-01-nai-4",
+      "titulo": "Hábitos",
+      "vocab": [
+        "q01-mura",
+        "q01-ya",
+        "q01-hayaoki",
+        "q01-chokin",
+        "q01-nikki",
+        "q01-kesshin"
+      ],
+      "frases": [
+        "q01-frase-4"
+      ],
+      "kanji": [
+        "村",
+        "屋"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q01-kai",
+      "kanji": "会",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "encontrar / reunião",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "カイ",
+        "エ"
+      ],
+      "kunyomi": [
+        "あ"
+      ]
+    },
+    {
+      "id": "q01-sha",
+      "kanji": "社",
+      "kana": "しゃ",
+      "romaji": "sha",
+      "pt": "empresa / santuário",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "やしろ"
+      ]
+    },
+    {
+      "id": "q01-jinsei",
+      "kanji": "人生",
+      "kana": "じんせい",
+      "romaji": "jinsei",
+      "pt": "vida",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-shourai",
+      "kanji": "将来",
+      "kana": "しょうらい",
+      "romaji": "shourai",
+      "pt": "futuro",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-mokuhyou",
+      "kanji": "目標",
+      "kana": "もくひょう",
+      "romaji": "mokuhyou",
+      "pt": "meta",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "q01-doryoku",
+      "kanji": "努力",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-mise",
+      "kanji": "店",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "みせ"
+      ]
+    },
+    {
+      "id": "q01-eki",
+      "kanji": "駅",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "estação",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q01-seikou",
+      "kanji": "成功",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-shippai",
+      "kanji": "失敗",
+      "kana": "しっぱい",
+      "romaji": "shippai",
+      "pt": "fracasso / erro",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-kikai",
+      "kanji": "機会",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "oportunidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-keikensha",
+      "kanji": "経験者",
+      "kana": "けいけんしゃ",
+      "romaji": "keikensha",
+      "pt": "pessoa experiente",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-michi",
+      "kanji": "道",
+      "kana": "みち",
+      "romaji": "michi",
+      "pt": "caminho",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "みち"
+      ]
+    },
+    {
+      "id": "q01-machi",
+      "kanji": "町",
+      "kana": "まち",
+      "romaji": "machi",
+      "pt": "cidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "まち"
+      ]
+    },
+    {
+      "id": "q01-shuushoku",
+      "kanji": "就職",
+      "kana": "しゅうしょく",
+      "romaji": "shuushoku",
+      "pt": "conseguir emprego",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-hikkoshi",
+      "kanji": "引っ越し",
+      "kana": "ひっこし",
+      "romaji": "hikkoshi",
+      "pt": "mudança (de casa)",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "q01-seikatsu",
+      "kanji": "生活",
+      "kana": "せいかつ",
+      "romaji": "seikatsu",
+      "pt": "vida cotidiana",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-kenkou",
+      "kanji": "健康",
+      "kana": "けんこう",
+      "romaji": "kenkou",
+      "pt": "saúde",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-mura",
+      "kanji": "村",
+      "kana": "むら",
+      "romaji": "mura",
+      "pt": "aldeia",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "むら"
+      ]
+    },
+    {
+      "id": "q01-ya",
+      "kanji": "屋",
+      "kana": "や",
+      "romaji": "ya",
+      "pt": "loja / telhado",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [
+        "や"
+      ]
+    },
+    {
+      "id": "q01-hayaoki",
+      "kanji": "早起き",
+      "kana": "はやおき",
+      "romaji": "hayaoki",
+      "pt": "acordar cedo",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-chokin",
+      "kanji": "貯金",
+      "kana": "ちょきん",
+      "romaji": "chokin",
+      "pt": "poupança",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ],
+      "emoji": "🐷"
+    },
+    {
+      "id": "q01-nikki",
+      "kanji": "日記",
+      "kana": "にっき",
+      "romaji": "nikki",
+      "pt": "diário",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    },
+    {
+      "id": "q01-kesshin",
+      "kanji": "決心",
+      "kana": "けっしん",
+      "romaji": "kesshin",
+      "pt": "decisão firme",
+      "nivel": "N4",
+      "tags": [
+        "n4-01-nai"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q01-frase-1",
+      "template": "毎朝コーヒーを飲{0}。",
+      "furigana": "毎朝（まいあさ）コーヒーを飲（の）{0}。",
+      "resposta": "まない",
+      "opcoes": [
+        "みます",
+        "まない",
+        "んで",
+        "もう"
+      ],
+      "leituras": {},
+      "pt": "Não bebo café toda manhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q01-frase-2",
+      "template": "今日は何もし{0}。",
+      "furigana": "今日（きょう）は何（なに）もし{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "て",
+        "ます",
+        "た",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Hoje não faço nada.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q01-frase-3",
+      "template": "肉は食べ{0}。",
+      "furigana": "肉（にく）は食（た）べ{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "る",
+        "ない",
+        "て",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Não como carne.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q01-frase-4",
+      "template": "時間が{0}。",
+      "furigana": "時間（じかん）が{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "あって",
+        "あり",
+        "ない",
+        "ある"
+      ],
+      "leituras": {},
+      "pt": "Não tenho tempo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q01-frase-5",
+      "template": "あしたは学校へ行か{0}。",
+      "furigana": "あしたは学校（がっこう）へ行（い）か{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "ます",
+        "て",
+        "った",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Amanhã não vou à escola.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q01-frase-6",
+      "template": "テレビはあまり見{0}。",
+      "furigana": "テレビはあまり見（み）{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "ない",
+        "ます",
+        "た",
+        "て"
+      ],
+      "leituras": {},
+      "pt": "Quase não vejo TV.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
+  "gramatica": {
+    "titulo": "Forma ない",
+    "explicacao_pt": "É o negativo informal: 食（た）べない (não como). Grupo 2: troque る por ない (見（み）る → 見（み）ない). Grupo 1: troque o som final -u por -a + ない (書（か）く → 書（か）かない, 飲（の）む → 飲（の）まない; う vira わ: 買（か）う → 買（か）わない). Irregulares: する → しない, 来（く）る → こない. ある vira simplesmente ない.",
+    "exemplos": [
+      "q01-frase-1",
+      "q01-frase-2",
+      "q01-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-negative-nai-form/"
+  }
+}

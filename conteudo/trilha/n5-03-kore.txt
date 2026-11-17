@@ -1,0 +1,46 @@
+id: n5-03-kore
+titulo: Isto, isso, aquilo
+tema: これ・それ・あれ
+cenario: mercado
+prefixo: p03
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/kore-sore-are-dore/
+cena: Na feira da vila, você aponta para as coisas e pergunta o que são.
+gramatica: これ・それ・あれ | これ é algo perto de você ("isto"), それ perto de quem escuta ("isso") e あれ longe dos dois ("aquilo"). Eles funcionam sozinhos: これはほんです (isto é um livro). Para grudar num substantivo, use この・その・あの: このほん (este livro). Para perguntar "qual?", どれ ou どの.
+
+## Isto, isso, aquilo
+これ|これ|isto|👇
+それ|それ|isso|👉
+あれ|あれ|aquilo|👆
+どれ|どれ|qual|🤔
+何|なん|o quê|❓
+
+## Coisas
+本|ほん|livro|📕
+ペン|ペン|caneta|🖊️
+かばん|かばん|bolsa|👜
+かさ|かさ|guarda-chuva|☂️
+時計|とけい|relógio|⌚
+
+## Mais coisas
+つくえ|つくえ|mesa|🗄️
+いす|いす|cadeira|🪑
+電話|でんわ|telefone|☎️
+テレビ|テレビ|televisão|📺
+ノート|ノート|caderno|📓
+
+## Este, esse, aquele
+この|この|este (+ substantivo)|👇
+その|その|esse (+ substantivo)|👉
+あの|あの|aquele (+ substantivo)|👆
+どの|どの|qual (+ substantivo)|🤔
+車|くるま|carro|🚗
+
+## frases
+{0}はほんです。|これ|Isto é um livro.
+{0}はなんですか。|それ|O que é isso?
+あれは{0}です。|時計|Aquilo é um relógio.
+これは{0}ですか。|ペン|Isto é uma caneta?
+これは{0}です。|いす|Isto é uma cadeira.
+{0}ひとはせんせいです。|あの|Aquela pessoa é professor(a).
+{0}かさですか。|どの|Qual guarda-chuva?

@@ -1,0 +1,622 @@
+{
+  "id": "n5-04-no",
+  "licoes": [
+    {
+      "id": "n5-04-no-1",
+      "titulo": "Meu e seu",
+      "vocab": [
+        "p04-na",
+        "p04-kuruma",
+        "p04-no",
+        "p04-watashino",
+        "p04-anatano"
+      ],
+      "frases": [
+        "p04-frase-1",
+        "p04-frase-2",
+        "p04-frase-3"
+      ],
+      "kanji": [
+        "名",
+        "車"
+      ]
+    },
+    {
+      "id": "n5-04-no-2",
+      "titulo": "Família",
+      "vocab": [
+        "p04-chichi",
+        "p04-haha",
+        "p04-kazoku",
+        "p04-okaasan",
+        "p04-otousan",
+        "p04-oniisan",
+        "p04-oneesan"
+      ],
+      "frases": [
+        "p04-frase-4",
+        "p04-frase-5",
+        "p04-frase-8"
+      ],
+      "kanji": [
+        "父",
+        "母"
+      ]
+    },
+    {
+      "id": "n5-04-no-3",
+      "titulo": "Mais família",
+      "vocab": [
+        "p04-otoko",
+        "p04-onna",
+        "p04-imouto",
+        "p04-otouto",
+        "p04-obaasan",
+        "p04-ojiisan",
+        "p04-inu"
+      ],
+      "frases": [
+        "p04-frase-6"
+      ],
+      "kanji": [
+        "男",
+        "女"
+      ]
+    },
+    {
+      "id": "n5-04-no-4",
+      "titulo": "Línguas e coisas",
+      "vocab": [
+        "p04-ko",
+        "p04-go",
+        "p04-nihongo",
+        "p04-eigo",
+        "p04-kotoba",
+        "p04-shashin",
+        "p04-neko"
+      ],
+      "frases": [
+        "p04-frase-7"
+      ],
+      "kanji": [
+        "子",
+        "語"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p04-na",
+      "kanji": "名",
+      "kana": "な",
+      "romaji": "na",
+      "pt": "nome",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunyomi": [
+        "な"
+      ]
+    },
+    {
+      "id": "p04-kuruma",
+      "kanji": "車",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "くるま"
+      ]
+    },
+    {
+      "id": "p04-no",
+      "kana": "の",
+      "romaji": "no",
+      "pt": "de (posse)",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "p04-watashino",
+      "kana": "わたしの",
+      "romaji": "watashino",
+      "pt": "meu / minha",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "p04-anatano",
+      "kana": "あなたの",
+      "romaji": "anatano",
+      "pt": "seu / sua",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🫵"
+    },
+    {
+      "id": "p04-chichi",
+      "kanji": "父",
+      "kana": "ちち",
+      "romaji": "chichi",
+      "pt": "pai",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ちち"
+      ]
+    },
+    {
+      "id": "p04-haha",
+      "kanji": "母",
+      "kana": "はは",
+      "romaji": "haha",
+      "pt": "mãe",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "はは"
+      ]
+    },
+    {
+      "id": "p04-kazoku",
+      "kanji": "家族",
+      "kana": "かぞく",
+      "romaji": "kazoku",
+      "pt": "família",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "p04-okaasan",
+      "kanji": "お母さん",
+      "kana": "おかあさん",
+      "romaji": "okaasan",
+      "pt": "mãe",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "p04-otousan",
+      "kanji": "お父さん",
+      "kana": "おとうさん",
+      "romaji": "otousan",
+      "pt": "pai",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "p04-oniisan",
+      "kanji": "お兄さん",
+      "kana": "おにいさん",
+      "romaji": "oniisan",
+      "pt": "irmão mais velho",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "p04-oneesan",
+      "kanji": "お姉さん",
+      "kana": "おねえさん",
+      "romaji": "oneesan",
+      "pt": "irmã mais velha",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "p04-otoko",
+      "kanji": "男",
+      "kana": "おとこ",
+      "romaji": "otoko",
+      "pt": "homem",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ダン",
+        "ナン"
+      ],
+      "kunyomi": [
+        "おとこ"
+      ]
+    },
+    {
+      "id": "p04-onna",
+      "kanji": "女",
+      "kana": "おんな",
+      "romaji": "onna",
+      "pt": "mulher",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ジョ",
+        "ニョ"
+      ],
+      "kunyomi": [
+        "おんな"
+      ]
+    },
+    {
+      "id": "p04-imouto",
+      "kanji": "妹",
+      "kana": "いもうと",
+      "romaji": "imouto",
+      "pt": "irmã mais nova",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "p04-otouto",
+      "kanji": "弟",
+      "kana": "おとうと",
+      "romaji": "otouto",
+      "pt": "irmão mais novo",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "p04-obaasan",
+      "kana": "おばあさん",
+      "romaji": "obaasan",
+      "pt": "avó",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👵"
+    },
+    {
+      "id": "p04-ojiisan",
+      "kana": "おじいさん",
+      "romaji": "ojiisan",
+      "pt": "avô",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "👴"
+    },
+    {
+      "id": "p04-inu",
+      "kana": "いぬ",
+      "romaji": "inu",
+      "pt": "cachorro",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🐕"
+    },
+    {
+      "id": "p04-ko",
+      "kanji": "子",
+      "kana": "こ",
+      "romaji": "ko",
+      "pt": "criança / filho",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "シ",
+        "ス"
+      ],
+      "kunyomi": [
+        "こ"
+      ]
+    },
+    {
+      "id": "p04-go",
+      "kanji": "語",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "língua / palavra",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "かた"
+      ]
+    },
+    {
+      "id": "p04-nihongo",
+      "kanji": "日本語",
+      "kana": "にほんご",
+      "romaji": "nihongo",
+      "pt": "língua japonesa",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p04-eigo",
+      "kanji": "英語",
+      "kana": "えいご",
+      "romaji": "eigo",
+      "pt": "inglês",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🔤"
+    },
+    {
+      "id": "p04-kotoba",
+      "kana": "ことば",
+      "romaji": "kotoba",
+      "pt": "palavra / língua",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "p04-shashin",
+      "kanji": "写真",
+      "kana": "しゃしん",
+      "romaji": "shashin",
+      "pt": "foto",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "📷"
+    },
+    {
+      "id": "p04-neko",
+      "kana": "ねこ",
+      "romaji": "neko",
+      "pt": "gato",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "emoji": "🐈"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p04-frase-1",
+      "template": "これはわたしの{0}です。",
+      "furigana": "これはわたしの{0}です。",
+      "resposta": "車",
+      "opcoes": [
+        "車",
+        "名",
+        "の",
+        "わたしの"
+      ],
+      "leituras": {
+        "車": "くるま",
+        "名": "な"
+      },
+      "pt": "Este é o meu carro.",
+      "nivel": "N5",
+      "usa": [
+        "p04-kuruma"
+      ]
+    },
+    {
+      "id": "p04-frase-2",
+      "template": "あなたの{0}はなんですか。",
+      "furigana": "あなたの{0}はなんですか。",
+      "resposta": "名",
+      "opcoes": [
+        "名",
+        "わたしの",
+        "あなたの",
+        "の"
+      ],
+      "leituras": {
+        "名": "な"
+      },
+      "pt": "Qual é o seu nome?",
+      "nivel": "N5",
+      "usa": [
+        "p04-na"
+      ]
+    },
+    {
+      "id": "p04-frase-3",
+      "template": "これはせんせい{0}ほんです。",
+      "furigana": "これはせんせい{0}ほんです。",
+      "resposta": "の",
+      "opcoes": [
+        "も",
+        "の",
+        "か",
+        "は"
+      ],
+      "leituras": {},
+      "pt": "Este é o livro do professor.",
+      "nivel": "N5",
+      "usa": [
+        "p04-no"
+      ]
+    },
+    {
+      "id": "p04-frase-4",
+      "template": "{0}のかばんです。",
+      "furigana": "{0}のかばんです。",
+      "resposta": "お母さん",
+      "opcoes": [
+        "お母さん",
+        "お兄さん",
+        "お父さん",
+        "母"
+      ],
+      "leituras": {
+        "お母さん": "おかあさん",
+        "お兄さん": "おにいさん",
+        "お父さん": "おとうさん",
+        "母": "はは"
+      },
+      "pt": "É a bolsa da mamãe.",
+      "nivel": "N5",
+      "usa": [
+        "p04-okaasan"
+      ]
+    },
+    {
+      "id": "p04-frase-5",
+      "template": "{0}の車です。",
+      "furigana": "{0}の車（くるま）です。",
+      "resposta": "お父さん",
+      "opcoes": [
+        "母",
+        "お母さん",
+        "父",
+        "お父さん"
+      ],
+      "leituras": {
+        "母": "はは",
+        "お母さん": "おかあさん",
+        "父": "ちち",
+        "お父さん": "おとうさん"
+      },
+      "pt": "É o carro do papai.",
+      "nivel": "N5",
+      "usa": [
+        "p04-otousan"
+      ]
+    },
+    {
+      "id": "p04-frase-6",
+      "template": "それは{0}のねこです。",
+      "furigana": "それは{0}のねこです。",
+      "resposta": "妹",
+      "opcoes": [
+        "おばあさん",
+        "弟",
+        "いぬ",
+        "妹"
+      ],
+      "leituras": {
+        "弟": "おとうと",
+        "妹": "いもうと"
+      },
+      "pt": "Esse é o gato da minha irmã mais nova.",
+      "nivel": "N5",
+      "usa": [
+        "p04-imouto"
+      ]
+    },
+    {
+      "id": "p04-frase-7",
+      "template": "これは{0}のほんです。",
+      "furigana": "これは{0}のほんです。",
+      "resposta": "日本語",
+      "opcoes": [
+        "写真",
+        "子",
+        "ことば",
+        "日本語"
+      ],
+      "leituras": {
+        "写真": "しゃしん",
+        "子": "こ",
+        "日本語": "にほんご"
+      },
+      "pt": "Este é um livro de japonês.",
+      "nivel": "N5",
+      "usa": [
+        "p04-nihongo"
+      ]
+    },
+    {
+      "id": "p04-frase-8",
+      "template": "{0}のしゃしんです。",
+      "furigana": "{0}のしゃしんです。",
+      "resposta": "家族",
+      "opcoes": [
+        "お父さん",
+        "家族",
+        "お母さん",
+        "お姉さん"
+      ],
+      "leituras": {
+        "お父さん": "おとうさん",
+        "家族": "かぞく",
+        "お母さん": "おかあさん",
+        "お姉さん": "おねえさん"
+      },
+      "pt": "É uma foto da família.",
+      "nivel": "N5",
+      "usa": [
+        "p04-kazoku"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Alguém esqueceu um monte de coisas na praça. De quem são?",
+  "gramatica": {
+    "titulo": "A の B",
+    "explicacao_pt": "の liga dois substantivos, como o \"de\" em português, mas ao contrário: わたしのほん (o livro de mim = meu livro). O dono vem primeiro: せんせいのかばん (a bolsa do professor). Também serve para origem e assunto: にほんのくるま (carro do Japão), にほんごのほん (livro de japonês). Para perguntar \"de quem?\": だれのですか.",
+    "exemplos": [
+      "p04-frase-1",
+      "p04-frase-2",
+      "p04-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-no-noun-modifier/"
+  }
+}

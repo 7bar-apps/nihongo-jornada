@@ -1,0 +1,62 @@
+id: n5-10-tempo
+titulo: Dia e hora
+tema: datas e horas
+cenario: vila
+prefixo: p10
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/date-and-time/
+cena: A vila vai ter um festival e você precisa anotar o dia e a hora.
+gramatica: Datas e horas | Hora é número + じ: さんじ (3h). Meia hora é はん: さんじはん (3h30). Minutos usam ふん/ぷん. Dia da semana termina em ようび: げつようび (segunda). Mês é número + がつ: いちがつ (janeiro). Para marcar quando algo acontece, use に: しちじにおきます (acordo às 7h). Palavras como きょう, あした não levam に.
+
+## Sol e lua
+日|ひ|sol / dia|ニチ,ジツ|ひ,か
+月|つき|lua / mês|ゲツ,ガツ|つき
+じ|じ|hora (～じ)|🕐
+はん|はん|meia (hora)|🕧
+ふん|ふん|minuto|⏱️
+
+## Hoje, amanhã
+九|きゅう|nove|キュウ,ク|ここの
+十|じゅう|dez|ジュウ|とお
+今日|きょう|hoje|📅
+明日|あした|amanhã|➡️
+きのう|きのう|ontem|⬅️
+今|いま|agora|⏰
+毎日|まいにち|todo dia|🔁
+
+## A semana
+火|ひ|fogo|カ|ひ
+金|かね|dinheiro / ouro|キン|かね
+日曜日|にちようび|domingo|☀️
+月曜日|げつようび|segunda-feira|🌙
+火曜日|かようび|terça-feira|🔥
+水曜日|すいようび|quarta-feira|💧
+木曜日|もくようび|quinta-feira|🌳
+
+## Fim de semana
+土|つち|terra|ド,ト|つち
+年|とし|ano|ネン|とし
+金曜日|きんようび|sexta-feira|💰
+土曜日|どようび|sábado|🪨
+しゅうまつ|しゅうまつ|fim de semana|🎉
+何時|なんじ|que horas|❓
+なんようび|なんようび|que dia da semana|📆
+
+## Momentos do dia
+午|ご|meio-dia|ゴ|
+時|とき|hora / tempo|ジ|とき
+朝|あさ|manhã|🌅
+昼|ひる|meio-dia / tarde|🌞
+夜|よる|noite|🌙
+午前|ごぜん|da manhã (a.m.)|🌄
+午後|ごご|da tarde (p.m.)|🌇
+
+## frases
+いま、なん{0}ですか。|じ|Que horas são agora?|ふん,はん,つき
+さんじ{0}です。|はん|São três e meia.
+きょうは{0}です。|月曜日|Hoje é segunda-feira.
+あしたは{0}です。|土曜日|Amanhã é sábado.
+{0}はきれいです。|月|A lua está bonita.
+{0}がでています。|日|O sol está aparecendo.
+{0}、こうえんにいきます。|しゅうまつ|No fim de semana, vou ao parque.
+{0}はなんようびですか。|きのう|Que dia da semana foi ontem?

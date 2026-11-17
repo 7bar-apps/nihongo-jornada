@@ -1,0 +1,47 @@
+id: n5-19-teiru
+titulo: Profissões
+tema: 〜ている
+cenario: cidade
+prefixo: p19
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/verb-continuous-form-teiru/
+cena: Você visita a cidade e vê todo mundo trabalhando. O que cada um faz?
+gramatica: 〜ています | Forma て + います indica ação em andamento: たべています (estou comendo). Também indica um estado ou uma profissão contínua: ぎんこうではたらいています (trabalho num banco), けっこんしています (sou casado), しっています (sei / conheço).
+
+## O que você faz?
+います|います|(ação em andamento)|🔄
+働いて|はたらいて|trabalhando (forma て)|💼
+食べて|たべて|comendo (forma て)|🍽️
+飲んで|のんで|bebendo (forma て)|🥤
+して|して|fazendo (forma て)|🛠️
+
+## Profissões
+けいさつかん|けいさつかん|policial|👮
+かんごし|かんごし|enfermeiro(a)|🧑‍⚕️
+コック|コック|cozinheiro(a)|🧑‍🍳
+うんてんしゅ|うんてんしゅ|motorista|🚕
+エンジニア|エンジニア|engenheiro(a)|👷
+
+## Mais profissões
+べんごし|べんごし|advogado(a)|⚖️
+かしゅ|かしゅ|cantor(a)|🎤
+のうか|のうか|agricultor(a)|🧑‍🌾
+びようし|びようし|cabeleireiro(a)|💇
+しょうぼうし|しょうぼうし|bombeiro(a)|🧑‍🚒
+
+## Estados
+しって|しって|sabendo / conhecendo (forma て)|🧠
+すんで|すんで|morando (forma て)|🏠
+けっこんして|けっこんして|casado (forma て)|💍
+持って|もって|tendo / segurando (forma て)|👜
+ふって|ふって|caindo (chuva/neve, forma て)|🌧️
+
+## frases
+いま、ごはんを{0}います。|食べて|Agora estou comendo.
+ちちはびょういんで{0}います。|働いて|Meu pai trabalha no hospital.
+あねは{0}です。|かんごし|Minha irmã mais velha é enfermeira.
+おじは{0}です。|けいさつかん|Meu tio é policial.
+とうきょうに{0}います。|すんで|Moro em Tóquio.
+あめが{0}います。|ふって|Está chovendo.
+このひとを{0}いますか。|しって|Você conhece esta pessoa?
+レストランの{0}ははたらいています。|コック|O cozinheiro do restaurante está trabalhando.

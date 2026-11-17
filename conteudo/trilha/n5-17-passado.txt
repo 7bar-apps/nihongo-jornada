@@ -1,0 +1,47 @@
+id: n5-17-passado
+titulo: Ontem
+tema: passado
+cenario: estrada
+prefixo: p17
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/deshita/
+cena: Depois da viagem, você conta aos amigos como foi.
+gramatica: Passado educado | です vira でした: がくせいでした (era estudante). Verbo em ます vira ました: たべました (comi); negativo ませんでした. Adjetivo い troca い por かったです: たのしかったです (foi divertido). Adjetivo な usa でした: しずかでした.
+
+## Foi
+雨|あめ|chuva|ウ|あめ,あま
+でした|でした|foi / era|⏪
+ました|ました|(verbo no passado)|✅
+ませんでした|ませんでした|não (verbo, passado)|🚫
+かった|かった|(adjetivo い no passado)|🕰️
+
+## A viagem
+りょこう|りょこう|viagem|🧳
+ホテル|ホテル|hotel|🏨
+おみやげ|おみやげ|lembrancinha|🎁
+きっぷ|きっぷ|bilhete / passagem|🎫
+にもつ|にもつ|bagagem|🎒
+
+## O tempo
+天気|てんき|tempo (clima)|🌤️
+はれ|はれ|céu limpo|☀️
+くもり|くもり|nublado|☁️
+ゆき|ゆき|neve|❄️
+風|かぜ|vento|🌬️
+
+## Quando foi?
+先月|せんげつ|mês passado|🗓️
+きょねん|きょねん|ano passado|📆
+ゆうべ|ゆうべ|ontem à noite|🌃
+さっき|さっき|agora há pouco|⏱️
+むかし|むかし|antigamente|📜
+
+## frases
+きのうはにちようび{0}。|でした|Ontem foi domingo.|です,ました,かった
+きのう、すしをたべ{0}。|ました|Ontem comi sushi.|ます,でした,ません
+りょこうはたのし{0}です。|かった|A viagem foi divertida.|い,くない,でした
+きのうは{0}でした。|雨|Ontem choveu.
+しゅくだいをし{0}。|ませんでした|Não fiz a lição de casa.|ました,ます,でした
+{0}はさむかったです。|きょねん|O ano passado foi frio.
+{0}をかいました。|おみやげ|Comprei lembrancinhas.
+きのうの{0}はくもりでした。|天気|O tempo ontem estava nublado.

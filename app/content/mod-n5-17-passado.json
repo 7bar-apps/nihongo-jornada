@@ -1,0 +1,467 @@
+{
+  "id": "n5-17-passado",
+  "licoes": [
+    {
+      "id": "n5-17-passado-1",
+      "titulo": "Foi",
+      "vocab": [
+        "p17-ame",
+        "p17-deshita",
+        "p17-mashita",
+        "p17-masendeshita",
+        "p17-katta"
+      ],
+      "frases": [
+        "p17-frase-1",
+        "p17-frase-2",
+        "p17-frase-3",
+        "p17-frase-4",
+        "p17-frase-5"
+      ],
+      "kanji": [
+        "雨"
+      ]
+    },
+    {
+      "id": "n5-17-passado-2",
+      "titulo": "A viagem",
+      "vocab": [
+        "p17-ryokou",
+        "p17-hoteru",
+        "p17-omiyage",
+        "p17-kippu",
+        "p17-nimotsu"
+      ],
+      "frases": [
+        "p17-frase-7"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-17-passado-3",
+      "titulo": "O tempo",
+      "vocab": [
+        "p17-tenki",
+        "p17-hare",
+        "p17-kumori",
+        "p17-yuki",
+        "p17-kaze"
+      ],
+      "frases": [
+        "p17-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-17-passado-4",
+      "titulo": "Quando foi?",
+      "vocab": [
+        "p17-sengetsu",
+        "p17-kyonen",
+        "p17-yuube",
+        "p17-sakki",
+        "p17-mukashi"
+      ],
+      "frases": [
+        "p17-frase-6"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p17-ame",
+      "kanji": "雨",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [
+        "あめ",
+        "あま"
+      ]
+    },
+    {
+      "id": "p17-deshita",
+      "kana": "でした",
+      "romaji": "deshita",
+      "pt": "foi / era",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "⏪"
+    },
+    {
+      "id": "p17-mashita",
+      "kana": "ました",
+      "romaji": "mashita",
+      "pt": "(verbo no passado)",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p17-masendeshita",
+      "kana": "ませんでした",
+      "romaji": "masendeshita",
+      "pt": "não (verbo, passado)",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p17-katta",
+      "kana": "かった",
+      "romaji": "katta",
+      "pt": "(adjetivo い no passado)",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🕰️"
+    },
+    {
+      "id": "p17-ryokou",
+      "kana": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🧳"
+    },
+    {
+      "id": "p17-hoteru",
+      "kana": "ホテル",
+      "romaji": "hoteru",
+      "pt": "hotel",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🏨"
+    },
+    {
+      "id": "p17-omiyage",
+      "kana": "おみやげ",
+      "romaji": "omiyage",
+      "pt": "lembrancinha",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "p17-kippu",
+      "kana": "きっぷ",
+      "romaji": "kippu",
+      "pt": "bilhete / passagem",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🎫"
+    },
+    {
+      "id": "p17-nimotsu",
+      "kana": "にもつ",
+      "romaji": "nimotsu",
+      "pt": "bagagem",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "id": "p17-tenki",
+      "kanji": "天気",
+      "kana": "てんき",
+      "romaji": "tenki",
+      "pt": "tempo (clima)",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🌤️"
+    },
+    {
+      "id": "p17-hare",
+      "kana": "はれ",
+      "romaji": "hare",
+      "pt": "céu limpo",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "p17-kumori",
+      "kana": "くもり",
+      "romaji": "kumori",
+      "pt": "nublado",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "p17-yuki",
+      "kana": "ゆき",
+      "romaji": "yuki",
+      "pt": "neve",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "❄️"
+    },
+    {
+      "id": "p17-kaze",
+      "kanji": "風",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "vento",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🌬️"
+    },
+    {
+      "id": "p17-sengetsu",
+      "kanji": "先月",
+      "kana": "せんげつ",
+      "romaji": "sengetsu",
+      "pt": "mês passado",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "p17-kyonen",
+      "kana": "きょねん",
+      "romaji": "kyonen",
+      "pt": "ano passado",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "p17-yuube",
+      "kana": "ゆうべ",
+      "romaji": "yuube",
+      "pt": "ontem à noite",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "🌃"
+    },
+    {
+      "id": "p17-sakki",
+      "kana": "さっき",
+      "romaji": "sakki",
+      "pt": "agora há pouco",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "p17-mukashi",
+      "kana": "むかし",
+      "romaji": "mukashi",
+      "pt": "antigamente",
+      "nivel": "N5",
+      "tags": [
+        "n5-17-passado"
+      ],
+      "emoji": "📜"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p17-frase-1",
+      "template": "きのうはにちようび{0}。",
+      "furigana": "きのうはにちようび{0}。",
+      "resposta": "でした",
+      "opcoes": [
+        "ました",
+        "でした",
+        "です",
+        "かった"
+      ],
+      "leituras": {},
+      "pt": "Ontem foi domingo.",
+      "nivel": "N5",
+      "usa": [
+        "p17-deshita"
+      ]
+    },
+    {
+      "id": "p17-frase-2",
+      "template": "きのう、すしをたべ{0}。",
+      "furigana": "きのう、すしをたべ{0}。",
+      "resposta": "ました",
+      "opcoes": [
+        "ました",
+        "でした",
+        "ません",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Ontem comi sushi.",
+      "nivel": "N5",
+      "usa": [
+        "p17-mashita"
+      ]
+    },
+    {
+      "id": "p17-frase-3",
+      "template": "りょこうはたのし{0}です。",
+      "furigana": "りょこうはたのし{0}です。",
+      "resposta": "かった",
+      "opcoes": [
+        "かった",
+        "い",
+        "でした",
+        "くない"
+      ],
+      "leituras": {},
+      "pt": "A viagem foi divertida.",
+      "nivel": "N5",
+      "usa": [
+        "p17-katta"
+      ]
+    },
+    {
+      "id": "p17-frase-4",
+      "template": "きのうは{0}でした。",
+      "furigana": "きのうは{0}でした。",
+      "resposta": "雨",
+      "opcoes": [
+        "雨",
+        "かった",
+        "でした",
+        "ませんでした"
+      ],
+      "leituras": {
+        "雨": "あめ"
+      },
+      "pt": "Ontem choveu.",
+      "nivel": "N5",
+      "usa": [
+        "p17-ame"
+      ]
+    },
+    {
+      "id": "p17-frase-5",
+      "template": "しゅくだいをし{0}。",
+      "furigana": "しゅくだいをし{0}。",
+      "resposta": "ませんでした",
+      "opcoes": [
+        "ませんでした",
+        "ます",
+        "でした",
+        "ました"
+      ],
+      "leituras": {},
+      "pt": "Não fiz a lição de casa.",
+      "nivel": "N5",
+      "usa": [
+        "p17-masendeshita"
+      ]
+    },
+    {
+      "id": "p17-frase-6",
+      "template": "{0}はさむかったです。",
+      "furigana": "{0}はさむかったです。",
+      "resposta": "きょねん",
+      "opcoes": [
+        "きょねん",
+        "むかし",
+        "先月",
+        "ゆうべ"
+      ],
+      "leituras": {
+        "先月": "せんげつ"
+      },
+      "pt": "O ano passado foi frio.",
+      "nivel": "N5",
+      "usa": [
+        "p17-kyonen"
+      ]
+    },
+    {
+      "id": "p17-frase-7",
+      "template": "{0}をかいました。",
+      "furigana": "{0}をかいました。",
+      "resposta": "おみやげ",
+      "opcoes": [
+        "おみやげ",
+        "りょこう",
+        "ホテル",
+        "にもつ"
+      ],
+      "leituras": {},
+      "pt": "Comprei lembrancinhas.",
+      "nivel": "N5",
+      "usa": [
+        "p17-omiyage"
+      ]
+    },
+    {
+      "id": "p17-frase-8",
+      "template": "きのうの{0}はくもりでした。",
+      "furigana": "きのうの{0}はくもりでした。",
+      "resposta": "天気",
+      "opcoes": [
+        "天気",
+        "ゆき",
+        "くもり",
+        "はれ"
+      ],
+      "leituras": {
+        "天気": "てんき"
+      },
+      "pt": "O tempo ontem estava nublado.",
+      "nivel": "N5",
+      "usa": [
+        "p17-tenki"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Depois da viagem, você conta aos amigos como foi.",
+  "gramatica": {
+    "titulo": "Passado educado",
+    "explicacao_pt": "です vira でした: がくせいでした (era estudante). Verbo em ます vira ました: たべました (comi); negativo ませんでした. Adjetivo い troca い por かったです: たのしかったです (foi divertido). Adjetivo な usa でした: しずかでした.",
+    "exemplos": [
+      "p17-frase-1",
+      "p17-frase-2",
+      "p17-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/deshita/"
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "id": "n4-03-jisho",
+  "licoes": [
+    {
+      "id": "n4-03-jisho-1",
+      "titulo": "Cômodos e móveis",
+      "vocab": [
+        "q03-zu",
+        "q03-se",
+        "q03-daidokoro",
+        "q03-ima",
+        "q03-genkan",
+        "q03-yane"
+      ],
+      "frases": [
+        "q03-frase-1",
+        "q03-frase-5"
+      ],
+      "kanji": [
+        "図",
+        "世"
+      ]
+    },
+    {
+      "id": "n4-03-jisho-2",
+      "titulo": "Cômodos e móveis (2)",
+      "vocab": [
+        "q03-kai",
+        "q03-watashi",
+        "q03-kaidan",
+        "q03-kabe",
+        "q03-tana",
+        "q03-hikidashi"
+      ],
+      "frases": [
+        "q03-frase-2",
+        "q03-frase-6"
+      ],
+      "kanji": [
+        "界",
+        "私"
+      ]
+    },
+    {
+      "id": "n4-03-jisho-3",
+      "titulo": "Cômodos e móveis (3)",
+      "vocab": [
+        "q03-ji",
+        "q03-shu",
+        "q03-kagami",
+        "q03-futon",
+        "q03-kagu",
+        "q03-reizouko"
+      ],
+      "frases": [
+        "q03-frase-3"
+      ],
+      "kanji": [
+        "自",
+        "主"
+      ]
+    },
+    {
+      "id": "n4-03-jisho-4",
+      "titulo": "Coisas da casa",
+      "vocab": [
+        "q03-sha",
+        "q03-in",
+        "q03-sentakuki",
+        "q03-danbou",
+        "q03-reibou",
+        "q03-denki"
+      ],
+      "frases": [
+        "q03-frase-4"
+      ],
+      "kanji": [
+        "者",
+        "員"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q03-zu",
+      "kanji": "図",
+      "kana": "ず",
+      "romaji": "zu",
+      "pt": "desenho / mapa",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "ズ",
+        "ト"
+      ],
+      "kunyomi": [
+        "はか"
+      ]
+    },
+    {
+      "id": "q03-se",
+      "kanji": "世",
+      "kana": "せ",
+      "romaji": "se",
+      "pt": "mundo / geração",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "セイ",
+        "セ"
+      ],
+      "kunyomi": [
+        "よ"
+      ]
+    },
+    {
+      "id": "q03-daidokoro",
+      "kanji": "台所",
+      "kana": "だいどころ",
+      "romaji": "daidokoro",
+      "pt": "cozinha",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-ima",
+      "kanji": "居間",
+      "kana": "いま",
+      "romaji": "ima",
+      "pt": "sala de estar",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-genkan",
+      "kanji": "玄関",
+      "kana": "げんかん",
+      "romaji": "genkan",
+      "pt": "entrada da casa",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-yane",
+      "kanji": "屋根",
+      "kana": "やね",
+      "romaji": "yane",
+      "pt": "telhado",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-kai",
+      "kanji": "界",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "mundo / limite",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q03-watashi",
+      "kanji": "私",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "pt": "eu",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたし"
+      ]
+    },
+    {
+      "id": "q03-kaidan",
+      "kanji": "階段",
+      "kana": "かいだん",
+      "romaji": "kaidan",
+      "pt": "escada",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-kabe",
+      "kanji": "壁",
+      "kana": "かべ",
+      "romaji": "kabe",
+      "pt": "parede",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-tana",
+      "kanji": "棚",
+      "kana": "たな",
+      "romaji": "tana",
+      "pt": "prateleira",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-hikidashi",
+      "kanji": "引き出し",
+      "kana": "ひきだし",
+      "romaji": "hikidashi",
+      "pt": "gaveta",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-ji",
+      "kanji": "自",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "si mesmo",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "みずか"
+      ]
+    },
+    {
+      "id": "q03-shu",
+      "kanji": "主",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "principal / dono",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "ぬし",
+        "おも"
+      ]
+    },
+    {
+      "id": "q03-kagami",
+      "kanji": "鏡",
+      "kana": "かがみ",
+      "romaji": "kagami",
+      "pt": "espelho",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "emoji": "🪞"
+    },
+    {
+      "id": "q03-futon",
+      "kanji": "布団",
+      "kana": "ふとん",
+      "romaji": "futon",
+      "pt": "futon",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "emoji": "🛏️"
+    },
+    {
+      "id": "q03-kagu",
+      "kanji": "家具",
+      "kana": "かぐ",
+      "romaji": "kagu",
+      "pt": "móveis",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-reizouko",
+      "kanji": "冷蔵庫",
+      "kana": "れいぞうこ",
+      "romaji": "reizouko",
+      "pt": "geladeira",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-sha",
+      "kanji": "者",
+      "kana": "しゃ",
+      "romaji": "sha",
+      "pt": "pessoa",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "もの"
+      ]
+    },
+    {
+      "id": "q03-in",
+      "kanji": "員",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "membro",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q03-sentakuki",
+      "kanji": "洗濯機",
+      "kana": "せんたくき",
+      "romaji": "sentakuki",
+      "pt": "máquina de lavar",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-danbou",
+      "kanji": "暖房",
+      "kana": "だんぼう",
+      "romaji": "danbou",
+      "pt": "aquecedor",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-reibou",
+      "kanji": "冷房",
+      "kana": "れいぼう",
+      "romaji": "reibou",
+      "pt": "ar-condicionado",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ]
+    },
+    {
+      "id": "q03-denki",
+      "kanji": "電気",
+      "kana": "でんき",
+      "romaji": "denki",
+      "pt": "luz / eletricidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-03-jisho"
+      ],
+      "emoji": "💡"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q03-frase-1",
+      "template": "毎晩十時に寝{0}。",
+      "furigana": "毎晩（まいばん）十時（じゅうじ）に寝（ね）{0}。",
+      "resposta": "る",
+      "opcoes": [
+        "た",
+        "て",
+        "ます",
+        "る"
+      ],
+      "leituras": {},
+      "pt": "Durmo às dez toda noite.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q03-frase-2",
+      "template": "あした、買い物に行{0}。",
+      "furigana": "あした、買（か）い物（もの）に行（い）{0}。",
+      "resposta": "く",
+      "opcoes": [
+        "った",
+        "きます",
+        "く",
+        "って"
+      ],
+      "leituras": {},
+      "pt": "Amanhã vou fazer compras.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q03-frase-3",
+      "template": "料理を作る{0}がすき。",
+      "furigana": "料理（りょうり）を作（つく）る{0}がすき。",
+      "resposta": "の",
+      "opcoes": [
+        "の",
+        "を",
+        "で",
+        "に"
+      ],
+      "leituras": {},
+      "pt": "Gosto de cozinhar.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q03-frase-4",
+      "template": "ピアノをひく{0}ができる。",
+      "furigana": "ピアノをひく{0}ができる。",
+      "resposta": "こと",
+      "opcoes": [
+        "こと",
+        "もの",
+        "ところ",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Consigo tocar piano.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q03-frase-5",
+      "template": "毎朝シャワーをあび{0}。",
+      "furigana": "毎朝（まいあさ）シャワーをあび{0}。",
+      "resposta": "る",
+      "opcoes": [
+        "て",
+        "た",
+        "ます",
+        "る"
+      ],
+      "leituras": {},
+      "pt": "Tomo banho toda manhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q03-frase-6",
+      "template": "母は庭で花を育て{0}。",
+      "furigana": "母（はは）は庭（にわ）で花（はな）を育（そだ）て{0}。",
+      "resposta": "る",
+      "opcoes": [
+        "る",
+        "て",
+        "ます",
+        "た"
+      ],
+      "leituras": {},
+      "pt": "Minha mãe cultiva flores no jardim.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Em casa, a família conversa à vontade: nada de ます entre parentes.",
+  "gramatica": {
+    "titulo": "Forma de dicionário",
+    "explicacao_pt": "É a forma \"crua\" do verbo, que aparece no dicionário e entre amigos: 食（た）べる, 行（い）く, する. Troque ます por ela: 食（た）べます → 食（た）べる, 書（か）きます → 書（か）く, 飲（の）みます → 飲（の）む. Com ことができる vira \"consigo\": 泳（およ）ぐことができる.",
+    "exemplos": [
+      "q03-frase-1",
+      "q03-frase-2",
+      "q03-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-plain-present-form/"
+  }
+}

@@ -1,4 +1,4 @@
-// Baixa do KanjiVG os traços dos kanji dos módulos de kanji (kanji-*) e dos kana e grava
+// Baixa do KanjiVG os traços dos kanji ensinados nas aulas (itens com on'yomi) e dos kana e grava
 // app/content/strokes.json. Script de DESENVOLVIMENTO (usa rede); o app em si
 // é offline e lê apenas o strokes.json versionado.
 //
@@ -19,9 +19,10 @@ const umCodepoint = (ch) => [...ch].length === 1;
 
 async function main() {
   const dir = join(raiz, 'app/content');
-  const kanjis = readdirSync(dir).filter((n) => /^mod-kanji-.*.json$/.test(n))
+  // Kanji ensinados nas aulas: itens com on'yomi, em qualquer módulo.
+  const kanjis = readdirSync(dir).filter((n) => /^mod-.*.json$/.test(n))
     .flatMap((n) => JSON.parse(readFileSync(join(dir, n), 'utf8')).vocab || [])
-    .map((v) => v.kanji).filter((k) => k && umCodepoint(k));
+    .filter((v) => v.onyomi).map((v) => v.kanji).filter((k) => k && umCodepoint(k));
   // Kana de 1 codepoint (os combos きゃ etc. são 2 caracteres e não têm arquivo único).
   const kana = JSON.parse(readFileSync(join(raiz, 'app/content/kana.json'), 'utf8'))
     .map((k) => k.char)

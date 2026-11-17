@@ -1,0 +1,465 @@
+{
+  "id": "n5-21-kara-made",
+  "licoes": [
+    {
+      "id": "n5-21-kara-made-1",
+      "titulo": "De, até",
+      "vocab": [
+        "p21-kara",
+        "p21-made",
+        "p21-goro",
+        "p21-gurai",
+        "p21-kakarimasu"
+      ],
+      "frases": [
+        "p21-frase-1",
+        "p21-frase-2",
+        "p21-frase-3",
+        "p21-frase-4",
+        "p21-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-21-kara-made-2",
+      "titulo": "Horários",
+      "vocab": [
+        "p21-jugyou",
+        "p21-shigoto",
+        "p21-yasumi",
+        "p21-hiruyasumi",
+        "p21-natsuyasumi"
+      ],
+      "frases": [
+        "p21-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-21-kara-made-3",
+      "titulo": "Distâncias",
+      "vocab": [
+        "p21-chikai",
+        "p21-tooi",
+        "p21-jikan",
+        "p21-michi",
+        "p21-kuukou"
+      ],
+      "frases": [
+        "p21-frase-6"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-21-kara-made-4",
+      "titulo": "Por quê?",
+      "vocab": [
+        "p21-dakara",
+        "p21-naze",
+        "p21-isogashii",
+        "p21-tsukaremashita",
+        "p21-nemui"
+      ],
+      "frases": [
+        "p21-frase-7"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p21-kara",
+      "kana": "から",
+      "romaji": "kara",
+      "pt": "de / desde",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🛫"
+    },
+    {
+      "id": "p21-made",
+      "kana": "まで",
+      "romaji": "made",
+      "pt": "até",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🛬"
+    },
+    {
+      "id": "p21-goro",
+      "kana": "ごろ",
+      "romaji": "goro",
+      "pt": "por volta de",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🕓"
+    },
+    {
+      "id": "p21-gurai",
+      "kana": "ぐらい",
+      "romaji": "gurai",
+      "pt": "mais ou menos",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "〰️"
+    },
+    {
+      "id": "p21-kakarimasu",
+      "kana": "かかります",
+      "romaji": "kakarimasu",
+      "pt": "levar (tempo / custo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "p21-jugyou",
+      "kana": "じゅぎょう",
+      "romaji": "jugyou",
+      "pt": "aula",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "p21-shigoto",
+      "kanji": "仕事",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p21-yasumi",
+      "kanji": "休み",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga / férias",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "p21-hiruyasumi",
+      "kanji": "昼休み",
+      "kana": "ひるやすみ",
+      "romaji": "hiruyasumi",
+      "pt": "intervalo do almoço",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "p21-natsuyasumi",
+      "kanji": "夏休み",
+      "kana": "なつやすみ",
+      "romaji": "natsuyasumi",
+      "pt": "férias de verão",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "p21-chikai",
+      "kanji": "近い",
+      "kana": "ちかい",
+      "romaji": "chikai",
+      "pt": "perto",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p21-tooi",
+      "kanji": "遠い",
+      "kana": "とおい",
+      "romaji": "tooi",
+      "pt": "longe",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "p21-jikan",
+      "kanji": "時間",
+      "kana": "じかん",
+      "romaji": "jikan",
+      "pt": "tempo / horas",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "⌛"
+    },
+    {
+      "id": "p21-michi",
+      "kanji": "道",
+      "kana": "みち",
+      "romaji": "michi",
+      "pt": "caminho / rua",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🛣️"
+    },
+    {
+      "id": "p21-kuukou",
+      "kana": "くうこう",
+      "romaji": "kuukou",
+      "pt": "aeroporto",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🛫"
+    },
+    {
+      "id": "p21-dakara",
+      "kana": "だから",
+      "romaji": "dakara",
+      "pt": "por isso",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p21-naze",
+      "kana": "なぜ",
+      "romaji": "naze",
+      "pt": "por quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "❔"
+    },
+    {
+      "id": "p21-isogashii",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "p21-tsukaremashita",
+      "kana": "つかれました",
+      "romaji": "tsukaremashita",
+      "pt": "fiquei cansado",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "p21-nemui",
+      "kana": "ねむい",
+      "romaji": "nemui",
+      "pt": "com sono",
+      "nivel": "N5",
+      "tags": [
+        "n5-21-kara-made"
+      ],
+      "emoji": "🥱"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p21-frase-1",
+      "template": "うち{0}えきまであるきます。",
+      "furigana": "うち{0}えきまであるきます。",
+      "resposta": "から",
+      "opcoes": [
+        "で",
+        "まで",
+        "から",
+        "に"
+      ],
+      "leituras": {},
+      "pt": "Ando de casa até a estação.",
+      "nivel": "N5",
+      "usa": [
+        "p21-kara"
+      ]
+    },
+    {
+      "id": "p21-frase-2",
+      "template": "くじからごじ{0}はたらきます。",
+      "furigana": "くじからごじ{0}はたらきます。",
+      "resposta": "まで",
+      "opcoes": [
+        "まで",
+        "で",
+        "に",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Trabalho das 9 às 5.",
+      "nivel": "N5",
+      "usa": [
+        "p21-made"
+      ]
+    },
+    {
+      "id": "p21-frase-3",
+      "template": "くうこうまでいちじかん{0}。",
+      "furigana": "くうこうまでいちじかん{0}。",
+      "resposta": "かかります",
+      "opcoes": [
+        "から",
+        "まで",
+        "かかります",
+        "ごろ"
+      ],
+      "leituras": {},
+      "pt": "Leva uma hora até o aeroporto.",
+      "nivel": "N5",
+      "usa": [
+        "p21-kakarimasu"
+      ]
+    },
+    {
+      "id": "p21-frase-4",
+      "template": "じゅぎょうはくじ{0}はじまります。",
+      "furigana": "じゅぎょうはくじ{0}はじまります。",
+      "resposta": "から",
+      "opcoes": [
+        "を",
+        "から",
+        "まで",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "A aula começa às 9.",
+      "nivel": "N5",
+      "usa": [
+        "p21-kara"
+      ]
+    },
+    {
+      "id": "p21-frase-5",
+      "template": "さむいです{0}、うちにいます。",
+      "furigana": "さむいです{0}、うちにいます。",
+      "resposta": "から",
+      "opcoes": [
+        "から",
+        "まで",
+        "ね",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Fico em casa porque está frio.",
+      "nivel": "N5",
+      "usa": [
+        "p21-kara"
+      ]
+    },
+    {
+      "id": "p21-frase-6",
+      "template": "えきはとても{0}です。",
+      "furigana": "えきはとても{0}です。",
+      "resposta": "近い",
+      "opcoes": [
+        "道",
+        "時間",
+        "近い",
+        "くうこう"
+      ],
+      "leituras": {
+        "道": "みち",
+        "時間": "じかん",
+        "近い": "ちかい"
+      },
+      "pt": "A estação é bem perto.",
+      "nivel": "N5",
+      "usa": [
+        "p21-chikai"
+      ]
+    },
+    {
+      "id": "p21-frase-7",
+      "template": "{0}ですから、ねます。",
+      "furigana": "{0}ですから、ねます。",
+      "resposta": "ねむい",
+      "opcoes": [
+        "いそがしい",
+        "なぜ",
+        "ねむい",
+        "つかれました"
+      ],
+      "leituras": {},
+      "pt": "Vou dormir porque estou com sono.",
+      "nivel": "N5",
+      "usa": [
+        "p21-nemui"
+      ]
+    },
+    {
+      "id": "p21-frase-8",
+      "template": "{0}はなんがつからですか。",
+      "furigana": "{0}はなんがつからですか。",
+      "resposta": "夏休み",
+      "opcoes": [
+        "じゅぎょう",
+        "昼休み",
+        "仕事",
+        "夏休み"
+      ],
+      "leituras": {
+        "昼休み": "ひるやすみ",
+        "仕事": "しごと",
+        "夏休み": "なつやすみ"
+      },
+      "pt": "As férias de verão começam em que mês?",
+      "nivel": "N5",
+      "usa": [
+        "p21-natsuyasumi"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você planeja a rota da próxima viagem: de onde sai, até onde vai, quanto tempo leva.",
+  "gramatica": {
+    "titulo": "から e まで",
+    "explicacao_pt": "から = \"de / a partir de\" e まで = \"até\", para lugares e para horas: うちからえきまであるきます (ando de casa até a estação), くじからごじまではたらきます (trabalho das 9 às 5). Depois de uma frase, から também significa \"porque\": さむいですから、うちにいます.",
+    "exemplos": [
+      "p21-frase-1",
+      "p21-frase-2",
+      "p21-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-kara/"
+  }
+}

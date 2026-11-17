@@ -1,0 +1,53 @@
+id: n5-11-masu
+titulo: Eu como, eu bebo
+tema: 〜ます e を
+cenario: vila
+prefixo: p11
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-wo/
+cena: Um dia comum na vila: o que você faz de manhã até a noite?
+gramatica: Verbos em ます + を | O verbo fica sempre no fim. A forma ます é educada: たべます (como / vou comer). Negativa: ません (たべません). を marca o objeto, aquilo que recebe a ação: パンをたべます (como pão). を se lê "o".
+
+## Comer e beber
+足|あし|pé / perna|ソク|あし
+体|からだ|corpo|タイ|からだ
+を|を|(marca o objeto)|🎯
+食べます|たべます|comer|🍽️
+飲みます|のみます|beber|🥤
+
+## Ver e ouvir
+見|み|ver|ケン|み
+聞|き|ouvir|ブン|き
+見ます|みます|ver / assistir|👀
+聞きます|ききます|ouvir|🎧
+読みます|よみます|ler|📖
+書きます|かきます|escrever|✍️
+話します|はなします|falar|🗣️
+
+## Fazer
+読|よ|ler|ドク|よ
+書|か|escrever|ショ|か
+します|します|fazer|🛠️
+かいます|かいます|comprar|🛒
+あらいます|あらいます|lavar|🧼
+べんきょうします|べんきょうします|estudar|📚
+ません|ません|não (verbo negativo)|🚫
+
+## O dia
+話|はなし|conversa / falar|ワ|はな
+言|い|dizer|ゲン,ゴン|い,こと
+起きます|おきます|acordar|⏰
+ねます|ねます|dormir|😴
+あさごはん|あさごはん|café da manhã|🍳
+ばんごはん|ばんごはん|jantar|🍛
+新聞|しんぶん|jornal|📰
+
+## frases
+パン{0}たべます。|を|Como pão.|は,も,に
+おちゃを{0}。|飲みます|Bebo chá.
+テレビを{0}。|見ます|Assisto televisão.
+おんがくを{0}。|聞きます|Ouço música.
+{0}をあらいます。|足|Lavo os pés.
+まいにち{0}をうごかします。|体|Movimento o corpo todo dia.
+にほんごを{0}。|べんきょうします|Estudo japonês.
+さかなはたべ{0}。|ません|Não como peixe.|ます,です,か

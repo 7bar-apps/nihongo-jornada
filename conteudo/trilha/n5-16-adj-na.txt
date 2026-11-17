@@ -1,0 +1,48 @@
+id: n5-16-adj-na
+titulo: Bonito e famoso
+tema: adjetivos な
+cenario: cidade
+prefixo: p16
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/na-adjective/
+cena: Um guia turístico te leva pelos lugares mais famosos da cidade.
+gramatica: Adjetivos な | Antes do substantivo, ganham な: きれいなまち (cidade bonita). No fim da frase, ficam sem な: まちはきれいです. Para negar: きれいじゃありません. Cuidado: きれい e きらい terminam em い mas são adjetivos な!
+
+## Bonito e famoso
+電|でん|eletricidade|デン|
+気|き|ânimo / energia|キ,ケ|
+な|な|(liga adjetivo な)|🔗
+きれい|きれい|bonito / limpo|🌸
+ゆうめい|ゆうめい|famoso|⭐
+しずか|しずか|silencioso / calmo|🤫
+
+## Como é a cidade?
+にぎやか|にぎやか|animado / movimentado|🎉
+便利|べんり|prático / conveniente|👌
+不便|ふべん|inconveniente|😤
+たいへん|たいへん|difícil / puxado|😰
+簡単|かんたん|simples|✔️
+
+## Como é a pessoa?
+元気|げんき|saudável / animado|💪
+しんせつ|しんせつ|gentil / prestativo|🤗
+ひま|ひま|desocupado / livre|🛋️
+じょうず|じょうず|habilidoso / bom em|🏅
+へた|へた|ruim em|😅
+
+## Lugares famosos
+おてら|おてら|templo budista|🛕
+じんじゃ|じんじゃ|santuário xintoísta|⛩️
+おしろ|おしろ|castelo|🏯
+にわ|にわ|jardim|🌿
+タワー|タワー|torre|🗼
+
+## frases
+{0}なまちです。|しずか|É uma cidade tranquila.
+このおてらは{0}です。|ゆうめい|Este templo é famoso.
+にわはとても{0}です。|きれい|O jardim é muito bonito.
+おげんきですか。はい、{0}です。|元気|Tudo bem? Sim, estou bem.
+{0}をつけて。|気|Tome cuidado.
+このまちは{0}じゃありません。|にぎやか|Esta cidade não é movimentada.
+ケンさんはサッカーが{0}です。|じょうず|O Ken é bom de futebol.
+あのひとはとても{0}です。|しんせつ|Aquela pessoa é muito gentil.

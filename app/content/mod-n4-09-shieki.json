@@ -1,0 +1,506 @@
+{
+  "id": "n4-09-shieki",
+  "licoes": [
+    {
+      "id": "n4-09-shieki-1",
+      "titulo": "Na escola",
+      "vocab": [
+        "q09-ban",
+        "q09-shuu",
+        "q09-shougakkou",
+        "q09-chuugakkou",
+        "q09-koukou",
+        "q09-daigakusei"
+      ],
+      "frases": [
+        "q09-frase-1",
+        "q09-frase-5"
+      ],
+      "kanji": [
+        "晩",
+        "週"
+      ]
+    },
+    {
+      "id": "n4-09-shieki-2",
+      "titulo": "Na escola (2)",
+      "vocab": [
+        "q09-you",
+        "q09-hayai",
+        "q09-kyoushitsu",
+        "q09-jugyou",
+        "q09-shiken",
+        "q09-shukudai"
+      ],
+      "frases": [
+        "q09-frase-2",
+        "q09-frase-6"
+      ],
+      "kanji": [
+        "曜",
+        "早"
+      ]
+    },
+    {
+      "id": "n4-09-shieki-3",
+      "titulo": "Na escola (3)",
+      "vocab": [
+        "q09-atsui",
+        "q09-samui",
+        "q09-kyoukasho",
+        "q09-ryuugakusei",
+        "q09-suugaku",
+        "q09-kagaku"
+      ],
+      "frases": [
+        "q09-frase-3"
+      ],
+      "kanji": [
+        "暑",
+        "寒"
+      ]
+    },
+    {
+      "id": "n4-09-shieki-4",
+      "titulo": "Matérias e saber",
+      "vocab": [
+        "q09-kaze",
+        "q09-umi",
+        "q09-rekishi",
+        "q09-chiri",
+        "q09-bungaku",
+        "q09-bunpou"
+      ],
+      "frases": [
+        "q09-frase-4"
+      ],
+      "kanji": [
+        "風",
+        "海"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q09-ban",
+      "kanji": "晩",
+      "kana": "ばん",
+      "romaji": "ban",
+      "pt": "noite",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "バン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q09-shuu",
+      "kanji": "週",
+      "kana": "しゅう",
+      "romaji": "shuu",
+      "pt": "semana",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q09-shougakkou",
+      "kanji": "小学校",
+      "kana": "しょうがっこう",
+      "romaji": "shougakkou",
+      "pt": "escola primária",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-chuugakkou",
+      "kanji": "中学校",
+      "kana": "ちゅうがっこう",
+      "romaji": "chuugakkou",
+      "pt": "escola ginasial",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-koukou",
+      "kanji": "高校",
+      "kana": "こうこう",
+      "romaji": "koukou",
+      "pt": "ensino médio",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-daigakusei",
+      "kanji": "大学生",
+      "kana": "だいがくせい",
+      "romaji": "daigakusei",
+      "pt": "universitário",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-you",
+      "kanji": "曜",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "dia da semana",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q09-hayai",
+      "kanji": "早",
+      "kana": "はやい",
+      "romaji": "hayai",
+      "pt": "cedo / rápido",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はや"
+      ]
+    },
+    {
+      "id": "q09-kyoushitsu",
+      "kanji": "教室",
+      "kana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "pt": "sala de aula",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-jugyou",
+      "kanji": "授業",
+      "kana": "じゅぎょう",
+      "romaji": "jugyou",
+      "pt": "aula",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-shiken",
+      "kanji": "試験",
+      "kana": "しけん",
+      "romaji": "shiken",
+      "pt": "prova / exame",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "q09-shukudai",
+      "kanji": "宿題",
+      "kana": "しゅくだい",
+      "romaji": "shukudai",
+      "pt": "lição de casa",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-atsui",
+      "kanji": "暑",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente (clima)",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "あつ"
+      ]
+    },
+    {
+      "id": "q09-samui",
+      "kanji": "寒",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "さむ"
+      ]
+    },
+    {
+      "id": "q09-kyoukasho",
+      "kanji": "教科書",
+      "kana": "きょうかしょ",
+      "romaji": "kyoukasho",
+      "pt": "livro didático",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "q09-ryuugakusei",
+      "kanji": "留学生",
+      "kana": "りゅうがくせい",
+      "romaji": "ryuugakusei",
+      "pt": "estudante estrangeiro",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-suugaku",
+      "kanji": "数学",
+      "kana": "すうがく",
+      "romaji": "suugaku",
+      "pt": "matemática",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "emoji": "➗"
+    },
+    {
+      "id": "q09-kagaku",
+      "kanji": "科学",
+      "kana": "かがく",
+      "romaji": "kagaku",
+      "pt": "ciência",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "q09-kaze",
+      "kanji": "風",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "vento",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "フウ",
+        "フ"
+      ],
+      "kunyomi": [
+        "かぜ"
+      ]
+    },
+    {
+      "id": "q09-umi",
+      "kanji": "海",
+      "kana": "うみ",
+      "romaji": "umi",
+      "pt": "mar",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "うみ"
+      ]
+    },
+    {
+      "id": "q09-rekishi",
+      "kanji": "歴史",
+      "kana": "れきし",
+      "romaji": "rekishi",
+      "pt": "história",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-chiri",
+      "kanji": "地理",
+      "kana": "ちり",
+      "romaji": "chiri",
+      "pt": "geografia",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-bungaku",
+      "kanji": "文学",
+      "kana": "ぶんがく",
+      "romaji": "bungaku",
+      "pt": "literatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    },
+    {
+      "id": "q09-bunpou",
+      "kanji": "文法",
+      "kana": "ぶんぽう",
+      "romaji": "bunpou",
+      "pt": "gramática",
+      "nivel": "N4",
+      "tags": [
+        "n4-09-shieki"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q09-frase-1",
+      "template": "先生は学生に作文を書か{0}。",
+      "furigana": "先生（せんせい）は学生（がくせい）に作文（さくぶん）を書（か）か{0}。",
+      "resposta": "せた",
+      "opcoes": [
+        "なかった",
+        "ない",
+        "せた",
+        "れた"
+      ],
+      "leituras": {},
+      "pt": "O professor fez os alunos escreverem uma redação.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q09-frase-2",
+      "template": "母は子どもに野菜を食べ{0}。",
+      "furigana": "母（はは）は子（こ）どもに野菜（やさい）を食（た）べ{0}。",
+      "resposta": "させた",
+      "opcoes": [
+        "られた",
+        "たかった",
+        "させた",
+        "ていた"
+      ],
+      "leituras": {},
+      "pt": "A mãe fez a criança comer verduras.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q09-frase-3",
+      "template": "父は私を留学{0}くれた。",
+      "furigana": "父（ちち）は私（わたし）を留学（りゅうがく）{0}くれた。",
+      "resposta": "させて",
+      "opcoes": [
+        "しないで",
+        "したくて",
+        "させて",
+        "されて"
+      ],
+      "leituras": {},
+      "pt": "Meu pai me deixou fazer intercâmbio.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q09-frase-4",
+      "template": "少し考え{0}ください。",
+      "furigana": "少（すこ）し考（かんが）え{0}ください。",
+      "resposta": "させて",
+      "opcoes": [
+        "させて",
+        "られて",
+        "ないで",
+        "たくて"
+      ],
+      "leituras": {},
+      "pt": "Deixe-me pensar um pouco.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q09-frase-5",
+      "template": "子どもを公園で遊ば{0}。",
+      "furigana": "子（こ）どもを公園（こうえん）で遊（あそ）ば{0}。",
+      "resposta": "せた",
+      "opcoes": [
+        "ない",
+        "れた",
+        "せた",
+        "なかった"
+      ],
+      "leituras": {},
+      "pt": "Deixei as crianças brincarem no parque.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q09-frase-6",
+      "template": "先生は毎日宿題を{0}。",
+      "furigana": "先生（せんせい）は毎日（まいにち）宿題（しゅくだい）を{0}。",
+      "resposta": "させる",
+      "opcoes": [
+        "しない",
+        "したい",
+        "される",
+        "させる"
+      ],
+      "leituras": {},
+      "pt": "O professor manda fazer lição todo dia.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Na escola, o professor faz os alunos estudarem... e deixa eles brincarem também.",
+  "gramatica": {
+    "titulo": "Forma causativa",
+    "explicacao_pt": "\"Fazer / deixar alguém fazer\". Grupo 2: る → させる (食（た）べる → 食（た）べさせる). Grupo 1: -u → -aせる (書（か）く → 書（か）かせる, 行（い）く → 行（い）かせる). する → させる, 来（く）る → こさせる. Quem é levado a agir leva に: 先生（せんせい）は学生（がくせい）に作文（さくぶん）を書（か）かせた.",
+    "exemplos": [
+      "q09-frase-1",
+      "q09-frase-2",
+      "q09-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-causative-form-saseru/"
+  }
+}

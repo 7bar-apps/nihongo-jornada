@@ -1,0 +1,511 @@
+{
+  "id": "n4-11-nagara",
+  "licoes": [
+    {
+      "id": "n4-11-nagara-1",
+      "titulo": "Aparelhos",
+      "vocab": [
+        "q11-niku",
+        "q11-shinu",
+        "q11-kikai",
+        "q11-keitaidenwa",
+        "q11-gamen",
+        "q11-denchi"
+      ],
+      "frases": [
+        "q11-frase-1",
+        "q11-frase-5"
+      ],
+      "kanji": [
+        "肉",
+        "死"
+      ]
+    },
+    {
+      "id": "n4-11-nagara-2",
+      "titulo": "Aparelhos (2)",
+      "vocab": [
+        "q11-yasumu",
+        "q11-moto",
+        "q11-juuden",
+        "q11-rokuon",
+        "q11-shashinki",
+        "q11-housou"
+      ],
+      "frases": [
+        "q11-frase-2",
+        "q11-frase-6"
+      ],
+      "kanji": [
+        "休",
+        "元"
+      ]
+    },
+    {
+      "id": "n4-11-nagara-3",
+      "titulo": "Aparelhos (3)",
+      "vocab": [
+        "q11-akai",
+        "q11-kuroi",
+        "q11-bangou",
+        "q11-oto",
+        "q11-jouhou",
+        "q11-kensaku"
+      ],
+      "frases": [
+        "q11-frase-3"
+      ],
+      "kanji": [
+        "赤",
+        "黒"
+      ]
+    },
+    {
+      "id": "n4-11-nagara-4",
+      "titulo": "Internet",
+      "vocab": [
+        "q11-iro",
+        "q11-akarui",
+        "q11-soushin",
+        "q11-jushin",
+        "q11-hozon",
+        "q11-settei"
+      ],
+      "frases": [
+        "q11-frase-4"
+      ],
+      "kanji": [
+        "色",
+        "明"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q11-niku",
+      "kanji": "肉",
+      "kana": "にく",
+      "romaji": "niku",
+      "pt": "carne",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "ニク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q11-shinu",
+      "kanji": "死",
+      "kana": "しぬ",
+      "romaji": "shinu",
+      "pt": "morrer",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "し"
+      ]
+    },
+    {
+      "id": "q11-kikai",
+      "kanji": "機械",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "máquina",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-keitaidenwa",
+      "kanji": "携帯電話",
+      "kana": "けいたいでんわ",
+      "romaji": "keitaidenwa",
+      "pt": "celular",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "emoji": "📱"
+    },
+    {
+      "id": "q11-gamen",
+      "kanji": "画面",
+      "kana": "がめん",
+      "romaji": "gamen",
+      "pt": "tela",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-denchi",
+      "kanji": "電池",
+      "kana": "でんち",
+      "romaji": "denchi",
+      "pt": "bateria / pilha",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "emoji": "🔋"
+    },
+    {
+      "id": "q11-yasumu",
+      "kanji": "休",
+      "kana": "やすむ",
+      "romaji": "yasumu",
+      "pt": "descansar",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす"
+      ]
+    },
+    {
+      "id": "q11-moto",
+      "kanji": "元",
+      "kana": "もと",
+      "romaji": "moto",
+      "pt": "origem",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "ゲン",
+        "ガン"
+      ],
+      "kunyomi": [
+        "もと"
+      ]
+    },
+    {
+      "id": "q11-juuden",
+      "kanji": "充電",
+      "kana": "じゅうでん",
+      "romaji": "juuden",
+      "pt": "carregar (bateria)",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-rokuon",
+      "kanji": "録音",
+      "kana": "ろくおん",
+      "romaji": "rokuon",
+      "pt": "gravação de áudio",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-shashinki",
+      "kanji": "写真機",
+      "kana": "しゃしんき",
+      "romaji": "shashinki",
+      "pt": "câmera fotográfica",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "emoji": "📷"
+    },
+    {
+      "id": "q11-housou",
+      "kanji": "放送",
+      "kana": "ほうそう",
+      "romaji": "housou",
+      "pt": "transmissão",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-akai",
+      "kanji": "赤",
+      "kana": "あかい",
+      "romaji": "akai",
+      "pt": "vermelho",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "あか"
+      ]
+    },
+    {
+      "id": "q11-kuroi",
+      "kanji": "黒",
+      "kana": "くろい",
+      "romaji": "kuroi",
+      "pt": "preto",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くろ"
+      ]
+    },
+    {
+      "id": "q11-bangou",
+      "kanji": "番号",
+      "kana": "ばんごう",
+      "romaji": "bangou",
+      "pt": "número",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-oto",
+      "kanji": "音",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "q11-jouhou",
+      "kanji": "情報",
+      "kana": "じょうほう",
+      "romaji": "jouhou",
+      "pt": "informação",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-kensaku",
+      "kanji": "検索",
+      "kana": "けんさく",
+      "romaji": "kensaku",
+      "pt": "busca (internet)",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-iro",
+      "kanji": "色",
+      "kana": "いろ",
+      "romaji": "iro",
+      "pt": "cor",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "いろ"
+      ]
+    },
+    {
+      "id": "q11-akarui",
+      "kanji": "明",
+      "kana": "あかるい",
+      "romaji": "akarui",
+      "pt": "claro / brilhante",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ],
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "あか",
+        "あ"
+      ]
+    },
+    {
+      "id": "q11-soushin",
+      "kanji": "送信",
+      "kana": "そうしん",
+      "romaji": "soushin",
+      "pt": "envio",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-jushin",
+      "kanji": "受信",
+      "kana": "じゅしん",
+      "romaji": "jushin",
+      "pt": "recebimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-hozon",
+      "kanji": "保存",
+      "kana": "ほぞん",
+      "romaji": "hozon",
+      "pt": "salvar (arquivo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    },
+    {
+      "id": "q11-settei",
+      "kanji": "設定",
+      "kana": "せってい",
+      "romaji": "settei",
+      "pt": "configuração",
+      "nivel": "N4",
+      "tags": [
+        "n4-11-nagara"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q11-frase-1",
+      "template": "音楽を聞き{0}勉強する。",
+      "furigana": "音楽（おんがく）を聞（き）き{0}勉強（べんきょう）する。",
+      "resposta": "ながら",
+      "opcoes": [
+        "のに",
+        "ながら",
+        "ので",
+        "たら"
+      ],
+      "leituras": {},
+      "pt": "Estudo ouvindo música.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q11-frase-2",
+      "template": "スマホを見{0}歩かないで。",
+      "furigana": "スマホを見（み）{0}歩（ある）かないで。",
+      "resposta": "ながら",
+      "opcoes": [
+        "ながら",
+        "のに",
+        "ので",
+        "たら"
+      ],
+      "leituras": {},
+      "pt": "Não ande olhando o celular.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q11-frase-3",
+      "template": "テレビを見ながらご飯を食べ{0}。",
+      "furigana": "テレビを見（み）ながらご飯（はん）を食（た）べ{0}。",
+      "resposta": "る",
+      "opcoes": [
+        "る",
+        "ので",
+        "たら",
+        "ながら"
+      ],
+      "leituras": {},
+      "pt": "Como assistindo TV.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q11-frase-4",
+      "template": "歌い{0}おどる。",
+      "furigana": "歌（うた）い{0}おどる。",
+      "resposta": "ながら",
+      "opcoes": [
+        "のに",
+        "たら",
+        "ので",
+        "ながら"
+      ],
+      "leituras": {},
+      "pt": "Danço cantando.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q11-frase-5",
+      "template": "働き{0}大学に通う。",
+      "furigana": "働（はたら）き{0}大学（だいがく）に通（かよ）う。",
+      "resposta": "ながら",
+      "opcoes": [
+        "のに",
+        "ので",
+        "ながら",
+        "たら"
+      ],
+      "leituras": {},
+      "pt": "Faço faculdade trabalhando.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q11-frase-6",
+      "template": "コーヒーを飲み{0}メールを書く。",
+      "furigana": "コーヒーを飲（の）み{0}メールを書（か）く。",
+      "resposta": "ながら",
+      "opcoes": [
+        "たら",
+        "ので",
+        "のに",
+        "ながら"
+      ],
+      "leituras": {},
+      "pt": "Escrevo e-mails tomando café.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Na cidade moderna, todo mundo faz duas coisas ao mesmo tempo.",
+  "gramatica": {
+    "titulo": "ながら",
+    "explicacao_pt": "\"Enquanto (faz outra coisa)\". Tire o ます e ponha ながら: 聞（き）きます → 聞（き）きながら. A ação principal vem no fim: 音楽（おんがく）を聞（き）きながら勉強（べんきょう）する (estudo ouvindo música). Os dois verbos têm o mesmo sujeito.",
+    "exemplos": [
+      "q11-frase-1",
+      "q11-frase-2",
+      "q11-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/nagara/"
+  }
+}

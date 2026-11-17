@@ -1,8 +1,9 @@
 // Card de gramática de um módulo: título, explicação e exemplos. Puro (devolve HTML).
 import { escapeHtml, leituraHint, marcarKana } from './ruby.js';
 import { renderPrompt } from '../modes/fill-blank.js';
+import { escritaFrase } from '../engine/kanji-gate.js';
 
-export function grammarCardHtml(gramatica, byId) {
+export function grammarCardHtml(gramatica, byId, { cena, permitidos } = {}) {
   if (!gramatica) return '';
   const exemplos = (gramatica.exemplos || [])
     .map(byId)
@@ -20,9 +21,11 @@ export function grammarCardHtml(gramatica, byId) {
 
   return `
     <div class="gram-card">
+      ${cena ? `<p class="gram-cena">${escapeHtml(cena)}</p>` : ''}
       <p class="gram-rotulo">Gramática deste módulo</p>
       <h2 class="gram-titulo">${escapeHtml(gramatica.titulo)}</h2>
-      <p class="gram-texto">${marcarKana(gramatica.explicacao_pt)}</p>
+      <p class="gram-texto">${marcarKana(escritaFrase(gramatica.explicacao_pt, permitidos || new Set()))}</p>
       ${exemplos ? `<ul class="gram-exemplos">${exemplos}</ul>` : ''}
+      ${gramatica.link ? `<a class="gram-tofugu" href="${escapeHtml(gramatica.link)}" target="_blank" rel="noopener">Saiba mais no Tofugu ↗</a>` : ''}
     </div>`;
 }

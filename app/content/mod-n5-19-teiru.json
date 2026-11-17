@@ -1,0 +1,464 @@
+{
+  "id": "n5-19-teiru",
+  "licoes": [
+    {
+      "id": "n5-19-teiru-1",
+      "titulo": "O que você faz?",
+      "vocab": [
+        "p19-imasu",
+        "p19-hataraite",
+        "p19-tabete",
+        "p19-nonde",
+        "p19-shite"
+      ],
+      "frases": [
+        "p19-frase-1",
+        "p19-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-19-teiru-2",
+      "titulo": "Profissões",
+      "vocab": [
+        "p19-keisatsukan",
+        "p19-kangoshi",
+        "p19-kokku",
+        "p19-untenshu",
+        "p19-enjinia"
+      ],
+      "frases": [
+        "p19-frase-3",
+        "p19-frase-4",
+        "p19-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-19-teiru-3",
+      "titulo": "Mais profissões",
+      "vocab": [
+        "p19-bengoshi",
+        "p19-kashu",
+        "p19-nouka",
+        "p19-biyoushi",
+        "p19-shouboushi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-19-teiru-4",
+      "titulo": "Estados",
+      "vocab": [
+        "p19-shitte",
+        "p19-sunde",
+        "p19-kekkonshite",
+        "p19-motte",
+        "p19-futte"
+      ],
+      "frases": [
+        "p19-frase-5",
+        "p19-frase-6",
+        "p19-frase-7"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p19-imasu",
+      "kana": "います",
+      "romaji": "imasu",
+      "pt": "(ação em andamento)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "p19-hataraite",
+      "kanji": "働いて",
+      "kana": "はたらいて",
+      "romaji": "hataraite",
+      "pt": "trabalhando (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p19-tabete",
+      "kanji": "食べて",
+      "kana": "たべて",
+      "romaji": "tabete",
+      "pt": "comendo (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p19-nonde",
+      "kanji": "飲んで",
+      "kana": "のんで",
+      "romaji": "nonde",
+      "pt": "bebendo (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🥤"
+    },
+    {
+      "id": "p19-shite",
+      "kana": "して",
+      "romaji": "shite",
+      "pt": "fazendo (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🛠️"
+    },
+    {
+      "id": "p19-keisatsukan",
+      "kana": "けいさつかん",
+      "romaji": "keisatsukan",
+      "pt": "policial",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "👮"
+    },
+    {
+      "id": "p19-kangoshi",
+      "kana": "かんごし",
+      "romaji": "kangoshi",
+      "pt": "enfermeiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🧑‍⚕️"
+    },
+    {
+      "id": "p19-kokku",
+      "kana": "コック",
+      "romaji": "kokku",
+      "pt": "cozinheiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🧑‍🍳"
+    },
+    {
+      "id": "p19-untenshu",
+      "kana": "うんてんしゅ",
+      "romaji": "untenshu",
+      "pt": "motorista",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🚕"
+    },
+    {
+      "id": "p19-enjinia",
+      "kana": "エンジニア",
+      "romaji": "enjinia",
+      "pt": "engenheiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "👷"
+    },
+    {
+      "id": "p19-bengoshi",
+      "kana": "べんごし",
+      "romaji": "bengoshi",
+      "pt": "advogado(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "p19-kashu",
+      "kana": "かしゅ",
+      "romaji": "kashu",
+      "pt": "cantor(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🎤"
+    },
+    {
+      "id": "p19-nouka",
+      "kana": "のうか",
+      "romaji": "nouka",
+      "pt": "agricultor(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🧑‍🌾"
+    },
+    {
+      "id": "p19-biyoushi",
+      "kana": "びようし",
+      "romaji": "biyoushi",
+      "pt": "cabeleireiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "p19-shouboushi",
+      "kana": "しょうぼうし",
+      "romaji": "shouboushi",
+      "pt": "bombeiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🧑‍🚒"
+    },
+    {
+      "id": "p19-shitte",
+      "kana": "しって",
+      "romaji": "shitte",
+      "pt": "sabendo / conhecendo (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "p19-sunde",
+      "kana": "すんで",
+      "romaji": "sunde",
+      "pt": "morando (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "p19-kekkonshite",
+      "kana": "けっこんして",
+      "romaji": "kekkonshite",
+      "pt": "casado (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "💍"
+    },
+    {
+      "id": "p19-motte",
+      "kanji": "持って",
+      "kana": "もって",
+      "romaji": "motte",
+      "pt": "tendo / segurando (forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "p19-futte",
+      "kana": "ふって",
+      "romaji": "futte",
+      "pt": "caindo (chuva/neve, forma て)",
+      "nivel": "N5",
+      "tags": [
+        "n5-19-teiru"
+      ],
+      "emoji": "🌧️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p19-frase-1",
+      "template": "いま、ごはんを{0}います。",
+      "furigana": "いま、ごはんを{0}います。",
+      "resposta": "食べて",
+      "opcoes": [
+        "して",
+        "食べて",
+        "飲んで",
+        "います"
+      ],
+      "leituras": {
+        "食べて": "たべて",
+        "飲んで": "のんで"
+      },
+      "pt": "Agora estou comendo.",
+      "nivel": "N5",
+      "usa": [
+        "p19-tabete"
+      ]
+    },
+    {
+      "id": "p19-frase-2",
+      "template": "ちちはびょういんで{0}います。",
+      "furigana": "ちちはびょういんで{0}います。",
+      "resposta": "働いて",
+      "opcoes": [
+        "飲んで",
+        "います",
+        "して",
+        "働いて"
+      ],
+      "leituras": {
+        "飲んで": "のんで",
+        "働いて": "はたらいて"
+      },
+      "pt": "Meu pai trabalha no hospital.",
+      "nivel": "N5",
+      "usa": [
+        "p19-hataraite"
+      ]
+    },
+    {
+      "id": "p19-frase-3",
+      "template": "あねは{0}です。",
+      "furigana": "あねは{0}です。",
+      "resposta": "かんごし",
+      "opcoes": [
+        "うんてんしゅ",
+        "かんごし",
+        "エンジニア",
+        "けいさつかん"
+      ],
+      "leituras": {},
+      "pt": "Minha irmã mais velha é enfermeira.",
+      "nivel": "N5",
+      "usa": [
+        "p19-kangoshi"
+      ]
+    },
+    {
+      "id": "p19-frase-4",
+      "template": "おじは{0}です。",
+      "furigana": "おじは{0}です。",
+      "resposta": "けいさつかん",
+      "opcoes": [
+        "かんごし",
+        "エンジニア",
+        "けいさつかん",
+        "コック"
+      ],
+      "leituras": {},
+      "pt": "Meu tio é policial.",
+      "nivel": "N5",
+      "usa": [
+        "p19-keisatsukan"
+      ]
+    },
+    {
+      "id": "p19-frase-5",
+      "template": "とうきょうに{0}います。",
+      "furigana": "とうきょうに{0}います。",
+      "resposta": "すんで",
+      "opcoes": [
+        "しって",
+        "すんで",
+        "持って",
+        "ふって"
+      ],
+      "leituras": {
+        "持って": "もって"
+      },
+      "pt": "Moro em Tóquio.",
+      "nivel": "N5",
+      "usa": [
+        "p19-sunde"
+      ]
+    },
+    {
+      "id": "p19-frase-6",
+      "template": "あめが{0}います。",
+      "furigana": "あめが{0}います。",
+      "resposta": "ふって",
+      "opcoes": [
+        "けっこんして",
+        "すんで",
+        "持って",
+        "ふって"
+      ],
+      "leituras": {
+        "持って": "もって"
+      },
+      "pt": "Está chovendo.",
+      "nivel": "N5",
+      "usa": [
+        "p19-futte"
+      ]
+    },
+    {
+      "id": "p19-frase-7",
+      "template": "このひとを{0}いますか。",
+      "furigana": "このひとを{0}いますか。",
+      "resposta": "しって",
+      "opcoes": [
+        "けっこんして",
+        "持って",
+        "しって",
+        "すんで"
+      ],
+      "leituras": {
+        "持って": "もって"
+      },
+      "pt": "Você conhece esta pessoa?",
+      "nivel": "N5",
+      "usa": [
+        "p19-shitte"
+      ]
+    },
+    {
+      "id": "p19-frase-8",
+      "template": "レストランの{0}ははたらいています。",
+      "furigana": "レストランの{0}ははたらいています。",
+      "resposta": "コック",
+      "opcoes": [
+        "コック",
+        "けいさつかん",
+        "かんごし",
+        "うんてんしゅ"
+      ],
+      "leituras": {},
+      "pt": "O cozinheiro do restaurante está trabalhando.",
+      "nivel": "N5",
+      "usa": [
+        "p19-kokku"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você visita a cidade e vê todo mundo trabalhando. O que cada um faz?",
+  "gramatica": {
+    "titulo": "〜ています",
+    "explicacao_pt": "Forma て + います indica ação em andamento: たべています (estou comendo). Também indica um estado ou uma profissão contínua: ぎんこうではたらいています (trabalho num banco), けっこんしています (sou casado), しっています (sei / conheço).",
+    "exemplos": [
+      "p19-frase-1",
+      "p19-frase-2",
+      "p19-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-continuous-form-teiru/"
+  }
+}

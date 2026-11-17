@@ -1,0 +1,49 @@
+id: n4-19-naru
+titulo: Tornar-se
+tema: なる e し
+cenario: dojo
+prefixo: q19
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/naru/
+cena: No ateliê, a argila vira vaso, e você vira artista.
+gramatica: なる e し | なる = "tornar-se / ficar". Substantivo e adjetivo な + に: 先生（せんせい）になる, 上手（じょうず）になる. Adjetivo い troca い por く: 寒（さむ）くなる (fica frio). し lista motivos: 安（やす）いし、おいしいし、この店（みせ）が好（す）き (é barato, é gostoso... gosto deste lugar).
+
+## Família e crianças
+通|とおる|passar|ツウ|とお,かよ
+洗|あらう|lavar|セン|あら
+赤ちゃん|あかちゃん|bebê|👶
+息子|むすこ|filho
+娘|むすめ|filha
+両親|りょうしん|pais
+
+## Família e crianças (2)
+帰|かえる|voltar para casa|キ|かえ
+売|うる|vender|バイ|う
+祖父|そふ|avô
+祖母|そぼ|avó
+孫|まご|neto(a)
+親戚|しんせき|parente
+
+## Família e crianças (3)
+買|かう|comprar|バイ|か
+去|さる|ir embora / passado|キョ,コ|さ
+保育園|ほいくえん|creche
+育児|いくじ|criação dos filhos
+教育|きょういく|educação
+習い事|ならいごと|atividade extra (curso)
+
+## Educação
+発|はつ|partir / emitir|ハツ,ホツ|
+転|てん|rolar / virar|テン|ころ
+お小遣い|おこづかい|mesada
+約束|やくそく|promessa / combinado
+責任|せきにん|responsabilidade
+習慣|しゅうかん|hábito
+
+## frases
+将来（しょうらい）、先生（せんせい）に{0}たい。|なり|No futuro, quero me tornar professor.|し,あり,い
+日本語（にほんご）が上手（じょうず）に{0}。|なった|Fiquei bom em japonês.|した,あった,いった
+だんだん寒（さむ）{0}なりました。|く|Foi ficando frio aos poucos.|い,に,な
+この店（みせ）は安（やす）い{0}、おいしいし、好（す）きです。|し|Esta loja é barata, gostosa... gosto dela.|ので,のに,けど
+部屋（へや）がきれいに{0}。|なった|O quarto ficou limpo.|した,あった,いった
+もう大人（おとな）に{0}。|なりました|Já me tornei adulto.|しました,ありました,いました

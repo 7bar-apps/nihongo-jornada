@@ -1,0 +1,594 @@
+{
+  "id": "n5-14-to",
+  "licoes": [
+    {
+      "id": "n5-14-to-1",
+      "titulo": "E, com",
+      "vocab": [
+        "p14-mai",
+        "p14-kokoro",
+        "p14-to",
+        "p14-matsuri",
+        "p14-hanabi",
+        "p14-yukata"
+      ],
+      "frases": [
+        "p14-frase-1",
+        "p14-frase-2",
+        "p14-frase-5"
+      ],
+      "kanji": [
+        "毎",
+        "心"
+      ]
+    },
+    {
+      "id": "n5-14-to-2",
+      "titulo": "No festival",
+      "vocab": [
+        "p14-tomo",
+        "p14-hai",
+        "p14-odorimasu",
+        "p14-utaimasu",
+        "p14-aimasu",
+        "p14-torimasu",
+        "p14-tanoshii"
+      ],
+      "frases": [
+        "p14-frase-3",
+        "p14-frase-6",
+        "p14-frase-8"
+      ],
+      "kanji": [
+        "友",
+        "入"
+      ]
+    },
+    {
+      "id": "n5-14-to-3",
+      "titulo": "Pessoas",
+      "vocab": [
+        "p14-saki",
+        "p14-ta",
+        "p14-kareshi",
+        "p14-kanojo",
+        "p14-kurasumeeto",
+        "p14-tonarinohito",
+        "p14-minna"
+      ],
+      "frases": [
+        "p14-frase-4"
+      ],
+      "kanji": [
+        "先",
+        "立"
+      ]
+    },
+    {
+      "id": "n5-14-to-4",
+      "titulo": "Comidas de festa",
+      "vocab": [
+        "p14-ten",
+        "p14-yakisoba",
+        "p14-takoyaki",
+        "p14-wataame",
+        "p14-kakigoori",
+        "p14-juusu"
+      ],
+      "frases": [
+        "p14-frase-7"
+      ],
+      "kanji": [
+        "天"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p14-mai",
+      "kanji": "毎",
+      "kana": "まい",
+      "romaji": "mai",
+      "pt": "cada",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "p14-kokoro",
+      "kanji": "心",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração / mente",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "こころ"
+      ]
+    },
+    {
+      "id": "p14-to",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "e / com",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p14-matsuri",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🏮"
+    },
+    {
+      "id": "p14-hanabi",
+      "kana": "はなび",
+      "romaji": "hanabi",
+      "pt": "fogos de artifício",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🎆"
+    },
+    {
+      "id": "p14-yukata",
+      "kana": "ゆかた",
+      "romaji": "yukata",
+      "pt": "yukata (quimono leve)",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "👘"
+    },
+    {
+      "id": "p14-tomo",
+      "kanji": "友",
+      "kana": "とも",
+      "romaji": "tomo",
+      "pt": "amigo",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [
+        "とも"
+      ]
+    },
+    {
+      "id": "p14-hai",
+      "kanji": "入",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "entrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "い",
+        "はい"
+      ]
+    },
+    {
+      "id": "p14-odorimasu",
+      "kana": "おどります",
+      "romaji": "odorimasu",
+      "pt": "dançar",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "💃"
+    },
+    {
+      "id": "p14-utaimasu",
+      "kana": "うたいます",
+      "romaji": "utaimasu",
+      "pt": "cantar",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🎤"
+    },
+    {
+      "id": "p14-aimasu",
+      "kana": "あいます",
+      "romaji": "aimasu",
+      "pt": "encontrar (alguém)",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🫂"
+    },
+    {
+      "id": "p14-torimasu",
+      "kana": "とります",
+      "romaji": "torimasu",
+      "pt": "tirar (foto) / pegar",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "p14-tanoshii",
+      "kanji": "楽しい",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "p14-saki",
+      "kanji": "先",
+      "kana": "さき",
+      "romaji": "saki",
+      "pt": "antes / ponta",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき"
+      ]
+    },
+    {
+      "id": "p14-ta",
+      "kanji": "立",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "ficar de pé",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "リツ"
+      ],
+      "kunyomi": [
+        "た"
+      ]
+    },
+    {
+      "id": "p14-kareshi",
+      "kana": "かれし",
+      "romaji": "kareshi",
+      "pt": "namorado",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "💑"
+    },
+    {
+      "id": "p14-kanojo",
+      "kana": "かのじょ",
+      "romaji": "kanojo",
+      "pt": "namorada / ela",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "💏"
+    },
+    {
+      "id": "p14-kurasumeeto",
+      "kana": "クラスメート",
+      "romaji": "kurasumeeto",
+      "pt": "colega de classe",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "p14-tonarinohito",
+      "kana": "となりのひと",
+      "romaji": "tonarinohito",
+      "pt": "vizinho",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🏡"
+    },
+    {
+      "id": "p14-minna",
+      "kana": "みんな",
+      "romaji": "minna",
+      "pt": "todo mundo",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "p14-ten",
+      "kanji": "天",
+      "kana": "てん",
+      "romaji": "ten",
+      "pt": "céu",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "あま"
+      ]
+    },
+    {
+      "id": "p14-yakisoba",
+      "kana": "やきそば",
+      "romaji": "yakisoba",
+      "pt": "yakisoba",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🍜"
+    },
+    {
+      "id": "p14-takoyaki",
+      "kana": "たこやき",
+      "romaji": "takoyaki",
+      "pt": "takoyaki",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🐙"
+    },
+    {
+      "id": "p14-wataame",
+      "kana": "わたあめ",
+      "romaji": "wataame",
+      "pt": "algodão-doce",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🍭"
+    },
+    {
+      "id": "p14-kakigoori",
+      "kana": "かきごおり",
+      "romaji": "kakigoori",
+      "pt": "raspadinha de gelo",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🍧"
+    },
+    {
+      "id": "p14-juusu",
+      "kana": "ジュース",
+      "romaji": "juusu",
+      "pt": "suco",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "emoji": "🧃"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p14-frase-1",
+      "template": "パン{0}たまごをたべます。",
+      "furigana": "パン{0}たまごをたべます。",
+      "resposta": "と",
+      "opcoes": [
+        "を",
+        "に",
+        "と",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Como pão e ovo.",
+      "nivel": "N5",
+      "usa": [
+        "p14-to"
+      ]
+    },
+    {
+      "id": "p14-frase-2",
+      "template": "ともだちと{0}へいきます。",
+      "furigana": "ともだちと{0}へいきます。",
+      "resposta": "まつり",
+      "opcoes": [
+        "心",
+        "毎",
+        "はなび",
+        "まつり"
+      ],
+      "leituras": {
+        "心": "こころ",
+        "毎": "まい"
+      },
+      "pt": "Vou ao festival com um amigo.",
+      "nivel": "N5",
+      "usa": [
+        "p14-matsuri"
+      ]
+    },
+    {
+      "id": "p14-frase-3",
+      "template": "みんなと{0}。",
+      "furigana": "みんなと{0}。",
+      "resposta": "おどります",
+      "opcoes": [
+        "楽しい",
+        "友",
+        "うたいます",
+        "おどります"
+      ],
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
+      "pt": "Danço com todo mundo.",
+      "nivel": "N5",
+      "usa": [
+        "p14-odorimasu"
+      ]
+    },
+    {
+      "id": "p14-frase-4",
+      "template": "{0}とはなびをみます。",
+      "furigana": "{0}とはなびをみます。",
+      "resposta": "かのじょ",
+      "opcoes": [
+        "先",
+        "立",
+        "かのじょ",
+        "みんな"
+      ],
+      "leituras": {
+        "先": "さき",
+        "立": "た"
+      },
+      "pt": "Vejo os fogos com a namorada.",
+      "nivel": "N5",
+      "usa": [
+        "p14-kanojo"
+      ]
+    },
+    {
+      "id": "p14-frase-5",
+      "template": "{0}をこめてつくります。",
+      "furigana": "{0}をこめてつくります。",
+      "resposta": "心",
+      "opcoes": [
+        "と",
+        "心",
+        "ゆかた",
+        "毎"
+      ],
+      "leituras": {
+        "心": "こころ",
+        "毎": "まい"
+      },
+      "pt": "Faço com todo o coração.",
+      "nivel": "N5",
+      "usa": [
+        "p14-kokoro"
+      ]
+    },
+    {
+      "id": "p14-frase-6",
+      "template": "まつりはとても{0}です。",
+      "furigana": "まつりはとても{0}です。",
+      "resposta": "楽しい",
+      "opcoes": [
+        "とります",
+        "楽しい",
+        "おどります",
+        "友"
+      ],
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
+      "pt": "O festival é muito divertido.",
+      "nivel": "N5",
+      "usa": [
+        "p14-tanoshii"
+      ]
+    },
+    {
+      "id": "p14-frase-7",
+      "template": "{0}とたこやきをかいます。",
+      "furigana": "{0}とたこやきをかいます。",
+      "resposta": "やきそば",
+      "opcoes": [
+        "やきそば",
+        "かきごおり",
+        "天",
+        "ジュース"
+      ],
+      "leituras": {
+        "天": "てん"
+      },
+      "pt": "Compro yakisoba e takoyaki.",
+      "nivel": "N5",
+      "usa": [
+        "p14-yakisoba"
+      ]
+    },
+    {
+      "id": "p14-frase-8",
+      "template": "えきでクラスメートと{0}。",
+      "furigana": "えきでクラスメートと{0}。",
+      "resposta": "あいます",
+      "opcoes": [
+        "あいます",
+        "楽しい",
+        "おどります",
+        "友"
+      ],
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
+      "pt": "Encontro um colega na estação.",
+      "nivel": "N5",
+      "usa": [
+        "p14-aimasu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Dia de festival: todo mundo vai junto com alguém.",
+  "gramatica": {
+    "titulo": "と = \"e\" e \"com\"",
+    "explicacao_pt": "Entre substantivos, と é \"e\" numa lista completa: パンとたまご (pão e ovo). Depois de uma pessoa, と é \"com\": ともだちとあそびます (brinco com um amigo). Para listas incompletas (\"pão, ovo etc.\"), o japonês usa や, que veremos mais tarde.",
+    "exemplos": [
+      "p14-frase-1",
+      "p14-frase-2",
+      "p14-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-to/"
+  }
+}

@@ -1,0 +1,53 @@
+id: n5-04-no
+titulo: De quem é?
+tema: partícula の
+cenario: vila
+prefixo: p04
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-no-noun-modifier/
+cena: Alguém esqueceu um monte de coisas na praça. De quem são?
+gramatica: A の B | の liga dois substantivos, como o "de" em português, mas ao contrário: わたしのほん (o livro de mim = meu livro). O dono vem primeiro: せんせいのかばん (a bolsa do professor). Também serve para origem e assunto: にほんのくるま (carro do Japão), にほんごのほん (livro de japonês). Para perguntar "de quem?": だれのですか.
+
+## Meu e seu
+名|な|nome|メイ,ミョウ|な
+車|くるま|carro|シャ|くるま
+の|の|de (posse)|🔗
+わたしの|わたしの|meu / minha|🙋
+あなたの|あなたの|seu / sua|🫵
+
+## Família
+父|ちち|pai|フ|ちち
+母|はは|mãe|ボ|はは
+家族|かぞく|família|👨‍👩‍👧
+お母さん|おかあさん|mãe|👩
+お父さん|おとうさん|pai|👨
+お兄さん|おにいさん|irmão mais velho|👦
+お姉さん|おねえさん|irmã mais velha|👧
+
+## Mais família
+男|おとこ|homem|ダン,ナン|おとこ
+女|おんな|mulher|ジョ,ニョ|おんな
+妹|いもうと|irmã mais nova|👧
+弟|おとうと|irmão mais novo|👦
+おばあさん|おばあさん|avó|👵
+おじいさん|おじいさん|avô|👴
+いぬ|いぬ|cachorro|🐕
+
+## Línguas e coisas
+子|こ|criança / filho|シ,ス|こ
+語|ご|língua / palavra|ゴ|かた
+日本語|にほんご|língua japonesa|🗣️
+英語|えいご|inglês|🔤
+ことば|ことば|palavra / língua|💬
+写真|しゃしん|foto|📷
+ねこ|ねこ|gato|🐈
+
+## frases
+これはわたしの{0}です。|車|Este é o meu carro.
+あなたの{0}はなんですか。|名|Qual é o seu nome?
+これはせんせい{0}ほんです。|の|Este é o livro do professor.|は,も,か
+{0}のかばんです。|お母さん|É a bolsa da mamãe.
+{0}の車（くるま）です。|お父さん|É o carro do papai.
+それは{0}のねこです。|妹|Esse é o gato da minha irmã mais nova.
+これは{0}のほんです。|日本語|Este é um livro de japonês.
+{0}のしゃしんです。|家族|É uma foto da família.

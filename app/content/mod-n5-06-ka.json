@@ -1,0 +1,601 @@
+{
+  "id": "n5-06-ka",
+  "licoes": [
+    {
+      "id": "n5-06-ka-1",
+      "titulo": "Perguntas",
+      "vocab": [
+        "p06-me",
+        "p06-mimi",
+        "p06-ka",
+        "p06-doko",
+        "p06-itsu"
+      ],
+      "frases": [
+        "p06-frase-1",
+        "p06-frase-2",
+        "p06-frase-4",
+        "p06-frase-5",
+        "p06-frase-8"
+      ],
+      "kanji": [
+        "目",
+        "耳"
+      ]
+    },
+    {
+      "id": "n5-06-ka-2",
+      "titulo": "Mais perguntas",
+      "vocab": [
+        "p06-nani",
+        "p06-ima",
+        "p06-ikura",
+        "p06-dou",
+        "p06-doushite",
+        "p06-donna",
+        "p06-nani2"
+      ],
+      "frases": [
+        "p06-frase-3"
+      ],
+      "kanji": [
+        "何",
+        "今"
+      ]
+    },
+    {
+      "id": "n5-06-ka-3",
+      "titulo": "Na feira",
+      "vocab": [
+        "p06-sakana",
+        "p06-en",
+        "p06-ringo",
+        "p06-mikan",
+        "p06-tamago",
+        "p06-sakana2",
+        "p06-yasai"
+      ],
+      "frases": [
+        "p06-frase-6"
+      ],
+      "kanji": [
+        "魚",
+        "円"
+      ]
+    },
+    {
+      "id": "n5-06-ka-4",
+      "titulo": "Respostas",
+      "vocab": [
+        "p06-taka",
+        "p06-yasu",
+        "p06-en2",
+        "p06-soudesu",
+        "p06-chigaimasu",
+        "p06-wakarimasen",
+        "p06-hontou"
+      ],
+      "frases": [
+        "p06-frase-7"
+      ],
+      "kanji": [
+        "高",
+        "安"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p06-me",
+      "kanji": "目",
+      "kana": "め",
+      "romaji": "me",
+      "pt": "olho",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "モク"
+      ],
+      "kunyomi": [
+        "め"
+      ]
+    },
+    {
+      "id": "p06-mimi",
+      "kanji": "耳",
+      "kana": "みみ",
+      "romaji": "mimi",
+      "pt": "orelha",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "みみ"
+      ]
+    },
+    {
+      "id": "p06-ka",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "? (pergunta)",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p06-doko",
+      "kana": "どこ",
+      "romaji": "doko",
+      "pt": "onde",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p06-itsu",
+      "kana": "いつ",
+      "romaji": "itsu",
+      "pt": "quando",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p06-nani",
+      "kanji": "何",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "なに",
+        "なん"
+      ]
+    },
+    {
+      "id": "p06-ima",
+      "kanji": "今",
+      "kana": "いま",
+      "romaji": "ima",
+      "pt": "agora",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "コン",
+        "キン"
+      ],
+      "kunyomi": [
+        "いま"
+      ]
+    },
+    {
+      "id": "p06-ikura",
+      "kana": "いくら",
+      "romaji": "ikura",
+      "pt": "quanto custa",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "p06-dou",
+      "kana": "どう",
+      "romaji": "dou",
+      "pt": "como",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "p06-doushite",
+      "kana": "どうして",
+      "romaji": "doushite",
+      "pt": "por quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🧐"
+    },
+    {
+      "id": "p06-donna",
+      "kana": "どんな",
+      "romaji": "donna",
+      "pt": "que tipo de",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "p06-nani2",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o que",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p06-sakana",
+      "kanji": "魚",
+      "kana": "さかな",
+      "romaji": "sakana",
+      "pt": "peixe",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "ギョ"
+      ],
+      "kunyomi": [
+        "さかな",
+        "うお"
+      ]
+    },
+    {
+      "id": "p06-en",
+      "kanji": "円",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "iene / círculo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "まる"
+      ]
+    },
+    {
+      "id": "p06-ringo",
+      "kana": "りんご",
+      "romaji": "ringo",
+      "pt": "maçã",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🍎"
+    },
+    {
+      "id": "p06-mikan",
+      "kana": "みかん",
+      "romaji": "mikan",
+      "pt": "tangerina",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🍊"
+    },
+    {
+      "id": "p06-tamago",
+      "kana": "たまご",
+      "romaji": "tamago",
+      "pt": "ovo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🥚"
+    },
+    {
+      "id": "p06-sakana2",
+      "kana": "さかな",
+      "romaji": "sakana",
+      "pt": "peixe",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🐟"
+    },
+    {
+      "id": "p06-yasai",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "pt": "verdura",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "p06-taka",
+      "kanji": "高",
+      "kana": "たか",
+      "romaji": "taka",
+      "pt": "alto / caro",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "たか"
+      ]
+    },
+    {
+      "id": "p06-yasu",
+      "kanji": "安",
+      "kana": "やす",
+      "romaji": "yasu",
+      "pt": "barato / tranquilo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "やす"
+      ]
+    },
+    {
+      "id": "p06-en2",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "iene",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "p06-soudesu",
+      "kana": "そうです",
+      "romaji": "soudesu",
+      "pt": "é isso / sim",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "p06-chigaimasu",
+      "kana": "ちがいます",
+      "romaji": "chigaimasu",
+      "pt": "não é / está errado",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "p06-wakarimasen",
+      "kana": "わかりません",
+      "romaji": "wakarimasen",
+      "pt": "não sei / não entendo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "p06-hontou",
+      "kana": "ほんとう",
+      "romaji": "hontou",
+      "pt": "verdade",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "emoji": "💯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p06-frase-1",
+      "template": "がくせいです{0}。",
+      "furigana": "がくせいです{0}。",
+      "resposta": "か",
+      "opcoes": [
+        "は",
+        "の",
+        "も",
+        "か"
+      ],
+      "leituras": {},
+      "pt": "Você é estudante?",
+      "nivel": "N5",
+      "usa": [
+        "p06-ka"
+      ]
+    },
+    {
+      "id": "p06-frase-2",
+      "template": "トイレは{0}ですか。",
+      "furigana": "トイレは{0}ですか。",
+      "resposta": "どこ",
+      "opcoes": [
+        "いつ",
+        "目",
+        "耳",
+        "どこ"
+      ],
+      "leituras": {
+        "目": "め",
+        "耳": "みみ"
+      },
+      "pt": "Onde fica o banheiro?",
+      "nivel": "N5",
+      "usa": [
+        "p06-doko"
+      ]
+    },
+    {
+      "id": "p06-frase-3",
+      "template": "これは{0}ですか。",
+      "furigana": "これは{0}ですか。",
+      "resposta": "いくら",
+      "opcoes": [
+        "何",
+        "いくら",
+        "今",
+        "どうして"
+      ],
+      "leituras": {
+        "何": "なに",
+        "今": "いま"
+      },
+      "pt": "Quanto custa isto?",
+      "nivel": "N5",
+      "usa": [
+        "p06-ikura"
+      ]
+    },
+    {
+      "id": "p06-frase-4",
+      "template": "これは{0}ですか。",
+      "furigana": "これは{0}ですか。",
+      "resposta": "目",
+      "opcoes": [
+        "耳",
+        "いつ",
+        "どこ",
+        "目"
+      ],
+      "leituras": {
+        "耳": "みみ",
+        "目": "め"
+      },
+      "pt": "Isto é o olho?",
+      "nivel": "N5",
+      "usa": [
+        "p06-me"
+      ]
+    },
+    {
+      "id": "p06-frase-5",
+      "template": "それは{0}ですか。",
+      "furigana": "それは{0}ですか。",
+      "resposta": "耳",
+      "opcoes": [
+        "いつ",
+        "目",
+        "か",
+        "耳"
+      ],
+      "leituras": {
+        "目": "め",
+        "耳": "みみ"
+      },
+      "pt": "Isso é a orelha?",
+      "nivel": "N5",
+      "usa": [
+        "p06-mimi"
+      ]
+    },
+    {
+      "id": "p06-frase-6",
+      "template": "{0}はひゃくえんです。",
+      "furigana": "{0}はひゃくえんです。",
+      "resposta": "りんご",
+      "opcoes": [
+        "さかな",
+        "たまご",
+        "りんご",
+        "円"
+      ],
+      "leituras": {
+        "円": "えん"
+      },
+      "pt": "A maçã custa 100 ienes.",
+      "nivel": "N5",
+      "usa": [
+        "p06-ringo"
+      ]
+    },
+    {
+      "id": "p06-frase-7",
+      "template": "これはさかなですか。いいえ、{0}。",
+      "furigana": "これはさかなですか。いいえ、{0}。",
+      "resposta": "ちがいます",
+      "opcoes": [
+        "わかりません",
+        "えん",
+        "ちがいます",
+        "そうです"
+      ],
+      "leituras": {},
+      "pt": "Isto é peixe? Não, não é.",
+      "nivel": "N5",
+      "usa": [
+        "p06-chigaimasu"
+      ]
+    },
+    {
+      "id": "p06-frase-8",
+      "template": "しけんは{0}ですか。",
+      "furigana": "しけんは{0}ですか。",
+      "resposta": "いつ",
+      "opcoes": [
+        "いつ",
+        "目",
+        "か",
+        "耳"
+      ],
+      "leituras": {
+        "目": "め",
+        "耳": "みみ"
+      },
+      "pt": "Quando é a prova?",
+      "nivel": "N5",
+      "usa": [
+        "p06-itsu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Um turista perdido na feira te enche de perguntas.",
+  "gramatica": {
+    "titulo": "Perguntas com か",
+    "explicacao_pt": "Para perguntar, basta pôr か no fim: がくせいですか (é estudante?). Não precisa de ponto de interrogação. As palavras de pergunta ficam no lugar da resposta: なんですか (o que é?), だれですか (quem é?), どこですか (onde é?), いつですか (quando é?), いくらですか (quanto custa?).",
+    "exemplos": [
+      "p06-frase-1",
+      "p06-frase-2",
+      "p06-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/question-words/"
+  }
+}
