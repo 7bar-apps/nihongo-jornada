@@ -5,6 +5,7 @@ import { statsModel } from './stats.js';
 import { equipados, SLOTS } from '../engine/loja.js';
 import { personagemSvg, equipDe } from './samurai.js';
 import { escapeHtml } from './ruby.js';
+import { dataBR } from '../engine/premium.js';
 
 const CONTATO = 'edu.franca13@gmail.com';
 
@@ -22,6 +23,7 @@ export function montarLaterais(deps) {
   const st = ctx.content ? statsModel(ctx.content, ctx.progress) : null;
   const eq = equipados(ctx.inventario || [], ctx.catalogo || []);
   const nome = ctx.user ? escapeHtml(nomeDoUsuario(ctx.user)) : 'Visitante';
+  const prem = ctx.premium;
   const fechar = '<button class="lateral-fechar" data-fechar aria-label="Fechar">×</button>';
 
   const rota = location.hash.replace(/^#/, '') || '/';
@@ -38,7 +40,7 @@ export function montarLaterais(deps) {
         <svg viewBox="-26 -62 52 68" class="lat-boneco" aria-hidden="true">${personagemSvg(ctx.personagem, equipDe(ctx.inventario, ctx.catalogo))}</svg>
       </a>
       <div>
-        <a class="lat-nome" href="#/entrar">${nome}</a>
+        <a class="lat-nome" href="#/entrar">${nome}</a>${prem && prem.ativo ? ' <a class="selo-premium" href="#/premium" title="Premium ativo">金 Premium</a>' : ''}
         ${ctx.carteira ? `<div class="saldo"><span class="moeda moeda-mon">文</span>${ctx.carteira.mon}<span class="moeda moeda-koban">金</span>${ctx.carteira.koban}</div>`
           : '<a class="lat-link" href="#/entrar">Entrar para salvar e ganhar Mon</a>'}
       </div>
@@ -61,8 +63,12 @@ export function montarLaterais(deps) {
   dir.innerHTML = `${fechar}
     <section class="lat-bloco lat-premium">
       <h3>金 Premium</h3>
-      <p>Assinatura com simulados do JLPT, contos japoneses, treino dos seus erros, Mon em dobro e um item exclusivo por mês.</p>
-      <button class="btn" disabled>Em breve</button>
+      ${prem && prem.ativo
+        ? `<p>Ativo até <strong>${dataBR(prem.ate)}</strong>.${prem.acabando ? ` <span class="premium-aviso">Acaba em ${prem.dias} ${prem.dias === 1 ? 'dia' : 'dias'}.</span>` : ''}</p>
+           <a class="btn${prem.acabando ? '' : ' secundario'}" href="#/premium">Renovar</a>`
+        : `<p>Estatísticas completas, simulados do JLPT, treino dos seus erros e Mon em dobro.</p>
+           <p class="premium-precos">R$ 9,90/mês · R$ 79,90/ano</p>
+           <a class="btn" href="#/premium">Conhecer o Premium</a>`}
     </section>
     <section class="lat-bloco">
       <h3>♡ Apoie o projeto</h3>

@@ -16,3 +16,12 @@ export async function recompensar({ tipo, ref, pct }) {
   if (error) { console.warn('recompensa:', error.message); return null; }
   return data;
 }
+
+// Validade do premium (RLS: só a sua). Devolve o estado já interpretado.
+export async function carregarPremium(userId) {
+  const { estadoPremium } = await import('../engine/premium.js');
+  const { data, error } = await getSupabase()
+    .from('premium').select('ate').eq('user_id', userId).maybeSingle();
+  if (error) { console.warn('premium:', error.message); return estadoPremium(null); }
+  return estadoPremium(data && data.ate);
+}
