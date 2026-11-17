@@ -56,3 +56,11 @@ test('lição de kana nível 0: sem romaji→kana nem escrita', () => {
     assert.ok(!s.some((d) => d.kind === 'escrever' || (d.kind === 'mcq' && d.lado === 'romaji-kana')));
   }
 });
+
+test('Desafio no nível 0: traz frases (gramática) mas continua sem escrita', () => {
+  for (let i = 0; i < 20; i++) {
+    const s = sessao(0, { desafio: true });
+    assert.ok(s.some((d) => d.kind === 'fill'), 'sem frase no Desafio');
+    assert.ok(!s.some((d) => d.kind === 'escrever'));
+  }
+});
