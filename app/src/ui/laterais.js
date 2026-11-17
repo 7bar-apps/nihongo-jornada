@@ -57,6 +57,13 @@ export function montarLaterais(deps) {
       <a class="lat-link" href="#/progresso">Ver progresso completo</a>
       ${prem && prem.ativo ? '<a class="lat-link" href="#/treino">🎯 Treinar meus erros</a>' : ''}
     </section>` : ''}
+    <section class="lat-bloco${ativo('/simulado') ? ' lat-ativo' : ''}">
+      <h3><a href="#/simulados">📝 Simulados JLPT</a>${prem && prem.ativo ? '' : ' <span class="lat-cadeado" title="Premium">🔒</span>'}</h3>
+      <div class="lat-simulados">${['N5', 'N4'].map((n) => {
+        const u = [...((ctx.progress && ctx.progress.simulados) || [])].reverse().find((r) => r.nivel === n);
+        return `<a class="lat-sim" href="${prem && prem.ativo ? `#/simulado/${n.toLowerCase()}` : '#/premium'}">${n}${u ? ` <span class="${u.aprovado ? 'c-bom' : 'c-ruim'}">${u.total}</span>` : ''}</a>`;
+      }).join('')}</div>
+    </section>
     <section class="lat-bloco lat-ajustes${ativo('/ajustes') ? ' lat-ativo' : ''}">
       <h3><a href="#/ajustes">⚙️ Ajustes</a></h3>
     </section>`;

@@ -668,3 +668,25 @@ body[data-tela="sessao"] .lateral { display: none; }
 .lista-piores { padding-left: 1.4rem; }
 .lista-piores li { margin: 3px 0; }
 .lista-piores .glifo { font-size: 1.2rem; font-weight: 700; }
+
+/* ---------- Simulados JLPT ---------- */
+.lat-simulados { display: flex; gap: 8px; }
+.lat-sim { flex: 1; text-align: center; border: 1px solid var(--line); border-radius: 10px; padding: 6px; text-decoration: none;
+  color: var(--fg); font-weight: 700; background: var(--card); }
+.lat-cadeado { font-size: .85rem; }
+.sim-cartao { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin: 12px 0; }
+.sim-cartao h2 { margin: 0 0 4px; }
+.sim-topo { display: flex; justify-content: space-between; align-items: center; }
+.sim-relogio { font-variant-numeric: tabular-nums; font-weight: 800; font-size: 1.1rem; }
+.sim-prompt { font-size: 1.8rem; font-weight: 700; margin-top: 8px; }
+.opcao.sim-marcada { border: 2px solid var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.sim-nav { display: flex; gap: 8px; justify-content: space-between; margin: 12px 0; }
+.sim-mapa { display: flex; flex-wrap: wrap; gap: 4px; }
+.sim-num { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+.sim-num.feita { background: #c6f6d5; color: #1a202c; }
+.sim-num.atual { outline: 2px solid var(--brand); }
+.sim-revisao { padding-left: 1.4rem; }
+.sim-revisao li { margin: 10px 0; color: var(--fg); }
+.sim-revisao li.c-bom { border-left: 3px solid var(--ok); padding-left: 8px; }
+.sim-revisao li.c-ruim { border-left: 3px solid var(--err); padding-left: 8px; }
+.sim-rev-prompt { font-size: 1.1rem; font-weight: 600; }
