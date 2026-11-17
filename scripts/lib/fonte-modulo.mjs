@@ -15,7 +15,7 @@
 // mesma lição da resposta.
 import { kanaToRomaji } from '../../app/src/ui/ruby.js';
 
-const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica', 'dividir'];
+const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica', 'dividir', 'tofugu', 'cena'];
 
 export function parseFonte(texto) {
   const meta = {};
@@ -91,7 +91,9 @@ export function montarModulo(texto) {
       porForma[kanji || kana] = { v, licao: i };
       return v.id;
     });
-    return { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [] };
+    // Kanji ensinados nesta aula = linhas de kanji (com on'yomi) da aula.
+    const kanji = ids.map((id) => vocab.find((v) => v.id === id)).filter((v) => v.onyomi && v.kanji).map((v) => v.kanji);
+    return { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [], kanji };
   });
 
   const rng = semente(meta.id);
@@ -117,9 +119,12 @@ export function montarModulo(texto) {
   });
 
   const modulo = { id: meta.id, licoes: licoesJson, vocab, frases: frasesJson };
+  if (meta.nivel) modulo.nivel = meta.nivel;
+  if (meta.cena) modulo.cena = meta.cena;
   if (meta.gramatica) {
     const [titulo, ...resto] = meta.gramatica.split('|');
     modulo.gramatica = { titulo: titulo.trim(), explicacao_pt: resto.join('|').trim(), exemplos: frasesJson.slice(0, 3).map((f) => f.id) };
+    if (meta.tofugu) modulo.gramatica.link = meta.tofugu;
   }
   // JSON não guarda campos undefined; limpa para comparar em testes.
   const json = JSON.parse(JSON.stringify(modulo));

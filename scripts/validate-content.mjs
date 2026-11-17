@@ -25,8 +25,12 @@ function cadeia(id, porId) {
   return vistos;
 }
 
-export function validateContent(bundle) {
+export function validateContent(bundle, { parcial = false } = {}) {
   const errors = [];
+  const alvo = bundle.kanjiAlvo || null;
+  const ensinados = new Set();
+  const LIMITE = { N5: 2, N4: 3 };
+  const TOFUGU = 'https://www.tofugu.com/japanese-grammar/';
   const lista = (bundle.curriculo && bundle.curriculo.modulos) || [];
   const modulos = bundle.modulos || {};
   const kana = bundle.kana || [];
@@ -110,13 +114,24 @@ export function validateContent(bundle) {
 
     if (licoes.length < 3 || licoes.length > 12) errors.push(`${ctx}: precisa de 3 a 12 lições (tem ${licoes.length})`);
 
-    // Módulo de kanji dedicado: cada kanji precisa de traços em strokes.json.
-    if (mid.startsWith('kanji-')) {
-      for (const v of mod.vocab || []) {
-        const t = strokes[v.kanji] && strokes[v.kanji].tracos;
-        if (v.kanji && !(Array.isArray(t) && t.length)) {
-          errors.push(`${ctx}: kanji "${v.kanji}" (${v.id}) sem traços em strokes.json`);
-        }
+    // Todo item de kanji (com on'yomi) precisa de traços em strokes.json.
+    for (const v of mod.vocab || []) {
+      if (!(v.onyomi && v.kanji)) continue;
+      const t = strokes[v.kanji] && strokes[v.kanji].tracos;
+      if (!(Array.isArray(t) && t.length)) errors.push(`${ctx}: kanji "${v.kanji}" (${v.id}) sem traços em strokes.json`);
+    }
+
+    // Trilha nova: limite de kanji por aula, meta do nível e link do Tofugu.
+    if (mod.nivel) {
+      if (!mod.gramatica || typeof mod.gramatica.link !== 'string' || !mod.gramatica.link.startsWith(TOFUGU)) {
+        errors.push(`${ctx}: módulo da trilha precisa de gramática com link do Tofugu (${TOFUGU}…)`);
+      }
+      for (const l of licoes) {
+        const ks = l.kanji || [];
+        ks.forEach((k) => ensinados.add(k));
+        const lim = LIMITE[mod.nivel];
+        if (lim !== undefined && ks.length > lim) errors.push(`${ctx}: aula "${l.id}" tem mais de ${lim} kanji novos (${ks.join('')})`);
+        if (mod.nivel === 'N5' && alvo) for (const k of ks) if (!alvo.N5.includes(k)) errors.push(`${ctx}: aula "${l.id}" ensina ${k}, fora da meta N5`);
       }
     }
 
@@ -171,6 +186,11 @@ export function validateContent(bundle) {
     }
   }
 
+  if (alvo && !parcial) {
+    for (const nivel of ['N5', 'N4']) for (const k of alvo[nivel] || []) {
+      if (!ensinados.has(k)) errors.push(`kanji ${k} da meta ${nivel} nunca é ensinado`);
+    }
+  }
   return { ok: errors.length === 0, errors };
 }
 
@@ -196,13 +216,19 @@ export function loadBundleFromDir(dir) {
   } catch {
     /* sem strokes.json → {} (a regra só vale para kanji-n5) */
   }
-  return { curriculo, modulos, kana: ler('kana.json'), strokes };
+  let kanjiAlvo = null;
+  try {
+    kanjiAlvo = JSON.parse(readFileSync(join(dir, '..', '..', 'conteudo', 'kanji-alvo.json'), 'utf8'));
+  } catch { /* sem meta → regra de meta desligada */ }
+  // A meta só vale quando a trilha nova (módulos com nivel) existe.
+  if (!Object.values(modulos).some((m) => m && m.nivel)) kanjiAlvo = null;
+  return { curriculo, modulos, kana: ler('kana.json'), strokes, kanjiAlvo };
 }
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isMain) {
   const dir = process.argv[2] || 'app/content';
-  const result = validateContent(loadBundleFromDir(dir));
+  const result = validateContent(loadBundleFromDir(dir), { parcial: process.argv.includes('--parcial') });
   if (result.ok) {
     console.log(`OK — conteúdo válido em ${dir}`);
   } else {
