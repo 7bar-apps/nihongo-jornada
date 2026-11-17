@@ -634,3 +634,37 @@ body[data-tela="sessao"] .lateral { display: none; }
 .premium-plano .btn { margin-top: auto; }
 .premium-nota { text-align: center; margin-top: 1rem; }
 @media (max-width: 480px) { .premium-planos { grid-template-columns: 1fr; } }
+
+/* ---------- Estatísticas completas (Premium) ---------- */
+.stat-premium { position: relative; margin: 1rem 0; }
+.stat-premium.bloqueado .stat-premium-corpo { filter: blur(5px); pointer-events: none; user-select: none; max-height: 520px; overflow: hidden; }
+.bloqueio { position: absolute; z-index: 2; top: 70px; left: 50%; transform: translateX(-50%); width: min(92%, 420px);
+  background: var(--card); border: 2px solid var(--ouro); border-radius: var(--radius); padding: 16px; text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+.stat-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stat-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-align: center; }
+.stat-card strong { display: block; font-size: 1.25rem; }
+.stat-card span { font-size: .78rem; color: var(--muted); }
+@media (max-width: 480px) { .stat-cards { grid-template-columns: repeat(2, 1fr); } }
+.stat-sub3 { font-size: 1rem; margin: .8rem 0 .3rem; }
+.grafico-barras { width: 100%; height: 110px; }
+.grafico-barras rect { fill: var(--brand); }
+.grafico-legenda { display: flex; justify-content: space-between; font-size: .75rem; }
+.situacao { display: flex; gap: 12px; flex-wrap: wrap; font-size: .85rem; margin-bottom: 6px; font-weight: 600; }
+.grade-car { display: flex; flex-wrap: wrap; gap: 4px; }
+.linha-kana { margin-bottom: 4px; }
+.cel { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--line); font-size: 1.25rem;
+  cursor: pointer; color: var(--fg); background: var(--card); padding: 0; }
+.cel.c-bom { background: #c6f6d5; border-color: #68d391; color: #1a202c; }
+.cel.c-medio { background: #fefcbf; border-color: #ecc94b; color: #1a202c; }
+.cel.c-ruim { background: #fed7d7; border-color: #fc8181; color: #1a202c; }
+.cel.c-novo { opacity: .45; }
+.situacao .c-bom, .lista-piores .c-bom { color: var(--ok); }
+.situacao .c-medio { color: var(--ouro); }
+.situacao .c-novo { color: var(--muted); }
+.c-ruim { color: var(--err); }
+.c-bom { color: var(--ok); }
+.grade-det { min-height: 1.4em; margin: 6px 0 0; }
+.lista-piores { padding-left: 1.4rem; }
+.lista-piores li { margin: 3px 0; }
+.lista-piores .glifo { font-size: 1.2rem; font-weight: 700; }

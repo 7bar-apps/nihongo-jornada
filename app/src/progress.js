@@ -70,3 +70,35 @@ export function aulaProgress(state, itemIds) {
   const dominados = itemIds.filter((id) => isMastered(state, id)).length;
   return dominados / itemIds.length;
 }
+
+// ---- Registro de uso (estatísticas) ----
+// Vale para todos; as telas de estatística completas são do Premium.
+export const MAX_SESSOES = 1000;
+export const TETO_PERGUNTA_S = 90;
+
+// Dia no fuso do aparelho, AAAA-MM-DD.
+export function diaLocal(t) {
+  const d = new Date(t);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+// Segundos de uma sessão a partir do tempo gasto em cada pergunta; cada uma
+// conta no máximo TETO_PERGUNTA_S (o aluno que saiu da tela não infla o tempo).
+export function segundosSessao(porPergunta) {
+  return Math.round(porPergunta.reduce((s, x) => s + Math.min(TETO_PERGUNTA_S, Math.max(0, x)), 0));
+}
+
+// Guarda uma sessão { t, parada, segundos, acertos, total, porTipo } e soma o tempo do dia.
+export function registrarSessao(state, sessao) {
+  const s = { porTipo: {}, ...sessao };
+  const dia = diaLocal(s.t);
+  const tempo = { ...(state.tempo || {}) };
+  tempo[dia] = (tempo[dia] || 0) + (s.segundos || 0);
+  const sessoes = [...(state.sessoes || []), s].slice(-MAX_SESSOES);
+  return { ...state, sessoes, tempo };
+}
+
+// Guarda o resultado de um simulado (últimos 200).
+export function registrarSimulado(state, resultado) {
+  return { ...state, simulados: [...(state.simulados || []), resultado].slice(-200) };
+}

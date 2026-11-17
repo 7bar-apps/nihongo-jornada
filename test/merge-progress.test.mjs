@@ -32,5 +32,5 @@ test('settings: os da nuvem prevalecem', () => {
 test('tolera estados vazios/ausentes', () => {
   const r = mergeProgress(undefined, { cards: { x: { box: 1 } } });
   assert.equal(r.cards.x.box, 1);
-  assert.deepEqual(mergeProgress({}, {}), { cards: {}, paradas: {}, settings: {} });
+  assert.deepEqual(mergeProgress({}, {}), { cards: {}, paradas: {}, settings: {}, tempo: {}, sessoes: [], simulados: [] });
 });
