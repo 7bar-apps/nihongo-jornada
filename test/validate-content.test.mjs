@@ -137,8 +137,9 @@ test('kanji-n5: aceita quando todos os kanji têm traços', () => {
   assert.equal(validateContent(b).ok, true, erros(b));
 });
 
-test('kanji-n5: rejeita kanji sem traços em strokes', () => {
+test('item de kanji (com onyomi) sem traços é recusado', () => {
   const b = kanjiN5Bundle({ 日: { vb: '', tracos: ['M'] }, 月: { vb: '', tracos: ['M'] } }); // falta 水
+  for (const v of b.modulos['kanji-n5'].vocab) v.onyomi = ['オン']; // itens de kanji têm on'yomi
   assert.match(erros(b), /水|traço/i);
 });
 
