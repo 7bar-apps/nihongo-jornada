@@ -1,0 +1,544 @@
+{
+  "id": "n5-10-tempo",
+  "licoes": [
+    {
+      "id": "n5-10-tempo-1",
+      "titulo": "Sol e lua",
+      "vocab": [
+        "p10-hi",
+        "p10-tsuki",
+        "p10-ji",
+        "p10-han",
+        "p10-fun"
+      ],
+      "frases": [
+        "p10-frase-1",
+        "p10-frase-2",
+        "p10-frase-5",
+        "p10-frase-6"
+      ],
+      "kanji": [
+        "日",
+        "月"
+      ]
+    },
+    {
+      "id": "n5-10-tempo-2",
+      "titulo": "Hoje, amanhã",
+      "vocab": [
+        "p10-kyou",
+        "p10-ashita",
+        "p10-kinou",
+        "p10-ima",
+        "p10-mainichi"
+      ],
+      "frases": [
+        "p10-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-10-tempo-3",
+      "titulo": "A semana",
+      "vocab": [
+        "p10-nichiyoubi",
+        "p10-getsuyoubi",
+        "p10-kayoubi",
+        "p10-suiyoubi",
+        "p10-mokuyoubi"
+      ],
+      "frases": [
+        "p10-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-10-tempo-4",
+      "titulo": "Fim de semana",
+      "vocab": [
+        "p10-kinyoubi",
+        "p10-doyoubi",
+        "p10-shuumatsu",
+        "p10-nanji",
+        "p10-nanyoubi"
+      ],
+      "frases": [
+        "p10-frase-4",
+        "p10-frase-7"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-10-tempo-5",
+      "titulo": "Momentos do dia",
+      "vocab": [
+        "p10-asa",
+        "p10-hiru",
+        "p10-yoru",
+        "p10-gozen",
+        "p10-gogo"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p10-hi",
+      "kanji": "日",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "sol / dia",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "か"
+      ]
+    },
+    {
+      "id": "p10-tsuki",
+      "kanji": "月",
+      "kana": "つき",
+      "romaji": "tsuki",
+      "pt": "lua / mês",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "onyomi": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ]
+    },
+    {
+      "id": "p10-ji",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "hora (～じ)",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🕐"
+    },
+    {
+      "id": "p10-han",
+      "kana": "はん",
+      "romaji": "han",
+      "pt": "meia (hora)",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🕧"
+    },
+    {
+      "id": "p10-fun",
+      "kana": "ふん",
+      "romaji": "fun",
+      "pt": "minuto",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "p10-kyou",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "pt": "hoje",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p10-ashita",
+      "kana": "あした",
+      "romaji": "ashita",
+      "pt": "amanhã",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p10-kinou",
+      "kana": "きのう",
+      "romaji": "kinou",
+      "pt": "ontem",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "⬅️"
+    },
+    {
+      "id": "p10-ima",
+      "kana": "いま",
+      "romaji": "ima",
+      "pt": "agora",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "p10-mainichi",
+      "kana": "まいにち",
+      "romaji": "mainichi",
+      "pt": "todo dia",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p10-nichiyoubi",
+      "kana": "にちようび",
+      "romaji": "nichiyoubi",
+      "pt": "domingo",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "p10-getsuyoubi",
+      "kana": "げつようび",
+      "romaji": "getsuyoubi",
+      "pt": "segunda-feira",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "p10-kayoubi",
+      "kana": "かようび",
+      "romaji": "kayoubi",
+      "pt": "terça-feira",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "p10-suiyoubi",
+      "kana": "すいようび",
+      "romaji": "suiyoubi",
+      "pt": "quarta-feira",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "p10-mokuyoubi",
+      "kana": "もくようび",
+      "romaji": "mokuyoubi",
+      "pt": "quinta-feira",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p10-kinyoubi",
+      "kana": "きんようび",
+      "romaji": "kinyoubi",
+      "pt": "sexta-feira",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "p10-doyoubi",
+      "kana": "どようび",
+      "romaji": "doyoubi",
+      "pt": "sábado",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🪨"
+    },
+    {
+      "id": "p10-shuumatsu",
+      "kana": "しゅうまつ",
+      "romaji": "shuumatsu",
+      "pt": "fim de semana",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "p10-nanji",
+      "kana": "なんじ",
+      "romaji": "nanji",
+      "pt": "que horas",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p10-nanyoubi",
+      "kana": "なんようび",
+      "romaji": "nanyoubi",
+      "pt": "que dia da semana",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "p10-asa",
+      "kana": "あさ",
+      "romaji": "asa",
+      "pt": "manhã",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "id": "p10-hiru",
+      "kana": "ひる",
+      "romaji": "hiru",
+      "pt": "meio-dia / tarde",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌞"
+    },
+    {
+      "id": "p10-yoru",
+      "kana": "よる",
+      "romaji": "yoru",
+      "pt": "noite",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "p10-gozen",
+      "kana": "ごぜん",
+      "romaji": "gozen",
+      "pt": "da manhã (a.m.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌄"
+    },
+    {
+      "id": "p10-gogo",
+      "kana": "ごご",
+      "romaji": "gogo",
+      "pt": "da tarde (p.m.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-10-tempo"
+      ],
+      "emoji": "🌇"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p10-frase-1",
+      "template": "いま、なん{0}ですか。",
+      "furigana": "いま、なん{0}ですか。",
+      "resposta": "じ",
+      "opcoes": [
+        "ふん",
+        "じ",
+        "つき",
+        "はん"
+      ],
+      "leituras": {},
+      "pt": "Que horas são agora?",
+      "nivel": "N5",
+      "usa": [
+        "p10-ji"
+      ]
+    },
+    {
+      "id": "p10-frase-2",
+      "template": "さんじ{0}です。",
+      "furigana": "さんじ{0}です。",
+      "resposta": "はん",
+      "opcoes": [
+        "ふん",
+        "日",
+        "月",
+        "はん"
+      ],
+      "leituras": {
+        "日": "ひ",
+        "月": "つき"
+      },
+      "pt": "São três e meia.",
+      "nivel": "N5",
+      "usa": [
+        "p10-han"
+      ]
+    },
+    {
+      "id": "p10-frase-3",
+      "template": "きょうは{0}です。",
+      "furigana": "きょうは{0}です。",
+      "resposta": "げつようび",
+      "opcoes": [
+        "かようび",
+        "にちようび",
+        "すいようび",
+        "げつようび"
+      ],
+      "leituras": {},
+      "pt": "Hoje é segunda-feira.",
+      "nivel": "N5",
+      "usa": [
+        "p10-getsuyoubi"
+      ]
+    },
+    {
+      "id": "p10-frase-4",
+      "template": "あしたは{0}です。",
+      "furigana": "あしたは{0}です。",
+      "resposta": "どようび",
+      "opcoes": [
+        "どようび",
+        "なんようび",
+        "しゅうまつ",
+        "きんようび"
+      ],
+      "leituras": {},
+      "pt": "Amanhã é sábado.",
+      "nivel": "N5",
+      "usa": [
+        "p10-doyoubi"
+      ]
+    },
+    {
+      "id": "p10-frase-5",
+      "template": "{0}はきれいです。",
+      "furigana": "{0}はきれいです。",
+      "resposta": "月",
+      "opcoes": [
+        "ふん",
+        "月",
+        "日",
+        "じ"
+      ],
+      "leituras": {
+        "月": "つき",
+        "日": "ひ"
+      },
+      "pt": "A lua está bonita.",
+      "nivel": "N5",
+      "usa": [
+        "p10-tsuki"
+      ]
+    },
+    {
+      "id": "p10-frase-6",
+      "template": "{0}がでています。",
+      "furigana": "{0}がでています。",
+      "resposta": "日",
+      "opcoes": [
+        "ふん",
+        "月",
+        "じ",
+        "日"
+      ],
+      "leituras": {
+        "月": "つき",
+        "日": "ひ"
+      },
+      "pt": "O sol está aparecendo.",
+      "nivel": "N5",
+      "usa": [
+        "p10-hi"
+      ]
+    },
+    {
+      "id": "p10-frase-7",
+      "template": "{0}、こうえんにいきます。",
+      "furigana": "{0}、こうえんにいきます。",
+      "resposta": "しゅうまつ",
+      "opcoes": [
+        "きんようび",
+        "なんようび",
+        "どようび",
+        "しゅうまつ"
+      ],
+      "leituras": {},
+      "pt": "No fim de semana, vou ao parque.",
+      "nivel": "N5",
+      "usa": [
+        "p10-shuumatsu"
+      ]
+    },
+    {
+      "id": "p10-frase-8",
+      "template": "{0}はなんようびですか。",
+      "furigana": "{0}はなんようびですか。",
+      "resposta": "きのう",
+      "opcoes": [
+        "きょう",
+        "きのう",
+        "まいにち",
+        "いま"
+      ],
+      "leituras": {},
+      "pt": "Que dia da semana foi ontem?",
+      "nivel": "N5",
+      "usa": [
+        "p10-kinou"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "A vila vai ter um festival e você precisa anotar o dia e a hora.",
+  "gramatica": {
+    "titulo": "Datas e horas",
+    "explicacao_pt": "Hora é número + じ: さんじ (3h). Meia hora é はん: さんじはん (3h30). Minutos usam ふん/ぷん. Dia da semana termina em ようび: げつようび (segunda). Mês é número + がつ: いちがつ (janeiro). Para marcar quando algo acontece, use に: しちじにおきます (acordo às 7h). Palavras como きょう, あした não levam に.",
+    "exemplos": [
+      "p10-frase-1",
+      "p10-frase-2",
+      "p10-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/date-and-time/"
+  }
+}

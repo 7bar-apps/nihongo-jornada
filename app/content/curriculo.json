@@ -19,302 +19,114 @@
       "arquivo": "mod-katakana.json"
     },
     {
-      "id": "apresentacoes",
-      "titulo": "Apresentações",
-      "tema": "は, です, か, も, の",
+      "id": "n5-01-saudacoes",
+      "titulo": "Saudações",
+      "tema": "cumprimentos e pronomes",
       "tipo": "tronco",
-      "requer": "katakana",
       "cenario": "vila",
-      "arquivo": "mod-apresentacoes.json"
+      "arquivo": "mod-n5-01-saudacoes.json",
+      "cena": "Você acaba de chegar a uma vila no Japão e todo mundo te cumprimenta.",
+      "requer": "katakana"
     },
     {
-      "id": "profissoes",
-      "titulo": "Profissões",
-      "tema": "仕事は何ですか, 〜になりたい",
-      "tipo": "ramo",
-      "requer": "apresentacoes",
-      "lado": "direita",
+      "id": "n5-02-desu",
+      "titulo": "Eu sou...",
+      "tema": "です",
+      "tipo": "tronco",
       "cenario": "vila",
-      "arquivo": "mod-profissoes.json"
+      "arquivo": "mod-n5-02-desu.json",
+      "cena": "Na escola de idiomas, cada aluno se apresenta para a turma.",
+      "requer": "n5-01-saudacoes"
     },
     {
-      "id": "pessoas",
-      "titulo": "Pessoas",
-      "tema": "あの人は誰ですか, さん/くん/ちゃん",
+      "id": "n5-03-kore",
+      "titulo": "Isto, isso, aquilo",
+      "tema": "これ・それ・あれ",
       "tipo": "tronco",
-      "requer": "apresentacoes",
-      "cenario": "arrozal",
-      "arquivo": "mod-pessoas.json"
-    },
-    {
-      "id": "familia",
-      "titulo": "Família",
-      "tema": "います, 何人, humilde × respeitoso",
-      "tipo": "tronco",
-      "requer": "pessoas",
-      "cenario": "arrozal",
-      "arquivo": "mod-familia.json"
-    },
-    {
-      "id": "coisas",
-      "titulo": "Coisas ao redor",
-      "tema": "これ/それ/あれ, この/その/あの, 誰の",
-      "tipo": "tronco",
-      "requer": "familia",
       "cenario": "mercado",
-      "arquivo": "mod-coisas.json"
+      "arquivo": "mod-n5-03-kore.json",
+      "cena": "Na feira da vila, você aponta para as coisas e pergunta o que são.",
+      "requer": "n5-02-desu"
     },
     {
-      "id": "numeros",
+      "id": "n5-04-no",
+      "titulo": "De quem é?",
+      "tema": "partícula の",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-04-no.json",
+      "cena": "Alguém esqueceu um monte de coisas na praça. De quem são?",
+      "requer": "n5-03-kore"
+    },
+    {
+      "id": "n5-05-mo",
+      "titulo": "Eu também!",
+      "tema": "partícula も",
+      "tipo": "tronco",
+      "cenario": "dojo",
+      "arquivo": "mod-n5-05-mo.json",
+      "cena": "No dojo, você descobre que tem muita coisa em comum com os colegas.",
+      "requer": "n5-04-no"
+    },
+    {
+      "id": "n5-06-ka",
+      "titulo": "Perguntas",
+      "tema": "か e interrogativos",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n5-06-ka.json",
+      "cena": "Um turista perdido na feira te enche de perguntas.",
+      "requer": "n5-05-mo"
+    },
+    {
+      "id": "n5-07-koko",
+      "titulo": "Aqui e ali",
+      "tema": "ここ・そこ・あそこ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n5-07-koko.json",
+      "cena": "Você explora a cidade e precisa achar cada lugar.",
+      "requer": "n5-06-ka"
+    },
+    {
+      "id": "n5-08-aru-iru",
+      "titulo": "Tem / Está",
+      "tema": "ある・いる",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-08-aru-iru.json",
+      "cena": "No arrozal, um velho fazendeiro te mostra o que tem por ali.",
+      "requer": "n5-07-koko"
+    },
+    {
+      "id": "n5-09-numeros",
       "titulo": "Números",
-      "tema": "contar, いくら, 何時, つ",
-      "tipo": "tronco",
-      "requer": "coisas",
-      "cenario": "mercado",
-      "arquivo": "mod-numeros.json"
-    },
-    {
-      "id": "rotina",
-      "titulo": "Rotina",
-      "tema": "ます/ません/ました, を, に, へ",
-      "tipo": "tronco",
-      "requer": "numeros",
-      "cenario": "estrada",
-      "arquivo": "mod-rotina.json"
-    },
-    {
-      "id": "lugares",
-      "titulo": "Lugares da cidade",
-      "tema": "あります/います, に, で, ここ/そこ/あそこ",
-      "tipo": "tronco",
-      "requer": "rotina",
-      "cenario": "cidade",
-      "arquivo": "mod-lugares.json"
-    },
-    {
-      "id": "descrevendo",
-      "titulo": "Descrevendo",
-      "tema": "adjetivos い e な",
-      "tipo": "tronco",
-      "requer": "lugares",
-      "cenario": "cidade",
-      "arquivo": "mod-descrevendo.json"
-    },
-    {
-      "id": "kanji-n5",
-      "titulo": "Kanji N5",
-      "tema": "consolidação de kanji",
-      "tipo": "tronco",
-      "requer": "descrevendo",
-      "cenario": "dojo",
-      "arquivo": "mod-kanji-n5.json"
-    },
-    {
-      "id": "n4-transporte",
-      "titulo": "Transporte",
-      "tema": "forma て e ～てください",
-      "tipo": "tronco",
-      "cenario": "estrada",
-      "arquivo": "mod-n4-transporte.json",
-      "requer": "kanji-n5"
-    },
-    {
-      "id": "n4-cidade",
-      "titulo": "Na cidade",
-      "tema": "～ています",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-cidade.json",
-      "requer": "n4-transporte"
-    },
-    {
-      "id": "n4-trabalho",
-      "titulo": "Trabalho",
-      "tema": "～てもいい / ～てはいけない",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-trabalho.json",
-      "requer": "n4-cidade"
-    },
-    {
-      "id": "kanji-n4a",
-      "titulo": "Kanji N4 · I",
-      "tema": "kanji de lugares, pessoas e ações",
-      "tipo": "tronco",
-      "cenario": "dojo",
-      "arquivo": "mod-kanji-n4a.json",
-      "requer": "n4-trabalho"
-    },
-    {
-      "id": "n4-saude",
-      "titulo": "Saúde",
-      "tema": "forma ない e ～ないでください",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-saude.json",
-      "requer": "kanji-n4a"
-    },
-    {
-      "id": "n4-compras",
-      "titulo": "Compras",
-      "tema": "passado simples e ～たことがある",
+      "tema": "números e contadores",
       "tipo": "tronco",
       "cenario": "mercado",
-      "arquivo": "mod-n4-compras.json",
-      "requer": "n4-saude"
+      "arquivo": "mod-n5-09-numeros.json",
+      "cena": "Hora de fazer compras: conte as frutas e pague o vendedor.",
+      "requer": "n5-08-aru-iru"
     },
     {
-      "id": "n4-casa",
-      "titulo": "Em casa",
-      "tema": "～たり～たりする",
+      "id": "n5-10-tempo",
+      "titulo": "Dia e hora",
+      "tema": "datas e horas",
       "tipo": "tronco",
       "cenario": "vila",
-      "arquivo": "mod-n4-casa.json",
-      "requer": "n4-compras"
+      "arquivo": "mod-n5-10-tempo.json",
+      "cena": "A vila vai ter um festival e você precisa anotar o dia e a hora.",
+      "requer": "n5-09-numeros"
     },
     {
-      "id": "n4-escola",
-      "titulo": "Escola e estudo",
-      "tema": "forma potencial",
+      "id": "n5-11-masu",
+      "titulo": "Eu como, eu bebo",
+      "tema": "〜ます e を",
       "tipo": "tronco",
       "cenario": "vila",
-      "arquivo": "mod-n4-escola.json",
-      "requer": "n4-casa"
-    },
-    {
-      "id": "n4-clima",
-      "titulo": "Clima e natureza",
-      "tema": "～でしょう e ～と思う",
-      "tipo": "tronco",
-      "cenario": "arrozal",
-      "arquivo": "mod-n4-clima.json",
-      "requer": "n4-escola"
-    },
-    {
-      "id": "n4-sentimentos",
-      "titulo": "Sentimentos",
-      "tema": "～たい e ～がほしい",
-      "tipo": "tronco",
-      "cenario": "vila",
-      "arquivo": "mod-n4-sentimentos.json",
-      "requer": "n4-clima"
-    },
-    {
-      "id": "n4-viagem",
-      "titulo": "Viagem",
-      "tema": "～つもり e ～予定",
-      "tipo": "tronco",
-      "cenario": "estrada",
-      "arquivo": "mod-n4-viagem.json",
-      "requer": "n4-sentimentos"
-    },
-    {
-      "id": "n4-presentes",
-      "titulo": "Presentes e favores",
-      "tema": "あげる / くれる / もらう",
-      "tipo": "tronco",
-      "cenario": "mercado",
-      "arquivo": "mod-n4-presentes.json",
-      "requer": "n4-viagem"
-    },
-    {
-      "id": "n4-comida",
-      "titulo": "Cozinha",
-      "tema": "～てみる e ～てしまう",
-      "tipo": "tronco",
-      "cenario": "mercado",
-      "arquivo": "mod-n4-comida.json",
-      "requer": "n4-presentes"
-    },
-    {
-      "id": "n4-esportes",
-      "titulo": "Esportes e lazer",
-      "tema": "～ながら e ～すぎる",
-      "tipo": "tronco",
-      "cenario": "arrozal",
-      "arquivo": "mod-n4-esportes.json",
-      "requer": "n4-comida"
-    },
-    {
-      "id": "kanji-n4b",
-      "titulo": "Kanji N4 · II",
-      "tema": "kanji de tempo, corpo e qualidades",
-      "tipo": "tronco",
-      "cenario": "dojo",
-      "arquivo": "mod-kanji-n4b.json",
-      "requer": "n4-esportes"
-    },
-    {
-      "id": "n4-tecnologia",
-      "titulo": "Tecnologia",
-      "tema": "condicional ～ば e ～たら",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-tecnologia.json",
-      "requer": "kanji-n4b"
-    },
-    {
-      "id": "n4-eventos",
-      "titulo": "Eventos e festas",
-      "tema": "～と e ～なら",
-      "tipo": "tronco",
-      "cenario": "vila",
-      "arquivo": "mod-n4-eventos.json",
-      "requer": "n4-tecnologia"
-    },
-    {
-      "id": "n4-noticias",
-      "titulo": "Notícias",
-      "tema": "voz passiva",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-noticias.json",
-      "requer": "n4-eventos"
-    },
-    {
-      "id": "n4-criacao",
-      "titulo": "Criando os filhos",
-      "tema": "forma causativa",
-      "tipo": "tronco",
-      "cenario": "vila",
-      "arquivo": "mod-n4-criacao.json",
-      "requer": "n4-noticias"
-    },
-    {
-      "id": "n4-aparencia",
-      "titulo": "Aparência e impressões",
-      "tema": "～そう, ～よう, ～みたい",
-      "tipo": "tronco",
-      "cenario": "cidade",
-      "arquivo": "mod-n4-aparencia.json",
-      "requer": "n4-criacao"
-    },
-    {
-      "id": "n4-cortesia",
-      "titulo": "Linguagem respeitosa",
-      "tema": "敬語 (keigo básico)",
-      "tipo": "tronco",
-      "cenario": "dojo",
-      "arquivo": "mod-n4-cortesia.json",
-      "requer": "n4-aparencia"
-    },
-    {
-      "id": "n4-vida",
-      "titulo": "Vida e metas",
-      "tema": "～ておく, ～ようにする, volitiva",
-      "tipo": "tronco",
-      "cenario": "estrada",
-      "arquivo": "mod-n4-vida.json",
-      "requer": "n4-cortesia"
-    },
-    {
-      "id": "kanji-n4c",
-      "titulo": "Kanji N4 · III",
-      "tema": "kanji de estudo, sociedade e verbos",
-      "tipo": "tronco",
-      "cenario": "dojo",
-      "arquivo": "mod-kanji-n4c.json",
-      "requer": "n4-vida"
+      "arquivo": "mod-n5-11-masu.json",
+      "cena": "Um dia comum na vila: o que você faz de manhã até a noite?",
+      "requer": "n5-10-tempo"
     }
   ]
 }

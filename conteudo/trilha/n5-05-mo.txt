@@ -1,0 +1,47 @@
+id: n5-05-mo
+titulo: Eu também!
+tema: partícula も
+cenario: dojo
+prefixo: p05
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-mo/
+cena: No dojo, você descobre que tem muita coisa em comum com os colegas.
+gramatica: も = "também" | も entra no lugar de は quando algo se repete: わたしはがくせいです。ケンさんもがくせいです (Ken também é estudante). Na negativa vira "também não": わたしもいしゃじゃありません. Com dois itens, A も B も significa "tanto A quanto B".
+
+## O corpo
+手|て|mão|シュ|て
+口|くち|boca|コウ,ク|くち
+も|も|também|➕
+あたま|あたま|cabeça|🧠
+かお|かお|rosto|🙂
+
+## No dojo
+けんどう|けんどう|kendô|🤺
+からて|からて|caratê|🥋
+すもう|すもう|sumô|🤼
+せんぱい|せんぱい|veterano (mais velho)|🧑‍🎓
+こうはい|こうはい|calouro (mais novo)|🧒
+
+## Comida
+ごはん|ごはん|arroz / refeição|🍚
+パン|パン|pão|🍞
+みず|みず|água|💧
+おちゃ|おちゃ|chá|🍵
+すし|すし|sushi|🍣
+
+## Gostos
+すき|すき|gostar|❤️
+きらい|きらい|não gostar|💔
+サッカー|サッカー|futebol|⚽
+おんがく|おんがく|música|🎵
+えいが|えいが|filme|🎬
+
+## frases
+わたし{0}がくせいです。|も|Eu também sou estudante.|は,の,か
+ケンさん{0}せんぱいです。|も|O Ken também é veterano.|の,か,を
+これは{0}です。|手|Isto é a mão.
+それは{0}です。|口|Isso é a boca.
+わたしもすしが{0}です。|すき|Eu também gosto de sushi.
+エマさんも{0}がすきです。|サッカー|A Ema também gosta de futebol.
+ごはんもパンも{0}です。|すき|Gosto tanto de arroz quanto de pão.
+わたしも{0}じゃありません。|せんぱい|Eu também não sou veterano.

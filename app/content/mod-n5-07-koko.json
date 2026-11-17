@@ -1,0 +1,474 @@
+{
+  "id": "n5-07-koko",
+  "licoes": [
+    {
+      "id": "n5-07-koko-1",
+      "titulo": "Aqui, aí, lá",
+      "vocab": [
+        "p07-yama",
+        "p07-kawa",
+        "p07-koko",
+        "p07-soko",
+        "p07-asoko"
+      ],
+      "frases": [
+        "p07-frase-1",
+        "p07-frase-2",
+        "p07-frase-5",
+        "p07-frase-6"
+      ],
+      "kanji": [
+        "山",
+        "川"
+      ]
+    },
+    {
+      "id": "n5-07-koko-2",
+      "titulo": "Lugares",
+      "vocab": [
+        "p07-eki",
+        "p07-gakkou",
+        "p07-byouin",
+        "p07-ginkou",
+        "p07-kouen"
+      ],
+      "frases": [
+        "p07-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-07-koko-3",
+      "titulo": "Posições",
+      "vocab": [
+        "p07-mae",
+        "p07-ushiro",
+        "p07-ue",
+        "p07-shita",
+        "p07-naka"
+      ],
+      "frases": [
+        "p07-frase-4",
+        "p07-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-07-koko-4",
+      "titulo": "Mais posições",
+      "vocab": [
+        "p07-tonari",
+        "p07-migi",
+        "p07-hidari",
+        "p07-ie",
+        "p07-toire"
+      ],
+      "frases": [
+        "p07-frase-7"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p07-yama",
+      "kanji": "山",
+      "kana": "やま",
+      "romaji": "yama",
+      "pt": "montanha",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "やま"
+      ]
+    },
+    {
+      "id": "p07-kawa",
+      "kanji": "川",
+      "kana": "かわ",
+      "romaji": "kawa",
+      "pt": "rio",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "かわ"
+      ]
+    },
+    {
+      "id": "p07-koko",
+      "kana": "ここ",
+      "romaji": "koko",
+      "pt": "aqui",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "p07-soko",
+      "kana": "そこ",
+      "romaji": "soko",
+      "pt": "aí",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p07-asoko",
+      "kana": "あそこ",
+      "romaji": "asoko",
+      "pt": "lá",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "👆"
+    },
+    {
+      "id": "p07-eki",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "estação",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🚉"
+    },
+    {
+      "id": "p07-gakkou",
+      "kana": "がっこう",
+      "romaji": "gakkou",
+      "pt": "escola",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "p07-byouin",
+      "kana": "びょういん",
+      "romaji": "byouin",
+      "pt": "hospital",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🏥"
+    },
+    {
+      "id": "p07-ginkou",
+      "kana": "ぎんこう",
+      "romaji": "ginkou",
+      "pt": "banco",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🏦"
+    },
+    {
+      "id": "p07-kouen",
+      "kana": "こうえん",
+      "romaji": "kouen",
+      "pt": "parque",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p07-mae",
+      "kana": "まえ",
+      "romaji": "mae",
+      "pt": "frente",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "p07-ushiro",
+      "kana": "うしろ",
+      "romaji": "ushiro",
+      "pt": "atrás",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "⬇️"
+    },
+    {
+      "id": "p07-ue",
+      "kana": "うえ",
+      "romaji": "ue",
+      "pt": "em cima",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🔝"
+    },
+    {
+      "id": "p07-shita",
+      "kana": "した",
+      "romaji": "shita",
+      "pt": "embaixo",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "⏬"
+    },
+    {
+      "id": "p07-naka",
+      "kana": "なか",
+      "romaji": "naka",
+      "pt": "dentro",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "p07-tonari",
+      "kana": "となり",
+      "romaji": "tonari",
+      "pt": "ao lado",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p07-migi",
+      "kana": "みぎ",
+      "romaji": "migi",
+      "pt": "direita",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p07-hidari",
+      "kana": "ひだり",
+      "romaji": "hidari",
+      "pt": "esquerda",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "⬅️"
+    },
+    {
+      "id": "p07-ie",
+      "kana": "いえ",
+      "romaji": "ie",
+      "pt": "casa",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "p07-toire",
+      "kana": "トイレ",
+      "romaji": "toire",
+      "pt": "banheiro",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "emoji": "🚻"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p07-frase-1",
+      "template": "{0}はえきです。",
+      "furigana": "{0}はえきです。",
+      "resposta": "ここ",
+      "opcoes": [
+        "ここ",
+        "あそこ",
+        "そこ",
+        "川"
+      ],
+      "leituras": {
+        "川": "かわ"
+      },
+      "pt": "Aqui é a estação.",
+      "nivel": "N5",
+      "usa": [
+        "p07-koko"
+      ]
+    },
+    {
+      "id": "p07-frase-2",
+      "template": "トイレは{0}です。",
+      "furigana": "トイレは{0}です。",
+      "resposta": "あそこ",
+      "opcoes": [
+        "川",
+        "山",
+        "ここ",
+        "あそこ"
+      ],
+      "leituras": {
+        "川": "かわ",
+        "山": "やま"
+      },
+      "pt": "O banheiro é lá.",
+      "nivel": "N5",
+      "usa": [
+        "p07-asoko"
+      ]
+    },
+    {
+      "id": "p07-frase-3",
+      "template": "がっこうは{0}のまえです。",
+      "furigana": "がっこうは{0}のまえです。",
+      "resposta": "えき",
+      "opcoes": [
+        "がっこう",
+        "こうえん",
+        "びょういん",
+        "えき"
+      ],
+      "leituras": {},
+      "pt": "A escola fica em frente à estação.",
+      "nivel": "N5",
+      "usa": [
+        "p07-eki"
+      ]
+    },
+    {
+      "id": "p07-frase-4",
+      "template": "いぬはいえの{0}です。",
+      "furigana": "いぬはいえの{0}です。",
+      "resposta": "うしろ",
+      "opcoes": [
+        "まえ",
+        "うしろ",
+        "した",
+        "なか"
+      ],
+      "leituras": {},
+      "pt": "O cachorro está atrás da casa.",
+      "nivel": "N5",
+      "usa": [
+        "p07-ushiro"
+      ]
+    },
+    {
+      "id": "p07-frase-5",
+      "template": "あれは{0}です。",
+      "furigana": "あれは{0}です。",
+      "resposta": "山",
+      "opcoes": [
+        "山",
+        "ここ",
+        "あそこ",
+        "そこ"
+      ],
+      "leituras": {
+        "山": "やま"
+      },
+      "pt": "Aquilo é uma montanha.",
+      "nivel": "N5",
+      "usa": [
+        "p07-yama"
+      ]
+    },
+    {
+      "id": "p07-frase-6",
+      "template": "あそこは{0}です。",
+      "furigana": "あそこは{0}です。",
+      "resposta": "川",
+      "opcoes": [
+        "川",
+        "そこ",
+        "あそこ",
+        "山"
+      ],
+      "leituras": {
+        "川": "かわ",
+        "山": "やま"
+      },
+      "pt": "Lá é um rio.",
+      "nivel": "N5",
+      "usa": [
+        "p07-kawa"
+      ]
+    },
+    {
+      "id": "p07-frase-7",
+      "template": "ぎんこうはびょういんの{0}です。",
+      "furigana": "ぎんこうはびょういんの{0}です。",
+      "resposta": "となり",
+      "opcoes": [
+        "となり",
+        "ひだり",
+        "トイレ",
+        "いえ"
+      ],
+      "leituras": {},
+      "pt": "O banco é ao lado do hospital.",
+      "nivel": "N5",
+      "usa": [
+        "p07-tonari"
+      ]
+    },
+    {
+      "id": "p07-frase-8",
+      "template": "ペンはつくえの{0}です。",
+      "furigana": "ペンはつくえの{0}です。",
+      "resposta": "うえ",
+      "opcoes": [
+        "まえ",
+        "なか",
+        "うえ",
+        "うしろ"
+      ],
+      "leituras": {},
+      "pt": "A caneta está em cima da mesa.",
+      "nivel": "N5",
+      "usa": [
+        "p07-ue"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você explora a cidade e precisa achar cada lugar.",
+  "gramatica": {
+    "titulo": "ここ・そこ・あそこ",
+    "explicacao_pt": "Igual a これ・それ・あれ, mas para lugares: ここ (aqui, perto de mim), そこ (aí, perto de você), あそこ (lá, longe dos dois), どこ (onde?). Para posições, use の + palavra de lugar: えきのまえ (na frente da estação), いえのうしろ (atrás da casa), つくえのうえ (em cima da mesa).",
+    "exemplos": [
+      "p07-frase-1",
+      "p07-frase-2",
+      "p07-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/koko-soko-asoko-doko/"
+  }
+}

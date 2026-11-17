@@ -1,0 +1,449 @@
+{
+  "id": "n5-02-desu",
+  "licoes": [
+    {
+      "id": "n5-02-desu-1",
+      "titulo": "Profissões",
+      "vocab": [
+        "p02-gakusei",
+        "p02-sensei",
+        "p02-isha",
+        "p02-kaishain",
+        "p02-tenin"
+      ],
+      "frases": [
+        "p02-frase-1",
+        "p02-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-02-desu-2",
+      "titulo": "Países",
+      "vocab": [
+        "p02-nihon",
+        "p02-burajiru",
+        "p02-nihonjin",
+        "p02-burajirujin",
+        "p02-kuni"
+      ],
+      "frases": [
+        "p02-frase-3",
+        "p02-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-02-desu-3",
+      "titulo": "É e não é",
+      "vocab": [
+        "p02-desu",
+        "p02-jaarimasen",
+        "p02-tomodachi",
+        "p02-hito",
+        "p02-kodomo"
+      ],
+      "frases": [
+        "p02-frase-5",
+        "p02-frase-6"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-02-desu-4",
+      "titulo": "Nomes",
+      "vocab": [
+        "p02-namae",
+        "p02-san",
+        "p02-otokonohito",
+        "p02-onnanohito",
+        "p02-dare"
+      ],
+      "frases": [
+        "p02-frase-7",
+        "p02-frase-8"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p02-gakusei",
+      "kana": "がくせい",
+      "romaji": "gakusei",
+      "pt": "estudante",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "id": "p02-sensei",
+      "kana": "せんせい",
+      "romaji": "sensei",
+      "pt": "professor(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "p02-isha",
+      "kana": "いしゃ",
+      "romaji": "isha",
+      "pt": "médico(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🩺"
+    },
+    {
+      "id": "p02-kaishain",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "funcionário de empresa",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p02-tenin",
+      "kana": "てんいん",
+      "romaji": "tenin",
+      "pt": "atendente de loja",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "id": "p02-nihon",
+      "kana": "にほん",
+      "romaji": "nihon",
+      "pt": "Japão",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🗾"
+    },
+    {
+      "id": "p02-burajiru",
+      "kana": "ブラジル",
+      "romaji": "burajiru",
+      "pt": "Brasil",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🇧🇷"
+    },
+    {
+      "id": "p02-nihonjin",
+      "kana": "にほんじん",
+      "romaji": "nihonjin",
+      "pt": "japonês (pessoa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "p02-burajirujin",
+      "kana": "ブラジルじん",
+      "romaji": "burajirujin",
+      "pt": "brasileiro(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "p02-kuni",
+      "kana": "くに",
+      "romaji": "kuni",
+      "pt": "país",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "p02-desu",
+      "kana": "です",
+      "romaji": "desu",
+      "pt": "é / sou / são",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p02-jaarimasen",
+      "kana": "じゃありません",
+      "romaji": "jaarimasen",
+      "pt": "não é / não sou",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p02-tomodachi",
+      "kana": "ともだち",
+      "romaji": "tomodachi",
+      "pt": "amigo(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p02-hito",
+      "kana": "ひと",
+      "romaji": "hito",
+      "pt": "pessoa",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "p02-kodomo",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "p02-namae",
+      "kana": "なまえ",
+      "romaji": "namae",
+      "pt": "nome",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "p02-san",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "sr. / sra. (depois do nome)",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "p02-otokonohito",
+      "kana": "おとこのひと",
+      "romaji": "otokonohito",
+      "pt": "homem",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "p02-onnanohito",
+      "kana": "おんなのひと",
+      "romaji": "onnanohito",
+      "pt": "mulher",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "p02-dare",
+      "kana": "だれ",
+      "romaji": "dare",
+      "pt": "quem",
+      "nivel": "N5",
+      "tags": [
+        "n5-02-desu"
+      ],
+      "emoji": "❓"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p02-frase-1",
+      "template": "わたしは{0}です。",
+      "furigana": "わたしは{0}です。",
+      "resposta": "がくせい",
+      "opcoes": [
+        "いしゃ",
+        "がくせい",
+        "てんいん",
+        "せんせい"
+      ],
+      "leituras": {},
+      "pt": "Eu sou estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p02-gakusei"
+      ]
+    },
+    {
+      "id": "p02-frase-2",
+      "template": "マリアさんは{0}です。",
+      "furigana": "マリアさんは{0}です。",
+      "resposta": "いしゃ",
+      "opcoes": [
+        "かいしゃいん",
+        "せんせい",
+        "いしゃ",
+        "てんいん"
+      ],
+      "leituras": {},
+      "pt": "A Maria é médica.",
+      "nivel": "N5",
+      "usa": [
+        "p02-isha"
+      ]
+    },
+    {
+      "id": "p02-frase-3",
+      "template": "わたしは{0}じんです。",
+      "furigana": "わたしは{0}じんです。",
+      "resposta": "ブラジル",
+      "opcoes": [
+        "ブラジルじん",
+        "ブラジル",
+        "にほんじん",
+        "くに"
+      ],
+      "leituras": {},
+      "pt": "Sou brasileiro(a).",
+      "nivel": "N5",
+      "usa": [
+        "p02-burajiru"
+      ]
+    },
+    {
+      "id": "p02-frase-4",
+      "template": "たなかさんは{0}です。",
+      "furigana": "たなかさんは{0}です。",
+      "resposta": "にほんじん",
+      "opcoes": [
+        "にほん",
+        "ブラジル",
+        "くに",
+        "にほんじん"
+      ],
+      "leituras": {},
+      "pt": "O sr. Tanaka é japonês.",
+      "nivel": "N5",
+      "usa": [
+        "p02-nihonjin"
+      ]
+    },
+    {
+      "id": "p02-frase-5",
+      "template": "ケンさんはがくせい{0}。",
+      "furigana": "ケンさんはがくせい{0}。",
+      "resposta": "じゃありません",
+      "opcoes": [
+        "ですか",
+        "じゃありません",
+        "じゃ",
+        "です"
+      ],
+      "leituras": {},
+      "pt": "O Ken não é estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p02-jaarimasen"
+      ]
+    },
+    {
+      "id": "p02-frase-6",
+      "template": "エマさんは{0}です。",
+      "furigana": "エマさんは{0}です。",
+      "resposta": "ともだち",
+      "opcoes": [
+        "じゃありません",
+        "ともだち",
+        "です",
+        "こども"
+      ],
+      "leituras": {},
+      "pt": "A Ema é minha amiga.",
+      "nivel": "N5",
+      "usa": [
+        "p02-tomodachi"
+      ]
+    },
+    {
+      "id": "p02-frase-7",
+      "template": "わたしの{0}はアナです。",
+      "furigana": "わたしの{0}はアナです。",
+      "resposta": "なまえ",
+      "opcoes": [
+        "だれ",
+        "おとこのひと",
+        "さん",
+        "なまえ"
+      ],
+      "leituras": {},
+      "pt": "Meu nome é Ana.",
+      "nivel": "N5",
+      "usa": [
+        "p02-namae"
+      ]
+    },
+    {
+      "id": "p02-frase-8",
+      "template": "あのひとは{0}ですか。",
+      "furigana": "あのひとは{0}ですか。",
+      "resposta": "だれ",
+      "opcoes": [
+        "おとこのひと",
+        "だれ",
+        "おんなのひと",
+        "なまえ"
+      ],
+      "leituras": {},
+      "pt": "Quem é aquela pessoa?",
+      "nivel": "N5",
+      "usa": [
+        "p02-dare"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na escola de idiomas, cada aluno se apresenta para a turma.",
+  "gramatica": {
+    "titulo": "A は B です",
+    "explicacao_pt": "です fecha a frase de forma educada e quer dizer \"é / sou / são\": わたしはがくせいです (eu sou estudante). は marca o assunto e se lê \"wa\". Para negar, troque です por じゃありません: がくせいじゃありません (não sou estudante). A ordem é sempre: assunto + は + o que ele é + です.",
+    "exemplos": [
+      "p02-frase-1",
+      "p02-frase-2",
+      "p02-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/desu/"
+  }
+}

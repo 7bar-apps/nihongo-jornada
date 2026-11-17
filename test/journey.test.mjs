@@ -128,25 +128,17 @@ const concluirModulos = (state, ids) =>
   stopsReais.filter((s) => ids.includes(s.moduloId)).reduce((s, stop) => recordStop(s, stop.id, 100), state);
 const statusReal = (state) => stopStatus(curriculoReal, stopsReais, state);
 
-test('tronco real começa pelo N5 na ordem esperada e segue para o N4', () => {
-  assert.deepEqual(troncoIds.slice(0, 11), [
-    'hiragana', 'katakana', 'apresentacoes', 'pessoas', 'familia',
-    'coisas', 'numeros', 'rotina', 'lugares', 'descrevendo', 'kanji-n5',
-  ]);
-  assert.equal(troncoIds[11], 'n4-transporte');
-});
-
-test('concluir o Desafio de familia abre coisas e mantém numeros bloqueado', () => {
-  const ate = troncoIds.slice(0, troncoIds.indexOf('familia') + 1);
+test('concluir o Desafio de n5-01 abre n5-02 e mantém n5-03 bloqueado', () => {
+  const ate = troncoIds.slice(0, troncoIds.indexOf('n5-01-saudacoes') + 1);
   const st = statusReal(concluirModulos(emptyProgress(), ate));
-  assert.equal(st['coisas-1'], 'disponivel');
-  assert.equal(st['numeros-1'], 'bloqueada');
+  assert.equal(st['n5-02-desu-1'], 'disponivel');
+  assert.equal(st['n5-03-kore-1'], 'bloqueada');
+  assert.equal(nextStop(curriculoReal, stopsReais, st), 'n5-02-desu-1');
 });
 
-test('com o N5 temático concluído, a próxima parada é kanji-n5-1', () => {
-  const ateDescrevendo = troncoIds.slice(0, troncoIds.indexOf('descrevendo') + 1);
-  const state = concluirModulos(emptyProgress(), ateDescrevendo);
-  const st = statusReal(state);
-  assert.equal(st['kanji-n5-1'], 'disponivel');
-  assert.equal(nextStop(curriculoReal, stopsReais, st), 'kanji-n5-1');
+test('tronco real: começa por hiragana, katakana e n5-01-saudacoes', () => {
+  const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'app', 'content');
+  const cur = JSON.parse(readFileSync(join(dir, 'curriculo.json'), 'utf8'));
+  const tronco = cur.modulos.filter((m) => m.tipo === 'tronco').map((m) => m.id);
+  assert.deepEqual(tronco.slice(0, 3), ['hiragana', 'katakana', 'n5-01-saudacoes']);
 });

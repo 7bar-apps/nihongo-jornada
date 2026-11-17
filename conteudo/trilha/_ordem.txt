@@ -1,0 +1,11 @@
+n5-01-saudacoes
+n5-02-desu
+n5-03-kore
+n5-04-no
+n5-05-mo
+n5-06-ka
+n5-07-koko
+n5-08-aru-iru
+n5-09-numeros
+n5-10-tempo
+n5-11-masu
