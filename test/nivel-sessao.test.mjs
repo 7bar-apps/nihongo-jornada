@@ -1,0 +1,58 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { buildStopSession } from '../app/src/engine/session-builder.js';
+import { emptyProgress } from '../app/src/progress.js';
+
+const v = (id, kanji, kana, pt) => ({ id, kanji, kana, pt });
+const k = (id, char, romaji) => ({ id, char, romaji });
+const palavras = [v('a', '人', 'ひと', 'pessoa'), v('b', '日', 'ひ', 'sol'), v('c', null, 'ねこ', 'gato'), v('d', null, 'いぬ', 'cão'), v('e', '山', 'やま', 'montanha'), v('f', '水', 'みず', 'água')];
+const frases = [
+  { id: 'f1', template: '{0}です。', resposta: 'ねこ', opcoes: ['ねこ', 'いぬ', 'ひと'], pt: 'É um gato.' },
+  { id: 'f2', template: '{0}がいます。', resposta: 'いぬ', opcoes: ['いぬ', 'ねこ', 'やま'], pt: 'Há um cão.' },
+];
+const strokes = { 人: { vb: '0 0 109 109', tracos: ['M1'] }, 山: { vb: '0 0 109 109', tracos: ['M1'] } };
+const sessao = (nivel, extra = {}) => buildStopSession({ novos: palavras, revisao: [], frases }, emptyProgress(), 0, { nivel, strokes, rng: Math.random, ...extra });
+const varias = (nivel, n = 40) => Array.from({ length: n }, () => sessao(nivel)).flat();
+
+test('nível 0: só reconhecimento, 3 alternativas, até 8 perguntas', () => {
+  for (let i = 0; i < 20; i++) {
+    const s = sessao(0);
+    assert.ok(s.length <= 8);
+    for (const d of s) {
+      assert.ok(!['fill', 'escrever'].includes(d.kind), d.kind);
+      if (d.kind === 'mcq') { assert.ok(!['pt-jp', 'reading', 'romaji-kana'].includes(d.lado), d.lado); assert.equal(d.opcoes.length, 3); }
+    }
+  }
+});
+
+test('nível 1: entram frases e 4 alternativas; até 10', () => {
+  const todas = varias(1);
+  assert.ok(todas.some((d) => d.kind === 'fill'));
+  assert.ok(todas.some((d) => d.kind === 'mcq' && d.opcoes.length === 4));
+  assert.ok(!todas.some((d) => d.kind === 'escrever'));
+  assert.ok(sessao(1).length <= 10);
+});
+
+test('nível 2: pode haver escrita; até 12', () => {
+  assert.ok(varias(2).some((d) => d.kind === 'escrever'));
+  assert.ok(sessao(2).length <= 12);
+});
+
+test('nível 3: pode haver leitura de kanji', () => {
+  assert.ok(varias(3).some((d) => d.kind === 'mcq' && d.lado === 'reading'));
+  assert.ok(!varias(2).some((d) => d.kind === 'mcq' && d.lado === 'reading'));
+});
+
+test('nível 0 com só 3 palavras ainda gera perguntas', () => {
+  const s = buildStopSession({ novos: palavras.slice(0, 3), revisao: [], frases }, emptyProgress(), 0, { nivel: 0, strokes });
+  assert.ok(s.length >= 3);
+  assert.ok(!s.some((d) => d.kind === 'fill' || d.kind === 'escrever'));
+});
+
+test('lição de kana nível 0: sem romaji→kana nem escrita', () => {
+  const kana = [k('ka', 'か', 'ka'), k('ki', 'き', 'ki'), k('ku', 'く', 'ku'), k('ke', 'け', 'ke'), k('ko', 'こ', 'ko')];
+  for (let i = 0; i < 20; i++) {
+    const s = buildStopSession({ novos: kana, revisao: [], frases: [], palavras: [] }, emptyProgress(), 0, { nivel: 0, kanaLicao: true, strokes: { か: { vb: '', tracos: ['M'] } } });
+    assert.ok(!s.some((d) => d.kind === 'escrever' || (d.kind === 'mcq' && d.lado === 'romaji-kana')));
+  }
+});
