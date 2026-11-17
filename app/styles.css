@@ -499,8 +499,8 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .lat-boneco { width: 52px; height: 68px; flex: none; }
 .lat-nome { display: block; word-break: break-all; margin-bottom: 4px; }
 .lat-link { color: var(--brand); }
-.lat-eq { display: flex; gap: 8px; margin-bottom: 6px; }
-.lat-eq-slot { display: grid; place-items: center; width: 40px; height: 40px; border: 1px dashed var(--line); border-radius: 10px; font-size: 1.4rem; }
+.lat-eq { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-bottom: 6px; }
+.lat-eq-slot { display: grid; place-items: center; aspect-ratio: 1; min-width: 0; border: 1px dashed var(--line); border-radius: 8px; font-size: 1.15rem; overflow: hidden; }
 .lat-stat { margin: 2px 0 !important; }
 .lat-msg { font-size: 0.85rem; }
 #sugestao textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 10px; padding: 8px; font: inherit; background: var(--bg); color: var(--fg); margin-bottom: 6px; }
