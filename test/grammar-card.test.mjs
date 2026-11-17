@@ -45,3 +45,12 @@ test('card sem link não mostra o botão do Tofugu', () => {
   const html = grammarCardHtml({ titulo: 't', explicacao_pt: 'e', exemplos: [] }, () => undefined);
   assert.ok(!html.includes('gram-tofugu'));
 });
+
+test('explicação com furigana: kanji não ensinado vira leitura', () => {
+  const g = { titulo: 'g', explicacao_pt: 'Ex.: 食（た）べる e 日（ひ）.', exemplos: [] };
+  const html = grammarCardHtml(g, () => null, { permitidos: new Set(['日']) });
+  assert.match(html, /たべる/);
+  assert.doesNotMatch(html, /食/);
+  assert.match(html, /日/);
+  assert.doesNotMatch(html, /（ひ）/);
+});

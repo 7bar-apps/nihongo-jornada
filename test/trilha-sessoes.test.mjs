@@ -32,7 +32,7 @@ for (const stop of trilha) {
           assert.ok(d.opcoes.length >= 2, `nível ${nivel}: menos de 2 opções`);
           assert.ok(d.opcoes.includes(d.resposta), `nível ${nivel}: resposta fora das opções`);
         }
-        for (const txt of [d.prompt, d.resposta, d.template, d.frente, ...(d.opcoes || [])]) {
+        for (const txt of [d.prompt, d.resposta, d.template, d.furigana, d.frente, ...(d.opcoes || [])]) {
           for (const k of kanjiDe(String(txt || ''))) assert.ok(brutos.permitidos.has(k), `kanji ${k} não ensinado em "${txt}"`);
         }
       }

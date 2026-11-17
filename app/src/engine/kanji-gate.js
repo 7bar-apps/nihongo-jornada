@@ -24,6 +24,16 @@ export function escritaFrase(texto, permitidos) {
     (todosPermitidos(kanji, permitidos) ? kanji : leitura));
 }
 
+// Linha de leitura (furigana) de uma frase: mantém 漢（よみ） só nos grupos já
+// ensinados; os outros viram a leitura. Sem kanji restante → undefined (a
+// frase já está toda em kana e a linha seria repetida).
+export function escritaFuri(texto, permitidos) {
+  if (!texto || !texto.includes('（')) return undefined;
+  const r = texto.replace(/([一-鿿々]+)（([^）]*)）/g, (todo, kanji, leitura) =>
+    (todosPermitidos(kanji, permitidos) ? todo : leitura));
+  return r.includes('（') ? r : undefined;
+}
+
 // Kanji ensinados nas aulas do tronco, na ordem do currículo, até a parada
 // (inclusive). No Desafio, todas as aulas do módulo contam.
 export function kanjiPermitidos(curriculo, modulos, stop) {
@@ -55,7 +65,7 @@ export function aplicarEscrita(itens, permitidos) {
   const frase = (f) => ({
     ...f,
     template: f.furigana ? escritaFrase(f.furigana, permitidos) : f.template,
-    furigana: f.furigana,
+    furigana: escritaFuri(f.furigana, permitidos),
     resposta: escritaOpcao(f.resposta, f.leituras, permitidos),
     opcoes: (f.opcoes || []).map((o) => escritaOpcao(o, f.leituras, permitidos)),
   });
