@@ -60,3 +60,12 @@ test('aplicarEscrita: palavra com kanji não ensinado perde o kanji (sem pergunt
   assert.equal(r.novos[0].kana, 'ねこ');
   assert.equal(r.revisao[0].char, 'か');
 });
+
+test('aplicarEscrita: a linha de furigana não mostra kanji não ensinado', () => {
+  const f = { id: 'f', template: '毎朝コーヒーを飲{0}。', furigana: '毎朝（まいあさ）コーヒーを飲（の）{0}。', resposta: 'まない', opcoes: ['まない', 'む'], leituras: {} };
+  const nada = aplicarEscrita({ frases: [f] }, new Set()).frases[0];
+  assert.equal(nada.furigana, undefined); // tudo em kana: sem linha de leitura
+  const parte = aplicarEscrita({ frases: [f] }, new Set(['飲'])).frases[0];
+  assert.equal(parte.furigana, 'まいあさコーヒーを飲（の）{0}。');
+  assert.equal(parte.template, 'まいあさコーヒーを飲{0}。');
+});
