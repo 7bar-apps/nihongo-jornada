@@ -153,6 +153,7 @@ async function boot() {
         c.innerHTML = '<header class="topo"><a class="voltar" href="#/">‹ Mapa</a></header><div class="auth"><p class="obrigado-icone">♡</p><h1 class="auth-titulo">Muito obrigado pelo apoio!</h1><p class="sub">Sua doação ajuda a manter o Nihongo no tabi no ar e a criar novas lições. どうもありがとうございます！</p><p><a class="btn" href="#/">Voltar à jornada</a></p></div>';
       } },
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
+      { pattern: '/premium', handler: (c, p, d) => import('./ui/premium.js').then((m) => m.mountPremium(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
       { pattern: '/personagem', handler: (c, p, d) =>
         import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
@@ -197,8 +198,8 @@ async function boot() {
           const perfil = await carregarPerfil(uid);
           ctx.personagem = (perfil && perfil.personagem) || null;
           ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
-          const { carregarCarteira, recompensar } = await import('./auth/carteira.js');
-          ctx.carteira = await carregarCarteira(uid);
+          const { carregarCarteira, recompensar, carregarPremium } = await import('./auth/carteira.js');
+          [ctx.carteira, ctx.premium] = await Promise.all([carregarCarteira(uid), carregarPremium(uid)]);
           const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
           [ctx.catalogo, ctx.inventario] = await Promise.all([carregarCatalogo(), carregarInventario(uid)]);
           // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
@@ -215,6 +216,7 @@ async function boot() {
       } else {
         ctx.personagem = null;
         ctx.carteira = null;
+        ctx.premium = null;
         ctx.inventario = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }

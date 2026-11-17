@@ -32,7 +32,7 @@ Deno.serve(async (req) => {
     const jwt = (req.headers.get('Authorization') ?? '').replace(/^Bearer /, '');
     const { data: { user } } = await sb.auth.getUser(jwt).catch(() => ({ data: { user: null } }));
 
-    const { item, origem, doacao } = await req.json();
+    const { item, origem, doacao, premium } = await req.json();
     const voltar = ORIGENS.includes(origem) ? origem : SITE;
 
     // Doação: qualquer pessoa, valor livre entre R$ 2 e R$ 500; sem item a entregar.
@@ -62,6 +62,32 @@ Deno.serve(async (req) => {
     }
 
     if (!user) return resposta({ erro: 'é preciso estar logado' }, 401);
+
+    // Premium: passe mensal/anual. O preço vem do banco (planos_premium), nunca do app.
+    if (premium !== undefined) {
+      const { data: pl } = await sb.from('planos_premium').select('id, nome, centavos').eq('id', String(premium)).maybeSingle();
+      if (!pl) return resposta({ erro: 'plano inválido' }, 400);
+      const { data: ped, error: e2 } = await sb.from('pedidos')
+        .insert({ user_id: user.id, tipo: 'premium', item_id: null, plano: pl.id, valor_centavos: pl.centavos }).select('id').single();
+      if (e2) throw e2;
+      const rp = await fetch('https://api.mercadopago.com/checkout/preferences', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          items: [{ id: `premium-${pl.id}`, title: `${pl.nome} — Nihongo no tabi`, quantity: 1, unit_price: pl.centavos / 100, currency_id: 'BRL' }],
+          external_reference: ped.id,
+          notification_url: `${base}/functions/v1/webhook-mercadopago`,
+          back_urls: { success: `${voltar}/#/premium`, pending: `${voltar}/#/premium`, failure: `${voltar}/#/premium` },
+          ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
+          payer: { email: user.email },
+          statement_descriptor: 'NIHONGO NO TABI',
+        }),
+      });
+      const prefP = await rp.json();
+      if (!rp.ok) throw new Error(prefP.message ?? 'erro no Mercado Pago');
+      await sb.from('pedidos').update({ mp_preferencia: prefP.id }).eq('id', ped.id);
+      return resposta({ url: token.startsWith('TEST-') ? prefP.sandbox_init_point : prefP.init_point, pedido: ped.id });
+    }
 
     const { data: it } = await sb.from('itens').select('id, nome, moeda, preco, ativo').eq('id', item).maybeSingle();
     if (!it || !it.ativo || it.moeda !== 'brl') return resposta({ erro: 'item inválido' }, 400);

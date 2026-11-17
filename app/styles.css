@@ -613,3 +613,24 @@ body[data-tela="sessao"] .lateral { display: none; }
 .gram-cena { font-style: italic; color: var(--muted); margin: 0 0 6px; }
 .gram-tofugu { display: inline-block; margin-top: 10px; font-weight: 700; color: #c8442f; text-decoration: none; }
 .gram-tofugu:hover { text-decoration: underline; }
+
+/* ---------- Premium ---------- */
+:root { --ouro: #b7791f; --ouro-claro: #fefcbf; }
+.selo-premium { display: inline-block; font-size: 0.7rem; font-weight: 700; color: var(--ouro);
+  border: 1px solid var(--ouro); border-radius: 999px; padding: 1px 7px; text-decoration: none; vertical-align: middle; }
+.premium-precos { font-weight: 700; color: var(--ouro); margin: 0.2rem 0 0.5rem; }
+.premium-aviso { color: var(--err); font-weight: 600; }
+.premium-ativo { background: var(--card); border: 1px solid var(--ouro); border-radius: var(--radius); padding: 10px 14px; }
+.premium-lista { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 12px; }
+.premium-lista li { display: flex; gap: 12px; align-items: flex-start; background: var(--card);
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.premium-ico { font-size: 1.6rem; line-height: 1; min-width: 2rem; text-align: center; }
+.premium-planos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.premium-plano { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px; text-align: center; display: flex; flex-direction: column; gap: 6px; }
+.premium-plano.destaque { border: 2px solid var(--ouro); }
+.premium-plano h2 { margin: 0; font-size: 1.1rem; }
+.premium-preco { font-size: 1.6rem; font-weight: 800; margin: 0; color: var(--ouro); }
+.premium-plano .btn { margin-top: auto; }
+.premium-nota { text-align: center; margin-top: 1rem; }
+@media (max-width: 480px) { .premium-planos { grid-template-columns: 1fr; } }

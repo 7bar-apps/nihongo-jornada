@@ -17,7 +17,7 @@ export function pedidoRecompensa({ stop, pct, jaConcluida, concluida }) {
 export function textoGanho(res) {
   if (!res) return '';
   const partes = [];
-  if (res.ganhoMon > 0) partes.push(`+${res.ganhoMon} Mon`);
+  if (res.ganhoMon > 0) partes.push(`+${res.ganhoMon} Mon${res.premium ? ' (×2 Premium)' : ''}`);
   if (res.ganhoKoban > 0) partes.push(`+${res.ganhoKoban} Koban`);
   return partes.join(' · ');
 }
