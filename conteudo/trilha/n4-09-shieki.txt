@@ -1,0 +1,49 @@
+id: n4-09-shieki
+titulo: Fazer fazer
+tema: forma causativa
+cenario: dojo
+prefixo: q09
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-causative-form-saseru/
+cena: Na escola, o professor faz os alunos estudarem... e deixa eles brincarem também.
+gramatica: Forma causativa | "Fazer / deixar alguém fazer". Grupo 2: る → させる (食（た）べる → 食（た）べさせる). Grupo 1: -u → -aせる (書（か）く → 書（か）かせる, 行（い）く → 行（い）かせる). する → させる, 来（く）る → こさせる. Quem é levado a agir leva に: 先生（せんせい）は学生（がくせい）に作文（さくぶん）を書（か）かせた.
+
+## Na escola
+晩|ばん|noite|バン|
+週|しゅう|semana|シュウ|
+小学校|しょうがっこう|escola primária
+中学校|ちゅうがっこう|escola ginasial
+高校|こうこう|ensino médio
+大学生|だいがくせい|universitário
+
+## Na escola (2)
+曜|よう|dia da semana|ヨウ|
+早|はやい|cedo / rápido|ソウ|はや
+教室|きょうしつ|sala de aula
+授業|じゅぎょう|aula
+試験|しけん|prova / exame|📝
+宿題|しゅくだい|lição de casa
+
+## Na escola (3)
+暑|あつい|quente (clima)|ショ|あつ
+寒|さむい|frio|カン|さむ
+教科書|きょうかしょ|livro didático|📖
+留学生|りゅうがくせい|estudante estrangeiro
+数学|すうがく|matemática|➗
+科学|かがく|ciência|🔬
+
+## Matérias e saber
+風|かぜ|vento|フウ,フ|かぜ
+海|うみ|mar|カイ|うみ
+歴史|れきし|história
+地理|ちり|geografia
+文学|ぶんがく|literatura
+文法|ぶんぽう|gramática
+
+## frases
+先生（せんせい）は学生（がくせい）に作文（さくぶん）を書（か）か{0}。|せた|O professor fez os alunos escreverem uma redação.|れた,ない,なかった
+母（はは）は子（こ）どもに野菜（やさい）を食（た）べ{0}。|させた|A mãe fez a criança comer verduras.|られた,たかった,ていた
+父（ちち）は私（わたし）を留学（りゅうがく）{0}くれた。|させて|Meu pai me deixou fazer intercâmbio.|されて,したくて,しないで
+少（すこ）し考（かんが）え{0}ください。|させて|Deixe-me pensar um pouco.|られて,たくて,ないで
+子（こ）どもを公園（こうえん）で遊（あそ）ば{0}。|せた|Deixei as crianças brincarem no parque.|れた,ない,なかった
+先生（せんせい）は毎日（まいにち）宿題（しゅくだい）を{0}。|させる|O professor manda fazer lição todo dia.|される,したい,しない

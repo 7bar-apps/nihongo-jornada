@@ -1,0 +1,49 @@
+id: n4-06-ba
+titulo: Se...
+tema: condicional ば
+cenario: arrozal
+prefixo: q06
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-conditional-form-ba/
+cena: O fazendeiro olha o céu: se chover, o arroz cresce.
+gramatica: Condicional ば | "Se (acontecer), então...". Verbos: -u → -eば (行（い）く → 行（い）けば, 食（た）べる → 食（た）べれば). Adjetivo い: い → ければ (安（やす）い → 安（やす）ければ). Negativo: ない → なければ. Muito usado em conselhos: 早（はや）く寝（ね）れば、元気（げんき）になるよ.
+
+## Tempo
+作|つくる|fazer|サク,サ|つく
+送|おくる|enviar|ソウ|おく
+天気予報|てんきよほう|previsão do tempo
+台風|たいふう|tufão|🌀
+地震|じしん|terremoto
+雷|かみなり|trovão|⚡
+
+## Tempo (2)
+借|かりる|pedir emprestado|シャク|か
+貸|かす|emprestar|タイ|か
+晴れ|はれ|tempo bom|☀️
+曇り|くもり|nublado|☁️
+空気|くうき|ar
+気温|きおん|temperatura
+
+## Tempo (3)
+待|まつ|esperar|タイ|ま
+持|もつ|segurar / ter|ジ|も
+湿気|しっけ|umidade
+季節|きせつ|estação do ano
+自然|しぜん|natureza
+森|もり|floresta|🌲
+
+## Natureza
+乗|のる|embarcar|ジョウ|の
+運|はこぶ|transportar / sorte|ウン|はこ
+林|はやし|bosque
+島|しま|ilha|🏝️
+湖|みずうみ|lago
+海岸|かいがん|litoral
+
+## frases
+雨（あめ）が降（ふ）{0}、お米（こめ）が育（そだ）つ。|れば|Se chover, o arroz cresce.|って,る,らない
+安（やす）{0}、買（か）います。|ければ|Se for barato, compro.|い,くて,かった
+早（はや）く寝（ね）{0}、元気（げんき）になる。|れば|Se dormir cedo, fica disposto.|る,て,た
+急（いそ）が{0}、まにあわない。|なければ|Se não se apressar, não chega a tempo.|ない,ないで,なかった
+天気（てんき）がよけ{0}、山（やま）に登（のぼ）ろう。|れば|Se o tempo estiver bom, vamos subir a montanha.|る,て,た
+この薬（くすり）を飲（の）{0}、治（なお）ります。|めば|Se tomar este remédio, você sara.|む,んで,まない

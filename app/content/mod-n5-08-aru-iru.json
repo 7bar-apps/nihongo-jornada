@@ -1,0 +1,591 @@
+{
+  "id": "n5-08-aru-iru",
+  "licoes": [
+    {
+      "id": "n5-08-aru-iru-1",
+      "titulo": "Tem e está",
+      "vocab": [
+        "p08-mizu",
+        "p08-ishi",
+        "p08-arimasu",
+        "p08-imasu",
+        "p08-ni"
+      ],
+      "frases": [
+        "p08-frase-1",
+        "p08-frase-2",
+        "p08-frase-3",
+        "p08-frase-4"
+      ],
+      "kanji": [
+        "水",
+        "石"
+      ]
+    },
+    {
+      "id": "n5-08-aru-iru-2",
+      "titulo": "No campo",
+      "vocab": [
+        "p08-ki",
+        "p08-hana",
+        "p08-ki2",
+        "p08-hana2",
+        "p08-tori",
+        "p08-ushi",
+        "p08-mushi"
+      ],
+      "frases": [
+        "p08-frase-5",
+        "p08-frase-7",
+        "p08-frase-8"
+      ],
+      "kanji": [
+        "木",
+        "花"
+      ]
+    },
+    {
+      "id": "n5-08-aru-iru-3",
+      "titulo": "Em casa",
+      "vocab": [
+        "p08-naka",
+        "p08-mae",
+        "p08-heya",
+        "p08-mado",
+        "p08-doa",
+        "p08-reizouko",
+        "p08-beddo"
+      ],
+      "frases": [],
+      "kanji": [
+        "中",
+        "前"
+      ]
+    },
+    {
+      "id": "n5-08-aru-iru-4",
+      "titulo": "Quem está?",
+      "vocab": [
+        "p08-ushiro",
+        "p08-de",
+        "p08-dareka",
+        "p08-nanika",
+        "p08-arimasen",
+        "p08-imasen",
+        "p08-ga"
+      ],
+      "frases": [
+        "p08-frase-6"
+      ],
+      "kanji": [
+        "後",
+        "出"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p08-mizu",
+      "kanji": "水",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "みず"
+      ]
+    },
+    {
+      "id": "p08-ishi",
+      "kanji": "石",
+      "kana": "いし",
+      "romaji": "ishi",
+      "pt": "pedra",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "いし"
+      ]
+    },
+    {
+      "id": "p08-arimasu",
+      "kana": "あります",
+      "romaji": "arimasu",
+      "pt": "tem / existe (coisas)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "p08-imasu",
+      "kana": "います",
+      "romaji": "imasu",
+      "pt": "tem / está (seres vivos)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🐾"
+    },
+    {
+      "id": "p08-ni",
+      "kana": "に",
+      "romaji": "ni",
+      "pt": "em (lugar)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p08-ki",
+      "kanji": "木",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "árvore",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
+      "id": "p08-hana",
+      "kanji": "花",
+      "kana": "はな",
+      "romaji": "hana",
+      "pt": "flor",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "はな"
+      ]
+    },
+    {
+      "id": "p08-ki2",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "árvore",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p08-hana2",
+      "kana": "はな",
+      "romaji": "hana",
+      "pt": "flor",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "p08-tori",
+      "kana": "とり",
+      "romaji": "tori",
+      "pt": "pássaro",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🐦"
+    },
+    {
+      "id": "p08-ushi",
+      "kana": "うし",
+      "romaji": "ushi",
+      "pt": "vaca",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🐄"
+    },
+    {
+      "id": "p08-mushi",
+      "kana": "むし",
+      "romaji": "mushi",
+      "pt": "inseto",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🐛"
+    },
+    {
+      "id": "p08-naka",
+      "kanji": "中",
+      "kana": "なか",
+      "romaji": "naka",
+      "pt": "dentro / meio",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ]
+    },
+    {
+      "id": "p08-mae",
+      "kanji": "前",
+      "kana": "まえ",
+      "romaji": "mae",
+      "pt": "frente / antes",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まえ"
+      ]
+    },
+    {
+      "id": "p08-heya",
+      "kana": "へや",
+      "romaji": "heya",
+      "pt": "quarto",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🛏️"
+    },
+    {
+      "id": "p08-mado",
+      "kana": "まど",
+      "romaji": "mado",
+      "pt": "janela",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🪟"
+    },
+    {
+      "id": "p08-doa",
+      "kana": "ドア",
+      "romaji": "doa",
+      "pt": "porta",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p08-reizouko",
+      "kana": "れいぞうこ",
+      "romaji": "reizouko",
+      "pt": "geladeira",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "p08-beddo",
+      "kana": "ベッド",
+      "romaji": "beddo",
+      "pt": "cama",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🛌"
+    },
+    {
+      "id": "p08-ushiro",
+      "kanji": "後",
+      "kana": "うしろ",
+      "romaji": "ushiro",
+      "pt": "atrás / depois",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunyomi": [
+        "うしろ",
+        "あと"
+      ]
+    },
+    {
+      "id": "p08-de",
+      "kanji": "出",
+      "kana": "で",
+      "romaji": "de",
+      "pt": "sair",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "シュツ"
+      ],
+      "kunyomi": [
+        "で",
+        "だ"
+      ]
+    },
+    {
+      "id": "p08-dareka",
+      "kana": "だれか",
+      "romaji": "dareka",
+      "pt": "alguém",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "p08-nanika",
+      "kana": "なにか",
+      "romaji": "nanika",
+      "pt": "alguma coisa",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "❔"
+    },
+    {
+      "id": "p08-arimasen",
+      "kana": "ありません",
+      "romaji": "arimasen",
+      "pt": "não tem (coisas)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p08-imasen",
+      "kana": "いません",
+      "romaji": "imasen",
+      "pt": "não está (seres vivos)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "p08-ga",
+      "kana": "が",
+      "romaji": "ga",
+      "pt": "(marca o que existe)",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p08-frase-1",
+      "template": "つくえのうえにほんが{0}。",
+      "furigana": "つくえのうえにほんが{0}。",
+      "resposta": "あります",
+      "opcoes": [
+        "です",
+        "ません",
+        "あります",
+        "います"
+      ],
+      "leituras": {},
+      "pt": "Tem um livro em cima da mesa.",
+      "nivel": "N5",
+      "usa": [
+        "p08-arimasu"
+      ]
+    },
+    {
+      "id": "p08-frase-2",
+      "template": "こうえんにいぬが{0}。",
+      "furigana": "こうえんにいぬが{0}。",
+      "resposta": "います",
+      "opcoes": [
+        "あります",
+        "です",
+        "います",
+        "ません"
+      ],
+      "leituras": {},
+      "pt": "Tem um cachorro no parque.",
+      "nivel": "N5",
+      "usa": [
+        "p08-imasu"
+      ]
+    },
+    {
+      "id": "p08-frase-3",
+      "template": "かわに{0}があります。",
+      "furigana": "かわに{0}があります。",
+      "resposta": "石",
+      "opcoes": [
+        "います",
+        "あります",
+        "に",
+        "石"
+      ],
+      "leituras": {
+        "石": "いし"
+      },
+      "pt": "Tem uma pedra no rio.",
+      "nivel": "N5",
+      "usa": [
+        "p08-ishi"
+      ]
+    },
+    {
+      "id": "p08-frase-4",
+      "template": "れいぞうこに{0}があります。",
+      "furigana": "れいぞうこに{0}があります。",
+      "resposta": "水",
+      "opcoes": [
+        "に",
+        "います",
+        "石",
+        "水"
+      ],
+      "leituras": {
+        "石": "いし",
+        "水": "みず"
+      },
+      "pt": "Tem água na geladeira.",
+      "nivel": "N5",
+      "usa": [
+        "p08-mizu"
+      ]
+    },
+    {
+      "id": "p08-frase-5",
+      "template": "きのうえに{0}がいます。",
+      "furigana": "きのうえに{0}がいます。",
+      "resposta": "とり",
+      "opcoes": [
+        "むし",
+        "とり",
+        "うし",
+        "き"
+      ],
+      "leituras": {},
+      "pt": "Tem um pássaro em cima da árvore.",
+      "nivel": "N5",
+      "usa": [
+        "p08-tori"
+      ]
+    },
+    {
+      "id": "p08-frase-6",
+      "template": "へやにだれも{0}。",
+      "furigana": "へやにだれも{0}。",
+      "resposta": "いません",
+      "opcoes": [
+        "ありません",
+        "いません",
+        "あります",
+        "います"
+      ],
+      "leituras": {},
+      "pt": "Não tem ninguém no quarto.",
+      "nivel": "N5",
+      "usa": [
+        "p08-imasen"
+      ]
+    },
+    {
+      "id": "p08-frase-7",
+      "template": "にわに{0}があります。",
+      "furigana": "にわに{0}があります。",
+      "resposta": "はな",
+      "opcoes": [
+        "とり",
+        "はな",
+        "き",
+        "うし"
+      ],
+      "leituras": {},
+      "pt": "Tem flores no jardim.",
+      "nivel": "N5",
+      "usa": [
+        "p08-hana2"
+      ]
+    },
+    {
+      "id": "p08-frase-8",
+      "template": "まどのそとに{0}がいます。",
+      "furigana": "まどのそとに{0}がいます。",
+      "resposta": "うし",
+      "opcoes": [
+        "木",
+        "うし",
+        "とり",
+        "はな"
+      ],
+      "leituras": {
+        "木": "き"
+      },
+      "pt": "Tem uma vaca do lado de fora da janela.",
+      "nivel": "N5",
+      "usa": [
+        "p08-ushi"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "No arrozal, um velho fazendeiro te mostra o que tem por ali.",
+  "gramatica": {
+    "titulo": "あります e います",
+    "explicacao_pt": "Os dois dizem \"tem / existe / está\". あります é para coisas e plantas: つくえのうえにほんがあります. います é para pessoas e animais: こうえんにいぬがいます. に marca o lugar e が marca o que existe. Negativa: ありません / いません.",
+    "exemplos": [
+      "p08-frase-1",
+      "p08-frase-2",
+      "p08-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/iru-aru/"
+  }
+}

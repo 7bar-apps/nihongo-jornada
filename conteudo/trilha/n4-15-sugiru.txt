@@ -1,0 +1,49 @@
+id: n4-15-sugiru
+titulo: Demais
+tema: すぎる e やすい・にくい
+cenario: vila
+prefixo: q15
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/sugiru/
+cena: No posto de saúde, o médico avisa: você está exagerando!
+gramatica: すぎる, やすい, にくい | すぎる = "demais": verbo sem ます + すぎる (食（た）べすぎる = comer demais), adjetivo sem い + すぎる (高（たか）すぎる). やすい = "fácil de": 読（よ）みやすい. にくい = "difícil de": 読（よ）みにくい. Os dois últimos são adjetivos い.
+
+## Corpo
+題|だい|tema / título|ダイ|
+答|こたえ|resposta|トウ|こた
+体|からだ|corpo
+頭|あたま|cabeça
+顔|かお|rosto
+首|くび|pescoço
+
+## Corpo (2)
+試|ためす|testar|シ|ため,こころ
+験|けん|verificação|ケン|
+背中|せなか|costas
+胸|むね|peito
+お腹|おなか|barriga
+腕|うで|braço
+
+## Corpo (3)
+質|しつ|qualidade / pergunta|シツ|
+説|せつ|teoria / explicar|セツ|と
+指|ゆび|dedo
+骨|ほね|osso
+病院|びょういん|hospital|🏥
+医者|いしゃ|médico|🩺
+
+## No médico
+意|い|intenção / sentido|イ|
+味|あじ|sabor|ミ|あじ
+看護師|かんごし|enfermeiro(a)
+病気|びょうき|doença
+風邪|かぜ|resfriado|🤧
+熱|ねつ|febre|🤒
+
+## frases
+ゆうべ食（た）べ{0}。|すぎた|Comi demais ontem à noite.|やすい,にくい,たい
+この靴（くつ）は高（たか）{0}ます。|すぎ|Este sapato é caro demais.|やすい,にくい,く
+この本（ほん）は読（よ）み{0}です。|やすい|Este livro é fácil de ler.|すぎ,たい,ます
+このペンは書（か）き{0}です。|にくい|Esta caneta é difícil de escrever.|すぎ,たい,ます
+お酒（さけ）を飲（の）み{0}ないでください。|すぎ|Não beba demais, por favor.|やすく,にくく,たく
+この薬（くすり）は飲（の）み{0}です。|やすい|Este remédio é fácil de tomar.|すぎ,たい,ます

@@ -39,3 +39,11 @@ test('conteúdo sem itens não divide por zero', () => {
   const vazio = { curriculo: { modulos: [] }, modulo: () => undefined, moduleItems: () => [] };
   assert.equal(statsModel(vazio, emptyProgress()).pctGeral, 0);
 });
+
+test('progresso com id de parada que não existe mais não quebra e conta só as atuais', () => {
+  let s = recordStop(emptyProgress(), 'apresentacoes-1', 100);
+  s = recordStop(s, 'a-1', 100);
+  const m = statsModel(content, s);
+  assert.equal(m.paradasConcluidas, 1);
+  assert.equal(m.totalParadas, 8);
+});

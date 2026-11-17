@@ -1,0 +1,508 @@
+{
+  "id": "n4-14-ageru",
+  "licoes": [
+    {
+      "id": "n4-14-ageru-1",
+      "titulo": "Ocasiões",
+      "vocab": [
+        "q14-kan",
+        "q14-ei",
+        "q14-okurimono",
+        "q14-oiwai",
+        "q14-tanjoubi",
+        "q14-kekkonshiki"
+      ],
+      "frases": [
+        "q14-frase-1",
+        "q14-frase-5"
+      ],
+      "kanji": [
+        "漢",
+        "英"
+      ]
+    },
+    {
+      "id": "n4-14-ageru-2",
+      "titulo": "Ocasiões (2)",
+      "vocab": [
+        "q14-oshieru",
+        "q14-narau",
+        "q14-orei",
+        "q14-shoutai",
+        "q14-omimai",
+        "q14-kinen"
+      ],
+      "frases": [
+        "q14-frase-2",
+        "q14-frase-6"
+      ],
+      "kanji": [
+        "教",
+        "習"
+      ]
+    },
+    {
+      "id": "n4-14-ageru-3",
+      "titulo": "Ocasiões (3)",
+      "vocab": [
+        "q14-ben",
+        "q14-ken",
+        "q14-kansha",
+        "q14-aisatsu",
+        "q14-hanataba",
+        "q14-ningyou"
+      ],
+      "frases": [
+        "q14-frase-3"
+      ],
+      "kanji": [
+        "勉",
+        "研"
+      ]
+    },
+    {
+      "id": "n4-14-ageru-4",
+      "titulo": "Coisas para dar",
+      "vocab": [
+        "q14-kyuu",
+        "q14-mon",
+        "q14-okashi",
+        "q14-tegami",
+        "q14-ehagaki",
+        "q14-kousui"
+      ],
+      "frases": [
+        "q14-frase-4"
+      ],
+      "kanji": [
+        "究",
+        "問"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q14-kan",
+      "kanji": "漢",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "China (Han)",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q14-ei",
+      "kanji": "英",
+      "kana": "えい",
+      "romaji": "ei",
+      "pt": "inglês / excelente",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q14-okurimono",
+      "kanji": "贈り物",
+      "kana": "おくりもの",
+      "romaji": "okurimono",
+      "pt": "presente",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "q14-oiwai",
+      "kanji": "お祝い",
+      "kana": "おいわい",
+      "romaji": "oiwai",
+      "pt": "comemoração / presente",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-tanjoubi",
+      "kanji": "誕生日",
+      "kana": "たんじょうび",
+      "romaji": "tanjoubi",
+      "pt": "aniversário",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "id": "q14-kekkonshiki",
+      "kanji": "結婚式",
+      "kana": "けっこんしき",
+      "romaji": "kekkonshiki",
+      "pt": "casamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "💒"
+    },
+    {
+      "id": "q14-oshieru",
+      "kanji": "教",
+      "kana": "おしえる",
+      "romaji": "oshieru",
+      "pt": "ensinar",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おし"
+      ]
+    },
+    {
+      "id": "q14-narau",
+      "kanji": "習",
+      "kana": "ならう",
+      "romaji": "narau",
+      "pt": "aprender",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "なら"
+      ]
+    },
+    {
+      "id": "q14-orei",
+      "kanji": "お礼",
+      "kana": "おれい",
+      "romaji": "orei",
+      "pt": "agradecimento / retribuição",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-shoutai",
+      "kanji": "招待",
+      "kana": "しょうたい",
+      "romaji": "shoutai",
+      "pt": "convite",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-omimai",
+      "kanji": "お見舞い",
+      "kana": "おみまい",
+      "romaji": "omimai",
+      "pt": "visita a doente",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-kinen",
+      "kanji": "記念",
+      "kana": "きねん",
+      "romaji": "kinen",
+      "pt": "lembrança / comemoração",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-ben",
+      "kanji": "勉",
+      "kana": "べん",
+      "romaji": "ben",
+      "pt": "esforço (estudo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "ベン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q14-ken",
+      "kanji": "研",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "polir / pesquisar",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "q14-kansha",
+      "kanji": "感謝",
+      "kana": "かんしゃ",
+      "romaji": "kansha",
+      "pt": "gratidão",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-aisatsu",
+      "kanji": "挨拶",
+      "kana": "あいさつ",
+      "romaji": "aisatsu",
+      "pt": "cumprimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-hanataba",
+      "kanji": "花束",
+      "kana": "はなたば",
+      "romaji": "hanataba",
+      "pt": "buquê",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "💐"
+    },
+    {
+      "id": "q14-ningyou",
+      "kanji": "人形",
+      "kana": "にんぎょう",
+      "romaji": "ningyou",
+      "pt": "boneca",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "🪆"
+    },
+    {
+      "id": "q14-kyuu",
+      "kanji": "究",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "investigar",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "きわ"
+      ]
+    },
+    {
+      "id": "q14-mon",
+      "kanji": "問",
+      "kana": "もん",
+      "romaji": "mon",
+      "pt": "pergunta",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "q14-okashi",
+      "kanji": "お菓子",
+      "kana": "おかし",
+      "romaji": "okashi",
+      "pt": "doces",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "q14-tegami",
+      "kanji": "手紙",
+      "kana": "てがみ",
+      "romaji": "tegami",
+      "pt": "carta",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ],
+      "emoji": "✉️"
+    },
+    {
+      "id": "q14-ehagaki",
+      "kanji": "絵葉書",
+      "kana": "えはがき",
+      "romaji": "ehagaki",
+      "pt": "cartão-postal",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    },
+    {
+      "id": "q14-kousui",
+      "kanji": "香水",
+      "kana": "こうすい",
+      "romaji": "kousui",
+      "pt": "perfume",
+      "nivel": "N4",
+      "tags": [
+        "n4-14-ageru"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q14-frase-1",
+      "template": "友だちに花を{0}。",
+      "furigana": "友（とも）だちに花（はな）を{0}。",
+      "resposta": "あげた",
+      "opcoes": [
+        "あげた",
+        "された",
+        "くれた",
+        "もらった"
+      ],
+      "leituras": {},
+      "pt": "Dei flores a um amigo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q14-frase-2",
+      "template": "母がセーターを{0}。",
+      "furigana": "母（はは）がセーターを{0}。",
+      "resposta": "くれた",
+      "opcoes": [
+        "もらった",
+        "された",
+        "くれた",
+        "あげた"
+      ],
+      "leituras": {},
+      "pt": "Minha mãe me deu um suéter.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q14-frase-3",
+      "template": "先生に本を{0}。",
+      "furigana": "先生（せんせい）に本（ほん）を{0}。",
+      "resposta": "もらった",
+      "opcoes": [
+        "された",
+        "くれた",
+        "あげた",
+        "もらった"
+      ],
+      "leituras": {},
+      "pt": "Ganhei um livro do professor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q14-frase-4",
+      "template": "兄が宿題を手伝って{0}。",
+      "furigana": "兄（あに）が宿題（しゅくだい）を手伝（てつだ）って{0}。",
+      "resposta": "くれた",
+      "opcoes": [
+        "もらった",
+        "あげた",
+        "くれた",
+        "おいた"
+      ],
+      "leituras": {},
+      "pt": "Meu irmão me ajudou com a lição.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q14-frase-5",
+      "template": "妹に本を読んで{0}。",
+      "furigana": "妹（いもうと）に本（ほん）を読（よ）んで{0}。",
+      "resposta": "あげた",
+      "opcoes": [
+        "もらった",
+        "くれた",
+        "あげた",
+        "おいた"
+      ],
+      "leituras": {},
+      "pt": "Li um livro para minha irmã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q14-frase-6",
+      "template": "友だちに駅まで送って{0}。",
+      "furigana": "友（とも）だちに駅（えき）まで送（おく）って{0}。",
+      "resposta": "もらった",
+      "opcoes": [
+        "おいた",
+        "もらった",
+        "くれた",
+        "あげた"
+      ],
+      "leituras": {},
+      "pt": "Um amigo me levou até a estação.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Aniversário na vila: quem dá o quê para quem?",
+  "gramatica": {
+    "titulo": "あげる・くれる・もらう",
+    "explicacao_pt": "あげる = eu (ou alguém) dou para outro: 友（とも）だちに花（はな）をあげる. くれる = alguém me dá: 友（とも）だちが本（ほん）をくれた. もらう = eu recebo de alguém: 友（とも）だちに本（ほん）をもらった. Com forma て vira favor: 教（おし）えてくれる (me ensina).",
+    "exemplos": [
+      "q14-frase-1",
+      "q14-frase-2",
+      "q14-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/kureru-ageru-morau/"
+  }
+}

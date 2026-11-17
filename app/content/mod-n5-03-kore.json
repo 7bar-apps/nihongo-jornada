@@ -1,0 +1,446 @@
+{
+  "id": "n5-03-kore",
+  "licoes": [
+    {
+      "id": "n5-03-kore-1",
+      "titulo": "Isto, isso, aquilo",
+      "vocab": [
+        "p03-kore",
+        "p03-sore",
+        "p03-are",
+        "p03-dore",
+        "p03-nan"
+      ],
+      "frases": [
+        "p03-frase-1",
+        "p03-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-03-kore-2",
+      "titulo": "Coisas",
+      "vocab": [
+        "p03-hon",
+        "p03-pen",
+        "p03-kaban",
+        "p03-kasa",
+        "p03-tokei"
+      ],
+      "frases": [
+        "p03-frase-3",
+        "p03-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-03-kore-3",
+      "titulo": "Mais coisas",
+      "vocab": [
+        "p03-tsukue",
+        "p03-isu",
+        "p03-denwa",
+        "p03-terebi",
+        "p03-nooto"
+      ],
+      "frases": [
+        "p03-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-03-kore-4",
+      "titulo": "Este, esse, aquele",
+      "vocab": [
+        "p03-kono",
+        "p03-sono",
+        "p03-ano",
+        "p03-dono",
+        "p03-kuruma"
+      ],
+      "frases": [
+        "p03-frase-6",
+        "p03-frase-7"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p03-kore",
+      "kana": "これ",
+      "romaji": "kore",
+      "pt": "isto",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "p03-sore",
+      "kana": "それ",
+      "romaji": "sore",
+      "pt": "isso",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p03-are",
+      "kana": "あれ",
+      "romaji": "are",
+      "pt": "aquilo",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👆"
+    },
+    {
+      "id": "p03-dore",
+      "kana": "どれ",
+      "romaji": "dore",
+      "pt": "qual",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "p03-nan",
+      "kanji": "何",
+      "kana": "なん",
+      "romaji": "nan",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p03-hon",
+      "kanji": "本",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "livro",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "📕"
+    },
+    {
+      "id": "p03-pen",
+      "kana": "ペン",
+      "romaji": "pen",
+      "pt": "caneta",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🖊️"
+    },
+    {
+      "id": "p03-kaban",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "pt": "bolsa",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "p03-kasa",
+      "kana": "かさ",
+      "romaji": "kasa",
+      "pt": "guarda-chuva",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "☂️"
+    },
+    {
+      "id": "p03-tokei",
+      "kanji": "時計",
+      "kana": "とけい",
+      "romaji": "tokei",
+      "pt": "relógio",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "⌚"
+    },
+    {
+      "id": "p03-tsukue",
+      "kana": "つくえ",
+      "romaji": "tsukue",
+      "pt": "mesa",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🗄️"
+    },
+    {
+      "id": "p03-isu",
+      "kana": "いす",
+      "romaji": "isu",
+      "pt": "cadeira",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "p03-denwa",
+      "kanji": "電話",
+      "kana": "でんわ",
+      "romaji": "denwa",
+      "pt": "telefone",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "☎️"
+    },
+    {
+      "id": "p03-terebi",
+      "kana": "テレビ",
+      "romaji": "terebi",
+      "pt": "televisão",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "📺"
+    },
+    {
+      "id": "p03-nooto",
+      "kana": "ノート",
+      "romaji": "nooto",
+      "pt": "caderno",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "📓"
+    },
+    {
+      "id": "p03-kono",
+      "kana": "この",
+      "romaji": "kono",
+      "pt": "este (+ substantivo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👇"
+    },
+    {
+      "id": "p03-sono",
+      "kana": "その",
+      "romaji": "sono",
+      "pt": "esse (+ substantivo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p03-ano",
+      "kana": "あの",
+      "romaji": "ano",
+      "pt": "aquele (+ substantivo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "👆"
+    },
+    {
+      "id": "p03-dono",
+      "kana": "どの",
+      "romaji": "dono",
+      "pt": "qual (+ substantivo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "p03-kuruma",
+      "kanji": "車",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro",
+      "nivel": "N5",
+      "tags": [
+        "n5-03-kore"
+      ],
+      "emoji": "🚗"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p03-frase-1",
+      "template": "{0}はほんです。",
+      "furigana": "{0}はほんです。",
+      "resposta": "これ",
+      "opcoes": [
+        "それ",
+        "これ",
+        "あれ",
+        "どれ"
+      ],
+      "leituras": {},
+      "pt": "Isto é um livro.",
+      "nivel": "N5",
+      "usa": [
+        "p03-kore"
+      ]
+    },
+    {
+      "id": "p03-frase-2",
+      "template": "{0}はなんですか。",
+      "furigana": "{0}はなんですか。",
+      "resposta": "それ",
+      "opcoes": [
+        "あれ",
+        "何",
+        "これ",
+        "それ"
+      ],
+      "leituras": {
+        "何": "なん"
+      },
+      "pt": "O que é isso?",
+      "nivel": "N5",
+      "usa": [
+        "p03-sore"
+      ]
+    },
+    {
+      "id": "p03-frase-3",
+      "template": "あれは{0}です。",
+      "furigana": "あれは{0}です。",
+      "resposta": "時計",
+      "opcoes": [
+        "本",
+        "かさ",
+        "時計",
+        "ペン"
+      ],
+      "leituras": {
+        "本": "ほん",
+        "時計": "とけい"
+      },
+      "pt": "Aquilo é um relógio.",
+      "nivel": "N5",
+      "usa": [
+        "p03-tokei"
+      ]
+    },
+    {
+      "id": "p03-frase-4",
+      "template": "これは{0}ですか。",
+      "furigana": "これは{0}ですか。",
+      "resposta": "ペン",
+      "opcoes": [
+        "時計",
+        "ペン",
+        "かさ",
+        "かばん"
+      ],
+      "leituras": {
+        "時計": "とけい"
+      },
+      "pt": "Isto é uma caneta?",
+      "nivel": "N5",
+      "usa": [
+        "p03-pen"
+      ]
+    },
+    {
+      "id": "p03-frase-5",
+      "template": "これは{0}です。",
+      "furigana": "これは{0}です。",
+      "resposta": "いす",
+      "opcoes": [
+        "ノート",
+        "いす",
+        "電話",
+        "テレビ"
+      ],
+      "leituras": {
+        "電話": "でんわ"
+      },
+      "pt": "Isto é uma cadeira.",
+      "nivel": "N5",
+      "usa": [
+        "p03-isu"
+      ]
+    },
+    {
+      "id": "p03-frase-6",
+      "template": "{0}ひとはせんせいです。",
+      "furigana": "{0}ひとはせんせいです。",
+      "resposta": "あの",
+      "opcoes": [
+        "どの",
+        "その",
+        "あの",
+        "この"
+      ],
+      "leituras": {},
+      "pt": "Aquela pessoa é professor(a).",
+      "nivel": "N5",
+      "usa": [
+        "p03-ano"
+      ]
+    },
+    {
+      "id": "p03-frase-7",
+      "template": "{0}かさですか。",
+      "furigana": "{0}かさですか。",
+      "resposta": "どの",
+      "opcoes": [
+        "あの",
+        "この",
+        "どの",
+        "車"
+      ],
+      "leituras": {
+        "車": "くるま"
+      },
+      "pt": "Qual guarda-chuva?",
+      "nivel": "N5",
+      "usa": [
+        "p03-dono"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na feira da vila, você aponta para as coisas e pergunta o que são.",
+  "gramatica": {
+    "titulo": "これ・それ・あれ",
+    "explicacao_pt": "これ é algo perto de você (\"isto\"), それ perto de quem escuta (\"isso\") e あれ longe dos dois (\"aquilo\"). Eles funcionam sozinhos: これはほんです (isto é um livro). Para grudar num substantivo, use この・その・あの: このほん (este livro). Para perguntar \"qual?\", どれ ou どの.",
+    "exemplos": [
+      "p03-frase-1",
+      "p03-frase-2",
+      "p03-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/kore-sore-are-dore/"
+  }
+}

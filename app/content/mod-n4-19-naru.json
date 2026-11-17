@@ -1,0 +1,509 @@
+{
+  "id": "n4-19-naru",
+  "licoes": [
+    {
+      "id": "n4-19-naru-1",
+      "titulo": "Família e crianças",
+      "vocab": [
+        "q19-tooru",
+        "q19-arau",
+        "q19-akachan",
+        "q19-musuko",
+        "q19-musume",
+        "q19-ryoushin"
+      ],
+      "frases": [
+        "q19-frase-1",
+        "q19-frase-5"
+      ],
+      "kanji": [
+        "通",
+        "洗"
+      ]
+    },
+    {
+      "id": "n4-19-naru-2",
+      "titulo": "Família e crianças (2)",
+      "vocab": [
+        "q19-kaeru",
+        "q19-uru",
+        "q19-sofu",
+        "q19-sobo",
+        "q19-mago",
+        "q19-shinseki"
+      ],
+      "frases": [
+        "q19-frase-2",
+        "q19-frase-6"
+      ],
+      "kanji": [
+        "帰",
+        "売"
+      ]
+    },
+    {
+      "id": "n4-19-naru-3",
+      "titulo": "Família e crianças (3)",
+      "vocab": [
+        "q19-kau",
+        "q19-saru",
+        "q19-hoikuen",
+        "q19-ikuji",
+        "q19-kyouiku",
+        "q19-naraigoto"
+      ],
+      "frases": [
+        "q19-frase-3"
+      ],
+      "kanji": [
+        "買",
+        "去"
+      ]
+    },
+    {
+      "id": "n4-19-naru-4",
+      "titulo": "Educação",
+      "vocab": [
+        "q19-hatsu",
+        "q19-ten",
+        "q19-okozukai",
+        "q19-yakusoku",
+        "q19-sekinin",
+        "q19-shuukan"
+      ],
+      "frases": [
+        "q19-frase-4"
+      ],
+      "kanji": [
+        "発",
+        "転"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q19-tooru",
+      "kanji": "通",
+      "kana": "とおる",
+      "romaji": "tooru",
+      "pt": "passar",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "ツウ"
+      ],
+      "kunyomi": [
+        "とお",
+        "かよ"
+      ]
+    },
+    {
+      "id": "q19-arau",
+      "kanji": "洗",
+      "kana": "あらう",
+      "romaji": "arau",
+      "pt": "lavar",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あら"
+      ]
+    },
+    {
+      "id": "q19-akachan",
+      "kanji": "赤ちゃん",
+      "kana": "あかちゃん",
+      "romaji": "akachan",
+      "pt": "bebê",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "emoji": "👶"
+    },
+    {
+      "id": "q19-musuko",
+      "kanji": "息子",
+      "kana": "むすこ",
+      "romaji": "musuko",
+      "pt": "filho",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-musume",
+      "kanji": "娘",
+      "kana": "むすめ",
+      "romaji": "musume",
+      "pt": "filha",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-ryoushin",
+      "kanji": "両親",
+      "kana": "りょうしん",
+      "romaji": "ryoushin",
+      "pt": "pais",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-kaeru",
+      "kanji": "帰",
+      "kana": "かえる",
+      "romaji": "kaeru",
+      "pt": "voltar para casa",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "かえ"
+      ]
+    },
+    {
+      "id": "q19-uru",
+      "kanji": "売",
+      "kana": "うる",
+      "romaji": "uru",
+      "pt": "vender",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う"
+      ]
+    },
+    {
+      "id": "q19-sofu",
+      "kanji": "祖父",
+      "kana": "そふ",
+      "romaji": "sofu",
+      "pt": "avô",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-sobo",
+      "kanji": "祖母",
+      "kana": "そぼ",
+      "romaji": "sobo",
+      "pt": "avó",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-mago",
+      "kanji": "孫",
+      "kana": "まご",
+      "romaji": "mago",
+      "pt": "neto(a)",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-shinseki",
+      "kanji": "親戚",
+      "kana": "しんせき",
+      "romaji": "shinseki",
+      "pt": "parente",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-kau",
+      "kanji": "買",
+      "kana": "かう",
+      "romaji": "kau",
+      "pt": "comprar",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "q19-saru",
+      "kanji": "去",
+      "kana": "さる",
+      "romaji": "saru",
+      "pt": "ir embora / passado",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "さ"
+      ]
+    },
+    {
+      "id": "q19-hoikuen",
+      "kanji": "保育園",
+      "kana": "ほいくえん",
+      "romaji": "hoikuen",
+      "pt": "creche",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-ikuji",
+      "kanji": "育児",
+      "kana": "いくじ",
+      "romaji": "ikuji",
+      "pt": "criação dos filhos",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-kyouiku",
+      "kanji": "教育",
+      "kana": "きょういく",
+      "romaji": "kyouiku",
+      "pt": "educação",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-naraigoto",
+      "kanji": "習い事",
+      "kana": "ならいごと",
+      "romaji": "naraigoto",
+      "pt": "atividade extra (curso)",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-hatsu",
+      "kanji": "発",
+      "kana": "はつ",
+      "romaji": "hatsu",
+      "pt": "partir / emitir",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "ハツ",
+        "ホツ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q19-ten",
+      "kanji": "転",
+      "kana": "てん",
+      "romaji": "ten",
+      "pt": "rolar / virar",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "ころ"
+      ]
+    },
+    {
+      "id": "q19-okozukai",
+      "kanji": "お小遣い",
+      "kana": "おこづかい",
+      "romaji": "okozukai",
+      "pt": "mesada",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-yakusoku",
+      "kanji": "約束",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa / combinado",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-sekinin",
+      "kanji": "責任",
+      "kana": "せきにん",
+      "romaji": "sekinin",
+      "pt": "responsabilidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    },
+    {
+      "id": "q19-shuukan",
+      "kanji": "習慣",
+      "kana": "しゅうかん",
+      "romaji": "shuukan",
+      "pt": "hábito",
+      "nivel": "N4",
+      "tags": [
+        "n4-19-naru"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q19-frase-1",
+      "template": "将来、先生に{0}たい。",
+      "furigana": "将来（しょうらい）、先生（せんせい）に{0}たい。",
+      "resposta": "なり",
+      "opcoes": [
+        "なり",
+        "い",
+        "あり",
+        "し"
+      ],
+      "leituras": {},
+      "pt": "No futuro, quero me tornar professor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q19-frase-2",
+      "template": "日本語が上手に{0}。",
+      "furigana": "日本語（にほんご）が上手（じょうず）に{0}。",
+      "resposta": "なった",
+      "opcoes": [
+        "なった",
+        "した",
+        "あった",
+        "いった"
+      ],
+      "leituras": {},
+      "pt": "Fiquei bom em japonês.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q19-frase-3",
+      "template": "だんだん寒{0}なりました。",
+      "furigana": "だんだん寒（さむ）{0}なりました。",
+      "resposta": "く",
+      "opcoes": [
+        "く",
+        "い",
+        "に",
+        "な"
+      ],
+      "leituras": {},
+      "pt": "Foi ficando frio aos poucos.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q19-frase-4",
+      "template": "この店は安い{0}、おいしいし、好きです。",
+      "furigana": "この店（みせ）は安（やす）い{0}、おいしいし、好（す）きです。",
+      "resposta": "し",
+      "opcoes": [
+        "ので",
+        "のに",
+        "し",
+        "けど"
+      ],
+      "leituras": {},
+      "pt": "Esta loja é barata, gostosa... gosto dela.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q19-frase-5",
+      "template": "部屋がきれいに{0}。",
+      "furigana": "部屋（へや）がきれいに{0}。",
+      "resposta": "なった",
+      "opcoes": [
+        "いった",
+        "なった",
+        "あった",
+        "した"
+      ],
+      "leituras": {},
+      "pt": "O quarto ficou limpo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q19-frase-6",
+      "template": "もう大人に{0}。",
+      "furigana": "もう大人（おとな）に{0}。",
+      "resposta": "なりました",
+      "opcoes": [
+        "ありました",
+        "いました",
+        "なりました",
+        "しました"
+      ],
+      "leituras": {},
+      "pt": "Já me tornei adulto.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No ateliê, a argila vira vaso, e você vira artista.",
+  "gramatica": {
+    "titulo": "なる e し",
+    "explicacao_pt": "なる = \"tornar-se / ficar\". Substantivo e adjetivo な + に: 先生（せんせい）になる, 上手（じょうず）になる. Adjetivo い troca い por く: 寒（さむ）くなる (fica frio). し lista motivos: 安（やす）いし、おいしいし、この店（みせ）が好（す）き (é barato, é gostoso... gosto deste lugar).",
+    "exemplos": [
+      "q19-frase-1",
+      "q19-frase-2",
+      "q19-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/naru/"
+  }
+}

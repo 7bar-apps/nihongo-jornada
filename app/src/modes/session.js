@@ -9,6 +9,7 @@ import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
+import { aplicarEscrita } from '../engine/kanji-gate.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -25,8 +26,16 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
+  // Nível de domínio ANTES desta sessão: 0 = 1ª vez (fácil); sobe a cada conclusão.
+  const nivelSessao = nivelDe(stopInfo(deps.ctx.progress, stop.id));
   const modulo = content.curriculo.modulos.find((m) => m.id === stop.moduloId);
-  const itens = content.stopItems(stop);
+  // Palavras e frases já com a escrita ajustada: kanji só depois de ensinado.
+  const brutos = content.stopItems(stop);
+  const itens = aplicarEscrita(brutos, brutos.permitidos);
+  const fraseVisivel = (id) => {
+    const f = content.byId(id);
+    return f && f.template ? aplicarEscrita({ frases: [f] }, brutos.permitidos).frases[0] : f;
+  };
   const pool = [...itens.novos, ...itens.revisao];
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
@@ -81,7 +90,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
   function gramatica() {
-    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), byId) : '';
+    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
       <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;
@@ -89,7 +98,12 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   // ---------- FASE 1: ENSINO dos itens novos ----------
-  const aEnsinar = selectNewItems(itens.novos, deps.ctx.progress, TEACH_CAP);
+  // Na lição de kana, depois dos caracteres, ensina as palavras novas da lição
+  // (só depois disso elas entram nos exercícios de pares/tradução).
+  const aEnsinar = [
+    ...selectNewItems(itens.novos, deps.ctx.progress, TEACH_CAP),
+    ...(stop.tipo === 'licao' ? selectNewItems(itens.palavras || [], deps.ctx.progress, 5) : []),
+  ];
   let iEnsino = 0;
 
   function ensinar() {
@@ -164,10 +178,11 @@ export function mountSession(container, { stopId }, deps) {
   function praticar() {
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
     const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
-    const opts = { length: LENGTH, apenas: vistos };
+    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio' };
     if (stop.tipo === 'escrita') {
       // Bolinha lateral: só desenhar os kana da lição.
       opts.soEscrever = true;
+      opts.nivel = undefined; // a lateral de escrita é só escrita, em qualquer nível
       opts.strokes = content.strokes;
       opts.apenas = undefined;
     } else if (stop.tipo === 'palavras') {
@@ -281,7 +296,8 @@ export function mountSession(container, { stopId }, deps) {
     if (d.lado === 'jp-pt') {
       // Enunciado é a palavra (kanji). Furigana no hover; romaji só se for kana.
       const it = byId(d.itemId);
-      promptHtml = leituraHint(d.prompt, { kana: it && it.kana });
+      // 1ª vez: furigana visível por cima do kanji; depois, só no hover.
+      promptHtml = nivelSessao === 0 && it && it.kanji && it.kana !== d.prompt ? ruby(d.prompt, it.kana) : leituraHint(d.prompt, { kana: it && it.kana });
     } else {
       // reading (a leitura é a resposta), pt-jp e kana: sem dica (não entregar).
       promptHtml = escapeHtml(d.prompt);
@@ -302,7 +318,7 @@ export function mountSession(container, { stopId }, deps) {
     const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
     const partes = [
       kana ? `<span class="rev-kana">${escapeHtml(kana)}</span>` : '',
-      romaji ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
+      romaji && nivelSessao < 3 ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
       it.pt ? `<span class="rev-pt">${escapeHtml(it.pt)}</span>` : '',
     ].filter(Boolean);
     return partes.length ? partes.join('<span class="rev-sep">·</span>') : '';

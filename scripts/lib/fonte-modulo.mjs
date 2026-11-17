@@ -15,7 +15,7 @@
 // mesma lição da resposta.
 import { kanaToRomaji } from '../../app/src/ui/ruby.js';
 
-const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica', 'dividir'];
+const CAMPOS = ['id', 'titulo', 'tema', 'cenario', 'prefixo', 'nivel', 'gramatica', 'dividir', 'tofugu', 'cena'];
 
 export function parseFonte(texto) {
   const meta = {};
@@ -91,7 +91,9 @@ export function montarModulo(texto) {
       porForma[kanji || kana] = { v, licao: i };
       return v.id;
     });
-    return { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [] };
+    // Kanji ensinados nesta aula = linhas de kanji (com on'yomi) da aula.
+    const kanji = ids.map((id) => vocab.find((v) => v.id === id)).filter((v) => v.onyomi && v.kanji).map((v) => v.kanji);
+    return { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [], kanji };
   });
 
   const rng = semente(meta.id);
@@ -106,16 +108,26 @@ export function montarModulo(texto) {
     for (let i = opcoes.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]]; }
     const id = `${meta.prefixo}-frase-${k + 1}`;
     licoesJson[lic].frases.push(id);
-    return { id, template: semFurigana(furi), furigana: furi, resposta, opcoes, pt, nivel, usa: alvo ? [alvo.v.id] : [] };
+    // Leitura em kana das alternativas que são palavras do vocabulário com
+    // kanji: o app mostra a kana enquanto o kanji não foi ensinado.
+    const leituras = {};
+    for (const o of opcoes) {
+      const w = vocab.find((v) => v.kanji === o);
+      if (w) leituras[o] = w.kana;
+    }
+    return { id, template: semFurigana(furi), furigana: furi, resposta, opcoes, leituras, pt, nivel, usa: alvo ? [alvo.v.id] : [] };
   });
 
   const modulo = { id: meta.id, licoes: licoesJson, vocab, frases: frasesJson };
+  if (meta.nivel) modulo.nivel = meta.nivel;
+  if (meta.cena) modulo.cena = meta.cena;
   if (meta.gramatica) {
     const [titulo, ...resto] = meta.gramatica.split('|');
     modulo.gramatica = { titulo: titulo.trim(), explicacao_pt: resto.join('|').trim(), exemplos: frasesJson.slice(0, 3).map((f) => f.id) };
+    if (meta.tofugu) modulo.gramatica.link = meta.tofugu;
   }
   // JSON não guarda campos undefined; limpa para comparar em testes.
   const json = JSON.parse(JSON.stringify(modulo));
-  const curriculo = { id: meta.id, titulo: meta.titulo, tema: meta.tema || '', tipo: 'tronco', cenario: meta.cenario || 'estrada', arquivo: `mod-${meta.id}.json` };
+  const curriculo = { id: meta.id, titulo: meta.titulo, tema: meta.tema || '', tipo: 'tronco', cenario: meta.cenario || 'estrada', arquivo: `mod-${meta.id}.json`, ...(meta.cena ? { cena: meta.cena } : {}) };
   return { modulo: json, curriculo };
 }

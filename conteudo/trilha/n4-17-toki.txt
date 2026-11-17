@@ -1,0 +1,49 @@
+id: n4-17-toki
+titulo: Quando eu...
+tema: とき e ことがある
+cenario: cidade
+prefixo: q17
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/toki/
+cena: Você lembra das vezes em que se perdeu na cidade grande.
+gramatica: とき e ことがある | とき = "quando": 子（こ）どものとき (quando criança), 暇（ひま）なとき, 寒（さむ）いとき, 日本（にほん）へ行（い）ったとき. Forma た + ことがある = "já fiz alguma vez": 富士山（ふじさん）に登（のぼ）ったことがある. Negativo: ことがない (nunca fiz).
+
+## Lugares
+音|おと|som|オン|おと,ね
+楽|たのしい|divertido / música|ガク,ラク|たの
+町|まち|cidade / bairro
+近所|きんじょ|vizinhança
+建物|たてもの|prédio / construção
+工場|こうじょう|fábrica|🏭
+
+## Lugares (2)
+歌|うた|canção|カ|うた
+料|りょう|taxa / material|リョウ|
+美術館|びじゅつかん|museu de arte|🖼️
+図書館|としょかん|biblioteca|📚
+神社|じんじゃ|santuário xintoísta|⛩️
+お寺|おてら|templo budista
+
+## Lugares (3)
+理|り|razão / lógica|リ|
+代|だい|geração / preço|ダイ,タイ|か,よ
+公園|こうえん|parque|🌳
+動物園|どうぶつえん|zoológico|🦁
+交差点|こうさてん|cruzamento
+角|かど|esquina
+
+## Na rua
+業|ぎょう|trabalho / indústria|ギョウ|わざ
+品|しな|artigo / produto|ヒン|しな
+橋|はし|ponte|🌉
+坂|さか|ladeira
+歩道|ほどう|calçada
+駐車場|ちゅうしゃじょう|estacionamento|🅿️
+
+## frases
+子（こ）どもの{0}、よく川（かわ）で遊（あそ）んだ。|とき|Quando criança, eu brincava muito no rio.|こと,もの,ところ
+ひまな{0}、本（ほん）を読（よ）みます。|とき|Quando estou livre, leio livros.|こと,もの,ところ
+富士山（ふじさん）に登（のぼ）った{0}があります。|こと|Já subi o monte Fuji.|とき,もの,ところ
+すしを食（た）べたことが{0}。|ない|Nunca comi sushi.|ある,いる,する
+日本（にほん）へ行（い）った{0}、写真（しゃしん）をたくさん撮（と）った。|とき|Quando fui ao Japão, tirei muitas fotos.|こと,もの,ところ
+道（みち）に迷（まよ）った{0}がありますか。|こと|Você já se perdeu no caminho?|とき,もの,ところ

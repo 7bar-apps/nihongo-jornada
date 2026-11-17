@@ -1,0 +1,616 @@
+{
+  "id": "n5-13-de",
+  "licoes": [
+    {
+      "id": "n5-13-de-1",
+      "titulo": "Onde?",
+      "vocab": [
+        "p13-kuni",
+        "p13-ito",
+        "p13-de",
+        "p13-resutoran",
+        "p13-toshokan",
+        "p13-depaato"
+      ],
+      "frases": [
+        "p13-frase-1",
+        "p13-frase-2",
+        "p13-frase-4"
+      ],
+      "kanji": [
+        "国",
+        "糸"
+      ]
+    },
+    {
+      "id": "n5-13-de-2",
+      "titulo": "Com quê?",
+      "vocab": [
+        "p13-hyaku",
+        "p13-sen",
+        "p13-hashi",
+        "p13-supuun",
+        "p13-hari",
+        "p13-enpitsu",
+        "p13-pasokon"
+      ],
+      "frases": [
+        "p13-frase-3",
+        "p13-frase-8"
+      ],
+      "kanji": [
+        "百",
+        "千"
+      ]
+    },
+    {
+      "id": "n5-13-de-3",
+      "titulo": "Atividades",
+      "vocab": [
+        "p13-man",
+        "p13-han",
+        "p13-oyogimasu",
+        "p13-asobimasu",
+        "p13-machimasu",
+        "p13-hatarakimasu",
+        "p13-tsukurimasu"
+      ],
+      "frases": [
+        "p13-frase-5",
+        "p13-frase-6"
+      ],
+      "kanji": [
+        "万",
+        "半"
+      ]
+    },
+    {
+      "id": "n5-13-de-4",
+      "titulo": "Lugares",
+      "vocab": [
+        "p13-fun",
+        "p13-aida",
+        "p13-puuru",
+        "p13-kouban",
+        "p13-kissaten",
+        "p13-yuubinkyoku",
+        "p13-suupaa"
+      ],
+      "frases": [
+        "p13-frase-7"
+      ],
+      "kanji": [
+        "分",
+        "間"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p13-kuni",
+      "kanji": "国",
+      "kana": "くに",
+      "romaji": "kuni",
+      "pt": "país",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くに"
+      ]
+    },
+    {
+      "id": "p13-ito",
+      "kanji": "糸",
+      "kana": "いと",
+      "romaji": "ito",
+      "pt": "fio / linha",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いと"
+      ]
+    },
+    {
+      "id": "p13-de",
+      "kana": "で",
+      "romaji": "de",
+      "pt": "em (ação) / com",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "p13-resutoran",
+      "kana": "レストラン",
+      "romaji": "resutoran",
+      "pt": "restaurante",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p13-toshokan",
+      "kanji": "図書館",
+      "kana": "としょかん",
+      "romaji": "toshokan",
+      "pt": "biblioteca",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "p13-depaato",
+      "kana": "デパート",
+      "romaji": "depaato",
+      "pt": "loja de departamentos",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🏬"
+    },
+    {
+      "id": "p13-hyaku",
+      "kanji": "百",
+      "kana": "ひゃく",
+      "romaji": "hyaku",
+      "pt": "cem",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "ヒャク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "p13-sen",
+      "kanji": "千",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "mil",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "ち"
+      ]
+    },
+    {
+      "id": "p13-hashi",
+      "kana": "はし",
+      "romaji": "hashi",
+      "pt": "hashi (pauzinhos)",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🥢"
+    },
+    {
+      "id": "p13-supuun",
+      "kana": "スプーン",
+      "romaji": "supuun",
+      "pt": "colher",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🥄"
+    },
+    {
+      "id": "p13-hari",
+      "kana": "はり",
+      "romaji": "hari",
+      "pt": "agulha",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🪡"
+    },
+    {
+      "id": "p13-enpitsu",
+      "kana": "えんぴつ",
+      "romaji": "enpitsu",
+      "pt": "lápis",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "✏️"
+    },
+    {
+      "id": "p13-pasokon",
+      "kana": "パソコン",
+      "romaji": "pasokon",
+      "pt": "computador",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "💻"
+    },
+    {
+      "id": "p13-man",
+      "kanji": "万",
+      "kana": "まん",
+      "romaji": "man",
+      "pt": "dez mil",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "マン",
+        "バン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "p13-han",
+      "kanji": "半",
+      "kana": "はん",
+      "romaji": "han",
+      "pt": "metade / meia",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [
+        "なか"
+      ]
+    },
+    {
+      "id": "p13-oyogimasu",
+      "kana": "およぎます",
+      "romaji": "oyogimasu",
+      "pt": "nadar",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "id": "p13-asobimasu",
+      "kana": "あそびます",
+      "romaji": "asobimasu",
+      "pt": "brincar / se divertir",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🎈"
+    },
+    {
+      "id": "p13-machimasu",
+      "kanji": "待ちます",
+      "kana": "まちます",
+      "romaji": "machimasu",
+      "pt": "esperar",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "p13-hatarakimasu",
+      "kanji": "働きます",
+      "kana": "はたらきます",
+      "romaji": "hatarakimasu",
+      "pt": "trabalhar",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p13-tsukurimasu",
+      "kanji": "作ります",
+      "kana": "つくります",
+      "romaji": "tsukurimasu",
+      "pt": "fazer / fabricar",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🔨"
+    },
+    {
+      "id": "p13-fun",
+      "kanji": "分",
+      "kana": "ふん",
+      "romaji": "fun",
+      "pt": "minuto / dividir",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "ブン",
+        "フン"
+      ],
+      "kunyomi": [
+        "わ"
+      ]
+    },
+    {
+      "id": "p13-aida",
+      "kanji": "間",
+      "kana": "あいだ",
+      "romaji": "aida",
+      "pt": "intervalo / entre",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "onyomi": [
+        "カン",
+        "ケン"
+      ],
+      "kunyomi": [
+        "あいだ",
+        "ま"
+      ]
+    },
+    {
+      "id": "p13-puuru",
+      "kana": "プール",
+      "romaji": "puuru",
+      "pt": "piscina",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "id": "p13-kouban",
+      "kana": "こうばん",
+      "romaji": "kouban",
+      "pt": "posto policial",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "👮"
+    },
+    {
+      "id": "p13-kissaten",
+      "kana": "きっさてん",
+      "romaji": "kissaten",
+      "pt": "café (lugar)",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "☕"
+    },
+    {
+      "id": "p13-yuubinkyoku",
+      "kana": "ゆうびんきょく",
+      "romaji": "yuubinkyoku",
+      "pt": "correio",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "📮"
+    },
+    {
+      "id": "p13-suupaa",
+      "kana": "スーパー",
+      "romaji": "suupaa",
+      "pt": "supermercado",
+      "nivel": "N5",
+      "tags": [
+        "n5-13-de"
+      ],
+      "emoji": "🛒"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p13-frase-1",
+      "template": "レストラン{0}たべます。",
+      "furigana": "レストラン{0}たべます。",
+      "resposta": "で",
+      "opcoes": [
+        "を",
+        "に",
+        "へ",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Como no restaurante.",
+      "nivel": "N5",
+      "usa": [
+        "p13-de"
+      ]
+    },
+    {
+      "id": "p13-frase-2",
+      "template": "{0}でほんをよみます。",
+      "furigana": "{0}でほんをよみます。",
+      "resposta": "図書館",
+      "opcoes": [
+        "で",
+        "図書館",
+        "デパート",
+        "レストラン"
+      ],
+      "leituras": {
+        "図書館": "としょかん"
+      },
+      "pt": "Leio livros na biblioteca.",
+      "nivel": "N5",
+      "usa": [
+        "p13-toshokan"
+      ]
+    },
+    {
+      "id": "p13-frase-3",
+      "template": "{0}でごはんをたべます。",
+      "furigana": "{0}でごはんをたべます。",
+      "resposta": "はし",
+      "opcoes": [
+        "千",
+        "えんぴつ",
+        "スプーン",
+        "はし"
+      ],
+      "leituras": {
+        "千": "せん"
+      },
+      "pt": "Como arroz de hashi.",
+      "nivel": "N5",
+      "usa": [
+        "p13-hashi"
+      ]
+    },
+    {
+      "id": "p13-frase-4",
+      "template": "はりと{0}でふくをつくります。",
+      "furigana": "はりと{0}でふくをつくります。",
+      "resposta": "糸",
+      "opcoes": [
+        "糸",
+        "図書館",
+        "デパート",
+        "レストラン"
+      ],
+      "leituras": {
+        "糸": "いと",
+        "図書館": "としょかん"
+      },
+      "pt": "Faço roupa com agulha e linha.",
+      "nivel": "N5",
+      "usa": [
+        "p13-ito"
+      ]
+    },
+    {
+      "id": "p13-frase-5",
+      "template": "プールで{0}。",
+      "furigana": "プールで{0}。",
+      "resposta": "およぎます",
+      "opcoes": [
+        "およぎます",
+        "あそびます",
+        "万",
+        "作ります"
+      ],
+      "leituras": {
+        "万": "まん",
+        "作ります": "つくります"
+      },
+      "pt": "Nado na piscina.",
+      "nivel": "N5",
+      "usa": [
+        "p13-oyogimasu"
+      ]
+    },
+    {
+      "id": "p13-frase-6",
+      "template": "えきでともだちを{0}。",
+      "furigana": "えきでともだちを{0}。",
+      "resposta": "待ちます",
+      "opcoes": [
+        "待ちます",
+        "作ります",
+        "およぎます",
+        "万"
+      ],
+      "leituras": {
+        "待ちます": "まちます",
+        "作ります": "つくります",
+        "万": "まん"
+      },
+      "pt": "Espero um amigo na estação.",
+      "nivel": "N5",
+      "usa": [
+        "p13-machimasu"
+      ]
+    },
+    {
+      "id": "p13-frase-7",
+      "template": "{0}でやさいをかいます。",
+      "furigana": "{0}でやさいをかいます。",
+      "resposta": "スーパー",
+      "opcoes": [
+        "プール",
+        "スーパー",
+        "きっさてん",
+        "分"
+      ],
+      "leituras": {
+        "分": "ふん"
+      },
+      "pt": "Compro verduras no supermercado.",
+      "nivel": "N5",
+      "usa": [
+        "p13-suupaa"
+      ]
+    },
+    {
+      "id": "p13-frase-8",
+      "template": "{0}でてがみをかきます。",
+      "furigana": "{0}でてがみをかきます。",
+      "resposta": "えんぴつ",
+      "opcoes": [
+        "千",
+        "はし",
+        "百",
+        "えんぴつ"
+      ],
+      "leituras": {
+        "千": "せん",
+        "百": "ひゃく"
+      },
+      "pt": "Escrevo a carta a lápis.",
+      "nivel": "N5",
+      "usa": [
+        "p13-enpitsu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na cidade grande, cada coisa se faz num lugar diferente.",
+  "gramatica": {
+    "titulo": "で = lugar da ação e meio",
+    "explicacao_pt": "で marca onde a ação acontece: レストランでたべます (como no restaurante). Também marca o instrumento ou meio: はしでたべます (como de hashi), にほんごではなします (falo em japonês). Atenção: para onde algo está (existe), use に; para onde algo é feito, use で.",
+    "exemplos": [
+      "p13-frase-1",
+      "p13-frase-2",
+      "p13-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-de/"
+  }
+}

@@ -1,0 +1,54 @@
+id: n5-13-de
+titulo: Onde e com quê
+tema: partícula で
+cenario: cidade
+prefixo: p13
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/particle-de/
+cena: Na cidade grande, cada coisa se faz num lugar diferente.
+gramatica: で = lugar da ação e meio | で marca onde a ação acontece: レストランでたべます (como no restaurante). Também marca o instrumento ou meio: はしでたべます (como de hashi), にほんごではなします (falo em japonês). Atenção: para onde algo está (existe), use に; para onde algo é feito, use で.
+
+## Onde?
+国|くに|país|コク|くに
+糸|いと|fio / linha|シ|いと
+で|で|em (ação) / com|🔧
+レストラン|レストラン|restaurante|🍽️
+図書館|としょかん|biblioteca|📚
+デパート|デパート|loja de departamentos|🏬
+
+## Com quê?
+百|ひゃく|cem|ヒャク|
+千|せん|mil|セン|ち
+はし|はし|hashi (pauzinhos)|🥢
+スプーン|スプーン|colher|🥄
+はり|はり|agulha|🪡
+えんぴつ|えんぴつ|lápis|✏️
+パソコン|パソコン|computador|💻
+
+## Atividades
+万|まん|dez mil|マン,バン|
+半|はん|metade / meia|ハン|なか
+およぎます|およぎます|nadar|🏊
+あそびます|あそびます|brincar / se divertir|🎈
+待ちます|まちます|esperar|⏳
+働きます|はたらきます|trabalhar|💼
+作ります|つくります|fazer / fabricar|🔨
+
+## Lugares
+分|ふん|minuto / dividir|ブン,フン|わ
+間|あいだ|intervalo / entre|カン,ケン|あいだ,ま
+プール|プール|piscina|🏊
+こうばん|こうばん|posto policial|👮
+きっさてん|きっさてん|café (lugar)|☕
+ゆうびんきょく|ゆうびんきょく|correio|📮
+スーパー|スーパー|supermercado|🛒
+
+## frases
+レストラン{0}たべます。|で|Como no restaurante.|に,を,へ
+{0}でほんをよみます。|図書館|Leio livros na biblioteca.
+{0}でごはんをたべます。|はし|Como arroz de hashi.
+はりと{0}でふくをつくります。|糸|Faço roupa com agulha e linha.
+プールで{0}。|およぎます|Nado na piscina.
+えきでともだちを{0}。|待ちます|Espero um amigo na estação.
+{0}でやさいをかいます。|スーパー|Compro verduras no supermercado.
+{0}でてがみをかきます。|えんぴつ|Escrevo a carta a lápis.

@@ -1,0 +1,511 @@
+{
+  "id": "n4-12-sou",
+  "licoes": [
+    {
+      "id": "n4-12-sou-1",
+      "titulo": "Aparência",
+      "vocab": [
+        "q12-kurai",
+        "q12-tsuyoi",
+        "q12-yousu",
+        "q12-sugata",
+        "q12-kami",
+        "q12-se"
+      ],
+      "frases": [
+        "q12-frase-1",
+        "q12-frase-5"
+      ],
+      "kanji": [
+        "暗",
+        "強"
+      ]
+    },
+    {
+      "id": "n4-12-sou-2",
+      "titulo": "Aparência (2)",
+      "vocab": [
+        "q12-yowai",
+        "q12-omoi",
+        "q12-hada",
+        "q12-hyoujou",
+        "q12-fukusou",
+        "q12-keshou"
+      ],
+      "frases": [
+        "q12-frase-2",
+        "q12-frase-6"
+      ],
+      "kanji": [
+        "弱",
+        "重"
+      ]
+    },
+    {
+      "id": "n4-12-sou-3",
+      "titulo": "Aparência (3)",
+      "vocab": [
+        "q12-karui",
+        "q12-ooi",
+        "q12-katachi",
+        "q12-inshou",
+        "q12-wakai",
+        "q12-futoi"
+      ],
+      "frases": [
+        "q12-frase-3"
+      ],
+      "kanji": [
+        "軽",
+        "多"
+      ]
+    },
+    {
+      "id": "n4-12-sou-4",
+      "titulo": "Descrições",
+      "vocab": [
+        "q12-sukoshi",
+        "q12-hiroi",
+        "q12-hosoi",
+        "q12-yawarakai",
+        "q12-katai",
+        "q12-kirei"
+      ],
+      "frases": [
+        "q12-frase-4"
+      ],
+      "kanji": [
+        "少",
+        "広"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q12-kurai",
+      "kanji": "暗",
+      "kana": "くらい",
+      "romaji": "kurai",
+      "pt": "escuro",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "くら"
+      ]
+    },
+    {
+      "id": "q12-tsuyoi",
+      "kanji": "強",
+      "kana": "つよい",
+      "romaji": "tsuyoi",
+      "pt": "forte",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "つよ"
+      ]
+    },
+    {
+      "id": "q12-yousu",
+      "kanji": "様子",
+      "kana": "ようす",
+      "romaji": "yousu",
+      "pt": "aparência / situação",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-sugata",
+      "kanji": "姿",
+      "kana": "すがた",
+      "romaji": "sugata",
+      "pt": "figura / vulto",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-kami",
+      "kanji": "髪",
+      "kana": "かみ",
+      "romaji": "kami",
+      "pt": "cabelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "q12-se",
+      "kanji": "背",
+      "kana": "せ",
+      "romaji": "se",
+      "pt": "altura (de pessoa)",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-yowai",
+      "kanji": "弱",
+      "kana": "よわい",
+      "romaji": "yowai",
+      "pt": "fraco",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "ジャク"
+      ],
+      "kunyomi": [
+        "よわ"
+      ]
+    },
+    {
+      "id": "q12-omoi",
+      "kanji": "重",
+      "kana": "おもい",
+      "romaji": "omoi",
+      "pt": "pesado",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "おも",
+        "かさ"
+      ]
+    },
+    {
+      "id": "q12-hada",
+      "kanji": "肌",
+      "kana": "はだ",
+      "romaji": "hada",
+      "pt": "pele",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-hyoujou",
+      "kanji": "表情",
+      "kana": "ひょうじょう",
+      "romaji": "hyoujou",
+      "pt": "expressão facial",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-fukusou",
+      "kanji": "服装",
+      "kana": "ふくそう",
+      "romaji": "fukusou",
+      "pt": "traje",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-keshou",
+      "kanji": "化粧",
+      "kana": "けしょう",
+      "romaji": "keshou",
+      "pt": "maquiagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-karui",
+      "kanji": "軽",
+      "kana": "かるい",
+      "romaji": "karui",
+      "pt": "leve",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かる"
+      ]
+    },
+    {
+      "id": "q12-ooi",
+      "kanji": "多",
+      "kana": "おおい",
+      "romaji": "ooi",
+      "pt": "muito",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "おお"
+      ]
+    },
+    {
+      "id": "q12-katachi",
+      "kanji": "形",
+      "kana": "かたち",
+      "romaji": "katachi",
+      "pt": "forma",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "emoji": "🔷"
+    },
+    {
+      "id": "q12-inshou",
+      "kanji": "印象",
+      "kana": "いんしょう",
+      "romaji": "inshou",
+      "pt": "impressão",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-wakai",
+      "kanji": "若い",
+      "kana": "わかい",
+      "romaji": "wakai",
+      "pt": "jovem",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-futoi",
+      "kanji": "太い",
+      "kana": "ふとい",
+      "romaji": "futoi",
+      "pt": "grosso / gordo",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-sukoshi",
+      "kanji": "少",
+      "kana": "すこし",
+      "romaji": "sukoshi",
+      "pt": "pouco",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "すく",
+        "すこ"
+      ]
+    },
+    {
+      "id": "q12-hiroi",
+      "kanji": "広",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "amplo",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ"
+      ]
+    },
+    {
+      "id": "q12-hosoi",
+      "kanji": "細い",
+      "kana": "ほそい",
+      "romaji": "hosoi",
+      "pt": "fino / magro",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-yawarakai",
+      "kanji": "柔らかい",
+      "kana": "やわらかい",
+      "romaji": "yawarakai",
+      "pt": "macio",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-katai",
+      "kanji": "硬い",
+      "kana": "かたい",
+      "romaji": "katai",
+      "pt": "duro",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    },
+    {
+      "id": "q12-kirei",
+      "kanji": "綺麗",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito / limpo",
+      "nivel": "N4",
+      "tags": [
+        "n4-12-sou"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q12-frase-1",
+      "template": "このケーキはおいし{0}です。",
+      "furigana": "このケーキはおいし{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "い",
+        "くて",
+        "そう",
+        "かった"
+      ],
+      "leituras": {},
+      "pt": "Este bolo parece gostoso.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q12-frase-2",
+      "template": "雨が降り{0}です。",
+      "furigana": "雨（あめ）が降（ふ）り{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "ます",
+        "そう",
+        "たい",
+        "ません"
+      ],
+      "leituras": {},
+      "pt": "Parece que vai chover.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q12-frase-3",
+      "template": "この映画はおもしろ{0}ですね。",
+      "furigana": "この映画（えいが）はおもしろ{0}ですね。",
+      "resposta": "そう",
+      "opcoes": [
+        "そう",
+        "くて",
+        "い",
+        "かった"
+      ],
+      "leituras": {},
+      "pt": "Este filme parece interessante, né?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q12-frase-4",
+      "template": "あの人は元気{0}です。",
+      "furigana": "あの人（ひと）は元気（げんき）{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "だ",
+        "そう",
+        "な",
+        "に"
+      ],
+      "leituras": {},
+      "pt": "Aquela pessoa parece animada.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q12-frase-5",
+      "template": "この本はよさ{0}です。",
+      "furigana": "この本（ほん）はよさ{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "そう",
+        "かった",
+        "くて",
+        "い"
+      ],
+      "leituras": {},
+      "pt": "Este livro parece bom.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q12-frase-6",
+      "template": "{0}なりんごですね。",
+      "furigana": "{0}なりんごですね。",
+      "resposta": "おいしそう",
+      "opcoes": [
+        "おいしかった",
+        "おいしそう",
+        "おいしく",
+        "おいしい"
+      ],
+      "leituras": {},
+      "pt": "Que maçã com cara de gostosa!",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Na feira, tudo PARECE gostoso. Será que é mesmo?",
+  "gramatica": {
+    "titulo": "そう = \"parece\"",
+    "explicacao_pt": "Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨（あめ）が降（ふ）りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.",
+    "exemplos": [
+      "q12-frase-1",
+      "q12-frase-2",
+      "q12-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/adjective-sou/"
+  }
+}

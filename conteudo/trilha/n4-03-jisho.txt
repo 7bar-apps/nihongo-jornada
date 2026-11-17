@@ -1,0 +1,49 @@
+id: n4-03-jisho
+titulo: Forma de dicionário
+tema: forma de dicionário
+cenario: vila
+prefixo: q03
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-plain-present-form/
+cena: Em casa, a família conversa à vontade: nada de ます entre parentes.
+gramatica: Forma de dicionário | É a forma "crua" do verbo, que aparece no dicionário e entre amigos: 食（た）べる, 行（い）く, する. Troque ます por ela: 食（た）べます → 食（た）べる, 書（か）きます → 書（か）く, 飲（の）みます → 飲（の）む. Com ことができる vira "consigo": 泳（およ）ぐことができる.
+
+## Cômodos e móveis
+図|ず|desenho / mapa|ズ,ト|はか
+世|せ|mundo / geração|セイ,セ|よ
+台所|だいどころ|cozinha
+居間|いま|sala de estar
+玄関|げんかん|entrada da casa
+屋根|やね|telhado
+
+## Cômodos e móveis (2)
+界|かい|mundo / limite|カイ|
+私|わたし|eu|シ|わたし
+階段|かいだん|escada
+壁|かべ|parede
+棚|たな|prateleira
+引き出し|ひきだし|gaveta
+
+## Cômodos e móveis (3)
+自|じ|si mesmo|ジ,シ|みずか
+主|しゅ|principal / dono|シュ|ぬし,おも
+鏡|かがみ|espelho|🪞
+布団|ふとん|futon|🛏️
+家具|かぐ|móveis
+冷蔵庫|れいぞうこ|geladeira
+
+## Coisas da casa
+者|しゃ|pessoa|シャ|もの
+員|いん|membro|イン|
+洗濯機|せんたくき|máquina de lavar
+暖房|だんぼう|aquecedor
+冷房|れいぼう|ar-condicionado
+電気|でんき|luz / eletricidade|💡
+
+## frases
+毎晩（まいばん）十時（じゅうじ）に寝（ね）{0}。|る|Durmo às dez toda noite.|ます,て,た
+あした、買（か）い物（もの）に行（い）{0}。|く|Amanhã vou fazer compras.|きます,って,った
+料理（りょうり）を作（つく）る{0}がすき。|の|Gosto de cozinhar.|を,に,で
+ピアノをひく{0}ができる。|こと|Consigo tocar piano.|もの,ところ,ため
+毎朝（まいあさ）シャワーをあび{0}。|る|Tomo banho toda manhã.|ます,て,た
+母（はは）は庭（にわ）で花（はな）を育（そだ）て{0}。|る|Minha mãe cultiva flores no jardim.|ます,て,た

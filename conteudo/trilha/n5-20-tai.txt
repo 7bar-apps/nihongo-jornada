@@ -1,0 +1,47 @@
+id: n5-20-tai
+titulo: Eu quero!
+tema: 〜たい
+cenario: mercado
+prefixo: p20
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/tai-form/
+cena: Com as moedas da jornada, você pensa no que quer fazer e comprar.
+gramatica: 〜たい = "quero (fazer)" | Tire o ます do verbo e ponha たい: たべます → たべたい (quero comer). Ele se comporta como adjetivo い: たべたいです, たべたくないです (não quero comer). Para querer uma COISA, use ほしい: くるまがほしいです (quero um carro).
+
+## Querer
+たい|たい|querer (fazer)|🤩
+ほしい|ほしい|querer (uma coisa)|🎁
+たくない|たくない|não querer (fazer)|🙅
+食べたい|たべたい|quero comer|😋
+行きたい|いきたい|quero ir|🧭
+
+## Sonhos
+しょうらい|しょうらい|futuro|🔮
+ゆめ|ゆめ|sonho|💭
+世界|せかい|mundo|🌍
+外国|がいこく|exterior (outro país)|✈️
+ふじさん|ふじさん|monte Fuji|🗻
+
+## Coisas que quero
+ゲーム|ゲーム|videogame / jogo|🎮
+くつ|くつ|sapato|👟
+ふく|ふく|roupa|👕
+ぼうし|ぼうし|chapéu / boné|🧢
+かたな|かたな|katana|⚔️
+
+## Fazer
+のぼります|のぼります|subir / escalar|🧗
+ならいます|ならいます|aprender (com alguém)|🎓
+会いたい|あいたい|quero encontrar|🫂
+休みたい|やすみたい|quero descansar|😌
+見たい|みたい|quero ver|👀
+
+## frases
+すしを{0}です。|食べたい|Quero comer sushi.
+にほんへ{0}です。|行きたい|Quero ir ao Japão.
+あたらしい{0}がほしいです。|くつ|Quero sapatos novos.
+ふじさんに{0}たいです。|のぼり|Quero subir o monte Fuji.|のぼって,のぼる,のぼります
+きょうはべんきょうし{0}です。|たくない|Hoje não quero estudar.|たい,ほしい,ません
+{0}がほしいです。|かたな|Quero uma katana.
+からてを{0}たいです。|ならい|Quero aprender caratê.|ならって,ならう,ならいます
+しょうらいの{0}はなんですか。|ゆめ|Qual é o seu sonho para o futuro?

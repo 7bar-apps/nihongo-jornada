@@ -23,7 +23,7 @@ const LADOS = {
   'romaji-kana': { prompt: (o) => o.romaji, resposta: (o) => o.char, rotulo: 'Qual é o caractere?' },
 };
 
-function mcqChallenge(item, pool, lado, rng) {
+function mcqChallenge(item, pool, lado, rng, nOpcoes = 4) {
   const def = LADOS[lado];
   const prompt = def.prompt(item);
   const resposta = def.resposta(item);
@@ -36,7 +36,7 @@ function mcqChallenge(item, pool, lado, rng) {
       .filter((v) => v && v !== resposta),
     rng
   );
-  const opcoes = shuffle([resposta, ...[...new Set(distratores)].slice(0, 3)], rng);
+  const opcoes = shuffle([resposta, ...[...new Set(distratores)].slice(0, nOpcoes - 1)], rng);
   if (opcoes.length < 2) return null;
   return { kind: 'mcq', itemId: item.id, lado, enunciado: def.rotulo, prompt, resposta, opcoes };
 }
@@ -99,7 +99,10 @@ function ordenarPorSrs(items, state) {
 }
 
 // Tipos de desafio possíveis para um item (um é sorteado).
-function tiposPara(item, strokes) {
+function tiposPara(item, strokes, perm) {
+  return tiposTodos(item, strokes).filter((t) => !perm || perm.has(t));
+}
+function tiposTodos(item, strokes) {
   const glifo = glifoDe(item);
   const temTracos = !!(glifo && strokes && strokes[glifo] && (strokes[glifo].tracos || []).length);
   if (ehKana(item)) return temTracos ? ['kana-romaji', 'romaji-kana', 'escrever'] : ['kana-romaji', 'romaji-kana'];
@@ -110,11 +113,11 @@ function tiposPara(item, strokes) {
 }
 
 // Um desafio para o item, tentando os tipos em ordem sorteada.
-function desafioPara(item, pool, rng, strokes) {
-  for (const t of shuffle(tiposPara(item, strokes), rng)) {
+function desafioPara(item, pool, rng, strokes, perm, nOp = 4) {
+  for (const t of shuffle(tiposPara(item, strokes, perm), rng)) {
     const d = t === 'flash' ? flashChallenge(item)
       : t === 'escrever' ? escreverChallenge(item, strokes, rng)
-      : mcqChallenge(item, pool, t, rng);
+      : mcqChallenge(item, pool, t, rng, nOp);
     if (d) return d;
   }
   return null;
@@ -145,11 +148,35 @@ export function sessionPct(acertos, total) {
   return total > 0 ? Math.round((acertos / total) * 100) : 0;
 }
 
+// Dificuldade por nível de domínio da parada (0 = 1ª vez). Sem nível informado,
+// vale o comportamento completo (todos os tipos, 4 alternativas).
+const TIPOS_NIVEL = [
+  ['jp-pt', 'kana-romaji', 'flash'],
+  ['pt-jp', 'romaji-kana'],
+  ['escrever'],
+  ['reading'],
+];
+export function configNivel(nivel) {
+  if (nivel === undefined || nivel === null) return null;
+  const n = Math.max(0, Math.min(3, nivel));
+  return {
+    tipos: new Set(TIPOS_NIVEL.slice(0, n + 1).flat()),
+    nOpcoes: n === 0 ? 3 : 4,
+    length: [8, 10, 12, 14][n],
+    frases: n >= 1,
+  };
+}
+
 // Sessão de uma parada. Recebe { novos, revisao, frases } (de content.stopItems):
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false } = {}) {
+export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
+  const cfg = configNivel(nivel);
+  const length = cfg ? cfg.length : lengthOpt;
+  const perm = cfg ? cfg.tipos : null;
+  const nOp = cfg ? cfg.nOpcoes : 4;
+  const pode = (t) => !perm || perm.has(t);
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
 
   // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
@@ -176,25 +203,27 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
     const extras = [];
     const parK = paresChallenge(novosK.length >= 3 ? novosK : [...novosK, ...resto.filter(ehKana)], rng);
     if (parK) extras.push(parK);
-    extras.push(...shuffle(novosK, rng).slice(0, 2).map((it) => escreverChallenge(it, strokes, rng)).filter(Boolean));
-    const ws = palavras.filter(valido);
+    if (pode('escrever')) extras.push(...shuffle(novosK, rng).slice(0, 2).map((it) => escreverChallenge(it, strokes, rng)).filter(Boolean));
+    // Só palavras já ensinadas (com card): nunca pedir o significado do que não foi visto.
+    const ws = palavras.filter(valido).filter((it) => state.cards[it.id]);
     if (ws.length) {
       const poolW = [...ws, ...pool.filter((o) => !ehKana(o))];
-      extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, rng() < 0.5 ? 'jp-pt' : 'pt-jp', rng)).filter(Boolean));
+      extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, pode('pt-jp') && rng() < 0.5 ? 'pt-jp' : 'jp-pt', rng, nOp)).filter(Boolean));
       const parW = paresChallenge(ws, rng);
       if (parW) extras.push(parW);
     }
     const ambos = novosK.flatMap((it) => [
-      mcqChallenge(it, pool, 'kana-romaji', rng),
-      mcqChallenge(it, pool, 'romaji-kana', rng),
+      mcqChallenge(it, pool, 'kana-romaji', rng, nOp),
+      pode('romaji-kana') ? mcqChallenge(it, pool, 'romaji-kana', rng, nOp) : null,
     ]).filter(Boolean);
     const rev = ordenarPorSrs(resto.filter(ehKana), state)
-      .map((it) => mcqChallenge(it, pool, rng() < 0.5 ? 'kana-romaji' : 'romaji-kana', rng)).filter(Boolean);
+      .map((it) => mcqChallenge(it, pool, pode('romaji-kana') && rng() < 0.5 ? 'romaji-kana' : 'kana-romaji', rng, nOp)).filter(Boolean);
     const letras = [...ambos, ...rev].slice(0, Math.max(0, length - extras.length));
     return shuffle([...letras, ...extras], rng);
   }
 
-  const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
+  // No Desafio a gramática (frases) entra sempre, mesmo na 1ª vez.
+  const fills = cfg && !cfg.frases && !desafio ? [] : shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
   const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
   const base = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
   // Em sessões de bom tamanho, um exercício de ligar pares com as palavras já
@@ -202,6 +231,6 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
   const par = length >= 6 ? paresChallenge(base.filter((it) => !ehKana(it)).slice(0, 5), rng) : null;
   const escolhidos = par ? base.slice(0, -1) : base;
 
-  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes)).filter(Boolean);
+  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp)).filter(Boolean);
   return shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
 }

@@ -30,3 +30,27 @@ test('exemplo inexistente é ignorado', () => {
 test('sem gramática devolve string vazia', () => {
   assert.equal(grammarCardHtml(undefined, byId), '');
 });
+
+test('card com link do Tofugu (nova aba) e cena escapada', () => {
+  const g = { titulo: 'です', explicacao_pt: 'Explicação.', exemplos: [], link: 'https://www.tofugu.com/japanese-grammar/desu/' };
+  const html = grammarCardHtml(g, () => undefined, { cena: 'Você chega <à> escola.' });
+  assert.ok(html.includes('href="https://www.tofugu.com/japanese-grammar/desu/"'));
+  assert.ok(html.includes('target="_blank"'));
+  assert.ok(html.includes('rel="noopener"'));
+  assert.ok(html.includes('Saiba mais no Tofugu'));
+  assert.ok(html.includes('Você chega &lt;à&gt; escola.'));
+});
+
+test('card sem link não mostra o botão do Tofugu', () => {
+  const html = grammarCardHtml({ titulo: 't', explicacao_pt: 'e', exemplos: [] }, () => undefined);
+  assert.ok(!html.includes('gram-tofugu'));
+});
+
+test('explicação com furigana: kanji não ensinado vira leitura', () => {
+  const g = { titulo: 'g', explicacao_pt: 'Ex.: 食（た）べる e 日（ひ）.', exemplos: [] };
+  const html = grammarCardHtml(g, () => null, { permitidos: new Set(['日']) });
+  assert.match(html, /たべる/);
+  assert.doesNotMatch(html, /食/);
+  assert.match(html, /日/);
+  assert.doesNotMatch(html, /（ひ）/);
+});

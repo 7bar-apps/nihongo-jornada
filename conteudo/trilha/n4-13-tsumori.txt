@@ -1,0 +1,49 @@
+id: n4-13-tsumori
+titulo: Pretendo...
+tema: つもり
+cenario: cidade
+prefixo: q13
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/tsumori/
+cena: Primeiro dia no emprego novo: o chefe pergunta seus planos.
+gramatica: つもり = "pretendo" | Forma de dicionário + つもりです: 来年日本（らいねんにほん）へ行（い）くつもりです (pretendo ir ao Japão ano que vem). Negativo: 行（い）かないつもりです (pretendo não ir). Mais firme que "acho que vou"; menos que uma promessa.
+
+## No escritório
+低|ひくい|baixo|テイ|ひく
+近|ちかい|perto|キン|ちか
+会社員|かいしゃいん|funcionário de empresa
+社長|しゃちょう|presidente da empresa
+部長|ぶちょう|chefe de departamento
+課長|かちょう|chefe de seção
+
+## No escritório (2)
+遠|とおい|longe|エン|とお
+悪|わるい|ruim|アク|わる
+同僚|どうりょう|colega de trabalho
+受付|うけつけ|recepção
+会議|かいぎ|reunião
+資料|しりょう|documentos / material
+
+## No escritório (3)
+便|べん|conveniência|ベン,ビン|たよ
+利|り|benefício|リ|き
+予定|よてい|plano / agenda|📅
+仕事|しごと|trabalho
+給料|きゅうりょう|salário|💴
+残業|ざんぎょう|hora extra
+
+## Rotina de trabalho
+文|ぶん|frase / texto|ブン,モン|ふみ
+字|じ|letra|ジ|あざ
+出張|しゅっちょう|viagem a trabalho
+休み|やすみ|folga / férias
+書類|しょるい|papéis / formulários
+連絡|れんらく|contato / aviso
+
+## frases
+来年（らいねん）日本（にほん）へ行（い）く{0}です。|つもり|Pretendo ir ao Japão ano que vem.|こと,もの,ところ
+今日（きょう）は残業（ざんぎょう）しない{0}です。|つもり|Hoje pretendo não fazer hora extra.|こと,もの,ところ
+大学（だいがく）を出（で）たら、会社（かいしゃ）で働（はたら）く{0}です。|つもり|Depois da faculdade, pretendo trabalhar numa empresa.|こと,もの,ところ
+夏休（なつやす）みは何（なに）をする{0}ですか。|つもり|O que você pretende fazer nas férias?|こと,もの,ところ
+たばこはもうすわない{0}です。|つもり|Pretendo não fumar mais.|こと,もの,ところ
+週末（しゅうまつ）は家（いえ）で休（やす）む{0}です。|つもり|No fim de semana pretendo descansar em casa.|こと,もの,ところ

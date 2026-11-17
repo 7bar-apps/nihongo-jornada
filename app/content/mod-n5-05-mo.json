@@ -1,0 +1,610 @@
+{
+  "id": "n5-05-mo",
+  "licoes": [
+    {
+      "id": "n5-05-mo-1",
+      "titulo": "O corpo",
+      "vocab": [
+        "p05-te",
+        "p05-kuchi",
+        "p05-mo",
+        "p05-atama",
+        "p05-kao"
+      ],
+      "frases": [
+        "p05-frase-1",
+        "p05-frase-2",
+        "p05-frase-3",
+        "p05-frase-4"
+      ],
+      "kanji": [
+        "手",
+        "口"
+      ]
+    },
+    {
+      "id": "n5-05-mo-2",
+      "titulo": "No dojo",
+      "vocab": [
+        "p05-gaku",
+        "p05-sei",
+        "p05-kendou",
+        "p05-karate",
+        "p05-sumou",
+        "p05-senpai",
+        "p05-kouhai"
+      ],
+      "frases": [
+        "p05-frase-8"
+      ],
+      "kanji": [
+        "学",
+        "生"
+      ]
+    },
+    {
+      "id": "n5-05-mo-3",
+      "titulo": "Comida",
+      "vocab": [
+        "p05-ta",
+        "p05-no",
+        "p05-gohan",
+        "p05-pan",
+        "p05-mizu",
+        "p05-ocha",
+        "p05-sushi"
+      ],
+      "frases": [],
+      "kanji": [
+        "食",
+        "飲"
+      ]
+    },
+    {
+      "id": "n5-05-mo-4",
+      "titulo": "Gostos",
+      "vocab": [
+        "p05-hon",
+        "p05-hito",
+        "p05-suki",
+        "p05-kirai",
+        "p05-sakkaa",
+        "p05-ongaku",
+        "p05-eiga"
+      ],
+      "frases": [
+        "p05-frase-5",
+        "p05-frase-6",
+        "p05-frase-7"
+      ],
+      "kanji": [
+        "本",
+        "人"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p05-te",
+      "kanji": "手",
+      "kana": "て",
+      "romaji": "te",
+      "pt": "mão",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "て"
+      ]
+    },
+    {
+      "id": "p05-kuchi",
+      "kanji": "口",
+      "kana": "くち",
+      "romaji": "kuchi",
+      "pt": "boca",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "くち"
+      ]
+    },
+    {
+      "id": "p05-mo",
+      "kana": "も",
+      "romaji": "mo",
+      "pt": "também",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "p05-atama",
+      "kanji": "頭",
+      "kana": "あたま",
+      "romaji": "atama",
+      "pt": "cabeça",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "p05-kao",
+      "kanji": "顔",
+      "kana": "かお",
+      "romaji": "kao",
+      "pt": "rosto",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "p05-gaku",
+      "kanji": "学",
+      "kana": "がく",
+      "romaji": "gaku",
+      "pt": "estudo",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな"
+      ]
+    },
+    {
+      "id": "p05-sei",
+      "kanji": "生",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "vida / nascer",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "い",
+        "う",
+        "なま"
+      ]
+    },
+    {
+      "id": "p05-kendou",
+      "kana": "けんどう",
+      "romaji": "kendou",
+      "pt": "kendô",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🤺"
+    },
+    {
+      "id": "p05-karate",
+      "kana": "からて",
+      "romaji": "karate",
+      "pt": "caratê",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🥋"
+    },
+    {
+      "id": "p05-sumou",
+      "kana": "すもう",
+      "romaji": "sumou",
+      "pt": "sumô",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🤼"
+    },
+    {
+      "id": "p05-senpai",
+      "kana": "せんぱい",
+      "romaji": "senpai",
+      "pt": "veterano (mais velho)",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🧑‍🎓"
+    },
+    {
+      "id": "p05-kouhai",
+      "kana": "こうはい",
+      "romaji": "kouhai",
+      "pt": "calouro (mais novo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "p05-ta",
+      "kanji": "食",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た"
+      ]
+    },
+    {
+      "id": "p05-no",
+      "kanji": "飲",
+      "kana": "の",
+      "romaji": "no",
+      "pt": "beber",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
+      "id": "p05-gohan",
+      "kana": "ごはん",
+      "romaji": "gohan",
+      "pt": "arroz / refeição",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "p05-pan",
+      "kana": "パン",
+      "romaji": "pan",
+      "pt": "pão",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🍞"
+    },
+    {
+      "id": "p05-mizu",
+      "kanji": "水",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "p05-ocha",
+      "kana": "おちゃ",
+      "romaji": "ocha",
+      "pt": "chá",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "p05-sushi",
+      "kana": "すし",
+      "romaji": "sushi",
+      "pt": "sushi",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🍣"
+    },
+    {
+      "id": "p05-hon",
+      "kanji": "本",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "livro / origem",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ]
+    },
+    {
+      "id": "p05-hito",
+      "kanji": "人",
+      "kana": "ひと",
+      "romaji": "hito",
+      "pt": "pessoa",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ]
+    },
+    {
+      "id": "p05-suki",
+      "kana": "すき",
+      "romaji": "suki",
+      "pt": "gostar",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "p05-kirai",
+      "kana": "きらい",
+      "romaji": "kirai",
+      "pt": "não gostar",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "💔"
+    },
+    {
+      "id": "p05-sakkaa",
+      "kana": "サッカー",
+      "romaji": "sakkaa",
+      "pt": "futebol",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "⚽"
+    },
+    {
+      "id": "p05-ongaku",
+      "kanji": "音楽",
+      "kana": "おんがく",
+      "romaji": "ongaku",
+      "pt": "música",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🎵"
+    },
+    {
+      "id": "p05-eiga",
+      "kanji": "映画",
+      "kana": "えいが",
+      "romaji": "eiga",
+      "pt": "filme",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "emoji": "🎬"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p05-frase-1",
+      "template": "わたし{0}がくせいです。",
+      "furigana": "わたし{0}がくせいです。",
+      "resposta": "も",
+      "opcoes": [
+        "か",
+        "の",
+        "は",
+        "も"
+      ],
+      "leituras": {},
+      "pt": "Eu também sou estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p05-mo"
+      ]
+    },
+    {
+      "id": "p05-frase-2",
+      "template": "ケンさん{0}せんぱいです。",
+      "furigana": "ケンさん{0}せんぱいです。",
+      "resposta": "も",
+      "opcoes": [
+        "の",
+        "を",
+        "も",
+        "か"
+      ],
+      "leituras": {},
+      "pt": "O Ken também é veterano.",
+      "nivel": "N5",
+      "usa": [
+        "p05-mo"
+      ]
+    },
+    {
+      "id": "p05-frase-3",
+      "template": "これは{0}です。",
+      "furigana": "これは{0}です。",
+      "resposta": "手",
+      "opcoes": [
+        "顔",
+        "頭",
+        "も",
+        "手"
+      ],
+      "leituras": {
+        "顔": "かお",
+        "頭": "あたま",
+        "手": "て"
+      },
+      "pt": "Isto é a mão.",
+      "nivel": "N5",
+      "usa": [
+        "p05-te"
+      ]
+    },
+    {
+      "id": "p05-frase-4",
+      "template": "それは{0}です。",
+      "furigana": "それは{0}です。",
+      "resposta": "口",
+      "opcoes": [
+        "顔",
+        "口",
+        "も",
+        "手"
+      ],
+      "leituras": {
+        "顔": "かお",
+        "口": "くち",
+        "手": "て"
+      },
+      "pt": "Isso é a boca.",
+      "nivel": "N5",
+      "usa": [
+        "p05-kuchi"
+      ]
+    },
+    {
+      "id": "p05-frase-5",
+      "template": "わたしもすしが{0}です。",
+      "furigana": "わたしもすしが{0}です。",
+      "resposta": "すき",
+      "opcoes": [
+        "音楽",
+        "映画",
+        "本",
+        "すき"
+      ],
+      "leituras": {
+        "音楽": "おんがく",
+        "映画": "えいが",
+        "本": "ほん"
+      },
+      "pt": "Eu também gosto de sushi.",
+      "nivel": "N5",
+      "usa": [
+        "p05-suki"
+      ]
+    },
+    {
+      "id": "p05-frase-6",
+      "template": "エマさんも{0}がすきです。",
+      "furigana": "エマさんも{0}がすきです。",
+      "resposta": "サッカー",
+      "opcoes": [
+        "きらい",
+        "サッカー",
+        "映画",
+        "すき"
+      ],
+      "leituras": {
+        "映画": "えいが"
+      },
+      "pt": "A Ema também gosta de futebol.",
+      "nivel": "N5",
+      "usa": [
+        "p05-sakkaa"
+      ]
+    },
+    {
+      "id": "p05-frase-7",
+      "template": "ごはんもパンも{0}です。",
+      "furigana": "ごはんもパンも{0}です。",
+      "resposta": "すき",
+      "opcoes": [
+        "音楽",
+        "本",
+        "すき",
+        "映画"
+      ],
+      "leituras": {
+        "音楽": "おんがく",
+        "本": "ほん",
+        "映画": "えいが"
+      },
+      "pt": "Gosto tanto de arroz quanto de pão.",
+      "nivel": "N5",
+      "usa": [
+        "p05-suki"
+      ]
+    },
+    {
+      "id": "p05-frase-8",
+      "template": "わたしも{0}じゃありません。",
+      "furigana": "わたしも{0}じゃありません。",
+      "resposta": "せんぱい",
+      "opcoes": [
+        "けんどう",
+        "こうはい",
+        "学",
+        "せんぱい"
+      ],
+      "leituras": {
+        "学": "がく"
+      },
+      "pt": "Eu também não sou veterano.",
+      "nivel": "N5",
+      "usa": [
+        "p05-senpai"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "No dojo, você descobre que tem muita coisa em comum com os colegas.",
+  "gramatica": {
+    "titulo": "も = \"também\"",
+    "explicacao_pt": "も entra no lugar de は quando algo se repete: わたしはがくせいです。ケンさんもがくせいです (Ken também é estudante). Na negativa vira \"também não\": わたしもいしゃじゃありません. Com dois itens, A も B も significa \"tanto A quanto B\".",
+    "exemplos": [
+      "p05-frase-1",
+      "p05-frase-2",
+      "p05-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-mo/"
+  }
+}

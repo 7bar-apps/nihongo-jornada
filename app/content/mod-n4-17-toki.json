@@ -1,0 +1,515 @@
+{
+  "id": "n4-17-toki",
+  "licoes": [
+    {
+      "id": "n4-17-toki-1",
+      "titulo": "Lugares",
+      "vocab": [
+        "q17-oto",
+        "q17-tanoshii",
+        "q17-machi",
+        "q17-kinjo",
+        "q17-tatemono",
+        "q17-koujou"
+      ],
+      "frases": [
+        "q17-frase-1",
+        "q17-frase-5"
+      ],
+      "kanji": [
+        "音",
+        "楽"
+      ]
+    },
+    {
+      "id": "n4-17-toki-2",
+      "titulo": "Lugares (2)",
+      "vocab": [
+        "q17-uta",
+        "q17-ryou",
+        "q17-bijutsukan",
+        "q17-toshokan",
+        "q17-jinja",
+        "q17-otera"
+      ],
+      "frases": [
+        "q17-frase-2",
+        "q17-frase-6"
+      ],
+      "kanji": [
+        "歌",
+        "料"
+      ]
+    },
+    {
+      "id": "n4-17-toki-3",
+      "titulo": "Lugares (3)",
+      "vocab": [
+        "q17-ri",
+        "q17-dai",
+        "q17-kouen",
+        "q17-doubutsuen",
+        "q17-kousaten",
+        "q17-kado"
+      ],
+      "frases": [
+        "q17-frase-3"
+      ],
+      "kanji": [
+        "理",
+        "代"
+      ]
+    },
+    {
+      "id": "n4-17-toki-4",
+      "titulo": "Na rua",
+      "vocab": [
+        "q17-gyou",
+        "q17-shina",
+        "q17-hashi",
+        "q17-saka",
+        "q17-hodou",
+        "q17-chuushajou"
+      ],
+      "frases": [
+        "q17-frase-4"
+      ],
+      "kanji": [
+        "業",
+        "品"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q17-oto",
+      "kanji": "音",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "オン"
+      ],
+      "kunyomi": [
+        "おと",
+        "ね"
+      ]
+    },
+    {
+      "id": "q17-tanoshii",
+      "kanji": "楽",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido / música",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "ガク",
+        "ラク"
+      ],
+      "kunyomi": [
+        "たの"
+      ]
+    },
+    {
+      "id": "q17-machi",
+      "kanji": "町",
+      "kana": "まち",
+      "romaji": "machi",
+      "pt": "cidade / bairro",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-kinjo",
+      "kanji": "近所",
+      "kana": "きんじょ",
+      "romaji": "kinjo",
+      "pt": "vizinhança",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-tatemono",
+      "kanji": "建物",
+      "kana": "たてもの",
+      "romaji": "tatemono",
+      "pt": "prédio / construção",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-koujou",
+      "kanji": "工場",
+      "kana": "こうじょう",
+      "romaji": "koujou",
+      "pt": "fábrica",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🏭"
+    },
+    {
+      "id": "q17-uta",
+      "kanji": "歌",
+      "kana": "うた",
+      "romaji": "uta",
+      "pt": "canção",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "うた"
+      ]
+    },
+    {
+      "id": "q17-ryou",
+      "kanji": "料",
+      "kana": "りょう",
+      "romaji": "ryou",
+      "pt": "taxa / material",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q17-bijutsukan",
+      "kanji": "美術館",
+      "kana": "びじゅつかん",
+      "romaji": "bijutsukan",
+      "pt": "museu de arte",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "q17-toshokan",
+      "kanji": "図書館",
+      "kana": "としょかん",
+      "romaji": "toshokan",
+      "pt": "biblioteca",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "q17-jinja",
+      "kanji": "神社",
+      "kana": "じんじゃ",
+      "romaji": "jinja",
+      "pt": "santuário xintoísta",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "⛩️"
+    },
+    {
+      "id": "q17-otera",
+      "kanji": "お寺",
+      "kana": "おてら",
+      "romaji": "otera",
+      "pt": "templo budista",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-ri",
+      "kanji": "理",
+      "kana": "り",
+      "romaji": "ri",
+      "pt": "razão / lógica",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q17-dai",
+      "kanji": "代",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "geração / preço",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "か",
+        "よ"
+      ]
+    },
+    {
+      "id": "q17-kouen",
+      "kanji": "公園",
+      "kana": "こうえん",
+      "romaji": "kouen",
+      "pt": "parque",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "q17-doubutsuen",
+      "kanji": "動物園",
+      "kana": "どうぶつえん",
+      "romaji": "doubutsuen",
+      "pt": "zoológico",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🦁"
+    },
+    {
+      "id": "q17-kousaten",
+      "kanji": "交差点",
+      "kana": "こうさてん",
+      "romaji": "kousaten",
+      "pt": "cruzamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-kado",
+      "kanji": "角",
+      "kana": "かど",
+      "romaji": "kado",
+      "pt": "esquina",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-gyou",
+      "kanji": "業",
+      "kana": "ぎょう",
+      "romaji": "gyou",
+      "pt": "trabalho / indústria",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "わざ"
+      ]
+    },
+    {
+      "id": "q17-shina",
+      "kanji": "品",
+      "kana": "しな",
+      "romaji": "shina",
+      "pt": "artigo / produto",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "onyomi": [
+        "ヒン"
+      ],
+      "kunyomi": [
+        "しな"
+      ]
+    },
+    {
+      "id": "q17-hashi",
+      "kanji": "橋",
+      "kana": "はし",
+      "romaji": "hashi",
+      "pt": "ponte",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🌉"
+    },
+    {
+      "id": "q17-saka",
+      "kanji": "坂",
+      "kana": "さか",
+      "romaji": "saka",
+      "pt": "ladeira",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-hodou",
+      "kanji": "歩道",
+      "kana": "ほどう",
+      "romaji": "hodou",
+      "pt": "calçada",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ]
+    },
+    {
+      "id": "q17-chuushajou",
+      "kanji": "駐車場",
+      "kana": "ちゅうしゃじょう",
+      "romaji": "chuushajou",
+      "pt": "estacionamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-17-toki"
+      ],
+      "emoji": "🅿️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q17-frase-1",
+      "template": "子どもの{0}、よく川で遊んだ。",
+      "furigana": "子（こ）どもの{0}、よく川（かわ）で遊（あそ）んだ。",
+      "resposta": "とき",
+      "opcoes": [
+        "こと",
+        "とき",
+        "もの",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Quando criança, eu brincava muito no rio.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q17-frase-2",
+      "template": "ひまな{0}、本を読みます。",
+      "furigana": "ひまな{0}、本（ほん）を読（よ）みます。",
+      "resposta": "とき",
+      "opcoes": [
+        "とき",
+        "もの",
+        "ところ",
+        "こと"
+      ],
+      "leituras": {},
+      "pt": "Quando estou livre, leio livros.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q17-frase-3",
+      "template": "富士山に登った{0}があります。",
+      "furigana": "富士山（ふじさん）に登（のぼ）った{0}があります。",
+      "resposta": "こと",
+      "opcoes": [
+        "もの",
+        "ところ",
+        "こと",
+        "とき"
+      ],
+      "leituras": {},
+      "pt": "Já subi o monte Fuji.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q17-frase-4",
+      "template": "すしを食べたことが{0}。",
+      "furigana": "すしを食（た）べたことが{0}。",
+      "resposta": "ない",
+      "opcoes": [
+        "いる",
+        "する",
+        "ある",
+        "ない"
+      ],
+      "leituras": {},
+      "pt": "Nunca comi sushi.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q17-frase-5",
+      "template": "日本へ行った{0}、写真をたくさん撮った。",
+      "furigana": "日本（にほん）へ行（い）った{0}、写真（しゃしん）をたくさん撮（と）った。",
+      "resposta": "とき",
+      "opcoes": [
+        "ところ",
+        "もの",
+        "こと",
+        "とき"
+      ],
+      "leituras": {},
+      "pt": "Quando fui ao Japão, tirei muitas fotos.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q17-frase-6",
+      "template": "道に迷った{0}がありますか。",
+      "furigana": "道（みち）に迷（まよ）った{0}がありますか。",
+      "resposta": "こと",
+      "opcoes": [
+        "もの",
+        "ところ",
+        "こと",
+        "とき"
+      ],
+      "leituras": {},
+      "pt": "Você já se perdeu no caminho?",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você lembra das vezes em que se perdeu na cidade grande.",
+  "gramatica": {
+    "titulo": "とき e ことがある",
+    "explicacao_pt": "とき = \"quando\": 子（こ）どものとき (quando criança), 暇（ひま）なとき, 寒（さむ）いとき, 日本（にほん）へ行（い）ったとき. Forma た + ことがある = \"já fiz alguma vez\": 富士山（ふじさん）に登（のぼ）ったことがある. Negativo: ことがない (nunca fiz).",
+    "exemplos": [
+      "q17-frase-1",
+      "q17-frase-2",
+      "q17-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/toki/"
+  }
+}

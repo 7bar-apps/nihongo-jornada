@@ -1,0 +1,53 @@
+id: n5-08-aru-iru
+titulo: Tem / Está
+tema: ある・いる
+cenario: arrozal
+prefixo: p08
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/iru-aru/
+cena: No arrozal, um velho fazendeiro te mostra o que tem por ali.
+gramatica: あります e います | Os dois dizem "tem / existe / está". あります é para coisas e plantas: つくえのうえにほんがあります. います é para pessoas e animais: こうえんにいぬがいます. に marca o lugar e が marca o que existe. Negativa: ありません / いません.
+
+## Tem e está
+水|みず|água|スイ|みず
+石|いし|pedra|セキ|いし
+あります|あります|tem / existe (coisas)|📦
+います|います|tem / está (seres vivos)|🐾
+に|に|em (lugar)|📍
+
+## No campo
+木|き|árvore|モク,ボク|き
+花|はな|flor|カ|はな
+き|き|árvore|🌳
+はな|はな|flor|🌸
+とり|とり|pássaro|🐦
+うし|うし|vaca|🐄
+むし|むし|inseto|🐛
+
+## Em casa
+中|なか|dentro / meio|チュウ|なか
+前|まえ|frente / antes|ゼン|まえ
+へや|へや|quarto|🛏️
+まど|まど|janela|🪟
+ドア|ドア|porta|🚪
+れいぞうこ|れいぞうこ|geladeira|🧊
+ベッド|ベッド|cama|🛌
+
+## Quem está?
+後|うしろ|atrás / depois|ゴ,コウ|うしろ,あと
+出|で|sair|シュツ|で,だ
+だれか|だれか|alguém|🧍
+なにか|なにか|alguma coisa|❔
+ありません|ありません|não tem (coisas)|🚫
+いません|いません|não está (seres vivos)|🙅
+が|が|(marca o que existe)|🎯
+
+## frases
+つくえのうえにほんが{0}。|あります|Tem um livro em cima da mesa.|います,です,ません
+こうえんにいぬが{0}。|います|Tem um cachorro no parque.|あります,です,ません
+かわに{0}があります。|石|Tem uma pedra no rio.
+れいぞうこに{0}があります。|水|Tem água na geladeira.
+きのうえに{0}がいます。|とり|Tem um pássaro em cima da árvore.
+へやにだれも{0}。|いません|Não tem ninguém no quarto.|ありません,います,あります
+にわに{0}があります。|はな|Tem flores no jardim.
+まどのそとに{0}がいます。|うし|Tem uma vaca do lado de fora da janela.
