@@ -21,7 +21,7 @@ gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista complet
 入|はい|entrar|ニュウ|い,はい
 おどります|おどります|dançar|💃
 うたいます|うたいます|cantar|🎤
-あいます|あいます|encontrar (alguém)|🫂
+あいます|あいます|encontrar (alguém)|🤗
 とります|とります|tirar (foto) / pegar|📸
 楽しい|たのしい|divertido|😄
 

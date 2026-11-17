@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { listStops, stopStatus, isModuleDone, nextStop, samuraiStop } from '../app/src/engine/journey.js';
+import { listStops, stopStatus, isModuleDone, nextStop, samuraiStop, paradaSeguinte } from '../app/src/engine/journey.js';
 import { emptyProgress, recordStop } from '../app/src/progress.js';
 
 // Currículo de teste: tronco a → b, e um ramo r que abre depois de a.
@@ -141,4 +141,17 @@ test('tronco real: começa por hiragana, katakana e n5-01-saudacoes', () => {
   const cur = JSON.parse(readFileSync(join(dir, 'curriculo.json'), 'utf8'));
   const tronco = cur.modulos.filter((m) => m.tipo === 'tronco').map((m) => m.id);
   assert.deepEqual(tronco.slice(0, 3), ['hiragana', 'katakana', 'n5-01-saudacoes']);
+});
+
+test('paradaSeguinte: depois de concluir uma lição, a próxima do caminho (mesmo revisitando uma antiga)', () => {
+  const st = status(concluir(emptyProgress(), 'a-1', 'a-2'));
+  assert.equal(paradaSeguinte(curriculo, stops, st, 'a-1'), 'a-2');
+  assert.equal(paradaSeguinte(curriculo, stops, st, 'a-2'), 'a-3');
+});
+test('paradaSeguinte: a seguinte bloqueada → null; no ramo, segue dentro do ramo', () => {
+  const st = status(concluir(emptyProgress(), 'a-1'));
+  assert.equal(paradaSeguinte(curriculo, stops, st, 'a-3'), null);
+  const st2 = status(concluir(emptyProgress(), ...moduloInteiro('a'), 'r-1'));
+  assert.equal(paradaSeguinte(curriculo, stops, st2, 'r-1'), 'r-2');
+  assert.equal(paradaSeguinte(curriculo, stops, st2, 'a-desafio'), 'b-1');
 });

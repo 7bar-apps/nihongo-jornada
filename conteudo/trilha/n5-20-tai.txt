@@ -32,7 +32,7 @@ gramatica: 〜たい = "quero (fazer)" | Tire o ます do verbo e ponha たい: 
 ## Fazer
 のぼります|のぼります|subir / escalar|🧗
 ならいます|ならいます|aprender (com alguém)|🎓
-会いたい|あいたい|quero encontrar|🫂
+会いたい|あいたい|quero encontrar|🤗
 休みたい|やすみたい|quero descansar|😌
 見たい|みたい|quero ver|👀
 

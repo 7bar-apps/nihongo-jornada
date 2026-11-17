@@ -11,6 +11,7 @@ import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 import { montarLaterais } from './ui/laterais.js';
+import { navPares } from './engine/pares-nav.js';
 
 const app = document.getElementById('app');
 
@@ -42,13 +43,14 @@ document.addEventListener('keydown', (e) => {
   // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
   const pares = app.querySelector('.pares');
   if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
-    const itens = [...pares.querySelectorAll('.par-item:not(:disabled)')];
-    if (!itens.length) return;
-    const atual = itens.find((b) => b.classList.contains('par-foco'));
-    if (e.key === 'Enter') { if (atual) atual.click(); e.preventDefault(); return; }
-    const alvo = atual ? vizinha(itens, atual, e.key) || atual : itens[0];
-    pares.querySelectorAll('.par-foco').forEach((b) => b.classList.remove('par-foco'));
-    alvo.classList.add('par-foco');
+    // Grade de 2 colunas (esq, dir, esq, dir…): ↑/↓ pulam os já ligados.
+    const todos = [...pares.querySelectorAll('.par-item')];
+    const livres = todos.map((b) => !b.disabled);
+    if (!livres.includes(true)) return;
+    const atual = todos.findIndex((b) => b.classList.contains('par-foco'));
+    if (e.key === 'Enter') { if (atual >= 0 && livres[atual]) todos[atual].click(); e.preventDefault(); return; }
+    const alvo = todos[navPares(livres, atual, e.key)];
+    todos.forEach((b) => b.classList.toggle('par-foco', b === alvo));
     e.preventDefault();
     return;
   }
@@ -140,6 +142,9 @@ async function boot() {
     [
       { pattern: '/', handler: mountMap },
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
+      { pattern: '/treino', handler: (c, p, d) => mountSession(c, { stopId: 'treino' }, d) },
+      { pattern: '/simulados', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulados(c, p, d)).catch(() => d.go('/')) },
+      { pattern: '/simulado/:nivel', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulado(c, { nivel: p.nivel }, d)).catch(() => d.go('/')) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
       // Tela de conta carregada sob demanda (não pesa no boot nem depende do CDN).
@@ -151,6 +156,7 @@ async function boot() {
         c.innerHTML = '<header class="topo"><a class="voltar" href="#/">‹ Mapa</a></header><div class="auth"><p class="obrigado-icone">♡</p><h1 class="auth-titulo">Muito obrigado pelo apoio!</h1><p class="sub">Sua doação ajuda a manter o Nihongo no tabi no ar e a criar novas lições. どうもありがとうございます！</p><p><a class="btn" href="#/">Voltar à jornada</a></p></div>';
       } },
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
+      { pattern: '/premium', handler: (c, p, d) => import('./ui/premium.js').then((m) => m.mountPremium(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
       { pattern: '/personagem', handler: (c, p, d) =>
         import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
@@ -195,8 +201,8 @@ async function boot() {
           const perfil = await carregarPerfil(uid);
           ctx.personagem = (perfil && perfil.personagem) || null;
           ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
-          const { carregarCarteira, recompensar } = await import('./auth/carteira.js');
-          ctx.carteira = await carregarCarteira(uid);
+          const { carregarCarteira, recompensar, carregarPremium } = await import('./auth/carteira.js');
+          [ctx.carteira, ctx.premium] = await Promise.all([carregarCarteira(uid), carregarPremium(uid)]);
           const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
           [ctx.catalogo, ctx.inventario] = await Promise.all([carregarCatalogo(), carregarInventario(uid)]);
           // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
@@ -213,6 +219,7 @@ async function boot() {
       } else {
         ctx.personagem = null;
         ctx.carteira = null;
+        ctx.premium = null;
         ctx.inventario = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }

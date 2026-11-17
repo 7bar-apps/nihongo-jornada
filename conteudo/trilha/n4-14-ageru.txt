@@ -30,7 +30,7 @@ gramatica: あげる・くれる・もらう | あげる = eu (ou alguém) dou p
 感謝|かんしゃ|gratidão
 挨拶|あいさつ|cumprimento
 花束|はなたば|buquê|💐
-人形|にんぎょう|boneca|🪆
+人形|にんぎょう|boneca|🎎
 
 ## Coisas para dar
 究|きゅう|investigar|キュウ|きわ

@@ -28,7 +28,7 @@ gramatica: あります e います | Os dois dizem "tem / existe / está". あ�
 中|なか|dentro / meio|チュウ|なか
 前|まえ|frente / antes|ゼン|まえ
 へや|へや|quarto|🛏️
-まど|まど|janela|🪟
+まど|まど|janela|🖼️
 ドア|ドア|porta|🚪
 れいぞうこ|れいぞうこ|geladeira|🧊
 ベッド|ベッド|cama|🛌

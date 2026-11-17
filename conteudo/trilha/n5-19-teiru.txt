@@ -17,17 +17,17 @@ gramatica: 〜ています | Forma て + います indica ação em andamento: �
 
 ## Profissões
 けいさつかん|けいさつかん|policial|👮
-かんごし|かんごし|enfermeiro(a)|🧑‍⚕️
-コック|コック|cozinheiro(a)|🧑‍🍳
+かんごし|かんごし|enfermeiro(a)|👨‍⚕️
+コック|コック|cozinheiro(a)|👨‍🍳
 うんてんしゅ|うんてんしゅ|motorista|🚕
 エンジニア|エンジニア|engenheiro(a)|👷
 
 ## Mais profissões
 べんごし|べんごし|advogado(a)|⚖️
 かしゅ|かしゅ|cantor(a)|🎤
-のうか|のうか|agricultor(a)|🧑‍🌾
+のうか|のうか|agricultor(a)|👨‍🌾
 びようし|びようし|cabeleireiro(a)|💇
-しょうぼうし|しょうぼうし|bombeiro(a)|🧑‍🚒
+しょうぼうし|しょうぼうし|bombeiro(a)|👨‍🚒
 
 ## Estados
 しって|しって|sabendo / conhecendo (forma て)|🧠

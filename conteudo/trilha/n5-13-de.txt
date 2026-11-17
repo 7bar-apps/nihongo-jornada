@@ -21,7 +21,7 @@ gramatica: で = lugar da ação e meio | で marca onde a ação acontece: レ�
 千|せん|mil|セン|ち
 はし|はし|hashi (pauzinhos)|🥢
 スプーン|スプーン|colher|🥄
-はり|はり|agulha|🪡
+はり|はり|agulha|🧵
 えんぴつ|えんぴつ|lápis|✏️
 パソコン|パソコン|computador|💻
 

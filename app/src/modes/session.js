@@ -2,7 +2,8 @@
 // módulo) → ensino dos itens novos → prática misturada → resultado gravado na
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
-import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX } from '../progress.js';
+import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX, registrarSessao, segundosSessao } from '../progress.js';
+import { tipoExercicio } from '../engine/estatisticas.js';
 import { renderPrompt } from './fill-blank.js';
 import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
@@ -18,19 +19,29 @@ const ehKana = (it) => typeof it.char === 'string';
 
 export function mountSession(container, { stopId }, deps) {
   const { content, stops } = deps.ctx;
-  const stop = stops.find((s) => s.id === stopId);
+  // Treino dos erros (Premium): parada virtual com os itens que você mais erra.
+  const ehTreino = stopId === 'treino';
+  if (ehTreino && !(deps.ctx.premium && deps.ctx.premium.ativo)) { deps.go('/premium'); return; }
+  const stop = ehTreino ? { id: 'treino', moduloId: null, tipo: 'treino', indice: -1, titulo: 'Treino dos erros' }
+    : stops.find((s) => s.id === stopId);
   if (!stop) {
     container.innerHTML = `<p class="aviso">Parada não encontrada.</p>
       <p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>`;
     return;
   }
 
-  deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
+  if (!ehTreino) deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
   // Nível de domínio ANTES desta sessão: 0 = 1ª vez (fácil); sobe a cada conclusão.
   const nivelSessao = nivelDe(stopInfo(deps.ctx.progress, stop.id));
-  const modulo = content.curriculo.modulos.find((m) => m.id === stop.moduloId);
+  const modulo = ehTreino ? { titulo: 'Treino dos erros' } : content.curriculo.modulos.find((m) => m.id === stop.moduloId);
   // Palavras e frases já com a escrita ajustada: kanji só depois de ensinado.
-  const brutos = content.stopItems(stop);
+  const brutos = ehTreino ? content.treinoItems(deps.ctx.progress, stops) : content.stopItems(stop);
+  if (ehTreino && brutos.revisao.length < 3) {
+    container.innerHTML = `<header class="topo"><a class="voltar" href="#/progresso">‹ Progresso</a><h1>🎯 Treino dos erros</h1></header>
+      <p class="aviso">Você ainda quase não errou nada! Continue a jornada e volte aqui para treinar o que errar.</p>
+      <p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>`;
+    return;
+  }
   const itens = aplicarEscrita(brutos, brutos.permitidos);
   const fraseVisivel = (id) => {
     const f = content.byId(id);
@@ -42,6 +53,7 @@ export function mountSession(container, { stopId }, deps) {
   const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
     : stop.tipo === 'escrita' ? 'Escrita'
     : stop.tipo === 'palavras' ? 'Palavras'
+    : ehTreino ? 'os itens que você mais erra'
     : `Lição ${stop.indice + 1}`;
   const tituloParada = `${modulo.titulo} · ${rotuloParada}`;
 
@@ -213,8 +225,21 @@ export function mountSession(container, { stopId }, deps) {
       </header>`;
   }
 
+  // Registro de uso: tempo de cada pergunta e acerto por tipo de exercício.
+  const tempos = [];
+  const porTipo = {};
+  let inicioPergunta = Date.now();
+  function marcar(correct) {
+    tempos.push((Date.now() - inicioPergunta) / 1000);
+    const t = tipoExercicio(desafios[index]);
+    const par = porTipo[t] || (porTipo[t] = [0, 0]);
+    if (correct) par[0] += 1;
+    par[1] += 1;
+  }
+
   function registrar(id, correct) {
     if (correct) acertos += 1;
+    marcar(correct);
     salvar(recordResult(deps.ctx.progress, id, correct, Date.now()));
   }
 
@@ -225,6 +250,7 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   function tela() {
+    inicioPergunta = Date.now();
     const d = desafios[index];
     if (d.kind === 'flash') return telaFlash(d);
     if (d.kind === 'escrever') return telaEscrever(d);
@@ -239,7 +265,10 @@ export function mountSession(container, { stopId }, deps) {
     const botao = (id, lado) => {
       const txt = porId[id][lado];
       const jp = /[぀-ヿ一-鿿]/.test(txt);
-      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${escapeHtml(txt)}</button>`;
+      // Kanji: a leitura aparece só ao passar o mouse.
+      const it = byId(id);
+      const rotulo = lado === 'esq' && /[一-鿿]/.test(txt) && it && it.kana ? leituraHint(txt, { kana: it.kana }) : escapeHtml(txt);
+      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${rotulo}</button>`;
     };
     container.innerHTML = `
       ${cabecalho()}
@@ -254,7 +283,11 @@ export function mountSession(container, { stopId }, deps) {
         sel?.classList.remove('par-sel');
         sel = b;
         b.classList.add('par-sel');
-        if (b.dataset.lado === 'esq' && /[぀-ヿ]/.test(b.textContent)) falarJa(b.textContent);
+        if (b.dataset.lado === 'esq') {
+          const it = byId(b.dataset.id);
+          const som = (it && (it.char || it.kana)) || b.textContent;
+          if (/[぀-ヿ]/.test(som)) falarJa(som);
+        }
         return;
       }
       const a = sel; sel = null;
@@ -269,6 +302,7 @@ export function mountSession(container, { stopId }, deps) {
             salvar(recordResult(deps.ctx.progress, p.id, !erros[p.id], Date.now()));
           }
           if (total === 0) acertos += 1;
+          marcar(total === 0);
           setTimeout(proximo, 700);
         }
       } else {
@@ -296,8 +330,8 @@ export function mountSession(container, { stopId }, deps) {
     if (d.lado === 'jp-pt') {
       // Enunciado é a palavra (kanji). Furigana no hover; romaji só se for kana.
       const it = byId(d.itemId);
-      // 1ª vez: furigana visível por cima do kanji; depois, só no hover.
-      promptHtml = nivelSessao === 0 && it && it.kanji && it.kana !== d.prompt ? ruby(d.prompt, it.kana) : leituraHint(d.prompt, { kana: it && it.kana });
+      // Leitura (furigana) só ao passar o mouse, em qualquer nível.
+      promptHtml = leituraHint(d.prompt, { kana: it && it.kana });
     } else {
       // reading (a leitura é a resposta), pt-jp e kana: sem dica (não entregar).
       promptHtml = escapeHtml(d.prompt);
@@ -394,16 +428,24 @@ export function mountSession(container, { stopId }, deps) {
     const jaConcluida = stopInfo(deps.ctx.progress, stop.id).concluida;
     const nivelAntes = nivelDe(stopInfo(deps.ctx.progress, stop.id));
     salvar(recordStop(deps.ctx.progress, stop.id, pct, faltam === 0));
+    salvar(registrarSessao(deps.ctx.progress, {
+      t: Date.now(), parada: stop.id, segundos: segundosSessao(tempos),
+      acertos, total: desafios.length, porTipo,
+    }));
     const concluida = stopInfo(deps.ctx.progress, stop.id).concluida;
     const nivel = nivelDe(stopInfo(deps.ctx.progress, stop.id));
     const estrelas = '★'.repeat(nivel) + '☆'.repeat(NIVEL_MAX - nivel);
-    const nivelHtml = !concluida ? ''
+    const nivelHtml = !concluida || ehTreino ? ''
       : `<p class="fim-nivel"><span class="fim-estrelas" aria-hidden="true">${estrelas}</span>
          ${nivel > nivelAntes && nivelAntes > 0 ? `Subiu para o nível ${nivel}!` : `Nível ${nivel} de ${NIVEL_MAX}`}
          ${nivel >= NIVEL_MAX ? ' · domínio completo 👑' : ''}</p>`;
 
     let titulo, texto, botao;
-    if (concluida && !jaConcluida) {
+    if (ehTreino) {
+      titulo = pct >= PASS_PCT ? 'Treino feito!' : 'Continue treinando';
+      texto = 'Os itens que você errou voltam no próximo treino até você acertar.';
+      botao = 'Treinar de novo';
+    } else if (concluida && !jaConcluida) {
       titulo = 'Parada concluída';
       texto = stop.tipo === 'desafio'
         ? `Você venceu o desafio de ${modulo.titulo}. Novos caminhos se abriram no mapa.`
