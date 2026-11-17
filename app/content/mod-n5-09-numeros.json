@@ -1,0 +1,538 @@
+{
+  "id": "n5-09-numeros",
+  "licoes": [
+    {
+      "id": "n5-09-numeros-1",
+      "titulo": "1 a 5",
+      "vocab": [
+        "p09-chikara",
+        "p09-take",
+        "p09-ichi",
+        "p09-ni",
+        "p09-san"
+      ],
+      "frases": [
+        "p09-frase-5",
+        "p09-frase-6"
+      ],
+      "kanji": [
+        "力",
+        "竹"
+      ]
+    },
+    {
+      "id": "n5-09-numeros-2",
+      "titulo": "4 a 10",
+      "vocab": [
+        "p09-yon",
+        "p09-go",
+        "p09-roku",
+        "p09-nana",
+        "p09-hachi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-09-numeros-3",
+      "titulo": "Números grandes",
+      "vocab": [
+        "p09-kyuu",
+        "p09-juu",
+        "p09-hyaku",
+        "p09-sen",
+        "p09-man"
+      ],
+      "frases": [
+        "p09-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-09-numeros-4",
+      "titulo": "Contando coisas",
+      "vocab": [
+        "p09-hitotsu",
+        "p09-futatsu",
+        "p09-mittsu",
+        "p09-hitori",
+        "p09-futari"
+      ],
+      "frases": [
+        "p09-frase-1",
+        "p09-frase-2",
+        "p09-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-09-numeros-5",
+      "titulo": "Comprando",
+      "vocab": [
+        "p09-kudasai",
+        "p09-zenbude",
+        "p09-ikutsu",
+        "p09-nannin",
+        "p09-otsuri"
+      ],
+      "frases": [
+        "p09-frase-7",
+        "p09-frase-8"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p09-chikara",
+      "kanji": "力",
+      "kana": "ちから",
+      "romaji": "chikara",
+      "pt": "força",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "リョク",
+        "リキ"
+      ],
+      "kunyomi": [
+        "ちから"
+      ]
+    },
+    {
+      "id": "p09-take",
+      "kanji": "竹",
+      "kana": "たけ",
+      "romaji": "take",
+      "pt": "bambu",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "チク"
+      ],
+      "kunyomi": [
+        "たけ"
+      ]
+    },
+    {
+      "id": "p09-ichi",
+      "kana": "いち",
+      "romaji": "ichi",
+      "pt": "um (1)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "1️⃣"
+    },
+    {
+      "id": "p09-ni",
+      "kana": "に",
+      "romaji": "ni",
+      "pt": "dois (2)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "2️⃣"
+    },
+    {
+      "id": "p09-san",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "três (3)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "3️⃣"
+    },
+    {
+      "id": "p09-yon",
+      "kana": "よん",
+      "romaji": "yon",
+      "pt": "quatro (4)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "4️⃣"
+    },
+    {
+      "id": "p09-go",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "cinco (5)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "5️⃣"
+    },
+    {
+      "id": "p09-roku",
+      "kana": "ろく",
+      "romaji": "roku",
+      "pt": "seis (6)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "6️⃣"
+    },
+    {
+      "id": "p09-nana",
+      "kana": "なな",
+      "romaji": "nana",
+      "pt": "sete (7)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "7️⃣"
+    },
+    {
+      "id": "p09-hachi",
+      "kana": "はち",
+      "romaji": "hachi",
+      "pt": "oito (8)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "8️⃣"
+    },
+    {
+      "id": "p09-kyuu",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "nove (9)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "9️⃣"
+    },
+    {
+      "id": "p09-juu",
+      "kana": "じゅう",
+      "romaji": "juu",
+      "pt": "dez (10)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🔟"
+    },
+    {
+      "id": "p09-hyaku",
+      "kana": "ひゃく",
+      "romaji": "hyaku",
+      "pt": "cem (100)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "p09-sen",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "mil (1000)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "p09-man",
+      "kana": "まん",
+      "romaji": "man",
+      "pt": "dez mil",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "p09-hitotsu",
+      "kana": "ひとつ",
+      "romaji": "hitotsu",
+      "pt": "um (objeto)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "p09-futatsu",
+      "kana": "ふたつ",
+      "romaji": "futatsu",
+      "pt": "dois (objetos)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "✌️"
+    },
+    {
+      "id": "p09-mittsu",
+      "kana": "みっつ",
+      "romaji": "mittsu",
+      "pt": "três (objetos)",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🤟"
+    },
+    {
+      "id": "p09-hitori",
+      "kana": "ひとり",
+      "romaji": "hitori",
+      "pt": "uma pessoa",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "p09-futari",
+      "kana": "ふたり",
+      "romaji": "futari",
+      "pt": "duas pessoas",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "👫"
+    },
+    {
+      "id": "p09-kudasai",
+      "kana": "ください",
+      "romaji": "kudasai",
+      "pt": "me dê, por favor",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "id": "p09-zenbude",
+      "kana": "ぜんぶで",
+      "romaji": "zenbude",
+      "pt": "no total",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🧾"
+    },
+    {
+      "id": "p09-ikutsu",
+      "kana": "いくつ",
+      "romaji": "ikutsu",
+      "pt": "quantos",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "p09-nannin",
+      "kana": "なんにん",
+      "romaji": "nannin",
+      "pt": "quantas pessoas",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "p09-otsuri",
+      "kana": "おつり",
+      "romaji": "otsuri",
+      "pt": "troco",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "emoji": "🪙"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p09-frase-1",
+      "template": "りんごを{0}ください。",
+      "furigana": "りんごを{0}ください。",
+      "resposta": "みっつ",
+      "opcoes": [
+        "ふたつ",
+        "みっつ",
+        "ひとつ",
+        "ひとり"
+      ],
+      "leituras": {},
+      "pt": "Me dê três maçãs, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p09-mittsu"
+      ]
+    },
+    {
+      "id": "p09-frase-2",
+      "template": "みかんを{0}ください。",
+      "furigana": "みかんを{0}ください。",
+      "resposta": "ふたつ",
+      "opcoes": [
+        "ふたつ",
+        "ふたり",
+        "ひとつ",
+        "ひとり"
+      ],
+      "leituras": {},
+      "pt": "Me dê duas tangerinas, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p09-futatsu"
+      ]
+    },
+    {
+      "id": "p09-frase-3",
+      "template": "ぜんぶで{0}えんです。",
+      "furigana": "ぜんぶで{0}えんです。",
+      "resposta": "ひゃく",
+      "opcoes": [
+        "せん",
+        "まん",
+        "じゅう",
+        "ひゃく"
+      ],
+      "leituras": {},
+      "pt": "No total são 100 ienes.",
+      "nivel": "N5",
+      "usa": [
+        "p09-hyaku"
+      ]
+    },
+    {
+      "id": "p09-frase-4",
+      "template": "かぞくは{0}です。",
+      "furigana": "かぞくは{0}です。",
+      "resposta": "ふたり",
+      "opcoes": [
+        "ひとつ",
+        "ふたり",
+        "ひとり",
+        "ふたつ"
+      ],
+      "leituras": {},
+      "pt": "Minha família são duas pessoas.",
+      "nivel": "N5",
+      "usa": [
+        "p09-futari"
+      ]
+    },
+    {
+      "id": "p09-frase-5",
+      "template": "あれは{0}です。",
+      "furigana": "あれは{0}です。",
+      "resposta": "竹",
+      "opcoes": [
+        "に",
+        "竹",
+        "さん",
+        "いち"
+      ],
+      "leituras": {
+        "竹": "たけ"
+      },
+      "pt": "Aquilo é bambu.",
+      "nivel": "N5",
+      "usa": [
+        "p09-take"
+      ]
+    },
+    {
+      "id": "p09-frase-6",
+      "template": "すもうは{0}がいります。",
+      "furigana": "すもうは{0}がいります。",
+      "resposta": "力",
+      "opcoes": [
+        "に",
+        "力",
+        "さん",
+        "竹"
+      ],
+      "leituras": {
+        "力": "ちから",
+        "竹": "たけ"
+      },
+      "pt": "Sumô precisa de força.",
+      "nivel": "N5",
+      "usa": [
+        "p09-chikara"
+      ]
+    },
+    {
+      "id": "p09-frase-7",
+      "template": "たまごは{0}ありますか。",
+      "furigana": "たまごは{0}ありますか。",
+      "resposta": "いくつ",
+      "opcoes": [
+        "ぜんぶで",
+        "いくつ",
+        "ください",
+        "なんにん"
+      ],
+      "leituras": {},
+      "pt": "Quantos ovos tem?",
+      "nivel": "N5",
+      "usa": [
+        "p09-ikutsu"
+      ]
+    },
+    {
+      "id": "p09-frase-8",
+      "template": "これを{0}。",
+      "furigana": "これを{0}。",
+      "resposta": "ください",
+      "opcoes": [
+        "ます",
+        "か",
+        "ください",
+        "です"
+      ],
+      "leituras": {},
+      "pt": "Me dê isto, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p09-kudasai"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Hora de fazer compras: conte as frutas e pague o vendedor.",
+  "gramatica": {
+    "titulo": "Números e contadores",
+    "explicacao_pt": "Os números são いち、に、さん、よん、ご… e se juntam: じゅういち (11), にじゅう (20), ひゃく (100). Para contar coisas, o japonês usa contadores: ～つ para objetos em geral (ひとつ, ふたつ, みっつ), ～にん para pessoas (ひとり, ふたり, さんにん), ～えん para ienes. O número vem antes do verbo: りんごをみっつください.",
+    "exemplos": [
+      "p09-frase-1",
+      "p09-frase-2",
+      "p09-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/numbers-and-counters/"
+  }
+}

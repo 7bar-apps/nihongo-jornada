@@ -1,0 +1,47 @@
+id: n5-01-saudacoes
+titulo: Saudações
+tema: cumprimentos e pronomes
+cenario: vila
+prefixo: p01
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/personal-pronouns/
+cena: Você acaba de chegar a uma vila no Japão e todo mundo te cumprimenta.
+gramatica: Cumprimentos e pronomes | Comece pelas frases prontas: こんにちは (olá), ありがとう (obrigado), すみません (com licença). Para falar de pessoas, わたし é "eu" e serve para todo mundo; あなた é "você", mas os japoneses preferem chamar a pessoa pelo nome. かれ é "ele" e かのじょ é "ela".
+
+## Olá!
+こんにちは|こんにちは|olá / boa tarde|👋
+おはよう|おはよう|bom dia|🌅
+こんばんは|こんばんは|boa noite (ao chegar)|🌙
+さようなら|さようなら|tchau / adeus|👋
+またね|またね|até logo|🙌
+
+## Por favor e obrigado
+ありがとう|ありがとう|obrigado(a)|🙏
+すみません|すみません|com licença / desculpe|🙇
+どうぞ|どうぞ|por favor (oferecendo)|👉
+はい|はい|sim|⭕
+いいえ|いいえ|não|❌
+
+## Eu e você
+わたし|わたし|eu|🙋
+あなた|あなた|você|🫵
+かれ|かれ|ele|🙋‍♂️
+かのじょ|かのじょ|ela|🙋‍♀️
+みなさん|みなさん|todos (vocês)|👥
+
+## Prazer!
+はじめまして|はじめまして|muito prazer (1º encontro)|🤝
+よろしく|よろしく|prazer / conto com você|🙇
+おやすみ|おやすみ|boa noite (ao dormir)|😴
+いただきます|いただきます|bom apetite (antes de comer)|🍚
+ごちそうさま|ごちそうさま|obrigado pela comida|😋
+
+## frases
+{0}、せんせい。|おはよう|Bom dia, professor.
+じゃあ、{0}。|またね|Então, até logo.
+どうも{0}。|ありがとう|Muito obrigado.
+{0}、えきはどこですか。|すみません|Com licença, onde fica a estação?
+{0}はがくせいです。|わたし|Eu sou estudante.
+{0}もがくせいですか。|あなた|Você também é estudante?
+{0}、マリアです。|はじめまして|Muito prazer, sou a Maria.
+{0}、ママ。|おやすみ|Boa noite, mamãe.

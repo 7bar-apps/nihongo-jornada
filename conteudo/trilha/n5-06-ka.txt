@@ -1,0 +1,47 @@
+id: n5-06-ka
+titulo: Perguntas
+tema: か e interrogativos
+cenario: mercado
+prefixo: p06
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/question-words/
+cena: Um turista perdido na feira te enche de perguntas.
+gramatica: Perguntas com か | Para perguntar, basta pôr か no fim: がくせいですか (é estudante?). Não precisa de ponto de interrogação. As palavras de pergunta ficam no lugar da resposta: なんですか (o que é?), だれですか (quem é?), どこですか (onde é?), いつですか (quando é?), いくらですか (quanto custa?).
+
+## Perguntas
+目|め|olho|モク|め
+耳|みみ|orelha|ジ|みみ
+か|か|? (pergunta)|❓
+どこ|どこ|onde|📍
+いつ|いつ|quando|📅
+
+## Mais perguntas
+いくら|いくら|quanto custa|💴
+どう|どう|como|🤷
+どうして|どうして|por quê|🧐
+どんな|どんな|que tipo de|🔍
+なに|なに|o que|❓
+
+## Na feira
+りんご|りんご|maçã|🍎
+みかん|みかん|tangerina|🍊
+たまご|たまご|ovo|🥚
+さかな|さかな|peixe|🐟
+やさい|やさい|verdura|🥬
+
+## Respostas
+えん|えん|iene|💴
+そうです|そうです|é isso / sim|👍
+ちがいます|ちがいます|não é / está errado|🙅
+わかりません|わかりません|não sei / não entendo|🤷
+ほんとう|ほんとう|verdade|💯
+
+## frases
+がくせいです{0}。|か|Você é estudante?|も,の,は
+トイレは{0}ですか。|どこ|Onde fica o banheiro?
+これは{0}ですか。|いくら|Quanto custa isto?
+これは{0}ですか。|目|Isto é o olho?
+それは{0}ですか。|耳|Isso é a orelha?
+{0}はひゃくえんです。|りんご|A maçã custa 100 ienes.
+これはさかなですか。いいえ、{0}。|ちがいます|Isto é peixe? Não, não é.
+しけんは{0}ですか。|いつ|Quando é a prova?

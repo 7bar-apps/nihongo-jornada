@@ -1,0 +1,47 @@
+id: n5-02-desu
+titulo: Eu sou...
+tema: です
+cenario: vila
+prefixo: p02
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/desu/
+cena: Na escola de idiomas, cada aluno se apresenta para a turma.
+gramatica: A は B です | です fecha a frase de forma educada e quer dizer "é / sou / são": わたしはがくせいです (eu sou estudante). は marca o assunto e se lê "wa". Para negar, troque です por じゃありません: がくせいじゃありません (não sou estudante). A ordem é sempre: assunto + は + o que ele é + です.
+
+## Profissões
+がくせい|がくせい|estudante|🎒
+せんせい|せんせい|professor(a)|🧑‍🏫
+いしゃ|いしゃ|médico(a)|🩺
+かいしゃいん|かいしゃいん|funcionário de empresa|💼
+てんいん|てんいん|atendente de loja|🛍️
+
+## Países
+にほん|にほん|Japão|🗾
+ブラジル|ブラジル|Brasil|🇧🇷
+にほんじん|にほんじん|japonês (pessoa)|🧑
+ブラジルじん|ブラジルじん|brasileiro(a)|🙂
+くに|くに|país|🗺️
+
+## É e não é
+です|です|é / sou / são|✅
+じゃありません|じゃありません|não é / não sou|🚫
+ともだち|ともだち|amigo(a)|🤝
+ひと|ひと|pessoa|🧍
+こども|こども|criança|🧒
+
+## Nomes
+なまえ|なまえ|nome|🏷️
+さん|さん|sr. / sra. (depois do nome)|🙇
+おとこのひと|おとこのひと|homem|👨
+おんなのひと|おんなのひと|mulher|👩
+だれ|だれ|quem|❓
+
+## frases
+わたしは{0}です。|がくせい|Eu sou estudante.
+マリアさんは{0}です。|いしゃ|A Maria é médica.
+わたしは{0}じんです。|ブラジル|Sou brasileiro(a).
+たなかさんは{0}です。|にほんじん|O sr. Tanaka é japonês.
+ケンさんはがくせい{0}。|じゃありません|O Ken não é estudante.|です,ですか,じゃ
+エマさんは{0}です。|ともだち|A Ema é minha amiga.
+わたしの{0}はアナです。|なまえ|Meu nome é Ana.
+あのひとは{0}ですか。|だれ|Quem é aquela pessoa?

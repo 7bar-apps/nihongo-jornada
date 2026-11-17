@@ -1,0 +1,47 @@
+id: n5-07-koko
+titulo: Aqui e ali
+tema: ここ・そこ・あそこ
+cenario: cidade
+prefixo: p07
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/koko-soko-asoko-doko/
+cena: Você explora a cidade e precisa achar cada lugar.
+gramatica: ここ・そこ・あそこ | Igual a これ・それ・あれ, mas para lugares: ここ (aqui, perto de mim), そこ (aí, perto de você), あそこ (lá, longe dos dois), どこ (onde?). Para posições, use の + palavra de lugar: えきのまえ (na frente da estação), いえのうしろ (atrás da casa), つくえのうえ (em cima da mesa).
+
+## Aqui, aí, lá
+山|やま|montanha|サン|やま
+川|かわ|rio|セン|かわ
+ここ|ここ|aqui|👇
+そこ|そこ|aí|👉
+あそこ|あそこ|lá|👆
+
+## Lugares
+えき|えき|estação|🚉
+がっこう|がっこう|escola|🏫
+びょういん|びょういん|hospital|🏥
+ぎんこう|ぎんこう|banco|🏦
+こうえん|こうえん|parque|🌳
+
+## Posições
+まえ|まえ|frente|⬆️
+うしろ|うしろ|atrás|⬇️
+うえ|うえ|em cima|🔝
+した|した|embaixo|⏬
+なか|なか|dentro|📦
+
+## Mais posições
+となり|となり|ao lado|↔️
+みぎ|みぎ|direita|➡️
+ひだり|ひだり|esquerda|⬅️
+いえ|いえ|casa|🏠
+トイレ|トイレ|banheiro|🚻
+
+## frases
+{0}はえきです。|ここ|Aqui é a estação.
+トイレは{0}です。|あそこ|O banheiro é lá.
+がっこうは{0}のまえです。|えき|A escola fica em frente à estação.
+いぬはいえの{0}です。|うしろ|O cachorro está atrás da casa.
+あれは{0}です。|山|Aquilo é uma montanha.
+あそこは{0}です。|川|Lá é um rio.
+ぎんこうはびょういんの{0}です。|となり|O banco é ao lado do hospital.
+ペンはつくえの{0}です。|うえ|A caneta está em cima da mesa.

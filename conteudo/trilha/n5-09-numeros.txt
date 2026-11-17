@@ -1,0 +1,54 @@
+id: n5-09-numeros
+titulo: Números
+tema: números e contadores
+cenario: mercado
+prefixo: p09
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/numbers-and-counters/
+cena: Hora de fazer compras: conte as frutas e pague o vendedor.
+gramatica: Números e contadores | Os números são いち、に、さん、よん、ご… e se juntam: じゅういち (11), にじゅう (20), ひゃく (100). Para contar coisas, o japonês usa contadores: ～つ para objetos em geral (ひとつ, ふたつ, みっつ), ～にん para pessoas (ひとり, ふたり, さんにん), ～えん para ienes. O número vem antes do verbo: りんごをみっつください.
+
+## 1 a 5
+力|ちから|força|リョク,リキ|ちから
+竹|たけ|bambu|チク|たけ
+いち|いち|um (1)|1️⃣
+に|に|dois (2)|2️⃣
+さん|さん|três (3)|3️⃣
+
+## 4 a 10
+よん|よん|quatro (4)|4️⃣
+ご|ご|cinco (5)|5️⃣
+ろく|ろく|seis (6)|6️⃣
+なな|なな|sete (7)|7️⃣
+はち|はち|oito (8)|8️⃣
+
+## Números grandes
+きゅう|きゅう|nove (9)|9️⃣
+じゅう|じゅう|dez (10)|🔟
+ひゃく|ひゃく|cem (100)|💯
+せん|せん|mil (1000)|🔢
+まん|まん|dez mil|💰
+
+## Contando coisas
+ひとつ|ひとつ|um (objeto)|☝️
+ふたつ|ふたつ|dois (objetos)|✌️
+みっつ|みっつ|três (objetos)|🤟
+ひとり|ひとり|uma pessoa|🧍
+ふたり|ふたり|duas pessoas|👫
+
+## Comprando
+ください|ください|me dê, por favor|🤲
+ぜんぶで|ぜんぶで|no total|🧾
+いくつ|いくつ|quantos|🔢
+なんにん|なんにん|quantas pessoas|👥
+おつり|おつり|troco|🪙
+
+## frases
+りんごを{0}ください。|みっつ|Me dê três maçãs, por favor.
+みかんを{0}ください。|ふたつ|Me dê duas tangerinas, por favor.
+ぜんぶで{0}えんです。|ひゃく|No total são 100 ienes.
+かぞくは{0}です。|ふたり|Minha família são duas pessoas.
+あれは{0}です。|竹|Aquilo é bambu.
+すもうは{0}がいります。|力|Sumô precisa de força.
+たまごは{0}ありますか。|いくつ|Quantos ovos tem?
+これを{0}。|ください|Me dê isto, por favor.|です,ます,か

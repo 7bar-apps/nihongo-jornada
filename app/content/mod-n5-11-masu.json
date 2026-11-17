@@ -1,0 +1,472 @@
+{
+  "id": "n5-11-masu",
+  "licoes": [
+    {
+      "id": "n5-11-masu-1",
+      "titulo": "Comer e beber",
+      "vocab": [
+        "p11-ashi",
+        "p11-karada",
+        "p11-wo",
+        "p11-tabemasu",
+        "p11-nomimasu"
+      ],
+      "frases": [
+        "p11-frase-1",
+        "p11-frase-2",
+        "p11-frase-5",
+        "p11-frase-6"
+      ],
+      "kanji": [
+        "足",
+        "体"
+      ]
+    },
+    {
+      "id": "n5-11-masu-2",
+      "titulo": "Ver e ouvir",
+      "vocab": [
+        "p11-mimasu",
+        "p11-kikimasu",
+        "p11-yomimasu",
+        "p11-kakimasu",
+        "p11-hanashimasu"
+      ],
+      "frases": [
+        "p11-frase-3",
+        "p11-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-11-masu-3",
+      "titulo": "Fazer",
+      "vocab": [
+        "p11-shimasu",
+        "p11-kaimasu",
+        "p11-araimasu",
+        "p11-benkyoushimasu",
+        "p11-masen"
+      ],
+      "frases": [
+        "p11-frase-7",
+        "p11-frase-8"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-11-masu-4",
+      "titulo": "O dia",
+      "vocab": [
+        "p11-okimasu",
+        "p11-nemasu",
+        "p11-asagohan",
+        "p11-bangohan",
+        "p11-shinbun"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p11-ashi",
+      "kanji": "足",
+      "kana": "あし",
+      "romaji": "ashi",
+      "pt": "pé / perna",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし"
+      ]
+    },
+    {
+      "id": "p11-karada",
+      "kanji": "体",
+      "kana": "からだ",
+      "romaji": "karada",
+      "pt": "corpo",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "からだ"
+      ]
+    },
+    {
+      "id": "p11-wo",
+      "kana": "を",
+      "romaji": "wo",
+      "pt": "(marca o objeto)",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "p11-tabemasu",
+      "kana": "たべます",
+      "romaji": "tabemasu",
+      "pt": "comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p11-nomimasu",
+      "kana": "のみます",
+      "romaji": "nomimasu",
+      "pt": "beber",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🥤"
+    },
+    {
+      "id": "p11-mimasu",
+      "kana": "みます",
+      "romaji": "mimasu",
+      "pt": "ver / assistir",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "p11-kikimasu",
+      "kana": "ききます",
+      "romaji": "kikimasu",
+      "pt": "ouvir",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🎧"
+    },
+    {
+      "id": "p11-yomimasu",
+      "kana": "よみます",
+      "romaji": "yomimasu",
+      "pt": "ler",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "p11-kakimasu",
+      "kana": "かきます",
+      "romaji": "kakimasu",
+      "pt": "escrever",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "p11-hanashimasu",
+      "kana": "はなします",
+      "romaji": "hanashimasu",
+      "pt": "falar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p11-shimasu",
+      "kana": "します",
+      "romaji": "shimasu",
+      "pt": "fazer",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🛠️"
+    },
+    {
+      "id": "p11-kaimasu",
+      "kana": "かいます",
+      "romaji": "kaimasu",
+      "pt": "comprar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🛒"
+    },
+    {
+      "id": "p11-araimasu",
+      "kana": "あらいます",
+      "romaji": "araimasu",
+      "pt": "lavar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🧼"
+    },
+    {
+      "id": "p11-benkyoushimasu",
+      "kana": "べんきょうします",
+      "romaji": "benkyoushimasu",
+      "pt": "estudar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "p11-masen",
+      "kana": "ません",
+      "romaji": "masen",
+      "pt": "não (verbo negativo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p11-okimasu",
+      "kana": "おきます",
+      "romaji": "okimasu",
+      "pt": "acordar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "p11-nemasu",
+      "kana": "ねます",
+      "romaji": "nemasu",
+      "pt": "dormir",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "p11-asagohan",
+      "kana": "あさごはん",
+      "romaji": "asagohan",
+      "pt": "café da manhã",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "p11-bangohan",
+      "kana": "ばんごはん",
+      "romaji": "bangohan",
+      "pt": "jantar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "🍛"
+    },
+    {
+      "id": "p11-shinbun",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "pt": "jornal",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "emoji": "📰"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p11-frase-1",
+      "template": "パン{0}たべます。",
+      "furigana": "パン{0}たべます。",
+      "resposta": "を",
+      "opcoes": [
+        "も",
+        "に",
+        "を",
+        "は"
+      ],
+      "leituras": {},
+      "pt": "Como pão.",
+      "nivel": "N5",
+      "usa": [
+        "p11-wo"
+      ]
+    },
+    {
+      "id": "p11-frase-2",
+      "template": "おちゃを{0}。",
+      "furigana": "おちゃを{0}。",
+      "resposta": "のみます",
+      "opcoes": [
+        "のみます",
+        "を",
+        "足",
+        "体"
+      ],
+      "leituras": {
+        "足": "あし",
+        "体": "からだ"
+      },
+      "pt": "Bebo chá.",
+      "nivel": "N5",
+      "usa": [
+        "p11-nomimasu"
+      ]
+    },
+    {
+      "id": "p11-frase-3",
+      "template": "テレビを{0}。",
+      "furigana": "テレビを{0}。",
+      "resposta": "みます",
+      "opcoes": [
+        "はなします",
+        "かきます",
+        "よみます",
+        "みます"
+      ],
+      "leituras": {},
+      "pt": "Assisto televisão.",
+      "nivel": "N5",
+      "usa": [
+        "p11-mimasu"
+      ]
+    },
+    {
+      "id": "p11-frase-4",
+      "template": "おんがくを{0}。",
+      "furigana": "おんがくを{0}。",
+      "resposta": "ききます",
+      "opcoes": [
+        "はなします",
+        "よみます",
+        "かきます",
+        "ききます"
+      ],
+      "leituras": {},
+      "pt": "Ouço música.",
+      "nivel": "N5",
+      "usa": [
+        "p11-kikimasu"
+      ]
+    },
+    {
+      "id": "p11-frase-5",
+      "template": "{0}をあらいます。",
+      "furigana": "{0}をあらいます。",
+      "resposta": "足",
+      "opcoes": [
+        "足",
+        "を",
+        "たべます",
+        "体"
+      ],
+      "leituras": {
+        "足": "あし",
+        "体": "からだ"
+      },
+      "pt": "Lavo os pés.",
+      "nivel": "N5",
+      "usa": [
+        "p11-ashi"
+      ]
+    },
+    {
+      "id": "p11-frase-6",
+      "template": "まいにち{0}をうごかします。",
+      "furigana": "まいにち{0}をうごかします。",
+      "resposta": "体",
+      "opcoes": [
+        "たべます",
+        "のみます",
+        "体",
+        "足"
+      ],
+      "leituras": {
+        "体": "からだ",
+        "足": "あし"
+      },
+      "pt": "Movimento o corpo todo dia.",
+      "nivel": "N5",
+      "usa": [
+        "p11-karada"
+      ]
+    },
+    {
+      "id": "p11-frase-7",
+      "template": "にほんごを{0}。",
+      "furigana": "にほんごを{0}。",
+      "resposta": "べんきょうします",
+      "opcoes": [
+        "かいます",
+        "あらいます",
+        "べんきょうします",
+        "します"
+      ],
+      "leituras": {},
+      "pt": "Estudo japonês.",
+      "nivel": "N5",
+      "usa": [
+        "p11-benkyoushimasu"
+      ]
+    },
+    {
+      "id": "p11-frase-8",
+      "template": "さかなはたべ{0}。",
+      "furigana": "さかなはたべ{0}。",
+      "resposta": "ません",
+      "opcoes": [
+        "ます",
+        "です",
+        "ません",
+        "か"
+      ],
+      "leituras": {},
+      "pt": "Não como peixe.",
+      "nivel": "N5",
+      "usa": [
+        "p11-masen"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Um dia comum na vila: o que você faz de manhã até a noite?",
+  "gramatica": {
+    "titulo": "Verbos em ます + を",
+    "explicacao_pt": "O verbo fica sempre no fim. A forma ます é educada: たべます (como / vou comer). Negativa: ません (たべません). を marca o objeto, aquilo que recebe a ação: パンをたべます (como pão). を se lê \"o\".",
+    "exemplos": [
+      "p11-frase-1",
+      "p11-frase-2",
+      "p11-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/particle-wo/"
+  }
+}
