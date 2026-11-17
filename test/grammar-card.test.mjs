@@ -30,3 +30,18 @@ test('exemplo inexistente é ignorado', () => {
 test('sem gramática devolve string vazia', () => {
   assert.equal(grammarCardHtml(undefined, byId), '');
 });
+
+test('card com link do Tofugu (nova aba) e cena escapada', () => {
+  const g = { titulo: 'です', explicacao_pt: 'Explicação.', exemplos: [], link: 'https://www.tofugu.com/japanese-grammar/desu/' };
+  const html = grammarCardHtml(g, () => undefined, { cena: 'Você chega <à> escola.' });
+  assert.ok(html.includes('href="https://www.tofugu.com/japanese-grammar/desu/"'));
+  assert.ok(html.includes('target="_blank"'));
+  assert.ok(html.includes('rel="noopener"'));
+  assert.ok(html.includes('Saiba mais no Tofugu'));
+  assert.ok(html.includes('Você chega &lt;à&gt; escola.'));
+});
+
+test('card sem link não mostra o botão do Tofugu', () => {
+  const html = grammarCardHtml({ titulo: 't', explicacao_pt: 'e', exemplos: [] }, () => undefined);
+  assert.ok(!html.includes('gram-tofugu'));
+});

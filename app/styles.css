@@ -610,3 +610,6 @@ body[data-tela="sessao"] .lateral { display: none; }
 .doar-outro input { padding: 6px 8px; }
 .lateral-dir #sugestao textarea { min-height: 0; resize: vertical; margin-bottom: 4px; }
 .lateral-dir .lat-msg { margin: 2px 0 0; font-size: 0.78rem; }
+.gram-cena { font-style: italic; color: var(--muted); margin: 0 0 6px; }
+.gram-tofugu { display: inline-block; margin-top: 10px; font-weight: 700; color: #c8442f; text-decoration: none; }
+.gram-tofugu:hover { text-decoration: underline; }
