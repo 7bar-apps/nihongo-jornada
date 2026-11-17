@@ -28,7 +28,11 @@ async function main() {
     .map((k) => k.char)
     .filter(umCodepoint);
 
-  const chars = [...new Set([...kanjis, ...kana])];
+  // Toda letra kana usada nas palavras (inclui as pequenas ゃ っ e o ー), para escrever palavras.
+  const letras = readdirSync(dir).filter((n) => /^mod-.*.json$/.test(n))
+    .flatMap((n) => JSON.parse(readFileSync(join(dir, n), 'utf8')).vocab || [])
+    .flatMap((v) => [...(v.kana || '')]).filter((c) => /[ぁ-ヿ]/.test(c));
+  const chars = [...new Set([...kanjis, ...kana, ...letras])];
   // Mantém o que já foi baixado; só busca os que faltam.
   let saida;
   try { saida = JSON.parse(readFileSync(join(dir, 'strokes.json'), 'utf8')); } catch { saida = {}; }

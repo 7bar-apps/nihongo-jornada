@@ -64,6 +64,37 @@ const arroz = () => `
   <rect x="-24" y="-12" width="48" height="20" rx="3" class="d-agua"/>
   ${[-16, -6, 4, 14].map((dx) => `<path d="M${dx} 5 l-3 -10 M${dx} 5 v-12 M${dx} 5 l3 -10" class="d-broto"/>`).join('')}`;
 
+// ---------- peças da cidade (N4 em diante) ----------
+const predio = () => `
+  <rect x="-16" y="-62" width="32" height="63" class="d-predio"/>
+  <rect x="-16" y="-62" width="32" height="5" class="d-predio-topo"/>
+  ${[-52, -40, -28, -16].map((y) => [-10, 2].map((x) => `<rect x="${x}" y="${y}" width="8" height="7" class="d-janela"/>`).join('')).join('')}
+  <rect x="-5" y="-9" width="10" height="10" class="d-porta"/>`;
+
+const loja = () => `
+  <rect x="-22" y="-26" width="44" height="27" class="d-parede"/>
+  <path d="M-25 -26 h50 l-3 -7 h-44 Z" class="d-telhado"/>
+  <rect x="-18" y="-24" width="36" height="9" class="d-noren"/>
+  <path d="M-6 -24 v9 M6 -24 v9" class="d-noren-linha"/>
+  <rect x="-15" y="-13" width="12" height="13" class="d-vitrine"/>
+  <rect x="3" y="-13" width="12" height="13" class="d-shoji"/>
+  <rect x="-9" y="-38" width="18" height="6" rx="1" class="d-placa"/>`;
+
+const poste = () => `
+  <rect x="-1.5" y="-40" width="3" height="41" class="d-poste"/>
+  <path d="M0 -40 q8 0 9 6" class="d-poste-braco"/>
+  <ellipse cx="9" cy="-33" rx="4" ry="2.5" class="d-luz"/>
+  <rect x="-4" y="-1" width="8" height="3" class="d-poste"/>`;
+
+const estacao = () => `
+  <rect x="-30" y="-24" width="60" height="25" class="d-parede"/>
+  <path d="M-34 -24 h68 l-6 -10 h-56 Z" class="d-telhado"/>
+  <rect x="-24" y="-18" width="10" height="18" class="d-vitrine"/>
+  <rect x="-6" y="-18" width="12" height="18" class="d-porta"/>
+  <rect x="14" y="-18" width="10" height="18" class="d-vitrine"/>
+  <rect x="-14" y="-44" width="28" height="9" rx="2" class="d-placa-estacao"/>
+  <path d="M-8 -39.5 h16" class="d-placa-texto"/>`;
+
 // ---------- peças pequenas ----------
 const flor = (cls) => () => `
   ${[[0, 0], [9, -5], [-8, -6]].map(([x, y]) => `
@@ -74,7 +105,7 @@ const capim = () => `<path d="M-5 2 l-3 -9 M-1 2 v-11 M3 2 l3 -9 M7 2 l5 -6" cla
 const pedra = () => `<ellipse cx="0" cy="-3" rx="8" ry="5" class="d-pedra"/><ellipse cx="7" cy="-1" rx="5" ry="3" class="d-pedra-escura"/>`;
 
 const PECAS = {
-  minka, pagode, torii, lanterna, sakura, pinheiro, bambu, arroz,
+  minka, pagode, torii, lanterna, sakura, pinheiro, bambu, arroz, predio, loja, poste, estacao,
   'flor-rosa': flor('d-flor-rosa'), 'flor-amarela': flor('d-flor-amarela'), 'flor-branca': flor('d-flor-branca'),
   capim, pedra,
 };
@@ -84,8 +115,13 @@ const GRANDES = {
   arrozal: ['arroz', 'pinheiro', 'minka', 'bambu', 'arroz', 'sakura', 'lanterna'],
   mercado: ['minka', 'lanterna', 'minka', 'sakura', 'pagode', 'bambu'],
   estrada: ['pinheiro', 'sakura', 'lanterna', 'bambu', 'pinheiro', 'torii'],
-  cidade: ['pagode', 'minka', 'sakura', 'lanterna', 'minka', 'pinheiro'],
   dojo: ['torii', 'pagode', 'pinheiro', 'lanterna', 'sakura', 'bambu'],
+  // Jornada por nível (ver engine/cenarios.js): interior → cidade grande → …
+  interior: ['arroz', 'minka', 'torii', 'bambu', 'arroz', 'pinheiro', 'minka', 'sakura'],
+  cidade: ['predio', 'loja', 'poste', 'sakura', 'estacao', 'predio', 'poste', 'loja'],
+  tokyo: ['predio', 'predio', 'poste', 'estacao', 'predio', 'loja'],
+  osaka: ['loja', 'predio', 'pagode', 'poste', 'loja', 'predio'],
+  'interior-n1': ['minka', 'pagode', 'arroz', 'torii', 'pinheiro', 'bambu'],
 };
 const PEQUENAS = ['flor-rosa', 'capim', 'flor-amarela', 'pedra', 'flor-branca', 'capim'];
 
