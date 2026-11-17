@@ -128,6 +128,6 @@ export function montarModulo(texto) {
   }
   // JSON não guarda campos undefined; limpa para comparar em testes.
   const json = JSON.parse(JSON.stringify(modulo));
-  const curriculo = { id: meta.id, titulo: meta.titulo, tema: meta.tema || '', tipo: 'tronco', cenario: meta.cenario || 'estrada', arquivo: `mod-${meta.id}.json` };
+  const curriculo = { id: meta.id, titulo: meta.titulo, tema: meta.tema || '', tipo: 'tronco', cenario: meta.cenario || 'estrada', arquivo: `mod-${meta.id}.json`, ...(meta.cena ? { cena: meta.cena } : {}) };
   return { modulo: json, curriculo };
 }

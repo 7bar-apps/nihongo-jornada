@@ -36,6 +36,7 @@ export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
   const descricao = stop.tipo === 'desafio' ? 'Mistura tudo o que você viu neste módulo.'
     : stop.tipo === 'escrita' ? 'Treine escrever à mão os caracteres desta lição.'
     : stop.tipo === 'palavras' ? 'Pratique as palavras formadas com estas sílabas.'
+    : stop.indice === 0 && modulo.cena ? modulo.cena
     : stop.titulo;
   return {
     titulo: `${modulo.titulo} · ${rot}`,
