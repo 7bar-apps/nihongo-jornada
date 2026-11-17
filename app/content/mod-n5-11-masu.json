@@ -26,6 +26,8 @@
       "id": "n5-11-masu-2",
       "titulo": "Ver e ouvir",
       "vocab": [
+        "p11-mi",
+        "p11-ki",
         "p11-mimasu",
         "p11-kikimasu",
         "p11-yomimasu",
@@ -36,12 +38,17 @@
         "p11-frase-3",
         "p11-frase-4"
       ],
-      "kanji": []
+      "kanji": [
+        "見",
+        "聞"
+      ]
     },
     {
       "id": "n5-11-masu-3",
       "titulo": "Fazer",
       "vocab": [
+        "p11-yo",
+        "p11-ka",
         "p11-shimasu",
         "p11-kaimasu",
         "p11-araimasu",
@@ -52,12 +59,17 @@
         "p11-frase-7",
         "p11-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "読",
+        "書"
+      ]
     },
     {
       "id": "n5-11-masu-4",
       "titulo": "O dia",
       "vocab": [
+        "p11-hanashi",
+        "p11-i",
         "p11-okimasu",
         "p11-nemasu",
         "p11-asagohan",
@@ -65,7 +77,10 @@
         "p11-shinbun"
       ],
       "frases": [],
-      "kanji": []
+      "kanji": [
+        "話",
+        "言"
+      ]
     }
   ],
   "vocab": [
@@ -116,6 +131,7 @@
     },
     {
       "id": "p11-tabemasu",
+      "kanji": "食べます",
       "kana": "たべます",
       "romaji": "tabemasu",
       "pt": "comer",
@@ -127,6 +143,7 @@
     },
     {
       "id": "p11-nomimasu",
+      "kanji": "飲みます",
       "kana": "のみます",
       "romaji": "nomimasu",
       "pt": "beber",
@@ -137,7 +154,42 @@
       "emoji": "🥤"
     },
     {
+      "id": "p11-mi",
+      "kanji": "見",
+      "kana": "み",
+      "romaji": "mi",
+      "pt": "ver",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "み"
+      ]
+    },
+    {
+      "id": "p11-ki",
+      "kanji": "聞",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "ouvir",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ブン"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
       "id": "p11-mimasu",
+      "kanji": "見ます",
       "kana": "みます",
       "romaji": "mimasu",
       "pt": "ver / assistir",
@@ -149,6 +201,7 @@
     },
     {
       "id": "p11-kikimasu",
+      "kanji": "聞きます",
       "kana": "ききます",
       "romaji": "kikimasu",
       "pt": "ouvir",
@@ -160,6 +213,7 @@
     },
     {
       "id": "p11-yomimasu",
+      "kanji": "読みます",
       "kana": "よみます",
       "romaji": "yomimasu",
       "pt": "ler",
@@ -171,6 +225,7 @@
     },
     {
       "id": "p11-kakimasu",
+      "kanji": "書きます",
       "kana": "かきます",
       "romaji": "kakimasu",
       "pt": "escrever",
@@ -182,6 +237,7 @@
     },
     {
       "id": "p11-hanashimasu",
+      "kanji": "話します",
       "kana": "はなします",
       "romaji": "hanashimasu",
       "pt": "falar",
@@ -190,6 +246,40 @@
         "n5-11-masu"
       ],
       "emoji": "🗣️"
+    },
+    {
+      "id": "p11-yo",
+      "kanji": "読",
+      "kana": "よ",
+      "romaji": "yo",
+      "pt": "ler",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ドク"
+      ],
+      "kunyomi": [
+        "よ"
+      ]
+    },
+    {
+      "id": "p11-ka",
+      "kanji": "書",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "escrever",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "か"
+      ]
     },
     {
       "id": "p11-shimasu",
@@ -247,7 +337,44 @@
       "emoji": "🚫"
     },
     {
+      "id": "p11-hanashi",
+      "kanji": "話",
+      "kana": "はなし",
+      "romaji": "hanashi",
+      "pt": "conversa / falar",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな"
+      ]
+    },
+    {
+      "id": "p11-i",
+      "kanji": "言",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "dizer",
+      "nivel": "N5",
+      "tags": [
+        "n5-11-masu"
+      ],
+      "onyomi": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "い",
+        "こと"
+      ]
+    },
+    {
       "id": "p11-okimasu",
+      "kanji": "起きます",
       "kana": "おきます",
       "romaji": "okimasu",
       "pt": "acordar",
@@ -292,6 +419,7 @@
     },
     {
       "id": "p11-shinbun",
+      "kanji": "新聞",
       "kana": "しんぶん",
       "romaji": "shinbun",
       "pt": "jornal",
@@ -325,14 +453,15 @@
       "id": "p11-frase-2",
       "template": "おちゃを{0}。",
       "furigana": "おちゃを{0}。",
-      "resposta": "のみます",
+      "resposta": "飲みます",
       "opcoes": [
-        "のみます",
+        "飲みます",
         "を",
         "足",
         "体"
       ],
       "leituras": {
+        "飲みます": "のみます",
         "足": "あし",
         "体": "からだ"
       },
@@ -346,14 +475,19 @@
       "id": "p11-frase-3",
       "template": "テレビを{0}。",
       "furigana": "テレビを{0}。",
-      "resposta": "みます",
+      "resposta": "見ます",
       "opcoes": [
-        "はなします",
-        "かきます",
-        "よみます",
-        "みます"
+        "聞",
+        "聞きます",
+        "見ます",
+        "書きます"
       ],
-      "leituras": {},
+      "leituras": {
+        "聞": "き",
+        "聞きます": "ききます",
+        "見ます": "みます",
+        "書きます": "かきます"
+      },
       "pt": "Assisto televisão.",
       "nivel": "N5",
       "usa": [
@@ -364,14 +498,19 @@
       "id": "p11-frase-4",
       "template": "おんがくを{0}。",
       "furigana": "おんがくを{0}。",
-      "resposta": "ききます",
+      "resposta": "聞きます",
       "opcoes": [
-        "はなします",
-        "よみます",
-        "かきます",
-        "ききます"
+        "聞きます",
+        "見ます",
+        "書きます",
+        "読みます"
       ],
-      "leituras": {},
+      "leituras": {
+        "聞きます": "ききます",
+        "見ます": "みます",
+        "書きます": "かきます",
+        "読みます": "よみます"
+      },
       "pt": "Ouço música.",
       "nivel": "N5",
       "usa": [
@@ -384,12 +523,13 @@
       "furigana": "{0}をあらいます。",
       "resposta": "足",
       "opcoes": [
+        "食べます",
         "足",
-        "を",
-        "たべます",
-        "体"
+        "体",
+        "を"
       ],
       "leituras": {
+        "食べます": "たべます",
         "足": "あし",
         "体": "からだ"
       },
@@ -405,14 +545,15 @@
       "furigana": "まいにち{0}をうごかします。",
       "resposta": "体",
       "opcoes": [
-        "たべます",
-        "のみます",
         "体",
-        "足"
+        "飲みます",
+        "食べます",
+        "を"
       ],
       "leituras": {
         "体": "からだ",
-        "足": "あし"
+        "飲みます": "のみます",
+        "食べます": "たべます"
       },
       "pt": "Movimento o corpo todo dia.",
       "nivel": "N5",
@@ -426,10 +567,10 @@
       "furigana": "にほんごを{0}。",
       "resposta": "べんきょうします",
       "opcoes": [
+        "ません",
+        "します",
         "かいます",
-        "あらいます",
-        "べんきょうします",
-        "します"
+        "べんきょうします"
       ],
       "leituras": {},
       "pt": "Estudo japonês.",

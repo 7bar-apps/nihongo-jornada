@@ -69,6 +69,7 @@
   "vocab": [
     {
       "id": "p02-gakusei",
+      "kanji": "学生",
       "kana": "がくせい",
       "romaji": "gakusei",
       "pt": "estudante",
@@ -80,6 +81,7 @@
     },
     {
       "id": "p02-sensei",
+      "kanji": "先生",
       "kana": "せんせい",
       "romaji": "sensei",
       "pt": "professor(a)",
@@ -102,6 +104,7 @@
     },
     {
       "id": "p02-kaishain",
+      "kanji": "会社員",
       "kana": "かいしゃいん",
       "romaji": "kaishain",
       "pt": "funcionário de empresa",
@@ -113,6 +116,7 @@
     },
     {
       "id": "p02-tenin",
+      "kanji": "店員",
       "kana": "てんいん",
       "romaji": "tenin",
       "pt": "atendente de loja",
@@ -124,6 +128,7 @@
     },
     {
       "id": "p02-nihon",
+      "kanji": "日本",
       "kana": "にほん",
       "romaji": "nihon",
       "pt": "Japão",
@@ -146,6 +151,7 @@
     },
     {
       "id": "p02-nihonjin",
+      "kanji": "日本人",
       "kana": "にほんじん",
       "romaji": "nihonjin",
       "pt": "japonês (pessoa)",
@@ -157,6 +163,7 @@
     },
     {
       "id": "p02-burajirujin",
+      "kanji": "ブラジル人",
       "kana": "ブラジルじん",
       "romaji": "burajirujin",
       "pt": "brasileiro(a)",
@@ -168,6 +175,7 @@
     },
     {
       "id": "p02-kuni",
+      "kanji": "国",
       "kana": "くに",
       "romaji": "kuni",
       "pt": "país",
@@ -201,6 +209,7 @@
     },
     {
       "id": "p02-tomodachi",
+      "kanji": "友だち",
       "kana": "ともだち",
       "romaji": "tomodachi",
       "pt": "amigo(a)",
@@ -212,6 +221,7 @@
     },
     {
       "id": "p02-hito",
+      "kanji": "人",
       "kana": "ひと",
       "romaji": "hito",
       "pt": "pessoa",
@@ -223,6 +233,7 @@
     },
     {
       "id": "p02-kodomo",
+      "kanji": "子ども",
       "kana": "こども",
       "romaji": "kodomo",
       "pt": "criança",
@@ -234,6 +245,7 @@
     },
     {
       "id": "p02-namae",
+      "kanji": "名前",
       "kana": "なまえ",
       "romaji": "namae",
       "pt": "nome",
@@ -256,6 +268,7 @@
     },
     {
       "id": "p02-otokonohito",
+      "kanji": "男の人",
       "kana": "おとこのひと",
       "romaji": "otokonohito",
       "pt": "homem",
@@ -267,6 +280,7 @@
     },
     {
       "id": "p02-onnanohito",
+      "kanji": "女の人",
       "kana": "おんなのひと",
       "romaji": "onnanohito",
       "pt": "mulher",
@@ -293,14 +307,18 @@
       "id": "p02-frase-1",
       "template": "わたしは{0}です。",
       "furigana": "わたしは{0}です。",
-      "resposta": "がくせい",
+      "resposta": "学生",
       "opcoes": [
         "いしゃ",
-        "がくせい",
-        "てんいん",
-        "せんせい"
+        "学生",
+        "店員",
+        "先生"
       ],
-      "leituras": {},
+      "leituras": {
+        "学生": "がくせい",
+        "店員": "てんいん",
+        "先生": "せんせい"
+      },
       "pt": "Eu sou estudante.",
       "nivel": "N5",
       "usa": [
@@ -313,12 +331,16 @@
       "furigana": "マリアさんは{0}です。",
       "resposta": "いしゃ",
       "opcoes": [
-        "かいしゃいん",
-        "せんせい",
+        "会社員",
+        "先生",
         "いしゃ",
-        "てんいん"
+        "店員"
       ],
-      "leituras": {},
+      "leituras": {
+        "会社員": "かいしゃいん",
+        "先生": "せんせい",
+        "店員": "てんいん"
+      },
       "pt": "A Maria é médica.",
       "nivel": "N5",
       "usa": [
@@ -331,12 +353,16 @@
       "furigana": "わたしは{0}じんです。",
       "resposta": "ブラジル",
       "opcoes": [
-        "ブラジルじん",
+        "ブラジル人",
         "ブラジル",
-        "にほんじん",
-        "くに"
+        "日本人",
+        "国"
       ],
-      "leituras": {},
+      "leituras": {
+        "ブラジル人": "ブラジルじん",
+        "日本人": "にほんじん",
+        "国": "くに"
+      },
       "pt": "Sou brasileiro(a).",
       "nivel": "N5",
       "usa": [
@@ -347,14 +373,18 @@
       "id": "p02-frase-4",
       "template": "たなかさんは{0}です。",
       "furigana": "たなかさんは{0}です。",
-      "resposta": "にほんじん",
+      "resposta": "日本人",
       "opcoes": [
-        "にほん",
+        "日本",
         "ブラジル",
-        "くに",
-        "にほんじん"
+        "国",
+        "日本人"
       ],
-      "leituras": {},
+      "leituras": {
+        "日本": "にほん",
+        "国": "くに",
+        "日本人": "にほんじん"
+      },
       "pt": "O sr. Tanaka é japonês.",
       "nivel": "N5",
       "usa": [
@@ -383,14 +413,17 @@
       "id": "p02-frase-6",
       "template": "エマさんは{0}です。",
       "furigana": "エマさんは{0}です。",
-      "resposta": "ともだち",
+      "resposta": "友だち",
       "opcoes": [
         "じゃありません",
-        "ともだち",
+        "友だち",
         "です",
-        "こども"
+        "子ども"
       ],
-      "leituras": {},
+      "leituras": {
+        "友だち": "ともだち",
+        "子ども": "こども"
+      },
       "pt": "A Ema é minha amiga.",
       "nivel": "N5",
       "usa": [
@@ -401,14 +434,17 @@
       "id": "p02-frase-7",
       "template": "わたしの{0}はアナです。",
       "furigana": "わたしの{0}はアナです。",
-      "resposta": "なまえ",
+      "resposta": "名前",
       "opcoes": [
         "だれ",
-        "おとこのひと",
+        "男の人",
         "さん",
-        "なまえ"
+        "名前"
       ],
-      "leituras": {},
+      "leituras": {
+        "男の人": "おとこのひと",
+        "名前": "なまえ"
+      },
       "pt": "Meu nome é Ana.",
       "nivel": "N5",
       "usa": [
@@ -421,12 +457,16 @@
       "furigana": "あのひとは{0}ですか。",
       "resposta": "だれ",
       "opcoes": [
-        "おとこのひと",
+        "男の人",
         "だれ",
-        "おんなのひと",
-        "なまえ"
+        "女の人",
+        "名前"
       ],
-      "leituras": {},
+      "leituras": {
+        "男の人": "おとこのひと",
+        "女の人": "おんなのひと",
+        "名前": "なまえ"
+      },
       "pt": "Quem é aquela pessoa?",
       "nivel": "N5",
       "usa": [

@@ -102,6 +102,7 @@
     },
     {
       "id": "p20-tabetai",
+      "kanji": "食べたい",
       "kana": "たべたい",
       "romaji": "tabetai",
       "pt": "quero comer",
@@ -113,6 +114,7 @@
     },
     {
       "id": "p20-ikitai",
+      "kanji": "行きたい",
       "kana": "いきたい",
       "romaji": "ikitai",
       "pt": "quero ir",
@@ -146,6 +148,7 @@
     },
     {
       "id": "p20-sekai",
+      "kanji": "世界",
       "kana": "せかい",
       "romaji": "sekai",
       "pt": "mundo",
@@ -157,6 +160,7 @@
     },
     {
       "id": "p20-gaikoku",
+      "kanji": "外国",
       "kana": "がいこく",
       "romaji": "gaikoku",
       "pt": "exterior (outro país)",
@@ -256,6 +260,7 @@
     },
     {
       "id": "p20-aitai",
+      "kanji": "会いたい",
       "kana": "あいたい",
       "romaji": "aitai",
       "pt": "quero encontrar",
@@ -267,6 +272,7 @@
     },
     {
       "id": "p20-yasumitai",
+      "kanji": "休みたい",
       "kana": "やすみたい",
       "romaji": "yasumitai",
       "pt": "quero descansar",
@@ -278,6 +284,7 @@
     },
     {
       "id": "p20-mitai",
+      "kanji": "見たい",
       "kana": "みたい",
       "romaji": "mitai",
       "pt": "quero ver",
@@ -293,14 +300,16 @@
       "id": "p20-frase-1",
       "template": "すしを{0}です。",
       "furigana": "すしを{0}です。",
-      "resposta": "たべたい",
+      "resposta": "食べたい",
       "opcoes": [
         "たい",
-        "たべたい",
+        "食べたい",
         "たくない",
         "ほしい"
       ],
-      "leituras": {},
+      "leituras": {
+        "食べたい": "たべたい"
+      },
       "pt": "Quero comer sushi.",
       "nivel": "N5",
       "usa": [
@@ -311,14 +320,17 @@
       "id": "p20-frase-2",
       "template": "にほんへ{0}です。",
       "furigana": "にほんへ{0}です。",
-      "resposta": "いきたい",
+      "resposta": "行きたい",
       "opcoes": [
         "たくない",
-        "たべたい",
+        "食べたい",
         "たい",
-        "いきたい"
+        "行きたい"
       ],
-      "leituras": {},
+      "leituras": {
+        "食べたい": "たべたい",
+        "行きたい": "いきたい"
+      },
       "pt": "Quero ir ao Japão.",
       "nivel": "N5",
       "usa": [
@@ -419,10 +431,13 @@
       "opcoes": [
         "ゆめ",
         "ふじさん",
-        "せかい",
-        "がいこく"
+        "世界",
+        "外国"
       ],
-      "leituras": {},
+      "leituras": {
+        "世界": "せかい",
+        "外国": "がいこく"
+      },
       "pt": "Qual é o seu sonho para o futuro?",
       "nivel": "N5",
       "usa": [

@@ -10,23 +10,23 @@ gramatica: 〜てください | Para pedir que alguém faça algo, use a forma �
 
 ## Pedidos
 ください|ください|por favor (faça)|🙏
-みて|みて|olhe (forma て)|👀
-きいて|きいて|escute (forma て)|👂
-まって|まって|espere (forma て)|✋
-きて|きて|venha (forma て)|👋
+見て|みて|olhe (forma て)|👀
+聞いて|きいて|escute (forma て)|👂
+待って|まって|espere (forma て)|✋
+来て|きて|venha (forma て)|👋
 
 ## No dojo
 すわって|すわって|sente-se (forma て)|🪑
-たって|たって|levante-se (forma て)|🧍
-はいって|はいって|entre (forma て)|🚪
+立って|たって|levante-se (forma て)|🧍
+入って|はいって|entre (forma て)|🚪
 しずかにして|しずかにして|faça silêncio|🤫
 がんばって|がんばって|força! / esforce-se|💪
 
 ## Na aula
-よんで|よんで|leia (forma て)|📖
-かいて|かいて|escreva (forma て)|✍️
-いって|いって|diga (forma て)|🗣️
-おしえて|おしえて|ensine (forma て)|🧑‍🏫
+読んで|よんで|leia (forma て)|📖
+書いて|かいて|escreva (forma て)|✍️
+言って|いって|diga (forma て)|🗣️
+教えて|おしえて|ensine (forma て)|🧑‍🏫
 もういちど|もういちど|mais uma vez|🔁
 
 ## Gentileza
@@ -38,10 +38,10 @@ gramatica: 〜てください | Para pedir que alguém faça algo, use a forma �
 
 ## frases
 みて{0}。|ください|Olhe, por favor.|です,ます,か
-ちょっと{0}ください。|まって|Espere um pouco, por favor.
+ちょっと{0}ください。|待って|Espere um pouco, por favor.
 ここに{0}ください。|すわって|Sente-se aqui, por favor.
-もういちど{0}ください。|いって|Diga mais uma vez, por favor.
+もういちど{0}ください。|言って|Diga mais uma vez, por favor.
 {0}はなしてください。|ゆっくり|Fale devagar, por favor.
-なまえを{0}ください。|かいて|Escreva o nome, por favor.
-どうぞ{0}ください。|はいって|Entre, por favor.
-にほんごを{0}ください。|おしえて|Me ensine japonês, por favor.
+なまえを{0}ください。|書いて|Escreva o nome, por favor.
+どうぞ{0}ください。|入って|Entre, por favor.
+にほんごを{0}ください。|教えて|Me ensine japonês, por favor.

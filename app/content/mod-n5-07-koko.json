@@ -26,6 +26,8 @@
       "id": "n5-07-koko-2",
       "titulo": "Lugares",
       "vocab": [
+        "p07-kou",
+        "p07-soto",
         "p07-eki",
         "p07-gakkou",
         "p07-byouin",
@@ -35,38 +37,51 @@
       "frases": [
         "p07-frase-3"
       ],
-      "kanji": []
+      "kanji": [
+        "校",
+        "外"
+      ]
     },
     {
       "id": "n5-07-koko-3",
       "titulo": "Posições",
       "vocab": [
-        "p07-mae",
-        "p07-ushiro",
         "p07-ue",
         "p07-shita",
+        "p07-mae",
+        "p07-ushiro",
+        "p07-ue2",
+        "p07-shita2",
         "p07-naka"
       ],
       "frases": [
         "p07-frase-4",
         "p07-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "上",
+        "下"
+      ]
     },
     {
       "id": "n5-07-koko-4",
       "titulo": "Mais posições",
       "vocab": [
-        "p07-tonari",
         "p07-migi",
         "p07-hidari",
+        "p07-tonari",
+        "p07-migi2",
+        "p07-hidari2",
         "p07-ie",
         "p07-toire"
       ],
       "frases": [
         "p07-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "右",
+        "左"
+      ]
     }
   ],
   "vocab": [
@@ -138,7 +153,42 @@
       "emoji": "👆"
     },
     {
+      "id": "p07-kou",
+      "kanji": "校",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "escola",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "p07-soto",
+      "kanji": "外",
+      "kana": "そと",
+      "romaji": "soto",
+      "pt": "fora",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "ガイ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "そと",
+        "ほか"
+      ]
+    },
+    {
       "id": "p07-eki",
+      "kanji": "駅",
       "kana": "えき",
       "romaji": "eki",
       "pt": "estação",
@@ -150,6 +200,7 @@
     },
     {
       "id": "p07-gakkou",
+      "kanji": "学校",
       "kana": "がっこう",
       "romaji": "gakkou",
       "pt": "escola",
@@ -161,6 +212,7 @@
     },
     {
       "id": "p07-byouin",
+      "kanji": "病院",
       "kana": "びょういん",
       "romaji": "byouin",
       "pt": "hospital",
@@ -193,7 +245,46 @@
       "emoji": "🌳"
     },
     {
+      "id": "p07-ue",
+      "kanji": "上",
+      "kana": "うえ",
+      "romaji": "ue",
+      "pt": "em cima",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "うえ",
+        "あ"
+      ]
+    },
+    {
+      "id": "p07-shita",
+      "kanji": "下",
+      "kana": "した",
+      "romaji": "shita",
+      "pt": "embaixo",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "した",
+        "さ",
+        "くだ"
+      ]
+    },
+    {
       "id": "p07-mae",
+      "kanji": "前",
       "kana": "まえ",
       "romaji": "mae",
       "pt": "frente",
@@ -205,6 +296,7 @@
     },
     {
       "id": "p07-ushiro",
+      "kanji": "後ろ",
       "kana": "うしろ",
       "romaji": "ushiro",
       "pt": "atrás",
@@ -215,7 +307,7 @@
       "emoji": "⬇️"
     },
     {
-      "id": "p07-ue",
+      "id": "p07-ue2",
       "kana": "うえ",
       "romaji": "ue",
       "pt": "em cima",
@@ -226,7 +318,7 @@
       "emoji": "🔝"
     },
     {
-      "id": "p07-shita",
+      "id": "p07-shita2",
       "kana": "した",
       "romaji": "shita",
       "pt": "embaixo",
@@ -238,6 +330,7 @@
     },
     {
       "id": "p07-naka",
+      "kanji": "中",
       "kana": "なか",
       "romaji": "naka",
       "pt": "dentro",
@@ -246,6 +339,41 @@
         "n5-07-koko"
       ],
       "emoji": "📦"
+    },
+    {
+      "id": "p07-migi",
+      "kanji": "右",
+      "kana": "みぎ",
+      "romaji": "migi",
+      "pt": "direita",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "ウ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "みぎ"
+      ]
+    },
+    {
+      "id": "p07-hidari",
+      "kanji": "左",
+      "kana": "ひだり",
+      "romaji": "hidari",
+      "pt": "esquerda",
+      "nivel": "N5",
+      "tags": [
+        "n5-07-koko"
+      ],
+      "onyomi": [
+        "サ"
+      ],
+      "kunyomi": [
+        "ひだり"
+      ]
     },
     {
       "id": "p07-tonari",
@@ -259,7 +387,7 @@
       "emoji": "↔️"
     },
     {
-      "id": "p07-migi",
+      "id": "p07-migi2",
       "kana": "みぎ",
       "romaji": "migi",
       "pt": "direita",
@@ -270,7 +398,7 @@
       "emoji": "➡️"
     },
     {
-      "id": "p07-hidari",
+      "id": "p07-hidari2",
       "kana": "ひだり",
       "romaji": "hidari",
       "pt": "esquerda",
@@ -282,6 +410,7 @@
     },
     {
       "id": "p07-ie",
+      "kanji": "家",
       "kana": "いえ",
       "romaji": "ie",
       "pt": "casa",
@@ -349,14 +478,17 @@
       "id": "p07-frase-3",
       "template": "がっこうは{0}のまえです。",
       "furigana": "がっこうは{0}のまえです。",
-      "resposta": "えき",
+      "resposta": "駅",
       "opcoes": [
-        "がっこう",
         "こうえん",
-        "びょういん",
-        "えき"
+        "ぎんこう",
+        "駅",
+        "学校"
       ],
-      "leituras": {},
+      "leituras": {
+        "駅": "えき",
+        "学校": "がっこう"
+      },
       "pt": "A escola fica em frente à estação.",
       "nivel": "N5",
       "usa": [
@@ -367,14 +499,19 @@
       "id": "p07-frase-4",
       "template": "いぬはいえの{0}です。",
       "furigana": "いぬはいえの{0}です。",
-      "resposta": "うしろ",
+      "resposta": "後ろ",
       "opcoes": [
-        "まえ",
-        "うしろ",
-        "した",
-        "なか"
+        "下",
+        "後ろ",
+        "上",
+        "中"
       ],
-      "leituras": {},
+      "leituras": {
+        "下": "した",
+        "後ろ": "うしろ",
+        "上": "うえ",
+        "中": "なか"
+      },
       "pt": "O cachorro está atrás da casa.",
       "nivel": "N5",
       "usa": [
@@ -387,12 +524,13 @@
       "furigana": "あれは{0}です。",
       "resposta": "山",
       "opcoes": [
+        "川",
         "山",
-        "ここ",
-        "あそこ",
-        "そこ"
+        "そこ",
+        "あそこ"
       ],
       "leituras": {
+        "川": "かわ",
         "山": "やま"
       },
       "pt": "Aquilo é uma montanha.",
@@ -407,14 +545,14 @@
       "furigana": "あそこは{0}です。",
       "resposta": "川",
       "opcoes": [
+        "山",
+        "ここ",
         "川",
-        "そこ",
-        "あそこ",
-        "山"
+        "そこ"
       ],
       "leituras": {
-        "川": "かわ",
-        "山": "やま"
+        "山": "やま",
+        "川": "かわ"
       },
       "pt": "Lá é um rio.",
       "nivel": "N5",
@@ -428,12 +566,15 @@
       "furigana": "ぎんこうはびょういんの{0}です。",
       "resposta": "となり",
       "opcoes": [
-        "となり",
-        "ひだり",
+        "右",
         "トイレ",
-        "いえ"
+        "となり",
+        "左"
       ],
-      "leituras": {},
+      "leituras": {
+        "右": "みぎ",
+        "左": "ひだり"
+      },
       "pt": "O banco é ao lado do hospital.",
       "nivel": "N5",
       "usa": [
@@ -446,16 +587,20 @@
       "furigana": "ペンはつくえの{0}です。",
       "resposta": "うえ",
       "opcoes": [
-        "まえ",
-        "なか",
-        "うえ",
-        "うしろ"
+        "下",
+        "前",
+        "後ろ",
+        "うえ"
       ],
-      "leituras": {},
+      "leituras": {
+        "下": "した",
+        "前": "まえ",
+        "後ろ": "うしろ"
+      },
       "pt": "A caneta está em cima da mesa.",
       "nivel": "N5",
       "usa": [
-        "p07-ue"
+        "p07-ue2"
       ]
     }
   ],

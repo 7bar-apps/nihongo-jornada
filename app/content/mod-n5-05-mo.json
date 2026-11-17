@@ -26,6 +26,8 @@
       "id": "n5-05-mo-2",
       "titulo": "No dojo",
       "vocab": [
+        "p05-gaku",
+        "p05-sei",
         "p05-kendou",
         "p05-karate",
         "p05-sumou",
@@ -35,12 +37,17 @@
       "frases": [
         "p05-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "学",
+        "生"
+      ]
     },
     {
       "id": "n5-05-mo-3",
       "titulo": "Comida",
       "vocab": [
+        "p05-ta",
+        "p05-no",
         "p05-gohan",
         "p05-pan",
         "p05-mizu",
@@ -48,12 +55,17 @@
         "p05-sushi"
       ],
       "frases": [],
-      "kanji": []
+      "kanji": [
+        "食",
+        "飲"
+      ]
     },
     {
       "id": "n5-05-mo-4",
       "titulo": "Gostos",
       "vocab": [
+        "p05-hon",
+        "p05-hito",
         "p05-suki",
         "p05-kirai",
         "p05-sakkaa",
@@ -65,7 +77,10 @@
         "p05-frase-6",
         "p05-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "本",
+        "人"
+      ]
     }
   ],
   "vocab": [
@@ -117,6 +132,7 @@
     },
     {
       "id": "p05-atama",
+      "kanji": "頭",
       "kana": "あたま",
       "romaji": "atama",
       "pt": "cabeça",
@@ -128,6 +144,7 @@
     },
     {
       "id": "p05-kao",
+      "kanji": "顔",
       "kana": "かお",
       "romaji": "kao",
       "pt": "rosto",
@@ -136,6 +153,43 @@
         "n5-05-mo"
       ],
       "emoji": "🙂"
+    },
+    {
+      "id": "p05-gaku",
+      "kanji": "学",
+      "kana": "がく",
+      "romaji": "gaku",
+      "pt": "estudo",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな"
+      ]
+    },
+    {
+      "id": "p05-sei",
+      "kanji": "生",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "vida / nascer",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "い",
+        "う",
+        "なま"
+      ]
     },
     {
       "id": "p05-kendou",
@@ -193,6 +247,40 @@
       "emoji": "🧒"
     },
     {
+      "id": "p05-ta",
+      "kanji": "食",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た"
+      ]
+    },
+    {
+      "id": "p05-no",
+      "kanji": "飲",
+      "kana": "の",
+      "romaji": "no",
+      "pt": "beber",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
       "id": "p05-gohan",
       "kana": "ごはん",
       "romaji": "gohan",
@@ -216,6 +304,7 @@
     },
     {
       "id": "p05-mizu",
+      "kanji": "水",
       "kana": "みず",
       "romaji": "mizu",
       "pt": "água",
@@ -246,6 +335,41 @@
         "n5-05-mo"
       ],
       "emoji": "🍣"
+    },
+    {
+      "id": "p05-hon",
+      "kanji": "本",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "livro / origem",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ]
+    },
+    {
+      "id": "p05-hito",
+      "kanji": "人",
+      "kana": "ひと",
+      "romaji": "hito",
+      "pt": "pessoa",
+      "nivel": "N5",
+      "tags": [
+        "n5-05-mo"
+      ],
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ]
     },
     {
       "id": "p05-suki",
@@ -282,6 +406,7 @@
     },
     {
       "id": "p05-ongaku",
+      "kanji": "音楽",
       "kana": "おんがく",
       "romaji": "ongaku",
       "pt": "música",
@@ -293,6 +418,7 @@
     },
     {
       "id": "p05-eiga",
+      "kanji": "映画",
       "kana": "えいが",
       "romaji": "eiga",
       "pt": "filme",
@@ -346,12 +472,14 @@
       "furigana": "これは{0}です。",
       "resposta": "手",
       "opcoes": [
-        "かお",
-        "あたま",
+        "顔",
+        "頭",
         "も",
         "手"
       ],
       "leituras": {
+        "顔": "かお",
+        "頭": "あたま",
         "手": "て"
       },
       "pt": "Isto é a mão.",
@@ -366,12 +494,13 @@
       "furigana": "それは{0}です。",
       "resposta": "口",
       "opcoes": [
-        "かお",
+        "顔",
         "口",
         "も",
         "手"
       ],
       "leituras": {
+        "顔": "かお",
         "口": "くち",
         "手": "て"
       },
@@ -387,12 +516,16 @@
       "furigana": "わたしもすしが{0}です。",
       "resposta": "すき",
       "opcoes": [
-        "おんがく",
-        "すき",
-        "えいが",
-        "きらい"
+        "音楽",
+        "映画",
+        "本",
+        "すき"
       ],
-      "leituras": {},
+      "leituras": {
+        "音楽": "おんがく",
+        "映画": "えいが",
+        "本": "ほん"
+      },
       "pt": "Eu também gosto de sushi.",
       "nivel": "N5",
       "usa": [
@@ -405,12 +538,14 @@
       "furigana": "エマさんも{0}がすきです。",
       "resposta": "サッカー",
       "opcoes": [
-        "おんがく",
-        "すき",
+        "きらい",
         "サッカー",
-        "えいが"
+        "映画",
+        "すき"
       ],
-      "leituras": {},
+      "leituras": {
+        "映画": "えいが"
+      },
       "pt": "A Ema também gosta de futebol.",
       "nivel": "N5",
       "usa": [
@@ -423,12 +558,16 @@
       "furigana": "ごはんもパンも{0}です。",
       "resposta": "すき",
       "opcoes": [
+        "音楽",
+        "本",
         "すき",
-        "おんがく",
-        "きらい",
-        "えいが"
+        "映画"
       ],
-      "leituras": {},
+      "leituras": {
+        "音楽": "おんがく",
+        "本": "ほん",
+        "映画": "えいが"
+      },
       "pt": "Gosto tanto de arroz quanto de pão.",
       "nivel": "N5",
       "usa": [
@@ -441,12 +580,14 @@
       "furigana": "わたしも{0}じゃありません。",
       "resposta": "せんぱい",
       "opcoes": [
-        "こうはい",
         "けんどう",
-        "せんぱい",
-        "すもう"
+        "こうはい",
+        "学",
+        "せんぱい"
       ],
-      "leituras": {},
+      "leituras": {
+        "学": "がく"
+      },
       "pt": "Eu também não sou veterano.",
       "nivel": "N5",
       "usa": [

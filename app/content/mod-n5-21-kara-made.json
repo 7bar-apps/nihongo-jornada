@@ -135,6 +135,7 @@
     },
     {
       "id": "p21-shigoto",
+      "kanji": "仕事",
       "kana": "しごと",
       "romaji": "shigoto",
       "pt": "trabalho",
@@ -146,6 +147,7 @@
     },
     {
       "id": "p21-yasumi",
+      "kanji": "休み",
       "kana": "やすみ",
       "romaji": "yasumi",
       "pt": "folga / férias",
@@ -157,6 +159,7 @@
     },
     {
       "id": "p21-hiruyasumi",
+      "kanji": "昼休み",
       "kana": "ひるやすみ",
       "romaji": "hiruyasumi",
       "pt": "intervalo do almoço",
@@ -168,6 +171,7 @@
     },
     {
       "id": "p21-natsuyasumi",
+      "kanji": "夏休み",
       "kana": "なつやすみ",
       "romaji": "natsuyasumi",
       "pt": "férias de verão",
@@ -179,6 +183,7 @@
     },
     {
       "id": "p21-chikai",
+      "kanji": "近い",
       "kana": "ちかい",
       "romaji": "chikai",
       "pt": "perto",
@@ -190,6 +195,7 @@
     },
     {
       "id": "p21-tooi",
+      "kanji": "遠い",
       "kana": "とおい",
       "romaji": "tooi",
       "pt": "longe",
@@ -201,6 +207,7 @@
     },
     {
       "id": "p21-jikan",
+      "kanji": "時間",
       "kana": "じかん",
       "romaji": "jikan",
       "pt": "tempo / horas",
@@ -212,6 +219,7 @@
     },
     {
       "id": "p21-michi",
+      "kanji": "道",
       "kana": "みち",
       "romaji": "michi",
       "pt": "caminho / rua",
@@ -383,14 +391,18 @@
       "id": "p21-frase-6",
       "template": "えきはとても{0}です。",
       "furigana": "えきはとても{0}です。",
-      "resposta": "ちかい",
+      "resposta": "近い",
       "opcoes": [
-        "みち",
-        "じかん",
-        "ちかい",
+        "道",
+        "時間",
+        "近い",
         "くうこう"
       ],
-      "leituras": {},
+      "leituras": {
+        "道": "みち",
+        "時間": "じかん",
+        "近い": "ちかい"
+      },
       "pt": "A estação é bem perto.",
       "nivel": "N5",
       "usa": [
@@ -419,14 +431,18 @@
       "id": "p21-frase-8",
       "template": "{0}はなんがつからですか。",
       "furigana": "{0}はなんがつからですか。",
-      "resposta": "なつやすみ",
+      "resposta": "夏休み",
       "opcoes": [
         "じゅぎょう",
-        "ひるやすみ",
-        "しごと",
-        "なつやすみ"
+        "昼休み",
+        "仕事",
+        "夏休み"
       ],
-      "leituras": {},
+      "leituras": {
+        "昼休み": "ひるやすみ",
+        "仕事": "しごと",
+        "夏休み": "なつやすみ"
+      },
       "pt": "As férias de verão começam em que mês?",
       "nivel": "N5",
       "usa": [

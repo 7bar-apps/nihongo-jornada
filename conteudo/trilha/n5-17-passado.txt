@@ -23,14 +23,14 @@ gramatica: Passado educado | です vira でした: がくせいでした (era e
 にもつ|にもつ|bagagem|🎒
 
 ## O tempo
-てんき|てんき|tempo (clima)|🌤️
+天気|てんき|tempo (clima)|🌤️
 はれ|はれ|céu limpo|☀️
 くもり|くもり|nublado|☁️
 ゆき|ゆき|neve|❄️
-かぜ|かぜ|vento|🌬️
+風|かぜ|vento|🌬️
 
 ## Quando foi?
-せんげつ|せんげつ|mês passado|🗓️
+先月|せんげつ|mês passado|🗓️
 きょねん|きょねん|ano passado|📆
 ゆうべ|ゆうべ|ontem à noite|🌃
 さっき|さっき|agora há pouco|⏱️
@@ -44,4 +44,4 @@ gramatica: Passado educado | です vira でした: がくせいでした (era e
 しゅくだいをし{0}。|ませんでした|Não fiz a lição de casa.|ました,ます,でした
 {0}はさむかったです。|きょねん|O ano passado foi frio.
 {0}をかいました。|おみやげ|Comprei lembrancinhas.
-きのうの{0}はくもりでした。|てんき|O tempo ontem estava nublado.
+きのうの{0}はくもりでした。|天気|O tempo ontem estava nublado.

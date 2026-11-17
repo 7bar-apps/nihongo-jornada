@@ -10,9 +10,9 @@ gramatica: 〜ています | Forma て + います indica ação em andamento: �
 
 ## O que você faz?
 います|います|(ação em andamento)|🔄
-はたらいて|はたらいて|trabalhando (forma て)|💼
-たべて|たべて|comendo (forma て)|🍽️
-のんで|のんで|bebendo (forma て)|🥤
+働いて|はたらいて|trabalhando (forma て)|💼
+食べて|たべて|comendo (forma て)|🍽️
+飲んで|のんで|bebendo (forma て)|🥤
 して|して|fazendo (forma て)|🛠️
 
 ## Profissões
@@ -33,12 +33,12 @@ gramatica: 〜ています | Forma て + います indica ação em andamento: �
 しって|しって|sabendo / conhecendo (forma て)|🧠
 すんで|すんで|morando (forma て)|🏠
 けっこんして|けっこんして|casado (forma て)|💍
-もって|もって|tendo / segurando (forma て)|👜
+持って|もって|tendo / segurando (forma て)|👜
 ふって|ふって|caindo (chuva/neve, forma て)|🌧️
 
 ## frases
-いま、ごはんを{0}います。|たべて|Agora estou comendo.
-ちちはびょういんで{0}います。|はたらいて|Meu pai trabalha no hospital.
+いま、ごはんを{0}います。|食べて|Agora estou comendo.
+ちちはびょういんで{0}います。|働いて|Meu pai trabalha no hospital.
 あねは{0}です。|かんごし|Minha irmã mais velha é enfermeira.
 おじは{0}です。|けいさつかん|Meu tio é policial.
 とうきょうに{0}います。|すんで|Moro em Tóquio.

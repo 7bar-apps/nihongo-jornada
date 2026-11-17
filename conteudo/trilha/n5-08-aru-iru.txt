@@ -16,6 +16,8 @@ gramatica: あります e います | Os dois dizem "tem / existe / está". あ�
 に|に|em (lugar)|📍
 
 ## No campo
+木|き|árvore|モク,ボク|き
+花|はな|flor|カ|はな
 き|き|árvore|🌳
 はな|はな|flor|🌸
 とり|とり|pássaro|🐦
@@ -23,6 +25,8 @@ gramatica: あります e います | Os dois dizem "tem / existe / está". あ�
 むし|むし|inseto|🐛
 
 ## Em casa
+中|なか|dentro / meio|チュウ|なか
+前|まえ|frente / antes|ゼン|まえ
 へや|へや|quarto|🛏️
 まど|まど|janela|🪟
 ドア|ドア|porta|🚪
@@ -30,6 +34,8 @@ gramatica: あります e います | Os dois dizem "tem / existe / está". あ�
 ベッド|ベッド|cama|🛌
 
 ## Quem está?
+後|うしろ|atrás / depois|ゴ,コウ|うしろ,あと
+出|で|sair|シュツ|で,だ
 だれか|だれか|alguém|🧍
 なにか|なにか|alguma coisa|❔
 ありません|ありません|não tem (coisas)|🚫

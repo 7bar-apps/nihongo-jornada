@@ -80,6 +80,7 @@
     },
     {
       "id": "p18-mite",
+      "kanji": "見て",
       "kana": "みて",
       "romaji": "mite",
       "pt": "olhe (forma て)",
@@ -91,6 +92,7 @@
     },
     {
       "id": "p18-kiite",
+      "kanji": "聞いて",
       "kana": "きいて",
       "romaji": "kiite",
       "pt": "escute (forma て)",
@@ -102,6 +104,7 @@
     },
     {
       "id": "p18-matte",
+      "kanji": "待って",
       "kana": "まって",
       "romaji": "matte",
       "pt": "espere (forma て)",
@@ -113,6 +116,7 @@
     },
     {
       "id": "p18-kite",
+      "kanji": "来て",
       "kana": "きて",
       "romaji": "kite",
       "pt": "venha (forma て)",
@@ -135,6 +139,7 @@
     },
     {
       "id": "p18-tatte",
+      "kanji": "立って",
       "kana": "たって",
       "romaji": "tatte",
       "pt": "levante-se (forma て)",
@@ -146,6 +151,7 @@
     },
     {
       "id": "p18-haitte",
+      "kanji": "入って",
       "kana": "はいって",
       "romaji": "haitte",
       "pt": "entre (forma て)",
@@ -179,6 +185,7 @@
     },
     {
       "id": "p18-yonde",
+      "kanji": "読んで",
       "kana": "よんで",
       "romaji": "yonde",
       "pt": "leia (forma て)",
@@ -190,6 +197,7 @@
     },
     {
       "id": "p18-kaite",
+      "kanji": "書いて",
       "kana": "かいて",
       "romaji": "kaite",
       "pt": "escreva (forma て)",
@@ -201,6 +209,7 @@
     },
     {
       "id": "p18-itte",
+      "kanji": "言って",
       "kana": "いって",
       "romaji": "itte",
       "pt": "diga (forma て)",
@@ -212,6 +221,7 @@
     },
     {
       "id": "p18-oshiete",
+      "kanji": "教えて",
       "kana": "おしえて",
       "romaji": "oshiete",
       "pt": "ensine (forma て)",
@@ -311,14 +321,18 @@
       "id": "p18-frase-2",
       "template": "ちょっと{0}ください。",
       "furigana": "ちょっと{0}ください。",
-      "resposta": "まって",
+      "resposta": "待って",
       "opcoes": [
-        "きいて",
-        "きて",
-        "まって",
+        "聞いて",
+        "来て",
+        "待って",
         "ください"
       ],
-      "leituras": {},
+      "leituras": {
+        "聞いて": "きいて",
+        "来て": "きて",
+        "待って": "まって"
+      },
       "pt": "Espere um pouco, por favor.",
       "nivel": "N5",
       "usa": [
@@ -333,10 +347,12 @@
       "opcoes": [
         "がんばって",
         "すわって",
-        "はいって",
+        "入って",
         "しずかにして"
       ],
-      "leituras": {},
+      "leituras": {
+        "入って": "はいって"
+      },
       "pt": "Sente-se aqui, por favor.",
       "nivel": "N5",
       "usa": [
@@ -347,14 +363,18 @@
       "id": "p18-frase-4",
       "template": "もういちど{0}ください。",
       "furigana": "もういちど{0}ください。",
-      "resposta": "いって",
+      "resposta": "言って",
       "opcoes": [
-        "かいて",
+        "書いて",
         "もういちど",
-        "おしえて",
-        "いって"
+        "教えて",
+        "言って"
       ],
-      "leituras": {},
+      "leituras": {
+        "書いて": "かいて",
+        "教えて": "おしえて",
+        "言って": "いって"
+      },
       "pt": "Diga mais uma vez, por favor.",
       "nivel": "N5",
       "usa": [
@@ -383,14 +403,18 @@
       "id": "p18-frase-6",
       "template": "なまえを{0}ください。",
       "furigana": "なまえを{0}ください。",
-      "resposta": "かいて",
+      "resposta": "書いて",
       "opcoes": [
-        "かいて",
-        "おしえて",
+        "書いて",
+        "教えて",
         "もういちど",
-        "よんで"
+        "読んで"
       ],
-      "leituras": {},
+      "leituras": {
+        "書いて": "かいて",
+        "教えて": "おしえて",
+        "読んで": "よんで"
+      },
       "pt": "Escreva o nome, por favor.",
       "nivel": "N5",
       "usa": [
@@ -401,14 +425,17 @@
       "id": "p18-frase-7",
       "template": "どうぞ{0}ください。",
       "furigana": "どうぞ{0}ください。",
-      "resposta": "はいって",
+      "resposta": "入って",
       "opcoes": [
-        "はいって",
-        "たって",
+        "入って",
+        "立って",
         "しずかにして",
         "すわって"
       ],
-      "leituras": {},
+      "leituras": {
+        "入って": "はいって",
+        "立って": "たって"
+      },
       "pt": "Entre, por favor.",
       "nivel": "N5",
       "usa": [
@@ -419,14 +446,18 @@
       "id": "p18-frase-8",
       "template": "にほんごを{0}ください。",
       "furigana": "にほんごを{0}ください。",
-      "resposta": "おしえて",
+      "resposta": "教えて",
       "opcoes": [
-        "おしえて",
-        "いって",
+        "教えて",
+        "言って",
         "もういちど",
-        "よんで"
+        "読んで"
       ],
-      "leituras": {},
+      "leituras": {
+        "教えて": "おしえて",
+        "言って": "いって",
+        "読んで": "よんで"
+      },
       "pt": "Me ensine japonês, por favor.",
       "nivel": "N5",
       "usa": [

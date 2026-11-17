@@ -5,6 +5,7 @@
       "id": "n5-14-to-1",
       "titulo": "E, com",
       "vocab": [
+        "p14-mai",
         "p14-kokoro",
         "p14-to",
         "p14-matsuri",
@@ -17,6 +18,7 @@
         "p14-frase-5"
       ],
       "kanji": [
+        "毎",
         "心"
       ]
     },
@@ -24,6 +26,8 @@
       "id": "n5-14-to-2",
       "titulo": "No festival",
       "vocab": [
+        "p14-tomo",
+        "p14-hai",
         "p14-odorimasu",
         "p14-utaimasu",
         "p14-aimasu",
@@ -35,12 +39,17 @@
         "p14-frase-6",
         "p14-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "友",
+        "入"
+      ]
     },
     {
       "id": "n5-14-to-3",
       "titulo": "Pessoas",
       "vocab": [
+        "p14-saki",
+        "p14-ta",
         "p14-kareshi",
         "p14-kanojo",
         "p14-kurasumeeto",
@@ -50,12 +59,16 @@
       "frases": [
         "p14-frase-4"
       ],
-      "kanji": []
+      "kanji": [
+        "先",
+        "立"
+      ]
     },
     {
       "id": "n5-14-to-4",
       "titulo": "Comidas de festa",
       "vocab": [
+        "p14-ten",
         "p14-yakisoba",
         "p14-takoyaki",
         "p14-wataame",
@@ -65,10 +78,27 @@
       "frases": [
         "p14-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "天"
+      ]
     }
   ],
   "vocab": [
+    {
+      "id": "p14-mai",
+      "kanji": "毎",
+      "kana": "まい",
+      "romaji": "mai",
+      "pt": "cada",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": []
+    },
     {
       "id": "p14-kokoro",
       "kanji": "心",
@@ -131,6 +161,41 @@
       "emoji": "👘"
     },
     {
+      "id": "p14-tomo",
+      "kanji": "友",
+      "kana": "とも",
+      "romaji": "tomo",
+      "pt": "amigo",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [
+        "とも"
+      ]
+    },
+    {
+      "id": "p14-hai",
+      "kanji": "入",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "entrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "い",
+        "はい"
+      ]
+    },
+    {
       "id": "p14-odorimasu",
       "kana": "おどります",
       "romaji": "odorimasu",
@@ -176,6 +241,7 @@
     },
     {
       "id": "p14-tanoshii",
+      "kanji": "楽しい",
       "kana": "たのしい",
       "romaji": "tanoshii",
       "pt": "divertido",
@@ -184,6 +250,40 @@
         "n5-14-to"
       ],
       "emoji": "😄"
+    },
+    {
+      "id": "p14-saki",
+      "kanji": "先",
+      "kana": "さき",
+      "romaji": "saki",
+      "pt": "antes / ponta",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき"
+      ]
+    },
+    {
+      "id": "p14-ta",
+      "kanji": "立",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "ficar de pé",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "リツ"
+      ],
+      "kunyomi": [
+        "た"
+      ]
     },
     {
       "id": "p14-kareshi",
@@ -239,6 +339,23 @@
         "n5-14-to"
       ],
       "emoji": "👥"
+    },
+    {
+      "id": "p14-ten",
+      "kanji": "天",
+      "kana": "てん",
+      "romaji": "ten",
+      "pt": "céu",
+      "nivel": "N5",
+      "tags": [
+        "n5-14-to"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "あま"
+      ]
     },
     {
       "id": "p14-yakisoba",
@@ -322,12 +439,13 @@
       "resposta": "まつり",
       "opcoes": [
         "心",
+        "毎",
         "はなび",
-        "ゆかた",
         "まつり"
       ],
       "leituras": {
-        "心": "こころ"
+        "心": "こころ",
+        "毎": "まい"
       },
       "pt": "Vou ao festival com um amigo.",
       "nivel": "N5",
@@ -341,12 +459,15 @@
       "furigana": "みんなと{0}。",
       "resposta": "おどります",
       "opcoes": [
-        "おどります",
-        "とります",
-        "あいます",
-        "うたいます"
+        "楽しい",
+        "友",
+        "うたいます",
+        "おどります"
       ],
-      "leituras": {},
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
       "pt": "Danço com todo mundo.",
       "nivel": "N5",
       "usa": [
@@ -359,12 +480,15 @@
       "furigana": "{0}とはなびをみます。",
       "resposta": "かのじょ",
       "opcoes": [
+        "先",
+        "立",
         "かのじょ",
-        "クラスメート",
-        "となりのひと",
         "みんな"
       ],
-      "leituras": {},
+      "leituras": {
+        "先": "さき",
+        "立": "た"
+      },
       "pt": "Vejo os fogos com a namorada.",
       "nivel": "N5",
       "usa": [
@@ -377,13 +501,14 @@
       "furigana": "{0}をこめてつくります。",
       "resposta": "心",
       "opcoes": [
+        "と",
         "心",
-        "はなび",
-        "まつり",
-        "と"
+        "ゆかた",
+        "毎"
       ],
       "leituras": {
-        "心": "こころ"
+        "心": "こころ",
+        "毎": "まい"
       },
       "pt": "Faço com todo o coração.",
       "nivel": "N5",
@@ -395,14 +520,17 @@
       "id": "p14-frase-6",
       "template": "まつりはとても{0}です。",
       "furigana": "まつりはとても{0}です。",
-      "resposta": "たのしい",
+      "resposta": "楽しい",
       "opcoes": [
-        "うたいます",
-        "たのしい",
         "とります",
-        "おどります"
+        "楽しい",
+        "おどります",
+        "友"
       ],
-      "leituras": {},
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
       "pt": "O festival é muito divertido.",
       "nivel": "N5",
       "usa": [
@@ -415,12 +543,14 @@
       "furigana": "{0}とたこやきをかいます。",
       "resposta": "やきそば",
       "opcoes": [
-        "ジュース",
         "やきそば",
-        "わたあめ",
-        "たこやき"
+        "かきごおり",
+        "天",
+        "ジュース"
       ],
-      "leituras": {},
+      "leituras": {
+        "天": "てん"
+      },
       "pt": "Compro yakisoba e takoyaki.",
       "nivel": "N5",
       "usa": [
@@ -434,11 +564,14 @@
       "resposta": "あいます",
       "opcoes": [
         "あいます",
-        "うたいます",
+        "楽しい",
         "おどります",
-        "たのしい"
+        "友"
       ],
-      "leituras": {},
+      "leituras": {
+        "楽しい": "たのしい",
+        "友": "とも"
+      },
       "pt": "Encontro um colega na estação.",
       "nivel": "N5",
       "usa": [

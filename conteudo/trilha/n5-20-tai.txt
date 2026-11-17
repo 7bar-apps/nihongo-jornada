@@ -12,14 +12,14 @@ gramatica: 〜たい = "quero (fazer)" | Tire o ます do verbo e ponha たい: 
 たい|たい|querer (fazer)|🤩
 ほしい|ほしい|querer (uma coisa)|🎁
 たくない|たくない|não querer (fazer)|🙅
-たべたい|たべたい|quero comer|😋
-いきたい|いきたい|quero ir|🧭
+食べたい|たべたい|quero comer|😋
+行きたい|いきたい|quero ir|🧭
 
 ## Sonhos
 しょうらい|しょうらい|futuro|🔮
 ゆめ|ゆめ|sonho|💭
-せかい|せかい|mundo|🌍
-がいこく|がいこく|exterior (outro país)|✈️
+世界|せかい|mundo|🌍
+外国|がいこく|exterior (outro país)|✈️
 ふじさん|ふじさん|monte Fuji|🗻
 
 ## Coisas que quero
@@ -32,13 +32,13 @@ gramatica: 〜たい = "quero (fazer)" | Tire o ます do verbo e ponha たい: 
 ## Fazer
 のぼります|のぼります|subir / escalar|🧗
 ならいます|ならいます|aprender (com alguém)|🎓
-あいたい|あいたい|quero encontrar|🫂
-やすみたい|やすみたい|quero descansar|😌
-みたい|みたい|quero ver|👀
+会いたい|あいたい|quero encontrar|🫂
+休みたい|やすみたい|quero descansar|😌
+見たい|みたい|quero ver|👀
 
 ## frases
-すしを{0}です。|たべたい|Quero comer sushi.
-にほんへ{0}です。|いきたい|Quero ir ao Japão.
+すしを{0}です。|食べたい|Quero comer sushi.
+にほんへ{0}です。|行きたい|Quero ir ao Japão.
 あたらしい{0}がほしいです。|くつ|Quero sapatos novos.
 ふじさんに{0}たいです。|のぼり|Quero subir o monte Fuji.|のぼって,のぼる,のぼります
 きょうはべんきょうし{0}です。|たくない|Hoje não quero estudar.|たい,ほしい,ません

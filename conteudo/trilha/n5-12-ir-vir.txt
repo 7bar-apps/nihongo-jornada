@@ -11,35 +11,41 @@ gramatica: いきます・きます・かえります + へ/に | Três verbos d
 ## Ir e vir
 田|た|arrozal|デン|た
 空|そら|céu|クウ|そら,から
-いきます|いきます|ir|🚶
-きます|きます|vir|👋
+行きます|いきます|ir|🚶
+来ます|きます|vir|👋
 かえります|かえります|voltar (para casa)|🏠
 
 ## Para onde?
+行|い|ir|コウ,ギョウ|い
+来|く|vir|ライ|く,き
 へ|へ|para (destino)|➡️
 うみ|うみ|mar|🌊
-まち|まち|cidade|🏙️
-むら|むら|vila / aldeia|🏘️
-みせ|みせ|loja|🏪
+町|まち|cidade|🏙️
+村|むら|vila / aldeia|🏘️
+店|みせ|loja|🏪
 
 ## Transportes
+東|ひがし|leste|トウ|ひがし
+西|にし|oeste|セイ,サイ|にし
 バス|バス|ônibus|🚌
-でんしゃ|でんしゃ|trem|🚃
-じてんしゃ|じてんしゃ|bicicleta|🚲
+電車|でんしゃ|trem|🚃
+自転車|じてんしゃ|bicicleta|🚲
 ひこうき|ひこうき|avião|✈️
 あるいて|あるいて|a pé|🚶
 
 ## Quando vou?
-らいしゅう|らいしゅう|semana que vem|📆
-せんしゅう|せんしゅう|semana passada|🗓️
-こんしゅう|こんしゅう|esta semana|📅
-ひとりで|ひとりで|sozinho|🧍
+南|みなみ|sul|ナン|みなみ
+北|きた|norte|ホク|きた
+来週|らいしゅう|semana que vem|📆
+先週|せんしゅう|semana passada|🗓️
+今週|こんしゅう|esta semana|📅
+一人で|ひとりで|sozinho|🧍
 いっしょに|いっしょに|juntos|👫
 
 ## frases
 がっこう{0}いきます。|へ|Vou para a escola.|を,も,の
-あした、うみへ{0}。|いきます|Amanhã vou ao mar.
-ともだちがうちへ{0}。|きます|Um amigo vem para minha casa.
+あした、うみへ{0}。|行きます|Amanhã vou ao mar.
+ともだちがうちへ{0}。|来ます|Um amigo vem para minha casa.
 よじにうちへ{0}。|かえります|Volto para casa às quatro.
 {0}はきれいです。|田|O arrozal é bonito.
 {0}があおいです。|空|O céu está azul.

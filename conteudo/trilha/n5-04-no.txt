@@ -16,32 +16,38 @@ gramatica: A の B | の liga dois substantivos, como o "de" em português, mas 
 あなたの|あなたの|seu / sua|🫵
 
 ## Família
-かぞく|かぞく|família|👨‍👩‍👧
-おかあさん|おかあさん|mãe|👩
-おとうさん|おとうさん|pai|👨
-おにいさん|おにいさん|irmão mais velho|👦
-おねえさん|おねえさん|irmã mais velha|👧
+父|ちち|pai|フ|ちち
+母|はは|mãe|ボ|はは
+家族|かぞく|família|👨‍👩‍👧
+お母さん|おかあさん|mãe|👩
+お父さん|おとうさん|pai|👨
+お兄さん|おにいさん|irmão mais velho|👦
+お姉さん|おねえさん|irmã mais velha|👧
 
 ## Mais família
-いもうと|いもうと|irmã mais nova|👧
-おとうと|おとうと|irmão mais novo|👦
+男|おとこ|homem|ダン,ナン|おとこ
+女|おんな|mulher|ジョ,ニョ|おんな
+妹|いもうと|irmã mais nova|👧
+弟|おとうと|irmão mais novo|👦
 おばあさん|おばあさん|avó|👵
 おじいさん|おじいさん|avô|👴
 いぬ|いぬ|cachorro|🐕
 
 ## Línguas e coisas
-にほんご|にほんご|língua japonesa|🗣️
-えいご|えいご|inglês|🔤
+子|こ|criança / filho|シ,ス|こ
+語|ご|língua / palavra|ゴ|かた
+日本語|にほんご|língua japonesa|🗣️
+英語|えいご|inglês|🔤
 ことば|ことば|palavra / língua|💬
-しゃしん|しゃしん|foto|📷
+写真|しゃしん|foto|📷
 ねこ|ねこ|gato|🐈
 
 ## frases
 これはわたしの{0}です。|車|Este é o meu carro.
 あなたの{0}はなんですか。|名|Qual é o seu nome?
 これはせんせい{0}ほんです。|の|Este é o livro do professor.|は,も,か
-{0}のかばんです。|おかあさん|É a bolsa da mamãe.
-{0}の車（くるま）です。|おとうさん|É o carro do papai.
-それは{0}のねこです。|いもうと|Esse é o gato da minha irmã mais nova.
-これは{0}のほんです。|にほんご|Este é um livro de japonês.
-{0}のしゃしんです。|かぞく|É uma foto da família.
+{0}のかばんです。|お母さん|É a bolsa da mamãe.
+{0}の車（くるま）です。|お父さん|É o carro do papai.
+それは{0}のねこです。|妹|Esse é o gato da minha irmã mais nova.
+これは{0}のほんです。|日本語|Este é um livro de japonês.
+{0}のしゃしんです。|家族|É uma foto da família.
