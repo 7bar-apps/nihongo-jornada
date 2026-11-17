@@ -120,7 +120,7 @@ export function mountMap(container, _params, deps) {
     const acima = tronco.filter((n) => n.y < f.y1).sort((a, b) => b.y - a.y)[0];
     const y = abaixo && acima ? Math.round((abaixo.y - r(abaixo) + acima.y + r(acima)) / 2) : f.y1;
     return `<g class="marco-nivel" transform="translate(${mapa.width / 2} ${y})">
-      <rect x="-112" y="-11" width="224" height="22" rx="11" class="marco-fundo"/>
+      <rect x="-56" y="-11" width="112" height="22" rx="11" class="marco-fundo"/>
       <text x="0" y="4" text-anchor="middle" class="marco-texto">⛩ ${escapeHtml(ROTULO_NIVEL[f.nivel])}</text>
     </g>`;
   }).join('');
