@@ -204,7 +204,8 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
     const parK = paresChallenge(novosK.length >= 3 ? novosK : [...novosK, ...resto.filter(ehKana)], rng);
     if (parK) extras.push(parK);
     if (pode('escrever')) extras.push(...shuffle(novosK, rng).slice(0, 2).map((it) => escreverChallenge(it, strokes, rng)).filter(Boolean));
-    const ws = palavras.filter(valido);
+    // Só palavras já ensinadas (com card): nunca pedir o significado do que não foi visto.
+    const ws = palavras.filter(valido).filter((it) => state.cards[it.id]);
     if (ws.length) {
       const poolW = [...ws, ...pool.filter((o) => !ehKana(o))];
       extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, pode('pt-jp') && rng() < 0.5 ? 'pt-jp' : 'jp-pt', rng, nOp)).filter(Boolean));

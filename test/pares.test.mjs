@@ -26,11 +26,11 @@ test('menos de 3 itens não forma pares', () => {
   assert.equal(paresChallenge([k('a', 'あ', 'a'), k('i', 'い', 'i')], rng), null);
 });
 
-test('lição de kana mistura pares, palavras e reconhecimento', () => {
+test('lição de kana (palavras já ensinadas) mistura pares, palavras e reconhecimento', () => {
   const novos = [k('ka', 'か', 'ka'), k('ki', 'き', 'ki'), k('ku', 'く', 'ku'), k('ke', 'け', 'ke'), k('ko', 'こ', 'ko')];
   const revisao = [k('a', 'あ', 'a'), k('i', 'い', 'i'), k('u', 'う', 'u')];
   const palavras = [w('kao', 'かお', 'rosto', '😊'), w('aki', 'あき', 'outono', '🍂'), w('ie', 'いえ', 'casa', '🏠'), w('koe', 'こえ', 'voz', '🗣️')];
-  const ds = buildStopSession({ novos, revisao, frases: [], palavras }, emptyProgress(), 0, { kanaLicao: true, length: 16, rng: Math.random });
+  const ds = buildStopSession({ novos, revisao, frases: [], palavras }, { ...emptyProgress(), cards: Object.fromEntries(palavras.map((p) => [p.id, { box: 1, dueAt: 0 }])) }, 0, { kanaLicao: true, length: 16, rng: Math.random });
   const tipos = new Set(ds.map((d) => d.kind));
   assert.ok(tipos.has('pares'), 'tem pares');
   assert.ok(ds.some((d) => d.kind === 'mcq' && (d.lado === 'jp-pt' || d.lado === 'pt-jp')), 'tem palavras');
