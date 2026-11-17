@@ -26,7 +26,7 @@ gramatica: 〜てください | Para pedir que alguém faça algo, use a forma �
 読んで|よんで|leia (forma て)|📖
 書いて|かいて|escreva (forma て)|✍️
 言って|いって|diga (forma て)|🗣️
-教えて|おしえて|ensine (forma て)|🧑‍🏫
+教えて|おしえて|ensine (forma て)|👨‍🏫
 もういちど|もういちど|mais uma vez|🔁
 
 ## Gentileza

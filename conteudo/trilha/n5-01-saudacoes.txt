@@ -24,7 +24,7 @@ gramatica: Cumprimentos e pronomes | Comece pelas frases prontas: こんにち�
 
 ## Eu e você
 わたし|わたし|eu|🙋
-あなた|あなた|você|🫵
+あなた|あなた|você|👉
 かれ|かれ|ele|🙋‍♂️
 かのじょ|かのじょ|ela|🙋‍♀️
 みなさん|みなさん|todos (vocês)|👥

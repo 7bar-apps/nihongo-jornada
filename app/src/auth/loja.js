@@ -1,11 +1,13 @@
 // Loja: catálogo (leitura pública), inventário (só o seu), compra e equipar
 // pelas funções do banco — o navegador nunca grava saldo nem posse direto.
 import { getSupabase } from './supabase.js';
+import { emojiSeguro } from '../ui/emoji-seguro.js';
 
 export async function carregarCatalogo() {
   const { data, error } = await getSupabase().from('itens').select('id, nome, slot, icone, moeda, preco, ordem').order('ordem');
   if (error) { console.warn('catálogo:', error.message); return []; }
-  return data || [];
+  // Ícones novos demais viram quadrado no Windows 10: troca por equivalentes.
+  return (data || []).map((it) => ({ ...it, icone: emojiSeguro(it.icone) }));
 }
 
 export async function carregarInventario(userId) {
@@ -42,13 +44,20 @@ export async function comprarReais(itemId) {
 
 export async function pedidosPendentes(userId) {
   const desde = new Date(Date.now() - 2 * 3600 * 1000).toISOString();
-  const { data } = await getSupabase().from('pedidos').select('id, item_id, status').eq('user_id', userId).eq('status', 'pendente').gte('criado_em', desde);
+  const { data } = await getSupabase().from('pedidos').select('id, item_id, tipo, status').eq('user_id', userId).eq('status', 'pendente').gte('criado_em', desde);
   return data || [];
 }
 
 // Doação (qualquer pessoa): devolve a URL do checkout do Mercado Pago.
 export async function doar(centavos) {
   const { data, error } = await getSupabase().functions.invoke('criar-pagamento', { body: { doacao: centavos, origem: location.origin } });
+  if (error || !data || !data.url) return { ok: false, erro: (data && data.erro) || (error && error.message) || 'erro' };
+  return { ok: true, url: data.url };
+}
+
+// Premium (passe mensal/anual): devolve a URL do checkout do Mercado Pago.
+export async function assinarPremium(plano) {
+  const { data, error } = await getSupabase().functions.invoke('criar-pagamento', { body: { premium: plano, origem: location.origin } });
   if (error || !data || !data.url) return { ok: false, erro: (data && data.erro) || (error && error.message) || 'erro' };
   return { ok: true, url: data.url };
 }

@@ -10,14 +10,14 @@ gramatica: A は B です | です fecha a frase de forma educada e quer dizer "
 
 ## Profissões
 学生|がくせい|estudante|🎒
-先生|せんせい|professor(a)|🧑‍🏫
+先生|せんせい|professor(a)|👨‍🏫
 いしゃ|いしゃ|médico(a)|🩺
 会社員|かいしゃいん|funcionário de empresa|💼
 店員|てんいん|atendente de loja|🛍️
 
 ## Países
 日本|にほん|Japão|🗾
-ブラジル|ブラジル|Brasil|🇧🇷
+ブラジル|ブラジル|Brasil|🌎
 日本人|にほんじん|japonês (pessoa)|🧑
 ブラジル人|ブラジルじん|brasileiro(a)|🙂
 国|くに|país|🗺️

@@ -7,6 +7,8 @@ import { PASS_PCT } from '../progress.js';
 // - concluiu a parada agora pela primeira vez → 'conclusao'
 // - refez uma parada já concluída com nota de aprovação → 'revisao'
 export function pedidoRecompensa({ stop, pct, jaConcluida, concluida }) {
+  // Treino dos erros: cada treino aprovado vale como revisão (limite diário no servidor).
+  if (stop.id === 'treino') return pct >= PASS_PCT ? { tipo: 'revisao', ref: 'treino', pct } : null;
   if (!concluida) return null;
   if (!jaConcluida) return { tipo: 'conclusao', ref: stop.id, pct };
   if (pct >= PASS_PCT) return { tipo: 'revisao', ref: stop.id, pct };
@@ -17,7 +19,7 @@ export function pedidoRecompensa({ stop, pct, jaConcluida, concluida }) {
 export function textoGanho(res) {
   if (!res) return '';
   const partes = [];
-  if (res.ganhoMon > 0) partes.push(`+${res.ganhoMon} Mon`);
+  if (res.ganhoMon > 0) partes.push(`+${res.ganhoMon} Mon${res.premium ? ' (×2 Premium)' : ''}`);
   if (res.ganhoKoban > 0) partes.push(`+${res.ganhoKoban} Koban`);
   return partes.join(' · ');
 }
