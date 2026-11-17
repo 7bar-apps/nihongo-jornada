@@ -1,0 +1,49 @@
+id: n4-12-sou
+titulo: Parece que...
+tema: そう (aparência)
+cenario: mercado
+prefixo: q12
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/adjective-sou/
+cena: Na feira, tudo PARECE gostoso. Será que é mesmo?
+gramatica: そう = "parece" | Pelo que se vê. Adjetivo い: tire o い e ponha そう (おいしい → おいしそう). Adjetivo な: きれいそう. Verbo sem ます: 雨が降りそう (parece que vai chover). Exceção: いい → よさそう. Ela vira adjetivo な: おいしそうなケーキ.
+
+## Aparência
+暗|くらい|escuro|アン|くら
+強|つよい|forte|キョウ|つよ
+様子|ようす|aparência / situação
+姿|すがた|figura / vulto
+髪|かみ|cabelo|💇
+背|せ|altura (de pessoa)
+
+## Aparência (2)
+弱|よわい|fraco|ジャク|よわ
+重|おもい|pesado|ジュウ|おも,かさ
+肌|はだ|pele
+表情|ひょうじょう|expressão facial
+服装|ふくそう|traje
+化粧|けしょう|maquiagem
+
+## Aparência (3)
+軽|かるい|leve|ケイ|かる
+多|おおい|muito|タ|おお
+形|かたち|forma|🔷
+印象|いんしょう|impressão
+若い|わかい|jovem
+太い|ふとい|grosso / gordo
+
+## Descrições
+少|すこし|pouco|ショウ|すく,すこ
+広|ひろい|amplo|コウ|ひろ
+細い|ほそい|fino / magro
+柔らかい|やわらかい|macio
+硬い|かたい|duro
+綺麗|きれい|bonito / limpo
+
+## frases
+このケーキはおいし{0}です。|そう|Este bolo parece gostoso.|い,くて,かった
+雨（あめ）が降（ふ）り{0}です。|そう|Parece que vai chover.|ます,たい,ません
+この映画（えいが）はおもしろ{0}ですね。|そう|Este filme parece interessante, né?|い,くて,かった
+あの人（ひと）は元気（げんき）{0}です。|そう|Aquela pessoa parece animada.|な,だ,に
+この本（ほん）はよさ{0}です。|そう|Este livro parece bom.|い,くて,かった
+{0}なりんごですね。|おいしそう|Que maçã com cara de gostosa!|おいしい,おいしく,おいしかった

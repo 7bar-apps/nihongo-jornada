@@ -1,0 +1,518 @@
+{
+  "id": "n4-07-tara",
+  "licoes": [
+    {
+      "id": "n4-07-tara-1",
+      "titulo": "Na loja",
+      "vocab": [
+        "q07-ugoku",
+        "q07-hataraku",
+        "q07-uriba",
+        "q07-nedan",
+        "q07-shinamono",
+        "q07-otsuri"
+      ],
+      "frases": [
+        "q07-frase-1",
+        "q07-frase-5"
+      ],
+      "kanji": [
+        "動",
+        "働"
+      ]
+    },
+    {
+      "id": "n4-07-tara-2",
+      "titulo": "Na loja (2)",
+      "vocab": [
+        "q07-isogu",
+        "q07-tomaru",
+        "q07-saifu",
+        "q07-fukuro",
+        "q07-hako",
+        "q07-reji"
+      ],
+      "frases": [
+        "q07-frase-2",
+        "q07-frase-6"
+      ],
+      "kanji": [
+        "急",
+        "止"
+      ]
+    },
+    {
+      "id": "n4-07-tara-3",
+      "titulo": "Na loja (3)",
+      "vocab": [
+        "q07-hashiru",
+        "q07-aruku",
+        "q07-kaado",
+        "q07-genkin",
+        "q07-kimono",
+        "q07-shitagi"
+      ],
+      "frases": [
+        "q07-frase-3"
+      ],
+      "kanji": [
+        "走",
+        "歩"
+      ]
+    },
+    {
+      "id": "n4-07-tara-4",
+      "titulo": "Roupas e acessórios",
+      "vocab": [
+        "q07-tsuku",
+        "q07-okiru",
+        "q07-tebukuro",
+        "q07-yubiwa",
+        "q07-udedokei",
+        "q07-megane"
+      ],
+      "frases": [
+        "q07-frase-4"
+      ],
+      "kanji": [
+        "着",
+        "起"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q07-ugoku",
+      "kanji": "動",
+      "kana": "うごく",
+      "romaji": "ugoku",
+      "pt": "mover",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "うご"
+      ]
+    },
+    {
+      "id": "q07-hataraku",
+      "kanji": "働",
+      "kana": "はたらく",
+      "romaji": "hataraku",
+      "pt": "trabalhar",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "はたら"
+      ]
+    },
+    {
+      "id": "q07-uriba",
+      "kanji": "売り場",
+      "kana": "うりば",
+      "romaji": "uriba",
+      "pt": "seção da loja",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ]
+    },
+    {
+      "id": "q07-nedan",
+      "kanji": "値段",
+      "kana": "ねだん",
+      "romaji": "nedan",
+      "pt": "preço",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "q07-shinamono",
+      "kanji": "品物",
+      "kana": "しなもの",
+      "romaji": "shinamono",
+      "pt": "mercadoria",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ]
+    },
+    {
+      "id": "q07-otsuri",
+      "kanji": "お釣り",
+      "kana": "おつり",
+      "romaji": "otsuri",
+      "pt": "troco",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ]
+    },
+    {
+      "id": "q07-isogu",
+      "kanji": "急",
+      "kana": "いそぐ",
+      "romaji": "isogu",
+      "pt": "urgente / pressa",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "いそ"
+      ]
+    },
+    {
+      "id": "q07-tomaru",
+      "kanji": "止",
+      "kana": "とまる",
+      "romaji": "tomaru",
+      "pt": "parar",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "q07-saifu",
+      "kanji": "財布",
+      "kana": "さいふ",
+      "romaji": "saifu",
+      "pt": "carteira",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "👛"
+    },
+    {
+      "id": "q07-fukuro",
+      "kanji": "袋",
+      "kana": "ふくろ",
+      "romaji": "fukuro",
+      "pt": "sacola",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "id": "q07-hako",
+      "kanji": "箱",
+      "kana": "はこ",
+      "romaji": "hako",
+      "pt": "caixa",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "q07-reji",
+      "kana": "レジ",
+      "romaji": "reji",
+      "pt": "caixa (registradora)",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ]
+    },
+    {
+      "id": "q07-hashiru",
+      "kanji": "走",
+      "kana": "はしる",
+      "romaji": "hashiru",
+      "pt": "correr",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はし"
+      ]
+    },
+    {
+      "id": "q07-aruku",
+      "kanji": "歩",
+      "kana": "あるく",
+      "romaji": "aruku",
+      "pt": "andar",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "ホ",
+        "ブ"
+      ],
+      "kunyomi": [
+        "ある"
+      ]
+    },
+    {
+      "id": "q07-kaado",
+      "kana": "カード",
+      "romaji": "kaado",
+      "pt": "cartão",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "💳"
+    },
+    {
+      "id": "q07-genkin",
+      "kanji": "現金",
+      "kana": "げんきん",
+      "romaji": "genkin",
+      "pt": "dinheiro vivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "💵"
+    },
+    {
+      "id": "q07-kimono",
+      "kanji": "着物",
+      "kana": "きもの",
+      "romaji": "kimono",
+      "pt": "quimono",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "👘"
+    },
+    {
+      "id": "q07-shitagi",
+      "kanji": "下着",
+      "kana": "したぎ",
+      "romaji": "shitagi",
+      "pt": "roupa íntima",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ]
+    },
+    {
+      "id": "q07-tsuku",
+      "kanji": "着",
+      "kana": "つく",
+      "romaji": "tsuku",
+      "pt": "chegar / vestir",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "チャク"
+      ],
+      "kunyomi": [
+        "き",
+        "つ"
+      ]
+    },
+    {
+      "id": "q07-okiru",
+      "kanji": "起",
+      "kana": "おきる",
+      "romaji": "okiru",
+      "pt": "levantar / acordar",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "お"
+      ]
+    },
+    {
+      "id": "q07-tebukuro",
+      "kanji": "手袋",
+      "kana": "てぶくろ",
+      "romaji": "tebukuro",
+      "pt": "luvas",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "🧤"
+    },
+    {
+      "id": "q07-yubiwa",
+      "kanji": "指輪",
+      "kana": "ゆびわ",
+      "romaji": "yubiwa",
+      "pt": "anel",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "💍"
+    },
+    {
+      "id": "q07-udedokei",
+      "kanji": "腕時計",
+      "kana": "うでどけい",
+      "romaji": "udedokei",
+      "pt": "relógio de pulso",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "⌚"
+    },
+    {
+      "id": "q07-megane",
+      "kanji": "眼鏡",
+      "kana": "めがね",
+      "romaji": "megane",
+      "pt": "óculos",
+      "nivel": "N4",
+      "tags": [
+        "n4-07-tara"
+      ],
+      "emoji": "👓"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q07-frase-1",
+      "template": "安かっ{0}、買います。",
+      "furigana": "安（やす）かっ{0}、買（か）います。",
+      "resposta": "たら",
+      "opcoes": [
+        "て",
+        "たり",
+        "た",
+        "たら"
+      ],
+      "leituras": {},
+      "pt": "Se estiver barato, compro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q07-frase-2",
+      "template": "家に帰っ{0}、電話します。",
+      "furigana": "家（いえ）に帰（かえ）っ{0}、電話（でんわ）します。",
+      "resposta": "たら",
+      "opcoes": [
+        "て",
+        "たら",
+        "たり",
+        "た"
+      ],
+      "leituras": {},
+      "pt": "Quando chegar em casa, ligo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q07-frase-3",
+      "template": "靴を買う{0}、あの店がいいよ。",
+      "furigana": "靴（くつ）を買（か）う{0}、あの店（みせ）がいいよ。",
+      "resposta": "なら",
+      "opcoes": [
+        "たら",
+        "から",
+        "なら",
+        "ば"
+      ],
+      "leituras": {},
+      "pt": "Se é para comprar sapatos, aquela loja é boa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q07-frase-4",
+      "template": "お金があっ{0}、車を買いたい。",
+      "furigana": "お金（かね）があっ{0}、車（くるま）を買（か）いたい。",
+      "resposta": "たら",
+      "opcoes": [
+        "たら",
+        "た",
+        "たり",
+        "て"
+      ],
+      "leituras": {},
+      "pt": "Se eu tivesse dinheiro, queria comprar um carro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q07-frase-5",
+      "template": "雨が降っ{0}、行きません。",
+      "furigana": "雨（あめ）が降（ふ）っ{0}、行（い）きません。",
+      "resposta": "たら",
+      "opcoes": [
+        "たり",
+        "たら",
+        "て",
+        "た"
+      ],
+      "leituras": {},
+      "pt": "Se chover, não vou.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q07-frase-6",
+      "template": "パソコン{0}、田中さんにきいて。",
+      "furigana": "パソコン{0}、田中（たなか）さんにきいて。",
+      "resposta": "なら",
+      "opcoes": [
+        "ので",
+        "から",
+        "なら",
+        "たら"
+      ],
+      "leituras": {},
+      "pt": "Se for sobre computador, pergunte ao Tanaka.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No mercado, você negocia: se baixar o preço, você leva.",
+  "gramatica": {
+    "titulo": "たら e なら",
+    "explicacao_pt": "たら = forma た + ら: \"se / quando (isso acontecer)\": 安かったら買う. Serve também para \"depois que\": 家に帰ったら電話する. なら responde ao que o outro disse: \"se é assim, então...\": 靴を買うなら、あの店がいい.",
+    "exemplos": [
+      "q07-frase-1",
+      "q07-frase-2",
+      "q07-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/conditional-form-tara/"
+  }
+}

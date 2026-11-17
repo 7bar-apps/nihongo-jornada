@@ -1,0 +1,514 @@
+{
+  "id": "n4-06-ba",
+  "licoes": [
+    {
+      "id": "n4-06-ba-1",
+      "titulo": "Tempo",
+      "vocab": [
+        "q06-tsukuru",
+        "q06-okuru",
+        "q06-tenkiyohou",
+        "q06-taifuu",
+        "q06-jishin",
+        "q06-kaminari"
+      ],
+      "frases": [
+        "q06-frase-1",
+        "q06-frase-5"
+      ],
+      "kanji": [
+        "作",
+        "送"
+      ]
+    },
+    {
+      "id": "n4-06-ba-2",
+      "titulo": "Tempo (2)",
+      "vocab": [
+        "q06-kariru",
+        "q06-kasu",
+        "q06-hare",
+        "q06-kumori",
+        "q06-kuuki",
+        "q06-kion"
+      ],
+      "frases": [
+        "q06-frase-2",
+        "q06-frase-6"
+      ],
+      "kanji": [
+        "借",
+        "貸"
+      ]
+    },
+    {
+      "id": "n4-06-ba-3",
+      "titulo": "Tempo (3)",
+      "vocab": [
+        "q06-matsu",
+        "q06-motsu",
+        "q06-shikke",
+        "q06-kisetsu",
+        "q06-shizen",
+        "q06-mori"
+      ],
+      "frases": [
+        "q06-frase-3"
+      ],
+      "kanji": [
+        "待",
+        "持"
+      ]
+    },
+    {
+      "id": "n4-06-ba-4",
+      "titulo": "Natureza",
+      "vocab": [
+        "q06-noru",
+        "q06-hakobu",
+        "q06-hayashi",
+        "q06-shima",
+        "q06-mizuumi",
+        "q06-kaigan"
+      ],
+      "frases": [
+        "q06-frase-4"
+      ],
+      "kanji": [
+        "乗",
+        "運"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q06-tsukuru",
+      "kanji": "作",
+      "kana": "つくる",
+      "romaji": "tsukuru",
+      "pt": "fazer",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "サク",
+        "サ"
+      ],
+      "kunyomi": [
+        "つく"
+      ]
+    },
+    {
+      "id": "q06-okuru",
+      "kanji": "送",
+      "kana": "おくる",
+      "romaji": "okuru",
+      "pt": "enviar",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "おく"
+      ]
+    },
+    {
+      "id": "q06-tenkiyohou",
+      "kanji": "天気予報",
+      "kana": "てんきよほう",
+      "romaji": "tenkiyohou",
+      "pt": "previsão do tempo",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-taifuu",
+      "kanji": "台風",
+      "kana": "たいふう",
+      "romaji": "taifuu",
+      "pt": "tufão",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "🌀"
+    },
+    {
+      "id": "q06-jishin",
+      "kanji": "地震",
+      "kana": "じしん",
+      "romaji": "jishin",
+      "pt": "terremoto",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-kaminari",
+      "kanji": "雷",
+      "kana": "かみなり",
+      "romaji": "kaminari",
+      "pt": "trovão",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "q06-kariru",
+      "kanji": "借",
+      "kana": "かりる",
+      "romaji": "kariru",
+      "pt": "pedir emprestado",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "シャク"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "q06-kasu",
+      "kanji": "貸",
+      "kana": "かす",
+      "romaji": "kasu",
+      "pt": "emprestar",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か"
+      ]
+    },
+    {
+      "id": "q06-hare",
+      "kanji": "晴れ",
+      "kana": "はれ",
+      "romaji": "hare",
+      "pt": "tempo bom",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "q06-kumori",
+      "kanji": "曇り",
+      "kana": "くもり",
+      "romaji": "kumori",
+      "pt": "nublado",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "q06-kuuki",
+      "kanji": "空気",
+      "kana": "くうき",
+      "romaji": "kuuki",
+      "pt": "ar",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-kion",
+      "kanji": "気温",
+      "kana": "きおん",
+      "romaji": "kion",
+      "pt": "temperatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-matsu",
+      "kanji": "待",
+      "kana": "まつ",
+      "romaji": "matsu",
+      "pt": "esperar",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "ま"
+      ]
+    },
+    {
+      "id": "q06-motsu",
+      "kanji": "持",
+      "kana": "もつ",
+      "romaji": "motsu",
+      "pt": "segurar / ter",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "も"
+      ]
+    },
+    {
+      "id": "q06-shikke",
+      "kanji": "湿気",
+      "kana": "しっけ",
+      "romaji": "shikke",
+      "pt": "umidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-kisetsu",
+      "kanji": "季節",
+      "kana": "きせつ",
+      "romaji": "kisetsu",
+      "pt": "estação do ano",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-shizen",
+      "kanji": "自然",
+      "kana": "しぜん",
+      "romaji": "shizen",
+      "pt": "natureza",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-mori",
+      "kanji": "森",
+      "kana": "もり",
+      "romaji": "mori",
+      "pt": "floresta",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "🌲"
+    },
+    {
+      "id": "q06-noru",
+      "kanji": "乗",
+      "kana": "のる",
+      "romaji": "noru",
+      "pt": "embarcar",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
+      "id": "q06-hakobu",
+      "kanji": "運",
+      "kana": "はこぶ",
+      "romaji": "hakobu",
+      "pt": "transportar / sorte",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "onyomi": [
+        "ウン"
+      ],
+      "kunyomi": [
+        "はこ"
+      ]
+    },
+    {
+      "id": "q06-hayashi",
+      "kanji": "林",
+      "kana": "はやし",
+      "romaji": "hayashi",
+      "pt": "bosque",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-shima",
+      "kanji": "島",
+      "kana": "しま",
+      "romaji": "shima",
+      "pt": "ilha",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ],
+      "emoji": "🏝️"
+    },
+    {
+      "id": "q06-mizuumi",
+      "kanji": "湖",
+      "kana": "みずうみ",
+      "romaji": "mizuumi",
+      "pt": "lago",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    },
+    {
+      "id": "q06-kaigan",
+      "kanji": "海岸",
+      "kana": "かいがん",
+      "romaji": "kaigan",
+      "pt": "litoral",
+      "nivel": "N4",
+      "tags": [
+        "n4-06-ba"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q06-frase-1",
+      "template": "雨が降{0}、お米が育つ。",
+      "furigana": "雨（あめ）が降（ふ）{0}、お米（こめ）が育（そだ）つ。",
+      "resposta": "れば",
+      "opcoes": [
+        "って",
+        "れば",
+        "らない",
+        "る"
+      ],
+      "leituras": {},
+      "pt": "Se chover, o arroz cresce.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q06-frase-2",
+      "template": "安{0}、買います。",
+      "furigana": "安（やす）{0}、買（か）います。",
+      "resposta": "ければ",
+      "opcoes": [
+        "い",
+        "かった",
+        "くて",
+        "ければ"
+      ],
+      "leituras": {},
+      "pt": "Se for barato, compro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q06-frase-3",
+      "template": "早く寝{0}、元気になる。",
+      "furigana": "早（はや）く寝（ね）{0}、元気（げんき）になる。",
+      "resposta": "れば",
+      "opcoes": [
+        "る",
+        "れば",
+        "た",
+        "て"
+      ],
+      "leituras": {},
+      "pt": "Se dormir cedo, fica disposto.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q06-frase-4",
+      "template": "急が{0}、まにあわない。",
+      "furigana": "急（いそ）が{0}、まにあわない。",
+      "resposta": "なければ",
+      "opcoes": [
+        "なかった",
+        "ない",
+        "なければ",
+        "ないで"
+      ],
+      "leituras": {},
+      "pt": "Se não se apressar, não chega a tempo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q06-frase-5",
+      "template": "天気がよけ{0}、山に登ろう。",
+      "furigana": "天気（てんき）がよけ{0}、山（やま）に登（のぼ）ろう。",
+      "resposta": "れば",
+      "opcoes": [
+        "る",
+        "て",
+        "れば",
+        "た"
+      ],
+      "leituras": {},
+      "pt": "Se o tempo estiver bom, vamos subir a montanha.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q06-frase-6",
+      "template": "この薬を飲{0}、治ります。",
+      "furigana": "この薬（くすり）を飲（の）{0}、治（なお）ります。",
+      "resposta": "めば",
+      "opcoes": [
+        "んで",
+        "まない",
+        "めば",
+        "む"
+      ],
+      "leituras": {},
+      "pt": "Se tomar este remédio, você sara.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "O fazendeiro olha o céu: se chover, o arroz cresce.",
+  "gramatica": {
+    "titulo": "Condicional ば",
+    "explicacao_pt": "\"Se (acontecer), então...\". Verbos: -u → -eば (行く → 行けば, 食べる → 食べれば). Adjetivo い: い → ければ (安い → 安ければ). Negativo: ない → なければ. Muito usado em conselhos: 早く寝れば、元気になるよ.",
+    "exemplos": [
+      "q06-frase-1",
+      "q06-frase-2",
+      "q06-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-conditional-form-ba/"
+  }
+}

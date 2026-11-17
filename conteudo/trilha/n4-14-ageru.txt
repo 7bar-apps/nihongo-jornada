@@ -1,0 +1,49 @@
+id: n4-14-ageru
+titulo: Dar e receber
+tema: あげる・くれる・もらう
+cenario: vila
+prefixo: q14
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/kureru-ageru-morau/
+cena: Aniversário na vila: quem dá o quê para quem?
+gramatica: あげる・くれる・もらう | あげる = eu (ou alguém) dou para outro: 友だちに花をあげる. くれる = alguém me dá: 友だちが本をくれた. もらう = eu recebo de alguém: 友だちに本をもらった. Com forma て vira favor: 教えてくれる (me ensina).
+
+## Ocasiões
+漢|かん|China (Han)|カン|
+英|えい|inglês / excelente|エイ|
+贈り物|おくりもの|presente|🎁
+お祝い|おいわい|comemoração / presente
+誕生日|たんじょうび|aniversário|🎂
+結婚式|けっこんしき|casamento|💒
+
+## Ocasiões (2)
+教|おしえる|ensinar|キョウ|おし
+習|ならう|aprender|シュウ|なら
+お礼|おれい|agradecimento / retribuição
+招待|しょうたい|convite
+お見舞い|おみまい|visita a doente
+記念|きねん|lembrança / comemoração
+
+## Ocasiões (3)
+勉|べん|esforço (estudo)|ベン|
+研|けん|polir / pesquisar|ケン|と
+感謝|かんしゃ|gratidão
+挨拶|あいさつ|cumprimento
+花束|はなたば|buquê|💐
+人形|にんぎょう|boneca|🪆
+
+## Coisas para dar
+究|きゅう|investigar|キュウ|きわ
+問|もん|pergunta|モン|と
+お菓子|おかし|doces|🍬
+手紙|てがみ|carta|✉️
+絵葉書|えはがき|cartão-postal
+香水|こうすい|perfume
+
+## frases
+友（とも）だちに花（はな）を{0}。|あげた|Dei flores a um amigo.|くれた,もらった,された
+母（はは）がセーターを{0}。|くれた|Minha mãe me deu um suéter.|あげた,もらった,された
+先生（せんせい）に本（ほん）を{0}。|もらった|Ganhei um livro do professor.|あげた,くれた,された
+兄（あに）が宿題（しゅくだい）を手伝（てつだ）って{0}。|くれた|Meu irmão me ajudou com a lição.|あげた,もらった,おいた
+妹（いもうと）に本（ほん）を読（よ）んで{0}。|あげた|Li um livro para minha irmã.|くれた,もらった,おいた
+友（とも）だちに駅（えき）まで送（おく）って{0}。|もらった|Um amigo me levou até a estação.|あげた,くれた,おいた

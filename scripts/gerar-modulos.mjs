@@ -1,6 +1,6 @@
 // Gera os módulos do app a partir das fontes compactas.
 //
-//   node scripts/gerar-modulos.mjs [pasta-fonte]     (padrão: conteudo/n4)
+//   node scripts/gerar-modulos.mjs [pasta-fonte]     (padrão: conteudo/trilha)
 //
 // A pasta tem um _ordem.txt (um id de fonte por linha) e um <id>.txt por
 // módulo. Escreve app/content/mod-<id>.json. No curriculo.json, um módulo que
@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, unlinkSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { montarModulo } from './lib/fonte-modulo.mjs';
 
-const pasta = process.argv.slice(2).find((a) => !a.startsWith('--')) || 'conteudo/n4';
+const pasta = process.argv.slice(2).find((a) => !a.startsWith('--')) || 'conteudo/trilha';
 // --substituir: remove do currículo tudo o que não é kana (e apaga os arquivos)
 // antes de encaixar os módulos da fonte em sequência após o katakana.
 const substituir = process.argv.includes('--substituir');

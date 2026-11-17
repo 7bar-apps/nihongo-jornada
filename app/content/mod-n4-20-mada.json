@@ -1,0 +1,493 @@
+{
+  "id": "n4-20-mada",
+  "licoes": [
+    {
+      "id": "n4-20-mada-1",
+      "titulo": "Veículos",
+      "vocab": [
+        "q20-mawaru",
+        "q20-chigau",
+        "q20-norimono",
+        "q20-chikatetsu",
+        "q20-shinkansen",
+        "q20-hikouki"
+      ],
+      "frases": [
+        "q20-frase-1",
+        "q20-frase-5"
+      ],
+      "kanji": [
+        "回",
+        "違"
+      ]
+    },
+    {
+      "id": "n4-20-mada-2",
+      "titulo": "Veículos (2)",
+      "vocab": [
+        "q20-hiku",
+        "q20-chuu",
+        "q20-fune",
+        "q20-jitensha",
+        "q20-tokkyuu",
+        "q20-kyuukou"
+      ],
+      "frases": [
+        "q20-frase-2",
+        "q20-frase-6"
+      ],
+      "kanji": [
+        "引",
+        "注"
+      ]
+    },
+    {
+      "id": "n4-20-mada-3",
+      "titulo": "Veículos (3)",
+      "vocab": [
+        "q20-you",
+        "q20-takushii",
+        "q20-basutei",
+        "q20-kuukou",
+        "q20-ekiin"
+      ],
+      "frases": [
+        "q20-frase-3"
+      ],
+      "kanji": [
+        "用"
+      ]
+    },
+    {
+      "id": "n4-20-mada-4",
+      "titulo": "Na estação",
+      "vocab": [
+        "q20-fuku",
+        "q20-you2",
+        "q20-kippu",
+        "q20-kaisatsu",
+        "q20-seki",
+        "q20-untenshu"
+      ],
+      "frases": [
+        "q20-frase-4"
+      ],
+      "kanji": [
+        "服",
+        "洋"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q20-mawaru",
+      "kanji": "回",
+      "kana": "まわる",
+      "romaji": "mawaru",
+      "pt": "girar / vez",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "まわ"
+      ]
+    },
+    {
+      "id": "q20-chigau",
+      "kanji": "違",
+      "kana": "ちがう",
+      "romaji": "chigau",
+      "pt": "ser diferente / errado",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "ちが"
+      ]
+    },
+    {
+      "id": "q20-norimono",
+      "kanji": "乗り物",
+      "kana": "のりもの",
+      "romaji": "norimono",
+      "pt": "meio de transporte",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚌"
+    },
+    {
+      "id": "q20-chikatetsu",
+      "kanji": "地下鉄",
+      "kana": "ちかてつ",
+      "romaji": "chikatetsu",
+      "pt": "metrô",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚇"
+    },
+    {
+      "id": "q20-shinkansen",
+      "kanji": "新幹線",
+      "kana": "しんかんせん",
+      "romaji": "shinkansen",
+      "pt": "trem-bala",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚄"
+    },
+    {
+      "id": "q20-hikouki",
+      "kanji": "飛行機",
+      "kana": "ひこうき",
+      "romaji": "hikouki",
+      "pt": "avião",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "q20-hiku",
+      "kanji": "引",
+      "kana": "ひく",
+      "romaji": "hiku",
+      "pt": "puxar",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "ひ"
+      ]
+    },
+    {
+      "id": "q20-chuu",
+      "kanji": "注",
+      "kana": "ちゅう",
+      "romaji": "chuu",
+      "pt": "despejar / atenção",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "そそ"
+      ]
+    },
+    {
+      "id": "q20-fune",
+      "kanji": "船",
+      "kana": "ふね",
+      "romaji": "fune",
+      "pt": "navio / barco",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚢"
+    },
+    {
+      "id": "q20-jitensha",
+      "kanji": "自転車",
+      "kana": "じてんしゃ",
+      "romaji": "jitensha",
+      "pt": "bicicleta",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚲"
+    },
+    {
+      "id": "q20-tokkyuu",
+      "kanji": "特急",
+      "kana": "とっきゅう",
+      "romaji": "tokkyuu",
+      "pt": "trem expresso",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    },
+    {
+      "id": "q20-kyuukou",
+      "kanji": "急行",
+      "kana": "きゅうこう",
+      "romaji": "kyuukou",
+      "pt": "trem rápido",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    },
+    {
+      "id": "q20-you",
+      "kanji": "用",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "uso / tarefa",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "もち"
+      ]
+    },
+    {
+      "id": "q20-takushii",
+      "kana": "タクシー",
+      "romaji": "takushii",
+      "pt": "táxi",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚕"
+    },
+    {
+      "id": "q20-basutei",
+      "kanji": "バス停",
+      "kana": "バスてい",
+      "romaji": "basutei",
+      "pt": "ponto de ônibus",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🚏"
+    },
+    {
+      "id": "q20-kuukou",
+      "kanji": "空港",
+      "kana": "くうこう",
+      "romaji": "kuukou",
+      "pt": "aeroporto",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🛫"
+    },
+    {
+      "id": "q20-ekiin",
+      "kanji": "駅員",
+      "kana": "えきいん",
+      "romaji": "ekiin",
+      "pt": "funcionário da estação",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    },
+    {
+      "id": "q20-fuku",
+      "kanji": "服",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "roupa",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q20-you2",
+      "kanji": "洋",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "ocidental / oceano",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "q20-kippu",
+      "kanji": "切符",
+      "kana": "きっぷ",
+      "romaji": "kippu",
+      "pt": "bilhete / passagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ],
+      "emoji": "🎫"
+    },
+    {
+      "id": "q20-kaisatsu",
+      "kanji": "改札",
+      "kana": "かいさつ",
+      "romaji": "kaisatsu",
+      "pt": "catraca da estação",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    },
+    {
+      "id": "q20-seki",
+      "kanji": "席",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "assento",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    },
+    {
+      "id": "q20-untenshu",
+      "kanji": "運転手",
+      "kana": "うんてんしゅ",
+      "romaji": "untenshu",
+      "pt": "motorista",
+      "nivel": "N4",
+      "tags": [
+        "n4-20-mada"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q20-frase-1",
+      "template": "{0}昼ご飯を食べましたか。",
+      "furigana": "{0}昼（ひる）ご飯（はん）を食（た）べましたか。",
+      "resposta": "もう",
+      "opcoes": [
+        "もう",
+        "ずっと",
+        "よく",
+        "まだ"
+      ],
+      "leituras": {},
+      "pt": "Você já almoçou?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q20-frase-2",
+      "template": "いいえ、{0}食べていません。",
+      "furigana": "いいえ、{0}食（た）べていません。",
+      "resposta": "まだ",
+      "opcoes": [
+        "もう",
+        "よく",
+        "ずっと",
+        "まだ"
+      ],
+      "leituras": {},
+      "pt": "Não, ainda não comi.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q20-frase-3",
+      "template": "電車は{0}出ました。",
+      "furigana": "電車（でんしゃ）は{0}出（で）ました。",
+      "resposta": "もう",
+      "opcoes": [
+        "まだ",
+        "もう",
+        "ずっと",
+        "よく"
+      ],
+      "leituras": {},
+      "pt": "O trem já partiu.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q20-frase-4",
+      "template": "{0}駅に着いていません。",
+      "furigana": "{0}駅（えき）に着（つ）いていません。",
+      "resposta": "まだ",
+      "opcoes": [
+        "ずっと",
+        "よく",
+        "もう",
+        "まだ"
+      ],
+      "leituras": {},
+      "pt": "Ainda não cheguei na estação.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q20-frase-5",
+      "template": "たばこは{0}すいません。",
+      "furigana": "たばこは{0}すいません。",
+      "resposta": "もう",
+      "opcoes": [
+        "ずっと",
+        "もう",
+        "まだ",
+        "よく"
+      ],
+      "leituras": {},
+      "pt": "Não fumo mais.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q20-frase-6",
+      "template": "{0}時間がありますよ。",
+      "furigana": "{0}時間（じかん）がありますよ。",
+      "resposta": "まだ",
+      "opcoes": [
+        "よく",
+        "ずっと",
+        "まだ",
+        "もう"
+      ],
+      "leituras": {},
+      "pt": "Ainda tem tempo, viu.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Última estação do N4! Você já chegou ou ainda está a caminho?",
+  "gramatica": {
+    "titulo": "もう e まだ",
+    "explicacao_pt": "もう = \"já\": もう食べました (já comi). Com negativo, \"não mais\": もう食べません. まだ = \"ainda\": まだ食べています (ainda estou comendo). Com negativo, \"ainda não\": まだ食べていません (ainda não comi).",
+    "exemplos": [
+      "q20-frase-1",
+      "q20-frase-2",
+      "q20-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/mada/"
+  }
+}

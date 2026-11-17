@@ -1,0 +1,514 @@
+{
+  "id": "n4-10-temiru",
+  "licoes": [
+    {
+      "id": "n4-10-temiru-1",
+      "titulo": "Ingredientes",
+      "vocab": [
+        "q10-ike",
+        "q10-no",
+        "q10-zairyou",
+        "q10-kome",
+        "q10-toufu",
+        "q10-miso"
+      ],
+      "frases": [
+        "q10-frase-1",
+        "q10-frase-5"
+      ],
+      "kanji": [
+        "池",
+        "野"
+      ]
+    },
+    {
+      "id": "n4-10-temiru-2",
+      "titulo": "Ingredientes (2)",
+      "vocab": [
+        "q10-atama",
+        "q10-kao",
+        "q10-shouyu",
+        "q10-satou",
+        "q10-shio",
+        "q10-abura"
+      ],
+      "frases": [
+        "q10-frase-2",
+        "q10-frase-6"
+      ],
+      "kanji": [
+        "頭",
+        "顔"
+      ]
+    },
+    {
+      "id": "n4-10-temiru-3",
+      "titulo": "Ingredientes (3)",
+      "vocab": [
+        "q10-kubi",
+        "q10-koe",
+        "q10-gyuuniku",
+        "q10-yasai",
+        "q10-aji",
+        "q10-amai"
+      ],
+      "frases": [
+        "q10-frase-3"
+      ],
+      "kanji": [
+        "首",
+        "声"
+      ]
+    },
+    {
+      "id": "n4-10-temiru-4",
+      "titulo": "Sabores e pratos",
+      "vocab": [
+        "q10-byou",
+        "q10-kusuri",
+        "q10-karai",
+        "q10-nigai",
+        "q10-suppai",
+        "q10-ryouri"
+      ],
+      "frases": [
+        "q10-frase-4"
+      ],
+      "kanji": [
+        "病",
+        "薬"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q10-ike",
+      "kanji": "池",
+      "kana": "いけ",
+      "romaji": "ike",
+      "pt": "lago",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "いけ"
+      ]
+    },
+    {
+      "id": "q10-no",
+      "kanji": "野",
+      "kana": "の",
+      "romaji": "no",
+      "pt": "campo",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "ヤ"
+      ],
+      "kunyomi": [
+        "の"
+      ]
+    },
+    {
+      "id": "q10-zairyou",
+      "kanji": "材料",
+      "kana": "ざいりょう",
+      "romaji": "zairyou",
+      "pt": "ingredientes",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-kome",
+      "kanji": "米",
+      "kana": "こめ",
+      "romaji": "kome",
+      "pt": "arroz (cru)",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🌾"
+    },
+    {
+      "id": "q10-toufu",
+      "kanji": "豆腐",
+      "kana": "とうふ",
+      "romaji": "toufu",
+      "pt": "tofu",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-miso",
+      "kanji": "味噌",
+      "kana": "みそ",
+      "romaji": "miso",
+      "pt": "missô",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-atama",
+      "kanji": "頭",
+      "kana": "あたま",
+      "romaji": "atama",
+      "pt": "cabeça",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "トウ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "あたま"
+      ]
+    },
+    {
+      "id": "q10-kao",
+      "kanji": "顔",
+      "kana": "かお",
+      "romaji": "kao",
+      "pt": "rosto",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "かお"
+      ]
+    },
+    {
+      "id": "q10-shouyu",
+      "kanji": "醤油",
+      "kana": "しょうゆ",
+      "romaji": "shouyu",
+      "pt": "shoyu",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-satou",
+      "kanji": "砂糖",
+      "kana": "さとう",
+      "romaji": "satou",
+      "pt": "açúcar",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-shio",
+      "kanji": "塩",
+      "kana": "しお",
+      "romaji": "shio",
+      "pt": "sal",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🧂"
+    },
+    {
+      "id": "q10-abura",
+      "kanji": "油",
+      "kana": "あぶら",
+      "romaji": "abura",
+      "pt": "óleo",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-kubi",
+      "kanji": "首",
+      "kana": "くび",
+      "romaji": "kubi",
+      "pt": "pescoço",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "くび"
+      ]
+    },
+    {
+      "id": "q10-koe",
+      "kanji": "声",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "こえ"
+      ]
+    },
+    {
+      "id": "q10-gyuuniku",
+      "kanji": "牛肉",
+      "kana": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "pt": "carne bovina",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🥩"
+    },
+    {
+      "id": "q10-yasai",
+      "kanji": "野菜",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "pt": "verdura / legume",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "q10-aji",
+      "kanji": "味",
+      "kana": "あじ",
+      "romaji": "aji",
+      "pt": "sabor",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-amai",
+      "kanji": "甘い",
+      "kana": "あまい",
+      "romaji": "amai",
+      "pt": "doce",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-byou",
+      "kanji": "病",
+      "kana": "びょう",
+      "romaji": "byou",
+      "pt": "doença",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "ビョウ"
+      ],
+      "kunyomi": [
+        "や"
+      ]
+    },
+    {
+      "id": "q10-kusuri",
+      "kanji": "薬",
+      "kana": "くすり",
+      "romaji": "kusuri",
+      "pt": "remédio",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [
+        "くすり"
+      ]
+    },
+    {
+      "id": "q10-karai",
+      "kanji": "辛い",
+      "kana": "からい",
+      "romaji": "karai",
+      "pt": "apimentado",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "q10-nigai",
+      "kanji": "苦い",
+      "kana": "にがい",
+      "romaji": "nigai",
+      "pt": "amargo",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    },
+    {
+      "id": "q10-suppai",
+      "kanji": "酸っぱい",
+      "kana": "すっぱい",
+      "romaji": "suppai",
+      "pt": "azedo",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ],
+      "emoji": "🍋"
+    },
+    {
+      "id": "q10-ryouri",
+      "kanji": "料理",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária / prato",
+      "nivel": "N4",
+      "tags": [
+        "n4-10-temiru"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q10-frase-1",
+      "template": "この料理を食べて{0}ください。",
+      "furigana": "この料理（りょうり）を食（た）べて{0}ください。",
+      "resposta": "みて",
+      "opcoes": [
+        "いて",
+        "おいて",
+        "あって",
+        "みて"
+      ],
+      "leituras": {},
+      "pt": "Prove este prato, por favor.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q10-frase-2",
+      "template": "パーティーの前に飲み物を買って{0}。",
+      "furigana": "パーティーの前（まえ）に飲（の）み物（もの）を買（か）って{0}。",
+      "resposta": "おく",
+      "opcoes": [
+        "みる",
+        "おく",
+        "いる",
+        "ある"
+      ],
+      "leituras": {},
+      "pt": "Compro as bebidas antes da festa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q10-frase-3",
+      "template": "日本の料理を作って{0}たい。",
+      "furigana": "日本（にほん）の料理（りょうり）を作（つく）って{0}たい。",
+      "resposta": "み",
+      "opcoes": [
+        "おき",
+        "い",
+        "み",
+        "あり"
+      ],
+      "leituras": {},
+      "pt": "Quero experimentar fazer comida japonesa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q10-frase-4",
+      "template": "お客さんが来る前に、部屋をそうじして{0}。",
+      "furigana": "お客（きゃく）さんが来（く）る前（まえ）に、部屋（へや）をそうじして{0}。",
+      "resposta": "おきます",
+      "opcoes": [
+        "みます",
+        "います",
+        "おきます",
+        "あります"
+      ],
+      "leituras": {},
+      "pt": "Arrumo o quarto antes de as visitas chegarem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q10-frase-5",
+      "template": "ちょっと着て{0}もいいですか。",
+      "furigana": "ちょっと着（き）て{0}もいいですか。",
+      "resposta": "みて",
+      "opcoes": [
+        "みて",
+        "おいて",
+        "あって",
+        "いて"
+      ],
+      "leituras": {},
+      "pt": "Posso experimentar (a roupa)?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q10-frase-6",
+      "template": "ご飯を作って{0}ね。",
+      "furigana": "ご飯（はん）を作（つく）って{0}ね。",
+      "resposta": "おく",
+      "opcoes": [
+        "ある",
+        "みる",
+        "いる",
+        "おく"
+      ],
+      "leituras": {},
+      "pt": "Vou deixar a comida pronta, tá?",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "A cozinheira da vila te deixa provar tudo e preparar o jantar com antecedência.",
+  "gramatica": {
+    "titulo": "てみる e ておく",
+    "explicacao_pt": "Forma て + みる = \"experimentar fazer\": 食べてみる (provar). Forma て + おく = \"fazer de antemão / deixar feito\": ビールを買っておく (comprar cerveja antes). Na fala, ておく vira とく: 買っとく.",
+    "exemplos": [
+      "q10-frase-1",
+      "q10-frase-2",
+      "q10-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/temiru/"
+  }
+}

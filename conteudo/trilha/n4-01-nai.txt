@@ -1,0 +1,49 @@
+id: n4-01-nai
+titulo: Não faço
+tema: forma ない
+cenario: vila
+prefixo: q01
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-negative-nai-form/
+cena: De volta à vila, você conta o que NÃO faz mais no dia a dia.
+gramatica: Forma ない | É o negativo informal: 食べない (não como). Grupo 2: troque る por ない (見る → 見ない). Grupo 1: troque o som final -u por -a + ない (書く → 書かない, 飲む → 飲まない; う vira わ: 買う → 買わない). Irregulares: する → しない, 来る → こない. ある vira simplesmente ない.
+
+## Etapas da vida
+会|かい|encontrar / reunião|カイ,エ|あ
+社|しゃ|empresa / santuário|シャ|やしろ
+人生|じんせい|vida
+将来|しょうらい|futuro
+目標|もくひょう|meta|🎯
+努力|どりょく|esforço
+
+## Etapas da vida (2)
+店|みせ|loja|テン|みせ
+駅|えき|estação|エキ|
+成功|せいこう|sucesso
+失敗|しっぱい|fracasso / erro
+機会|きかい|oportunidade
+経験者|けいけんしゃ|pessoa experiente
+
+## Etapas da vida (3)
+道|みち|caminho|ドウ|みち
+町|まち|cidade|チョウ|まち
+就職|しゅうしょく|conseguir emprego
+引っ越し|ひっこし|mudança (de casa)|📦
+生活|せいかつ|vida cotidiana
+健康|けんこう|saúde
+
+## Hábitos
+村|むら|aldeia|ソン|むら
+屋|や|loja / telhado|オク|や
+早起き|はやおき|acordar cedo
+貯金|ちょきん|poupança|🐷
+日記|にっき|diário
+決心|けっしん|decisão firme
+
+## frases
+毎朝（まいあさ）コーヒーを飲（の）{0}。|まない|Não bebo café toda manhã.|みます,んで,もう
+今日（きょう）は何（なに）もし{0}。|ない|Hoje não faço nada.|ます,て,た
+肉（にく）は食（た）べ{0}。|ない|Não como carne.|ます,て,る
+時間（じかん）が{0}。|ない|Não tenho tempo.|ある,あって,あり
+あしたは学校（がっこう）へ行（い）か{0}。|ない|Amanhã não vou à escola.|ます,て,った
+テレビはあまり見（み）{0}。|ない|Quase não vejo TV.|ます,て,た

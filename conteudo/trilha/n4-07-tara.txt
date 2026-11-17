@@ -1,0 +1,49 @@
+id: n4-07-tara
+titulo: Quando / Se
+tema: たら e なら
+cenario: mercado
+prefixo: q07
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/conditional-form-tara/
+cena: No mercado, você negocia: se baixar o preço, você leva.
+gramatica: たら e なら | たら = forma た + ら: "se / quando (isso acontecer)": 安かったら買う. Serve também para "depois que": 家に帰ったら電話する. なら responde ao que o outro disse: "se é assim, então...": 靴を買うなら、あの店がいい.
+
+## Na loja
+動|うごく|mover|ドウ|うご
+働|はたらく|trabalhar|ドウ|はたら
+売り場|うりば|seção da loja
+値段|ねだん|preço|🏷️
+品物|しなもの|mercadoria
+お釣り|おつり|troco
+
+## Na loja (2)
+急|いそぐ|urgente / pressa|キュウ|いそ
+止|とまる|parar|シ|と
+財布|さいふ|carteira|👛
+袋|ふくろ|sacola|🛍️
+箱|はこ|caixa|📦
+レジ|レジ|caixa (registradora)
+
+## Na loja (3)
+走|はしる|correr|ソウ|はし
+歩|あるく|andar|ホ,ブ|ある
+カード|カード|cartão|💳
+現金|げんきん|dinheiro vivo|💵
+着物|きもの|quimono|👘
+下着|したぎ|roupa íntima
+
+## Roupas e acessórios
+着|つく|chegar / vestir|チャク|き,つ
+起|おきる|levantar / acordar|キ|お
+手袋|てぶくろ|luvas|🧤
+指輪|ゆびわ|anel|💍
+腕時計|うでどけい|relógio de pulso|⌚
+眼鏡|めがね|óculos|👓
+
+## frases
+安（やす）かっ{0}、買（か）います。|たら|Se estiver barato, compro.|て,た,たり
+家（いえ）に帰（かえ）っ{0}、電話（でんわ）します。|たら|Quando chegar em casa, ligo.|て,た,たり
+靴（くつ）を買（か）う{0}、あの店（みせ）がいいよ。|なら|Se é para comprar sapatos, aquela loja é boa.|たら,ば,から
+お金（かね）があっ{0}、車（くるま）を買（か）いたい。|たら|Se eu tivesse dinheiro, queria comprar um carro.|て,た,たり
+雨（あめ）が降（ふ）っ{0}、行（い）きません。|たら|Se chover, não vou.|て,た,たり
+パソコン{0}、田中（たなか）さんにきいて。|なら|Se for sobre computador, pergunte ao Tanaka.|たら,ので,から

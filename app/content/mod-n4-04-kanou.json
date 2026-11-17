@@ -1,0 +1,518 @@
+{
+  "id": "n4-04-kanou",
+  "licoes": [
+    {
+      "id": "n4-04-kanou-1",
+      "titulo": "Esportes",
+      "vocab": [
+        "q04-oya",
+        "q04-ani",
+        "q04-undou",
+        "q04-shiai",
+        "q04-senshu",
+        "q04-suiei"
+      ],
+      "frases": [
+        "q04-frase-1",
+        "q04-frase-5"
+      ],
+      "kanji": [
+        "親",
+        "兄"
+      ]
+    },
+    {
+      "id": "n4-04-kanou-2",
+      "titulo": "Esportes (2)",
+      "vocab": [
+        "q04-ane",
+        "q04-otouto",
+        "q04-juudou",
+        "q04-sumou",
+        "q04-yakyuu",
+        "q04-kyousou"
+      ],
+      "frases": [
+        "q04-frase-2",
+        "q04-frase-6"
+      ],
+      "kanji": [
+        "姉",
+        "弟"
+      ]
+    },
+    {
+      "id": "n4-04-kanou-3",
+      "titulo": "Esportes (3)",
+      "vocab": [
+        "q04-imouto",
+        "q04-otto",
+        "q04-yuushou",
+        "q04-renshuu",
+        "q04-shumi",
+        "q04-tsuri"
+      ],
+      "frases": [
+        "q04-frase-3"
+      ],
+      "kanji": [
+        "妹",
+        "夫"
+      ]
+    },
+    {
+      "id": "n4-04-kanou-4",
+      "titulo": "Lazer",
+      "vocab": [
+        "q04-tsuma",
+        "q04-ie",
+        "q04-tozan",
+        "q04-hanami",
+        "q04-asobi",
+        "q04-manga"
+      ],
+      "frases": [
+        "q04-frase-4"
+      ],
+      "kanji": [
+        "妻",
+        "家"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q04-oya",
+      "kanji": "親",
+      "kana": "おや",
+      "romaji": "oya",
+      "pt": "pais / íntimo",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "おや",
+        "した"
+      ]
+    },
+    {
+      "id": "q04-ani",
+      "kanji": "兄",
+      "kana": "あに",
+      "romaji": "ani",
+      "pt": "irmão mais velho",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "あに"
+      ]
+    },
+    {
+      "id": "q04-undou",
+      "kanji": "運動",
+      "kana": "うんどう",
+      "romaji": "undou",
+      "pt": "exercício físico",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-shiai",
+      "kanji": "試合",
+      "kana": "しあい",
+      "romaji": "shiai",
+      "pt": "partida / jogo",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-senshu",
+      "kanji": "選手",
+      "kana": "せんしゅ",
+      "romaji": "senshu",
+      "pt": "atleta",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-suiei",
+      "kanji": "水泳",
+      "kana": "すいえい",
+      "romaji": "suiei",
+      "pt": "natação",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "id": "q04-ane",
+      "kanji": "姉",
+      "kana": "あね",
+      "romaji": "ane",
+      "pt": "irmã mais velha",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "あね"
+      ]
+    },
+    {
+      "id": "q04-otouto",
+      "kanji": "弟",
+      "kana": "おとうと",
+      "romaji": "otouto",
+      "pt": "irmão mais novo",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "ダイ",
+        "テイ"
+      ],
+      "kunyomi": [
+        "おとうと"
+      ]
+    },
+    {
+      "id": "q04-juudou",
+      "kanji": "柔道",
+      "kana": "じゅうどう",
+      "romaji": "juudou",
+      "pt": "judô",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "🥋"
+    },
+    {
+      "id": "q04-sumou",
+      "kanji": "相撲",
+      "kana": "すもう",
+      "romaji": "sumou",
+      "pt": "sumô",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-yakyuu",
+      "kanji": "野球",
+      "kana": "やきゅう",
+      "romaji": "yakyuu",
+      "pt": "beisebol",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "⚾"
+    },
+    {
+      "id": "q04-kyousou",
+      "kanji": "競争",
+      "kana": "きょうそう",
+      "romaji": "kyousou",
+      "pt": "competição",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-imouto",
+      "kanji": "妹",
+      "kana": "いもうと",
+      "romaji": "imouto",
+      "pt": "irmã mais nova",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [
+        "いもうと"
+      ]
+    },
+    {
+      "id": "q04-otto",
+      "kanji": "夫",
+      "kana": "おっと",
+      "romaji": "otto",
+      "pt": "marido",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "おっと"
+      ]
+    },
+    {
+      "id": "q04-yuushou",
+      "kanji": "優勝",
+      "kana": "ゆうしょう",
+      "romaji": "yuushou",
+      "pt": "vitória (campeonato)",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-renshuu",
+      "kanji": "練習",
+      "kana": "れんしゅう",
+      "romaji": "renshuu",
+      "pt": "treino",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-shumi",
+      "kanji": "趣味",
+      "kana": "しゅみ",
+      "romaji": "shumi",
+      "pt": "hobby",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-tsuri",
+      "kanji": "釣り",
+      "kana": "つり",
+      "romaji": "tsuri",
+      "pt": "pesca",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "🎣"
+    },
+    {
+      "id": "q04-tsuma",
+      "kanji": "妻",
+      "kana": "つま",
+      "romaji": "tsuma",
+      "pt": "esposa",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "つま"
+      ]
+    },
+    {
+      "id": "q04-ie",
+      "kanji": "家",
+      "kana": "いえ",
+      "romaji": "ie",
+      "pt": "casa / família",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "いえ",
+        "や"
+      ]
+    },
+    {
+      "id": "q04-tozan",
+      "kanji": "登山",
+      "kana": "とざん",
+      "romaji": "tozan",
+      "pt": "montanhismo",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "🧗"
+    },
+    {
+      "id": "q04-hanami",
+      "kanji": "花見",
+      "kana": "はなみ",
+      "romaji": "hanami",
+      "pt": "ver as cerejeiras",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "q04-asobi",
+      "kanji": "遊び",
+      "kana": "あそび",
+      "romaji": "asobi",
+      "pt": "brincadeira / diversão",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    },
+    {
+      "id": "q04-manga",
+      "kanji": "漫画",
+      "kana": "まんが",
+      "romaji": "manga",
+      "pt": "mangá",
+      "nivel": "N4",
+      "tags": [
+        "n4-04-kanou"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q04-frase-1",
+      "template": "百メートル泳{0}。",
+      "furigana": "百（ひゃく）メートル泳（およ）{0}。",
+      "resposta": "げる",
+      "opcoes": [
+        "がない",
+        "げる",
+        "いで",
+        "ぐ"
+      ],
+      "leituras": {},
+      "pt": "Consigo nadar cem metros.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q04-frase-2",
+      "template": "漢字が読{0}ます。",
+      "furigana": "漢字（かんじ）が読（よ）{0}ます。",
+      "resposta": "め",
+      "opcoes": [
+        "ん",
+        "ま",
+        "め",
+        "み"
+      ],
+      "leituras": {},
+      "pt": "Consigo ler kanji.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q04-frase-3",
+      "template": "さしみが食べ{0}ます。",
+      "furigana": "さしみが食（た）べ{0}ます。",
+      "resposta": "られ",
+      "opcoes": [
+        "させ",
+        "られ",
+        "させられ",
+        "たく"
+      ],
+      "leituras": {},
+      "pt": "Consigo comer sashimi.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q04-frase-4",
+      "template": "日本語が{0}ます。",
+      "furigana": "日本語（にほんご）が{0}ます。",
+      "resposta": "でき",
+      "opcoes": [
+        "し",
+        "でき",
+        "せ",
+        "さ"
+      ],
+      "leituras": {},
+      "pt": "Sei falar japonês.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q04-frase-5",
+      "template": "速く走{0}ません。",
+      "furigana": "速（はや）く走（はし）{0}ません。",
+      "resposta": "れ",
+      "opcoes": [
+        "ろ",
+        "ら",
+        "り",
+        "れ"
+      ],
+      "leituras": {},
+      "pt": "Não consigo correr rápido.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q04-frase-6",
+      "template": "あしたは来{0}ます。",
+      "furigana": "あしたは来（こ）{0}ます。",
+      "resposta": "られ",
+      "opcoes": [
+        "させ",
+        "られ",
+        "たく",
+        "され"
+      ],
+      "leituras": {},
+      "pt": "Amanhã consigo vir.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No torneio do dojo, cada um diz o que consegue fazer.",
+  "gramatica": {
+    "titulo": "Forma potencial",
+    "explicacao_pt": "Diz \"consigo / posso\". Grupo 2: る → られる (食べる → 食べられる). Grupo 1: -u → -eる (泳ぐ → 泳げる, 書く → 書ける). する → できる, 来る → こられる. O objeto costuma levar が: 漢字が読めます.",
+    "exemplos": [
+      "q04-frase-1",
+      "q04-frase-2",
+      "q04-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/verb-potential-form-reru/"
+  }
+}

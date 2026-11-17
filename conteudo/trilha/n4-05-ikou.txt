@@ -1,0 +1,49 @@
+id: n4-05-ikou
+titulo: Vamos!
+tema: forma volitiva
+cenario: vila
+prefixo: q05
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/verb-volitional-form-you/
+cena: A vila prepara o festival de verão. Vamos ajudar!
+gramatica: Forma volitiva | É o "vamos" informal. Grupo 2: る → よう (食べよう). Grupo 1: -u → -oう (行く → 行こう, 飲む → 飲もう). する → しよう, 来る → こよう. Com と思う vira intenção: 行こうと思う (penso em ir). A forma educada é ましょう.
+
+## Festas e eventos
+族|ぞく|clã / família|ゾク|
+医|い|medicina|イ|
+お正月|おしょうがつ|Ano-Novo|🎍
+花火|はなび|fogos de artifício|🎆
+盆踊り|ぼんおどり|dança do Obon
+七夕|たなばた|Tanabata|🎋
+
+## Festas e eventos (2)
+様|さま|senhor(a) / modo|ヨウ|さま
+士|し|samurai / profissional|シ|
+成人式|せいじんしき|cerimônia da maioridade
+卒業式|そつぎょうしき|formatura|🎓
+入学式|にゅうがくしき|cerimônia de ingresso
+会場|かいじょう|local do evento
+
+## Festas e eventos (3)
+仕|し|servir|シ,ジ|つか
+始|はじめる|começar|シ|はじ
+行事|ぎょうじ|evento / cerimônia
+休日|きゅうじつ|feriado
+飲み会|のみかい|happy hour / bebedeira
+乾杯|かんぱい|brinde|🥂
+
+## Na festa
+終|おわる|terminar|シュウ|お
+使|つかう|usar|シ|つか
+屋台|やたい|barraca de comida
+浴衣|ゆかた|yukata
+提灯|ちょうちん|lanterna de papel|🏮
+太鼓|たいこ|tambor japonês|🥁
+
+## frases
+いっしょに行（い）{0}！|こう|Vamos juntos!|く,って,かない
+ごはんを食（た）べ{0}。|よう|Vamos comer.|る,て,ない
+ちょっと休（やす）{0}か。|もう|Vamos descansar um pouco?|む,んで,まない
+夏休（なつやす）みに旅行（りょこう）し{0}と思（おも）う。|よう|Penso em viajar nas férias de verão.|て,た,ない
+いっしょに歌（うた）い{0}。|ましょう|Vamos cantar juntos.|ます,ません,ました
+お祭（まつ）りの準備（じゅんび）を{0}。|しよう|Vamos preparar o festival.|する,して,しない

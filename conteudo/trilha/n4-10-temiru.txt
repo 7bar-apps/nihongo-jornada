@@ -1,0 +1,49 @@
+id: n4-10-temiru
+titulo: Vou experimentar
+tema: てみる e ておく
+cenario: vila
+prefixo: q10
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/temiru/
+cena: A cozinheira da vila te deixa provar tudo e preparar o jantar com antecedência.
+gramatica: てみる e ておく | Forma て + みる = "experimentar fazer": 食べてみる (provar). Forma て + おく = "fazer de antemão / deixar feito": ビールを買っておく (comprar cerveja antes). Na fala, ておく vira とく: 買っとく.
+
+## Ingredientes
+池|いけ|lago|チ|いけ
+野|の|campo|ヤ|の
+材料|ざいりょう|ingredientes
+米|こめ|arroz (cru)|🌾
+豆腐|とうふ|tofu
+味噌|みそ|missô
+
+## Ingredientes (2)
+頭|あたま|cabeça|トウ,ズ|あたま
+顔|かお|rosto|ガン|かお
+醤油|しょうゆ|shoyu
+砂糖|さとう|açúcar
+塩|しお|sal|🧂
+油|あぶら|óleo
+
+## Ingredientes (3)
+首|くび|pescoço|シュ|くび
+声|こえ|voz|セイ|こえ
+牛肉|ぎゅうにく|carne bovina|🥩
+野菜|やさい|verdura / legume|🥬
+味|あじ|sabor
+甘い|あまい|doce
+
+## Sabores e pratos
+病|びょう|doença|ビョウ|や
+薬|くすり|remédio|ヤク|くすり
+辛い|からい|apimentado|🌶️
+苦い|にがい|amargo
+酸っぱい|すっぱい|azedo|🍋
+料理|りょうり|culinária / prato
+
+## frases
+この料理（りょうり）を食（た）べて{0}ください。|みて|Prove este prato, por favor.|おいて,いて,あって
+パーティーの前（まえ）に飲（の）み物（もの）を買（か）って{0}。|おく|Compro as bebidas antes da festa.|みる,いる,ある
+日本（にほん）の料理（りょうり）を作（つく）って{0}たい。|み|Quero experimentar fazer comida japonesa.|おき,い,あり
+お客（きゃく）さんが来（く）る前（まえ）に、部屋（へや）をそうじして{0}。|おきます|Arrumo o quarto antes de as visitas chegarem.|みます,います,あります
+ちょっと着（き）て{0}もいいですか。|みて|Posso experimentar (a roupa)?|おいて,いて,あって
+ご飯（はん）を作（つく）って{0}ね。|おく|Vou deixar a comida pronta, tá?|みる,いる,ある

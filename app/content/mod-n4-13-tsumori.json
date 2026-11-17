@@ -1,0 +1,511 @@
+{
+  "id": "n4-13-tsumori",
+  "licoes": [
+    {
+      "id": "n4-13-tsumori-1",
+      "titulo": "No escritório",
+      "vocab": [
+        "q13-hikui",
+        "q13-chikai",
+        "q13-kaishain",
+        "q13-shachou",
+        "q13-buchou",
+        "q13-kachou"
+      ],
+      "frases": [
+        "q13-frase-1",
+        "q13-frase-5"
+      ],
+      "kanji": [
+        "低",
+        "近"
+      ]
+    },
+    {
+      "id": "n4-13-tsumori-2",
+      "titulo": "No escritório (2)",
+      "vocab": [
+        "q13-tooi",
+        "q13-warui",
+        "q13-douryou",
+        "q13-uketsuke",
+        "q13-kaigi",
+        "q13-shiryou"
+      ],
+      "frases": [
+        "q13-frase-2",
+        "q13-frase-6"
+      ],
+      "kanji": [
+        "遠",
+        "悪"
+      ]
+    },
+    {
+      "id": "n4-13-tsumori-3",
+      "titulo": "No escritório (3)",
+      "vocab": [
+        "q13-ben",
+        "q13-ri",
+        "q13-yotei",
+        "q13-shigoto",
+        "q13-kyuuryou",
+        "q13-zangyou"
+      ],
+      "frases": [
+        "q13-frase-3"
+      ],
+      "kanji": [
+        "便",
+        "利"
+      ]
+    },
+    {
+      "id": "n4-13-tsumori-4",
+      "titulo": "Rotina de trabalho",
+      "vocab": [
+        "q13-bun",
+        "q13-ji",
+        "q13-shucchou",
+        "q13-yasumi",
+        "q13-shorui",
+        "q13-renraku"
+      ],
+      "frases": [
+        "q13-frase-4"
+      ],
+      "kanji": [
+        "文",
+        "字"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q13-hikui",
+      "kanji": "低",
+      "kana": "ひくい",
+      "romaji": "hikui",
+      "pt": "baixo",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "ひく"
+      ]
+    },
+    {
+      "id": "q13-chikai",
+      "kanji": "近",
+      "kana": "ちかい",
+      "romaji": "chikai",
+      "pt": "perto",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "キン"
+      ],
+      "kunyomi": [
+        "ちか"
+      ]
+    },
+    {
+      "id": "q13-kaishain",
+      "kanji": "会社員",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "funcionário de empresa",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-shachou",
+      "kanji": "社長",
+      "kana": "しゃちょう",
+      "romaji": "shachou",
+      "pt": "presidente da empresa",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-buchou",
+      "kanji": "部長",
+      "kana": "ぶちょう",
+      "romaji": "buchou",
+      "pt": "chefe de departamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-kachou",
+      "kanji": "課長",
+      "kana": "かちょう",
+      "romaji": "kachou",
+      "pt": "chefe de seção",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-tooi",
+      "kanji": "遠",
+      "kana": "とおい",
+      "romaji": "tooi",
+      "pt": "longe",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "とお"
+      ]
+    },
+    {
+      "id": "q13-warui",
+      "kanji": "悪",
+      "kana": "わるい",
+      "romaji": "warui",
+      "pt": "ruim",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "アク"
+      ],
+      "kunyomi": [
+        "わる"
+      ]
+    },
+    {
+      "id": "q13-douryou",
+      "kanji": "同僚",
+      "kana": "どうりょう",
+      "romaji": "douryou",
+      "pt": "colega de trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-uketsuke",
+      "kanji": "受付",
+      "kana": "うけつけ",
+      "romaji": "uketsuke",
+      "pt": "recepção",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-kaigi",
+      "kanji": "会議",
+      "kana": "かいぎ",
+      "romaji": "kaigi",
+      "pt": "reunião",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-shiryou",
+      "kanji": "資料",
+      "kana": "しりょう",
+      "romaji": "shiryou",
+      "pt": "documentos / material",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-ben",
+      "kanji": "便",
+      "kana": "べん",
+      "romaji": "ben",
+      "pt": "conveniência",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "ベン",
+        "ビン"
+      ],
+      "kunyomi": [
+        "たよ"
+      ]
+    },
+    {
+      "id": "q13-ri",
+      "kanji": "利",
+      "kana": "り",
+      "romaji": "ri",
+      "pt": "benefício",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
+      "id": "q13-yotei",
+      "kanji": "予定",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "plano / agenda",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "q13-shigoto",
+      "kanji": "仕事",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-kyuuryou",
+      "kanji": "給料",
+      "kana": "きゅうりょう",
+      "romaji": "kyuuryou",
+      "pt": "salário",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "q13-zangyou",
+      "kanji": "残業",
+      "kana": "ざんぎょう",
+      "romaji": "zangyou",
+      "pt": "hora extra",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-bun",
+      "kanji": "文",
+      "kana": "ぶん",
+      "romaji": "bun",
+      "pt": "frase / texto",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "ふみ"
+      ]
+    },
+    {
+      "id": "q13-ji",
+      "kanji": "字",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "letra",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "あざ"
+      ]
+    },
+    {
+      "id": "q13-shucchou",
+      "kanji": "出張",
+      "kana": "しゅっちょう",
+      "romaji": "shucchou",
+      "pt": "viagem a trabalho",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-yasumi",
+      "kanji": "休み",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga / férias",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-shorui",
+      "kanji": "書類",
+      "kana": "しょるい",
+      "romaji": "shorui",
+      "pt": "papéis / formulários",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    },
+    {
+      "id": "q13-renraku",
+      "kanji": "連絡",
+      "kana": "れんらく",
+      "romaji": "renraku",
+      "pt": "contato / aviso",
+      "nivel": "N4",
+      "tags": [
+        "n4-13-tsumori"
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "id": "q13-frase-1",
+      "template": "来年日本へ行く{0}です。",
+      "furigana": "来年（らいねん）日本（にほん）へ行（い）く{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "もの",
+        "ところ",
+        "こと",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Pretendo ir ao Japão ano que vem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q13-frase-2",
+      "template": "今日は残業しない{0}です。",
+      "furigana": "今日（きょう）は残業（ざんぎょう）しない{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "ところ",
+        "もの",
+        "こと",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Hoje pretendo não fazer hora extra.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q13-frase-3",
+      "template": "大学を出たら、会社で働く{0}です。",
+      "furigana": "大学（だいがく）を出（で）たら、会社（かいしゃ）で働（はたら）く{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "もの",
+        "ところ",
+        "こと",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Depois da faculdade, pretendo trabalhar numa empresa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q13-frase-4",
+      "template": "夏休みは何をする{0}ですか。",
+      "furigana": "夏休（なつやす）みは何（なに）をする{0}ですか。",
+      "resposta": "つもり",
+      "opcoes": [
+        "つもり",
+        "もの",
+        "こと",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "O que você pretende fazer nas férias?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q13-frase-5",
+      "template": "たばこはもうすわない{0}です。",
+      "furigana": "たばこはもうすわない{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "つもり",
+        "こと",
+        "もの",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Pretendo não fumar mais.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q13-frase-6",
+      "template": "週末は家で休む{0}です。",
+      "furigana": "週末（しゅうまつ）は家（いえ）で休（やす）む{0}です。",
+      "resposta": "つもり",
+      "opcoes": [
+        "こと",
+        "もの",
+        "つもり",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "No fim de semana pretendo descansar em casa.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Primeiro dia no emprego novo: o chefe pergunta seus planos.",
+  "gramatica": {
+    "titulo": "つもり = \"pretendo\"",
+    "explicacao_pt": "Forma de dicionário + つもりです: 来年日本へ行くつもりです (pretendo ir ao Japão ano que vem). Negativo: 行かないつもりです (pretendo não ir). Mais firme que \"acho que vou\"; menos que uma promessa.",
+    "exemplos": [
+      "q13-frase-1",
+      "q13-frase-2",
+      "q13-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/tsumori/"
+  }
+}
