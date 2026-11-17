@@ -5,7 +5,7 @@ import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../e
 import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX, registrarSessao, segundosSessao } from '../progress.js';
 import { tipoExercicio } from '../engine/estatisticas.js';
 import { renderPrompt } from './fill-blank.js';
-import { ruby, escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
+import { escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
@@ -132,7 +132,7 @@ export function mountSession(container, { stopId }, deps) {
       <div class="ensino">
         <p class="ensino-rotulo">${kana ? 'Caractere novo' : 'Palavra nova'}</p>
         <button class="ensino-palavra${kana ? ' ensino-kana' : ''}" id="palavra" title="Ver a resposta">
-          ${kana ? escapeHtml(frente) : ruby(frente, frente !== it.kana ? it.kana : null)}
+          ${kana ? escapeHtml(frente) : leituraHint(frente, { kana: it.kana })}
         </button>
         ${!kana && romajiOn && it.romaji ? `<div class="ensino-romaji espiar oculto">${escapeHtml(it.romaji)}</div>` : ''}
         <div class="ensino-pt espiar oculto">${escapeHtml(correta)}</div>
@@ -322,8 +322,8 @@ export function mountSession(container, { stopId }, deps) {
 
   function promptHtmlDe(d) {
     if (d.kind === 'fill') {
-      return `<div class="frase-jp" id="frase">${escapeHtml(renderPrompt(d.template))}</div>
-        ${d.furigana ? `<div class="frase-furi">${escapeHtml(renderPrompt(d.furigana))}</div>` : ''}
+      // Leitura dos kanji da frase só ao passar o mouse.
+      return `<div class="frase-jp" id="frase">${d.furigana ? leituraHint(renderPrompt(d.template), { kana: renderPrompt(d.furigana) }) : escapeHtml(renderPrompt(d.template))}</div>
         ${d.pt ? `<div class="frase-pt">${escapeHtml(d.pt)}</div>` : ''}`;
     }
     let promptHtml;
@@ -397,7 +397,7 @@ export function mountSession(container, { stopId }, deps) {
 
   function telaFlash(d) {
     const it = byId(d.itemId);
-    const frenteHtml = it ? ruby(d.frente, d.frente !== it.kana ? it.kana : null) : escapeHtml(d.frente);
+    const frenteHtml = it ? leituraHint(d.frente, { kana: it.kana }) : escapeHtml(d.frente);
     container.innerHTML = `
       ${cabecalho()}
       <div class="flash" id="flash">
