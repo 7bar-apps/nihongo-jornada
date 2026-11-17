@@ -161,7 +161,7 @@ export function configNivel(nivel) {
   const n = Math.max(0, Math.min(3, nivel));
   return {
     tipos: new Set(TIPOS_NIVEL.slice(0, n + 1).flat()),
-    nOpcoes: n === 0 ? 3 : 4,
+    nOpcoes: 4, // sempre 4 alternativas
     length: [8, 10, 12, 14][n],
     frases: n >= 1,
   };

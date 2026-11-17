@@ -13,7 +13,7 @@ gramatica: A の B | の liga dois substantivos, como o "de" em português, mas 
 車|くるま|carro|シャ|くるま
 の|の|de (posse)|🔗
 わたしの|わたしの|meu / minha|🙋
-あなたの|あなたの|seu / sua|🫵
+あなたの|あなたの|seu / sua|👉
 
 ## Família
 父|ちち|pai|フ|ちち

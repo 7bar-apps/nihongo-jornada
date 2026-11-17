@@ -49,7 +49,7 @@ gramatica: Números e contadores | Os números são いち、に、さん、よ�
 ぜんぶで|ぜんぶで|no total|🧾
 いくつ|いくつ|quantos|🔢
 何人|なんにん|quantas pessoas|👥
-おつり|おつり|troco|🪙
+おつり|おつり|troco|💰
 
 ## frases
 りんごを{0}ください。|三つ|Me dê três maçãs, por favor.

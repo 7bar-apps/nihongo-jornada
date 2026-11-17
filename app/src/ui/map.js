@@ -1,6 +1,6 @@
 // Tela principal: o mapa da jornada. O campo, as trilhas e as paradas vêm de
 // journey.js e map-layout.js; aqui só desenhamos e tratamos os toques.
-import { listStops, stopStatus, nextStop, samuraiStop } from '../engine/journey.js';
+import { listStops, stopStatus, nextStop, samuraiStop, paradaSeguinte } from '../engine/journey.js';
 import { layoutMap } from '../engine/map-layout.js';
 import { stopInfo, nivelDe, NIVEL_MAX } from '../progress.js';
 import { escapeHtml } from './ruby.js';
@@ -233,8 +233,14 @@ export function mountMap(container, _params, deps) {
 
   // Ao voltar de uma lição, o personagem fica onde você parou (e não pula para
   // a próxima pendente); na primeira abertura, vai para a próxima a fazer.
+  // Se a lição de onde você voltou foi concluída, ele caminha para a seguinte.
   const voltou = deps.ctx.ultimaParada;
-  let atual = voltou && noDe[voltou] && status[voltou] !== 'bloqueada' ? voltou : proxima || samuraiEm;
+  const seguinte = voltou && noDe[voltou] && status[voltou] === 'concluida'
+    ? paradaSeguinte(curriculo, stops, status, voltou) : null;
+  const caminhar = !!(seguinte && noDe[seguinte]);
+  let atual = caminhar ? seguinte
+    : voltou && noDe[voltou] && status[voltou] !== 'bloqueada' ? voltou : proxima || samuraiEm;
+  if (caminhar) deps.ctx.ultimaParada = seguinte;
   function tocar(stopId) {
     atual = stopId;
     if (status[stopId] !== 'bloqueada') posicionar(stopId); // o samurai caminha até a parada
@@ -309,7 +315,14 @@ export function mountMap(container, _params, deps) {
 
   // Abre já mostrando o que fazer a seguir, com o personagem em cima dela.
   const foco = atual;
-  if (status[foco] !== 'bloqueada') posicionar(foco);
+  if (caminhar) {
+    // Começa na lição concluída e anda até a próxima.
+    samurai.style.transition = 'none';
+    posicionar(voltou);
+    void samurai.getBoundingClientRect();
+    samurai.style.transition = '';
+    setTimeout(() => posicionar(foco), 350);
+  } else if (status[foco] !== 'bloqueada') posicionar(foco);
   abrirPainel(foco);
   requestAnimationFrame(() => {
     const el = container.querySelector(`[data-stop="${foco}"]`);

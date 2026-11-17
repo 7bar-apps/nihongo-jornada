@@ -11,6 +11,7 @@ import { mountSession } from './modes/session.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 import { montarLaterais } from './ui/laterais.js';
+import { navPares } from './engine/pares-nav.js';
 
 const app = document.getElementById('app');
 
@@ -42,13 +43,14 @@ document.addEventListener('keydown', (e) => {
   // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
   const pares = app.querySelector('.pares');
   if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
-    const itens = [...pares.querySelectorAll('.par-item:not(:disabled)')];
-    if (!itens.length) return;
-    const atual = itens.find((b) => b.classList.contains('par-foco'));
-    if (e.key === 'Enter') { if (atual) atual.click(); e.preventDefault(); return; }
-    const alvo = atual ? vizinha(itens, atual, e.key) || atual : itens[0];
-    pares.querySelectorAll('.par-foco').forEach((b) => b.classList.remove('par-foco'));
-    alvo.classList.add('par-foco');
+    // Grade de 2 colunas (esq, dir, esq, dir…): ↑/↓ pulam os já ligados.
+    const todos = [...pares.querySelectorAll('.par-item')];
+    const livres = todos.map((b) => !b.disabled);
+    if (!livres.includes(true)) return;
+    const atual = todos.findIndex((b) => b.classList.contains('par-foco'));
+    if (e.key === 'Enter') { if (atual >= 0 && livres[atual]) todos[atual].click(); e.preventDefault(); return; }
+    const alvo = todos[navPares(livres, atual, e.key)];
+    todos.forEach((b) => b.classList.toggle('par-foco', b === alvo));
     e.preventDefault();
     return;
   }

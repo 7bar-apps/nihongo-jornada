@@ -27,11 +27,11 @@ insert into public.itens (id, nome, slot, icone, moeda, preco, ordem) values
   ('kimono-seda',     'Quimono de seda dourada', 'tronco',      '✨', 'koban',   5, 24),
   -- pernas
   ('momohiki',        'Calça momohiki',          'pernas',      '👖', 'mon',    60, 30),
-  ('hakama-cinza',    'Hakama cinza',            'pernas',      '🩶', 'mon',   110, 31),
+  ('hakama-cinza',    'Hakama cinza',            'pernas',      '⚪', 'mon',   110, 31),
   ('hakama-preta',    'Hakama preta',            'pernas',      '🖤', 'mon',   160, 32),
   -- pés
   ('tabi',            'Meias tabi',              'pes',         '🧦', 'mon',    30, 40),
-  ('waraji',          'Sandálias waraji',        'pes',         '🩴', 'mon',    45, 41),
+  ('waraji',          'Sandálias waraji',        'pes',         '👡', 'mon',    45, 41),
   ('geta',            'Tamancos geta',           'pes',         '🥿', 'mon',    70, 42),
   ('suneate',         'Caneleiras suneate',      'pes',         '🥾', 'mon',   180, 43),
   -- ataque
@@ -41,7 +41,7 @@ insert into public.itens (id, nome, slot, icone, moeda, preco, ordem) values
   ('naginata',        'Naginata',                'ataque',      '🗡️', 'mon',   300, 53),
   -- defesa
   ('lanterna',        'Lanterna de papel',       'defesa',      '🏮', 'mon',    50, 60),
-  ('leque',           'Leque de guerra',         'defesa',      '🪭', 'mon',    70, 61),
+  ('leque',           'Leque de guerra',         'defesa',      '🎐', 'mon',    70, 61),
   ('wagasa',          'Guarda-chuva wagasa',     'defesa',      '⛱️', 'mon',    90, 62),
   ('tate',            'Escudo tate',             'defesa',      '🛡️', 'mon',   140, 63),
   -- companheiro

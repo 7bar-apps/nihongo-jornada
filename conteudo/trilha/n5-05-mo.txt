@@ -21,7 +21,7 @@ gramatica: も = "também" | も entra no lugar de は quando algo se repete: �
 けんどう|けんどう|kendô|🤺
 からて|からて|caratê|🥋
 すもう|すもう|sumô|🤼
-せんぱい|せんぱい|veterano (mais velho)|🧑‍🎓
+せんぱい|せんぱい|veterano (mais velho)|👨‍🎓
 こうはい|こうはい|calouro (mais novo)|🧒
 
 ## Comida

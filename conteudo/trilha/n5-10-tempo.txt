@@ -37,7 +37,7 @@ gramatica: Datas e horas | Hora é número + じ: さんじ (3h). Meia hora é �
 土|つち|terra|ド,ト|つち
 年|とし|ano|ネン|とし
 金曜日|きんようび|sexta-feira|💰
-土曜日|どようび|sábado|🪨
+土曜日|どようび|sábado|🗿
 しゅうまつ|しゅうまつ|fim de semana|🎉
 何時|なんじ|que horas|❓
 なんようび|なんようび|que dia da semana|📆
