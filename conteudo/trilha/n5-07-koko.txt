@@ -16,31 +16,37 @@ gramatica: ここ・そこ・あそこ | Igual a これ・それ・あれ, mas p
 あそこ|あそこ|lá|👆
 
 ## Lugares
-えき|えき|estação|🚉
-がっこう|がっこう|escola|🏫
-びょういん|びょういん|hospital|🏥
+校|こう|escola|コウ|
+外|そと|fora|ガイ,ゲ|そと,ほか
+駅|えき|estação|🚉
+学校|がっこう|escola|🏫
+病院|びょういん|hospital|🏥
 ぎんこう|ぎんこう|banco|🏦
 こうえん|こうえん|parque|🌳
 
 ## Posições
-まえ|まえ|frente|⬆️
-うしろ|うしろ|atrás|⬇️
+上|うえ|em cima|ジョウ|うえ,あ
+下|した|embaixo|カ,ゲ|した,さ,くだ
+前|まえ|frente|⬆️
+後ろ|うしろ|atrás|⬇️
 うえ|うえ|em cima|🔝
 した|した|embaixo|⏬
-なか|なか|dentro|📦
+中|なか|dentro|📦
 
 ## Mais posições
+右|みぎ|direita|ウ,ユウ|みぎ
+左|ひだり|esquerda|サ|ひだり
 となり|となり|ao lado|↔️
 みぎ|みぎ|direita|➡️
 ひだり|ひだり|esquerda|⬅️
-いえ|いえ|casa|🏠
+家|いえ|casa|🏠
 トイレ|トイレ|banheiro|🚻
 
 ## frases
 {0}はえきです。|ここ|Aqui é a estação.
 トイレは{0}です。|あそこ|O banheiro é lá.
-がっこうは{0}のまえです。|えき|A escola fica em frente à estação.
-いぬはいえの{0}です。|うしろ|O cachorro está atrás da casa.
+がっこうは{0}のまえです。|駅|A escola fica em frente à estação.
+いぬはいえの{0}です。|後ろ|O cachorro está atrás da casa.
 あれは{0}です。|山|Aquilo é uma montanha.
 あそこは{0}です。|川|Lá é um rio.
 ぎんこうはびょういんの{0}です。|となり|O banco é ao lado do hospital.

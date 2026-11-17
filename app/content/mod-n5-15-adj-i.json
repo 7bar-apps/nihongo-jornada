@@ -24,6 +24,8 @@
       "id": "n5-15-adj-i-2",
       "titulo": "Tamanho",
       "vocab": [
+        "p15-oo",
+        "p15-chii",
         "p15-ookii",
         "p15-chiisai",
         "p15-takai",
@@ -33,12 +35,17 @@
       "frases": [
         "p15-frase-1"
       ],
-      "kanji": []
+      "kanji": [
+        "大",
+        "小"
+      ]
     },
     {
       "id": "n5-15-adj-i-3",
       "titulo": "Como é?",
       "vocab": [
+        "p15-atara",
+        "p15-furu",
         "p15-atarashii",
         "p15-furui",
         "p15-ii",
@@ -49,12 +56,16 @@
         "p15-frase-2",
         "p15-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "新",
+        "古"
+      ]
     },
     {
       "id": "n5-15-adj-i-4",
       "titulo": "Sensações",
       "vocab": [
+        "p15-naga",
         "p15-atsui",
         "p15-samui",
         "p15-oishii",
@@ -66,7 +77,9 @@
         "p15-frase-4",
         "p15-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "長"
+      ]
     }
   ],
   "vocab": [
@@ -108,6 +121,7 @@
     },
     {
       "id": "p15-akai",
+      "kanji": "赤い",
       "kana": "あかい",
       "romaji": "akai",
       "pt": "vermelho",
@@ -119,6 +133,7 @@
     },
     {
       "id": "p15-kuroi",
+      "kanji": "黒い",
       "kana": "くろい",
       "romaji": "kuroi",
       "pt": "preto",
@@ -140,7 +155,44 @@
       "emoji": "🟡"
     },
     {
+      "id": "p15-oo",
+      "kanji": "大",
+      "kana": "おお",
+      "romaji": "oo",
+      "pt": "grande",
+      "nivel": "N5",
+      "tags": [
+        "n5-15-adj-i"
+      ],
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "おお"
+      ]
+    },
+    {
+      "id": "p15-chii",
+      "kanji": "小",
+      "kana": "ちい",
+      "romaji": "chii",
+      "pt": "pequeno",
+      "nivel": "N5",
+      "tags": [
+        "n5-15-adj-i"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ちい",
+        "こ"
+      ]
+    },
+    {
       "id": "p15-ookii",
+      "kanji": "大きい",
       "kana": "おおきい",
       "romaji": "ookii",
       "pt": "grande",
@@ -152,6 +204,7 @@
     },
     {
       "id": "p15-chiisai",
+      "kanji": "小さい",
       "kana": "ちいさい",
       "romaji": "chiisai",
       "pt": "pequeno",
@@ -163,6 +216,7 @@
     },
     {
       "id": "p15-takai",
+      "kanji": "高い",
       "kana": "たかい",
       "romaji": "takai",
       "pt": "alto / caro",
@@ -174,6 +228,7 @@
     },
     {
       "id": "p15-hikui",
+      "kanji": "低い",
       "kana": "ひくい",
       "romaji": "hikui",
       "pt": "baixo",
@@ -185,6 +240,7 @@
     },
     {
       "id": "p15-nagai",
+      "kanji": "長い",
       "kana": "ながい",
       "romaji": "nagai",
       "pt": "comprido",
@@ -195,7 +251,42 @@
       "emoji": "📏"
     },
     {
+      "id": "p15-atara",
+      "kanji": "新",
+      "kana": "あたら",
+      "romaji": "atara",
+      "pt": "novo",
+      "nivel": "N5",
+      "tags": [
+        "n5-15-adj-i"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "あたら"
+      ]
+    },
+    {
+      "id": "p15-furu",
+      "kanji": "古",
+      "kana": "ふる",
+      "romaji": "furu",
+      "pt": "velho",
+      "nivel": "N5",
+      "tags": [
+        "n5-15-adj-i"
+      ],
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "ふる"
+      ]
+    },
+    {
       "id": "p15-atarashii",
+      "kanji": "新しい",
       "kana": "あたらしい",
       "romaji": "atarashii",
       "pt": "novo",
@@ -207,6 +298,7 @@
     },
     {
       "id": "p15-furui",
+      "kanji": "古い",
       "kana": "ふるい",
       "romaji": "furui",
       "pt": "velho (coisa)",
@@ -229,6 +321,7 @@
     },
     {
       "id": "p15-warui",
+      "kanji": "悪い",
       "kana": "わるい",
       "romaji": "warui",
       "pt": "ruim",
@@ -250,7 +343,25 @@
       "emoji": "😂"
     },
     {
+      "id": "p15-naga",
+      "kanji": "長",
+      "kana": "なが",
+      "romaji": "naga",
+      "pt": "longo / chefe",
+      "nivel": "N5",
+      "tags": [
+        "n5-15-adj-i"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "なが"
+      ]
+    },
+    {
       "id": "p15-atsui",
+      "kanji": "暑い",
       "kana": "あつい",
       "romaji": "atsui",
       "pt": "quente",
@@ -262,6 +373,7 @@
     },
     {
       "id": "p15-samui",
+      "kanji": "寒い",
       "kana": "さむい",
       "romaji": "samui",
       "pt": "frio (tempo)",
@@ -310,14 +422,19 @@
       "id": "p15-frase-1",
       "template": "{0}やまです。",
       "furigana": "{0}やまです。",
-      "resposta": "おおきい",
+      "resposta": "大きい",
       "opcoes": [
-        "おおきい",
-        "ちいさい",
-        "たかい",
-        "ながい"
+        "大きい",
+        "大",
+        "小さい",
+        "低い"
       ],
-      "leituras": {},
+      "leituras": {
+        "大きい": "おおきい",
+        "大": "おお",
+        "小さい": "ちいさい",
+        "低い": "ひくい"
+      },
       "pt": "É uma montanha grande.",
       "nivel": "N5",
       "usa": [
@@ -330,12 +447,15 @@
       "furigana": "このほんは{0}です。",
       "resposta": "おもしろい",
       "opcoes": [
-        "ふるい",
-        "わるい",
         "おもしろい",
-        "あたらしい"
+        "いい",
+        "悪い",
+        "新しい"
       ],
-      "leituras": {},
+      "leituras": {
+        "悪い": "わるい",
+        "新しい": "あたらしい"
+      },
       "pt": "Este livro é interessante.",
       "nivel": "N5",
       "usa": [
@@ -346,14 +466,18 @@
       "id": "p15-frase-3",
       "template": "きょうは{0}です。",
       "furigana": "きょうは{0}です。",
-      "resposta": "さむい",
+      "resposta": "寒い",
       "opcoes": [
-        "さむい",
         "むずかしい",
-        "くない",
-        "あつい"
+        "長",
+        "寒い",
+        "暑い"
       ],
-      "leituras": {},
+      "leituras": {
+        "長": "なが",
+        "寒い": "さむい",
+        "暑い": "あつい"
+      },
       "pt": "Hoje está frio.",
       "nivel": "N5",
       "usa": [
@@ -366,12 +490,15 @@
       "furigana": "このすしは{0}です。",
       "resposta": "おいしい",
       "opcoes": [
-        "あつい",
-        "さむい",
-        "くない",
+        "暑い",
+        "寒い",
+        "むずかしい",
         "おいしい"
       ],
-      "leituras": {},
+      "leituras": {
+        "暑い": "あつい",
+        "寒い": "さむい"
+      },
       "pt": "Este sushi é gostoso.",
       "nivel": "N5",
       "usa": [
@@ -384,13 +511,16 @@
       "furigana": "{0}いねこがいます。",
       "resposta": "白",
       "opcoes": [
-        "あかい",
-        "くろい",
-        "きいろい",
-        "白"
+        "赤い",
+        "白",
+        "青",
+        "黒い"
       ],
       "leituras": {
-        "白": "しろ"
+        "赤い": "あかい",
+        "白": "しろ",
+        "青": "あお",
+        "黒い": "くろい"
       },
       "pt": "Tem um gato branco.",
       "nivel": "N5",
@@ -404,14 +534,15 @@
       "furigana": "そらが{0}いです。",
       "resposta": "青",
       "opcoes": [
-        "あかい",
         "青",
-        "白",
-        "くろい"
+        "黒い",
+        "きいろい",
+        "赤い"
       ],
       "leituras": {
         "青": "あお",
-        "白": "しろ"
+        "黒い": "くろい",
+        "赤い": "あかい"
       },
       "pt": "O céu está azul.",
       "nivel": "N5",
@@ -425,8 +556,8 @@
       "furigana": "にほんごはむずかし{0}です。",
       "resposta": "くない",
       "opcoes": [
-        "かった",
         "い",
+        "かった",
         "くない",
         "です"
       ],
@@ -441,14 +572,18 @@
       "id": "p15-frase-8",
       "template": "そのかばんは{0}です。",
       "furigana": "そのかばんは{0}です。",
-      "resposta": "あたらしい",
+      "resposta": "新しい",
       "opcoes": [
-        "ふるい",
-        "いい",
-        "あたらしい",
-        "わるい"
+        "おもしろい",
+        "古い",
+        "新",
+        "新しい"
       ],
-      "leituras": {},
+      "leituras": {
+        "古い": "ふるい",
+        "新": "あたら",
+        "新しい": "あたらしい"
+      },
       "pt": "Essa bolsa é nova.",
       "nivel": "N5",
       "usa": [

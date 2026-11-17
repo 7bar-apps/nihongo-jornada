@@ -25,6 +25,8 @@
       "id": "n5-04-no-2",
       "titulo": "Família",
       "vocab": [
+        "p04-chichi",
+        "p04-haha",
         "p04-kazoku",
         "p04-okaasan",
         "p04-otousan",
@@ -36,12 +38,17 @@
         "p04-frase-5",
         "p04-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "父",
+        "母"
+      ]
     },
     {
       "id": "n5-04-no-3",
       "titulo": "Mais família",
       "vocab": [
+        "p04-otoko",
+        "p04-onna",
         "p04-imouto",
         "p04-otouto",
         "p04-obaasan",
@@ -51,12 +58,17 @@
       "frases": [
         "p04-frase-6"
       ],
-      "kanji": []
+      "kanji": [
+        "男",
+        "女"
+      ]
     },
     {
       "id": "n5-04-no-4",
       "titulo": "Línguas e coisas",
       "vocab": [
+        "p04-ko",
+        "p04-go",
         "p04-nihongo",
         "p04-eigo",
         "p04-kotoba",
@@ -66,7 +78,10 @@
       "frases": [
         "p04-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "子",
+        "語"
+      ]
     }
   ],
   "vocab": [
@@ -139,7 +154,42 @@
       "emoji": "🫵"
     },
     {
+      "id": "p04-chichi",
+      "kanji": "父",
+      "kana": "ちち",
+      "romaji": "chichi",
+      "pt": "pai",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ちち"
+      ]
+    },
+    {
+      "id": "p04-haha",
+      "kanji": "母",
+      "kana": "はは",
+      "romaji": "haha",
+      "pt": "mãe",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "はは"
+      ]
+    },
+    {
       "id": "p04-kazoku",
+      "kanji": "家族",
       "kana": "かぞく",
       "romaji": "kazoku",
       "pt": "família",
@@ -151,6 +201,7 @@
     },
     {
       "id": "p04-okaasan",
+      "kanji": "お母さん",
       "kana": "おかあさん",
       "romaji": "okaasan",
       "pt": "mãe",
@@ -162,6 +213,7 @@
     },
     {
       "id": "p04-otousan",
+      "kanji": "お父さん",
       "kana": "おとうさん",
       "romaji": "otousan",
       "pt": "pai",
@@ -173,6 +225,7 @@
     },
     {
       "id": "p04-oniisan",
+      "kanji": "お兄さん",
       "kana": "おにいさん",
       "romaji": "oniisan",
       "pt": "irmão mais velho",
@@ -184,6 +237,7 @@
     },
     {
       "id": "p04-oneesan",
+      "kanji": "お姉さん",
       "kana": "おねえさん",
       "romaji": "oneesan",
       "pt": "irmã mais velha",
@@ -194,7 +248,44 @@
       "emoji": "👧"
     },
     {
+      "id": "p04-otoko",
+      "kanji": "男",
+      "kana": "おとこ",
+      "romaji": "otoko",
+      "pt": "homem",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ダン",
+        "ナン"
+      ],
+      "kunyomi": [
+        "おとこ"
+      ]
+    },
+    {
+      "id": "p04-onna",
+      "kanji": "女",
+      "kana": "おんな",
+      "romaji": "onna",
+      "pt": "mulher",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ジョ",
+        "ニョ"
+      ],
+      "kunyomi": [
+        "おんな"
+      ]
+    },
+    {
       "id": "p04-imouto",
+      "kanji": "妹",
       "kana": "いもうと",
       "romaji": "imouto",
       "pt": "irmã mais nova",
@@ -206,6 +297,7 @@
     },
     {
       "id": "p04-otouto",
+      "kanji": "弟",
       "kana": "おとうと",
       "romaji": "otouto",
       "pt": "irmão mais novo",
@@ -249,7 +341,43 @@
       "emoji": "🐕"
     },
     {
+      "id": "p04-ko",
+      "kanji": "子",
+      "kana": "こ",
+      "romaji": "ko",
+      "pt": "criança / filho",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "シ",
+        "ス"
+      ],
+      "kunyomi": [
+        "こ"
+      ]
+    },
+    {
+      "id": "p04-go",
+      "kanji": "語",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "língua / palavra",
+      "nivel": "N5",
+      "tags": [
+        "n5-04-no"
+      ],
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "かた"
+      ]
+    },
+    {
       "id": "p04-nihongo",
+      "kanji": "日本語",
       "kana": "にほんご",
       "romaji": "nihongo",
       "pt": "língua japonesa",
@@ -261,6 +389,7 @@
     },
     {
       "id": "p04-eigo",
+      "kanji": "英語",
       "kana": "えいご",
       "romaji": "eigo",
       "pt": "inglês",
@@ -283,6 +412,7 @@
     },
     {
       "id": "p04-shashin",
+      "kanji": "写真",
       "kana": "しゃしん",
       "romaji": "shashin",
       "pt": "foto",
@@ -368,14 +498,19 @@
       "id": "p04-frase-4",
       "template": "{0}のかばんです。",
       "furigana": "{0}のかばんです。",
-      "resposta": "おかあさん",
+      "resposta": "お母さん",
       "opcoes": [
-        "かぞく",
-        "おねえさん",
-        "おかあさん",
-        "おにいさん"
+        "お母さん",
+        "お兄さん",
+        "お父さん",
+        "母"
       ],
-      "leituras": {},
+      "leituras": {
+        "お母さん": "おかあさん",
+        "お兄さん": "おにいさん",
+        "お父さん": "おとうさん",
+        "母": "はは"
+      },
       "pt": "É a bolsa da mamãe.",
       "nivel": "N5",
       "usa": [
@@ -386,14 +521,19 @@
       "id": "p04-frase-5",
       "template": "{0}の車です。",
       "furigana": "{0}の車（くるま）です。",
-      "resposta": "おとうさん",
+      "resposta": "お父さん",
       "opcoes": [
-        "おとうさん",
-        "かぞく",
-        "おにいさん",
-        "おかあさん"
+        "母",
+        "お母さん",
+        "父",
+        "お父さん"
       ],
-      "leituras": {},
+      "leituras": {
+        "母": "はは",
+        "お母さん": "おかあさん",
+        "父": "ちち",
+        "お父さん": "おとうさん"
+      },
       "pt": "É o carro do papai.",
       "nivel": "N5",
       "usa": [
@@ -404,14 +544,17 @@
       "id": "p04-frase-6",
       "template": "それは{0}のねこです。",
       "furigana": "それは{0}のねこです。",
-      "resposta": "いもうと",
+      "resposta": "妹",
       "opcoes": [
-        "いぬ",
-        "いもうと",
         "おばあさん",
-        "おとうと"
+        "弟",
+        "いぬ",
+        "妹"
       ],
-      "leituras": {},
+      "leituras": {
+        "弟": "おとうと",
+        "妹": "いもうと"
+      },
       "pt": "Esse é o gato da minha irmã mais nova.",
       "nivel": "N5",
       "usa": [
@@ -422,14 +565,18 @@
       "id": "p04-frase-7",
       "template": "これは{0}のほんです。",
       "furigana": "これは{0}のほんです。",
-      "resposta": "にほんご",
+      "resposta": "日本語",
       "opcoes": [
-        "ねこ",
-        "しゃしん",
+        "写真",
+        "子",
         "ことば",
-        "にほんご"
+        "日本語"
       ],
-      "leituras": {},
+      "leituras": {
+        "写真": "しゃしん",
+        "子": "こ",
+        "日本語": "にほんご"
+      },
       "pt": "Este é um livro de japonês.",
       "nivel": "N5",
       "usa": [
@@ -440,14 +587,19 @@
       "id": "p04-frase-8",
       "template": "{0}のしゃしんです。",
       "furigana": "{0}のしゃしんです。",
-      "resposta": "かぞく",
+      "resposta": "家族",
       "opcoes": [
-        "おにいさん",
-        "おかあさん",
-        "おとうさん",
-        "かぞく"
+        "お父さん",
+        "家族",
+        "お母さん",
+        "お姉さん"
       ],
-      "leituras": {},
+      "leituras": {
+        "お父さん": "おとうさん",
+        "家族": "かぞく",
+        "お母さん": "おかあさん",
+        "お姉さん": "おねえさん"
+      },
       "pt": "É uma foto da família.",
       "nivel": "N5",
       "usa": [

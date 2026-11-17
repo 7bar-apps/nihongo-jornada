@@ -11,37 +11,42 @@ gramatica: Adjetivos い | Terminam em い e vêm antes do substantivo: おお�
 ## Cores
 白|しろ|branco|ハク,ビャク|しろ
 青|あお|azul|セイ,ショウ|あお
-あかい|あかい|vermelho|🔴
-くろい|くろい|preto|⚫
+赤い|あかい|vermelho|🔴
+黒い|くろい|preto|⚫
 きいろい|きいろい|amarelo|🟡
 
 ## Tamanho
-おおきい|おおきい|grande|🐘
-ちいさい|ちいさい|pequeno|🐜
-たかい|たかい|alto / caro|🗼
-ひくい|ひくい|baixo|⬇️
-ながい|ながい|comprido|📏
+大|おお|grande|ダイ,タイ|おお
+小|ちい|pequeno|ショウ|ちい,こ
+大きい|おおきい|grande|🐘
+小さい|ちいさい|pequeno|🐜
+高い|たかい|alto / caro|🗼
+低い|ひくい|baixo|⬇️
+長い|ながい|comprido|📏
 
 ## Como é?
-あたらしい|あたらしい|novo|✨
-ふるい|ふるい|velho (coisa)|🏚️
+新|あたら|novo|シン|あたら
+古|ふる|velho|コ|ふる
+新しい|あたらしい|novo|✨
+古い|ふるい|velho (coisa)|🏚️
 いい|いい|bom|👍
-わるい|わるい|ruim|👎
+悪い|わるい|ruim|👎
 おもしろい|おもしろい|interessante / engraçado|😂
 
 ## Sensações
-あつい|あつい|quente|🥵
-さむい|さむい|frio (tempo)|🥶
+長|なが|longo / chefe|チョウ|なが
+暑い|あつい|quente|🥵
+寒い|さむい|frio (tempo)|🥶
 おいしい|おいしい|gostoso|😋
 むずかしい|むずかしい|difícil|😵
 くない|くない|não (adjetivo い negativo)|🚫
 
 ## frases
-{0}やまです。|おおきい|É uma montanha grande.
+{0}やまです。|大きい|É uma montanha grande.
 このほんは{0}です。|おもしろい|Este livro é interessante.
-きょうは{0}です。|さむい|Hoje está frio.
+きょうは{0}です。|寒い|Hoje está frio.
 このすしは{0}です。|おいしい|Este sushi é gostoso.
 {0}いねこがいます。|白|Tem um gato branco.
 そらが{0}いです。|青|O céu está azul.
 にほんごはむずかし{0}です。|くない|Japonês não é difícil.|い,かった,です
-そのかばんは{0}です。|あたらしい|Essa bolsa é nova.
+そのかばんは{0}です。|新しい|Essa bolsa é nova.

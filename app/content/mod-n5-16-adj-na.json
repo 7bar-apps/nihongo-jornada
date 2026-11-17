@@ -5,6 +5,7 @@
       "id": "n5-16-adj-na-1",
       "titulo": "Bonito e famoso",
       "vocab": [
+        "p16-den",
         "p16-ki",
         "p16-na",
         "p16-kirei",
@@ -18,6 +19,7 @@
         "p16-frase-5"
       ],
       "kanji": [
+        "電",
         "気"
       ]
     },
@@ -68,6 +70,21 @@
     }
   ],
   "vocab": [
+    {
+      "id": "p16-den",
+      "kanji": "電",
+      "kana": "でん",
+      "romaji": "den",
+      "pt": "eletricidade",
+      "nivel": "N5",
+      "tags": [
+        "n5-16-adj-na"
+      ],
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": []
+    },
     {
       "id": "p16-ki",
       "kanji": "気",
@@ -141,6 +158,7 @@
     },
     {
       "id": "p16-benri",
+      "kanji": "便利",
       "kana": "べんり",
       "romaji": "benri",
       "pt": "prático / conveniente",
@@ -152,6 +170,7 @@
     },
     {
       "id": "p16-fuben",
+      "kanji": "不便",
       "kana": "ふべん",
       "romaji": "fuben",
       "pt": "inconveniente",
@@ -174,6 +193,7 @@
     },
     {
       "id": "p16-kantan",
+      "kanji": "簡単",
       "kana": "かんたん",
       "romaji": "kantan",
       "pt": "simples",
@@ -185,6 +205,7 @@
     },
     {
       "id": "p16-genki",
+      "kanji": "元気",
       "kana": "げんき",
       "romaji": "genki",
       "pt": "saudável / animado",
@@ -301,9 +322,9 @@
       "furigana": "{0}なまちです。",
       "resposta": "しずか",
       "opcoes": [
-        "きれい",
-        "な",
+        "ゆうめい",
         "気",
+        "な",
         "しずか"
       ],
       "leituras": {
@@ -322,13 +343,11 @@
       "resposta": "ゆうめい",
       "opcoes": [
         "な",
-        "ゆうめい",
+        "しずか",
         "きれい",
-        "気"
+        "ゆうめい"
       ],
-      "leituras": {
-        "気": "き"
-      },
+      "leituras": {},
       "pt": "Este templo é famoso.",
       "nivel": "N5",
       "usa": [
@@ -341,12 +360,13 @@
       "furigana": "にわはとても{0}です。",
       "resposta": "きれい",
       "opcoes": [
-        "しずか",
-        "きれい",
+        "電",
+        "ゆうめい",
         "気",
-        "な"
+        "きれい"
       ],
       "leituras": {
+        "電": "でん",
         "気": "き"
       },
       "pt": "O jardim é muito bonito.",
@@ -359,14 +379,16 @@
       "id": "p16-frase-4",
       "template": "おげんきですか。はい、{0}です。",
       "furigana": "おげんきですか。はい、{0}です。",
-      "resposta": "げんき",
+      "resposta": "元気",
       "opcoes": [
-        "へた",
         "じょうず",
-        "げんき",
-        "ひま"
+        "ひま",
+        "しんせつ",
+        "元気"
       ],
-      "leituras": {},
+      "leituras": {
+        "元気": "げんき"
+      },
       "pt": "Tudo bem? Sim, estou bem.",
       "nivel": "N5",
       "usa": [
@@ -379,13 +401,14 @@
       "furigana": "{0}をつけて。",
       "resposta": "気",
       "opcoes": [
-        "きれい",
-        "ゆうめい",
         "気",
-        "しずか"
+        "しずか",
+        "電",
+        "きれい"
       ],
       "leituras": {
-        "気": "き"
+        "気": "き",
+        "電": "でん"
       },
       "pt": "Tome cuidado.",
       "nivel": "N5",
@@ -400,11 +423,14 @@
       "resposta": "にぎやか",
       "opcoes": [
         "たいへん",
-        "かんたん",
-        "にぎやか",
-        "ふべん"
+        "簡単",
+        "不便",
+        "にぎやか"
       ],
-      "leituras": {},
+      "leituras": {
+        "簡単": "かんたん",
+        "不便": "ふべん"
+      },
       "pt": "Esta cidade não é movimentada.",
       "nivel": "N5",
       "usa": [
@@ -417,12 +443,14 @@
       "furigana": "ケンさんはサッカーが{0}です。",
       "resposta": "じょうず",
       "opcoes": [
-        "しんせつ",
+        "元気",
+        "へた",
         "じょうず",
-        "ひま",
-        "げんき"
+        "ひま"
       ],
-      "leituras": {},
+      "leituras": {
+        "元気": "げんき"
+      },
       "pt": "O Ken é bom de futebol.",
       "nivel": "N5",
       "usa": [
@@ -435,9 +463,9 @@
       "furigana": "あのひとはとても{0}です。",
       "resposta": "しんせつ",
       "opcoes": [
+        "しんせつ",
         "じょうず",
         "ひま",
-        "しんせつ",
         "へた"
       ],
       "leituras": {},

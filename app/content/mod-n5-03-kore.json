@@ -112,6 +112,7 @@
     },
     {
       "id": "p03-nan",
+      "kanji": "何",
       "kana": "なん",
       "romaji": "nan",
       "pt": "o quê",
@@ -123,6 +124,7 @@
     },
     {
       "id": "p03-hon",
+      "kanji": "本",
       "kana": "ほん",
       "romaji": "hon",
       "pt": "livro",
@@ -167,6 +169,7 @@
     },
     {
       "id": "p03-tokei",
+      "kanji": "時計",
       "kana": "とけい",
       "romaji": "tokei",
       "pt": "relógio",
@@ -200,6 +203,7 @@
     },
     {
       "id": "p03-denwa",
+      "kanji": "電話",
       "kana": "でんわ",
       "romaji": "denwa",
       "pt": "telefone",
@@ -277,6 +281,7 @@
     },
     {
       "id": "p03-kuruma",
+      "kanji": "車",
       "kana": "くるま",
       "romaji": "kuruma",
       "pt": "carro",
@@ -313,11 +318,13 @@
       "resposta": "それ",
       "opcoes": [
         "あれ",
-        "なん",
+        "何",
         "これ",
         "それ"
       ],
-      "leituras": {},
+      "leituras": {
+        "何": "なん"
+      },
       "pt": "O que é isso?",
       "nivel": "N5",
       "usa": [
@@ -328,14 +335,17 @@
       "id": "p03-frase-3",
       "template": "あれは{0}です。",
       "furigana": "あれは{0}です。",
-      "resposta": "とけい",
+      "resposta": "時計",
       "opcoes": [
-        "ほん",
+        "本",
         "かさ",
-        "とけい",
+        "時計",
         "ペン"
       ],
-      "leituras": {},
+      "leituras": {
+        "本": "ほん",
+        "時計": "とけい"
+      },
       "pt": "Aquilo é um relógio.",
       "nivel": "N5",
       "usa": [
@@ -348,12 +358,14 @@
       "furigana": "これは{0}ですか。",
       "resposta": "ペン",
       "opcoes": [
-        "とけい",
+        "時計",
         "ペン",
         "かさ",
         "かばん"
       ],
-      "leituras": {},
+      "leituras": {
+        "時計": "とけい"
+      },
       "pt": "Isto é uma caneta?",
       "nivel": "N5",
       "usa": [
@@ -368,10 +380,12 @@
       "opcoes": [
         "ノート",
         "いす",
-        "でんわ",
+        "電話",
         "テレビ"
       ],
-      "leituras": {},
+      "leituras": {
+        "電話": "でんわ"
+      },
       "pt": "Isto é uma cadeira.",
       "nivel": "N5",
       "usa": [
@@ -405,9 +419,11 @@
         "あの",
         "この",
         "どの",
-        "くるま"
+        "車"
       ],
-      "leituras": {},
+      "leituras": {
+        "車": "くるま"
+      },
       "pt": "Qual guarda-chuva?",
       "nivel": "N5",
       "usa": [

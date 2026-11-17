@@ -16,38 +16,46 @@ gramatica: Datas e horas | Hora é número + じ: さんじ (3h). Meia hora é �
 ふん|ふん|minuto|⏱️
 
 ## Hoje, amanhã
-きょう|きょう|hoje|📅
-あした|あした|amanhã|➡️
+九|きゅう|nove|キュウ,ク|ここの
+十|じゅう|dez|ジュウ|とお
+今日|きょう|hoje|📅
+明日|あした|amanhã|➡️
 きのう|きのう|ontem|⬅️
-いま|いま|agora|⏰
-まいにち|まいにち|todo dia|🔁
+今|いま|agora|⏰
+毎日|まいにち|todo dia|🔁
 
 ## A semana
-にちようび|にちようび|domingo|☀️
-げつようび|げつようび|segunda-feira|🌙
-かようび|かようび|terça-feira|🔥
-すいようび|すいようび|quarta-feira|💧
-もくようび|もくようび|quinta-feira|🌳
+火|ひ|fogo|カ|ひ
+金|かね|dinheiro / ouro|キン|かね
+日曜日|にちようび|domingo|☀️
+月曜日|げつようび|segunda-feira|🌙
+火曜日|かようび|terça-feira|🔥
+水曜日|すいようび|quarta-feira|💧
+木曜日|もくようび|quinta-feira|🌳
 
 ## Fim de semana
-きんようび|きんようび|sexta-feira|💰
-どようび|どようび|sábado|🪨
+土|つち|terra|ド,ト|つち
+年|とし|ano|ネン|とし
+金曜日|きんようび|sexta-feira|💰
+土曜日|どようび|sábado|🪨
 しゅうまつ|しゅうまつ|fim de semana|🎉
-なんじ|なんじ|que horas|❓
+何時|なんじ|que horas|❓
 なんようび|なんようび|que dia da semana|📆
 
 ## Momentos do dia
-あさ|あさ|manhã|🌅
-ひる|ひる|meio-dia / tarde|🌞
-よる|よる|noite|🌙
-ごぜん|ごぜん|da manhã (a.m.)|🌄
-ごご|ごご|da tarde (p.m.)|🌇
+午|ご|meio-dia|ゴ|
+時|とき|hora / tempo|ジ|とき
+朝|あさ|manhã|🌅
+昼|ひる|meio-dia / tarde|🌞
+夜|よる|noite|🌙
+午前|ごぜん|da manhã (a.m.)|🌄
+午後|ごご|da tarde (p.m.)|🌇
 
 ## frases
 いま、なん{0}ですか。|じ|Que horas são agora?|ふん,はん,つき
 さんじ{0}です。|はん|São três e meia.
-きょうは{0}です。|げつようび|Hoje é segunda-feira.
-あしたは{0}です。|どようび|Amanhã é sábado.
+きょうは{0}です。|月曜日|Hoje é segunda-feira.
+あしたは{0}です。|土曜日|Amanhã é sábado.
 {0}はきれいです。|月|A lua está bonita.
 {0}がでています。|日|O sol está aparecendo.
 {0}、こうえんにいきます。|しゅうまつ|No fim de semana, vou ao parque.

@@ -13,19 +13,19 @@ gramatica: これ・それ・あれ | これ é algo perto de você ("isto"), �
 それ|それ|isso|👉
 あれ|あれ|aquilo|👆
 どれ|どれ|qual|🤔
-なん|なん|o quê|❓
+何|なん|o quê|❓
 
 ## Coisas
-ほん|ほん|livro|📕
+本|ほん|livro|📕
 ペン|ペン|caneta|🖊️
 かばん|かばん|bolsa|👜
 かさ|かさ|guarda-chuva|☂️
-とけい|とけい|relógio|⌚
+時計|とけい|relógio|⌚
 
 ## Mais coisas
 つくえ|つくえ|mesa|🗄️
 いす|いす|cadeira|🪑
-でんわ|でんわ|telefone|☎️
+電話|でんわ|telefone|☎️
 テレビ|テレビ|televisão|📺
 ノート|ノート|caderno|📓
 
@@ -34,12 +34,12 @@ gramatica: これ・それ・あれ | これ é algo perto de você ("isto"), �
 その|その|esse (+ substantivo)|👉
 あの|あの|aquele (+ substantivo)|👆
 どの|どの|qual (+ substantivo)|🤔
-くるま|くるま|carro|🚗
+車|くるま|carro|🚗
 
 ## frases
 {0}はほんです。|これ|Isto é um livro.
 {0}はなんですか。|それ|O que é isso?
-あれは{0}です。|とけい|Aquilo é um relógio.
+あれは{0}です。|時計|Aquilo é um relógio.
 これは{0}ですか。|ペン|Isto é uma caneta?
 これは{0}です。|いす|Isto é uma cadeira.
 {0}ひとはせんせいです。|あの|Aquela pessoa é professor(a).

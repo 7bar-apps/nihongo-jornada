@@ -16,6 +16,8 @@ gramatica: Perguntas com か | Para perguntar, basta pôr か no fim: がくせ�
 いつ|いつ|quando|📅
 
 ## Mais perguntas
+何|なに|o quê|カ|なに,なん
+今|いま|agora|コン,キン|いま
 いくら|いくら|quanto custa|💴
 どう|どう|como|🤷
 どうして|どうして|por quê|🧐
@@ -23,6 +25,8 @@ gramatica: Perguntas com か | Para perguntar, basta pôr か no fim: がくせ�
 なに|なに|o que|❓
 
 ## Na feira
+魚|さかな|peixe|ギョ|さかな,うお
+円|えん|iene / círculo|エン|まる
 りんご|りんご|maçã|🍎
 みかん|みかん|tangerina|🍊
 たまご|たまご|ovo|🥚
@@ -30,6 +34,8 @@ gramatica: Perguntas com か | Para perguntar, basta pôr か no fim: がくせ�
 やさい|やさい|verdura|🥬
 
 ## Respostas
+高|たか|alto / caro|コウ|たか
+安|やす|barato / tranquilo|アン|やす
 えん|えん|iene|💴
 そうです|そうです|é isso / sim|👍
 ちがいます|ちがいます|não é / está errado|🙅

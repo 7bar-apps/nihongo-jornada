@@ -9,6 +9,7 @@ cena: Dia de festival: todo mundo vai junto com alguém.
 gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista completa: パンとたまご (pão e ovo). Depois de uma pessoa, と é "com": ともだちとあそびます (brinco com um amigo). Para listas incompletas ("pão, ovo etc."), o japonês usa や, que veremos mais tarde.
 
 ## E, com
+毎|まい|cada|マイ|
 心|こころ|coração / mente|シン|こころ
 と|と|e / com|🤝
 まつり|まつり|festival|🏮
@@ -16,13 +17,17 @@ gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista complet
 ゆかた|ゆかた|yukata (quimono leve)|👘
 
 ## No festival
+友|とも|amigo|ユウ|とも
+入|はい|entrar|ニュウ|い,はい
 おどります|おどります|dançar|💃
 うたいます|うたいます|cantar|🎤
 あいます|あいます|encontrar (alguém)|🫂
 とります|とります|tirar (foto) / pegar|📸
-たのしい|たのしい|divertido|😄
+楽しい|たのしい|divertido|😄
 
 ## Pessoas
+先|さき|antes / ponta|セン|さき
+立|た|ficar de pé|リツ|た
 かれし|かれし|namorado|💑
 かのじょ|かのじょ|namorada / ela|💏
 クラスメート|クラスメート|colega de classe|🧑‍🤝‍🧑
@@ -30,6 +35,7 @@ gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista complet
 みんな|みんな|todo mundo|👥
 
 ## Comidas de festa
+天|てん|céu|テン|あま
 やきそば|やきそば|yakisoba|🍜
 たこやき|たこやき|takoyaki|🐙
 わたあめ|わたあめ|algodão-doce|🍭
@@ -42,6 +48,6 @@ gramatica: と = "e" e "com" | Entre substantivos, と é "e" numa lista complet
 みんなと{0}。|おどります|Danço com todo mundo.
 {0}とはなびをみます。|かのじょ|Vejo os fogos com a namorada.
 {0}をこめてつくります。|心|Faço com todo o coração.
-まつりはとても{0}です。|たのしい|O festival é muito divertido.
+まつりはとても{0}です。|楽しい|O festival é muito divertido.
 {0}とたこやきをかいます。|やきそば|Compro yakisoba e takoyaki.
 えきでクラスメートと{0}。|あいます|Encontro um colega na estação.

@@ -28,6 +28,8 @@
       "vocab": [
         "p08-ki",
         "p08-hana",
+        "p08-ki2",
+        "p08-hana2",
         "p08-tori",
         "p08-ushi",
         "p08-mushi"
@@ -37,12 +39,17 @@
         "p08-frase-7",
         "p08-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "木",
+        "花"
+      ]
     },
     {
       "id": "n5-08-aru-iru-3",
       "titulo": "Em casa",
       "vocab": [
+        "p08-naka",
+        "p08-mae",
         "p08-heya",
         "p08-mado",
         "p08-doa",
@@ -50,12 +57,17 @@
         "p08-beddo"
       ],
       "frases": [],
-      "kanji": []
+      "kanji": [
+        "中",
+        "前"
+      ]
     },
     {
       "id": "n5-08-aru-iru-4",
       "titulo": "Quem está?",
       "vocab": [
+        "p08-ushiro",
+        "p08-de",
         "p08-dareka",
         "p08-nanika",
         "p08-arimasen",
@@ -65,7 +77,10 @@
       "frases": [
         "p08-frase-6"
       ],
-      "kanji": []
+      "kanji": [
+        "後",
+        "出"
+      ]
     }
   ],
   "vocab": [
@@ -138,6 +153,41 @@
     },
     {
       "id": "p08-ki",
+      "kanji": "木",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "árvore",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "き"
+      ]
+    },
+    {
+      "id": "p08-hana",
+      "kanji": "花",
+      "kana": "はな",
+      "romaji": "hana",
+      "pt": "flor",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "はな"
+      ]
+    },
+    {
+      "id": "p08-ki2",
       "kana": "き",
       "romaji": "ki",
       "pt": "árvore",
@@ -148,7 +198,7 @@
       "emoji": "🌳"
     },
     {
-      "id": "p08-hana",
+      "id": "p08-hana2",
       "kana": "はな",
       "romaji": "hana",
       "pt": "flor",
@@ -190,6 +240,40 @@
         "n5-08-aru-iru"
       ],
       "emoji": "🐛"
+    },
+    {
+      "id": "p08-naka",
+      "kanji": "中",
+      "kana": "なか",
+      "romaji": "naka",
+      "pt": "dentro / meio",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ]
+    },
+    {
+      "id": "p08-mae",
+      "kanji": "前",
+      "kana": "まえ",
+      "romaji": "mae",
+      "pt": "frente / antes",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まえ"
+      ]
     },
     {
       "id": "p08-heya",
@@ -245,6 +329,43 @@
         "n5-08-aru-iru"
       ],
       "emoji": "🛌"
+    },
+    {
+      "id": "p08-ushiro",
+      "kanji": "後",
+      "kana": "うしろ",
+      "romaji": "ushiro",
+      "pt": "atrás / depois",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunyomi": [
+        "うしろ",
+        "あと"
+      ]
+    },
+    {
+      "id": "p08-de",
+      "kanji": "出",
+      "kana": "で",
+      "romaji": "de",
+      "pt": "sair",
+      "nivel": "N5",
+      "tags": [
+        "n5-08-aru-iru"
+      ],
+      "onyomi": [
+        "シュツ"
+      ],
+      "kunyomi": [
+        "で",
+        "だ"
+      ]
     },
     {
       "id": "p08-dareka",
@@ -387,9 +508,9 @@
       "resposta": "とり",
       "opcoes": [
         "むし",
+        "とり",
         "うし",
-        "はな",
-        "とり"
+        "き"
       ],
       "leituras": {},
       "pt": "Tem um pássaro em cima da árvore.",
@@ -404,10 +525,10 @@
       "furigana": "へやにだれも{0}。",
       "resposta": "いません",
       "opcoes": [
-        "あります",
-        "います",
+        "ありません",
         "いません",
-        "ありません"
+        "あります",
+        "います"
       ],
       "leituras": {},
       "pt": "Não tem ninguém no quarto.",
@@ -422,16 +543,16 @@
       "furigana": "にわに{0}があります。",
       "resposta": "はな",
       "opcoes": [
+        "とり",
+        "はな",
         "き",
-        "むし",
-        "うし",
-        "はな"
+        "うし"
       ],
       "leituras": {},
       "pt": "Tem flores no jardim.",
       "nivel": "N5",
       "usa": [
-        "p08-hana"
+        "p08-hana2"
       ]
     },
     {
@@ -440,12 +561,14 @@
       "furigana": "まどのそとに{0}がいます。",
       "resposta": "うし",
       "opcoes": [
-        "むし",
+        "木",
         "うし",
-        "はな",
-        "き"
+        "とり",
+        "はな"
       ],
-      "leituras": {},
+      "leituras": {
+        "木": "き"
+      },
       "pt": "Tem uma vaca do lado de fora da janela.",
       "nivel": "N5",
       "usa": [

@@ -188,6 +188,7 @@
     },
     {
       "id": "p17-tenki",
+      "kanji": "天気",
       "kana": "てんき",
       "romaji": "tenki",
       "pt": "tempo (clima)",
@@ -232,6 +233,7 @@
     },
     {
       "id": "p17-kaze",
+      "kanji": "風",
       "kana": "かぜ",
       "romaji": "kaze",
       "pt": "vento",
@@ -243,6 +245,7 @@
     },
     {
       "id": "p17-sengetsu",
+      "kanji": "先月",
       "kana": "せんげつ",
       "romaji": "sengetsu",
       "pt": "mês passado",
@@ -398,10 +401,12 @@
       "opcoes": [
         "きょねん",
         "むかし",
-        "せんげつ",
+        "先月",
         "ゆうべ"
       ],
-      "leituras": {},
+      "leituras": {
+        "先月": "せんげつ"
+      },
       "pt": "O ano passado foi frio.",
       "nivel": "N5",
       "usa": [
@@ -430,14 +435,16 @@
       "id": "p17-frase-8",
       "template": "きのうの{0}はくもりでした。",
       "furigana": "きのうの{0}はくもりでした。",
-      "resposta": "てんき",
+      "resposta": "天気",
       "opcoes": [
-        "てんき",
+        "天気",
         "ゆき",
         "くもり",
         "はれ"
       ],
-      "leituras": {},
+      "leituras": {
+        "天気": "てんき"
+      },
       "pt": "O tempo ontem estava nublado.",
       "nivel": "N5",
       "usa": [

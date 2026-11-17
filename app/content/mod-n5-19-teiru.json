@@ -79,6 +79,7 @@
     },
     {
       "id": "p19-hataraite",
+      "kanji": "働いて",
       "kana": "はたらいて",
       "romaji": "hataraite",
       "pt": "trabalhando (forma て)",
@@ -90,6 +91,7 @@
     },
     {
       "id": "p19-tabete",
+      "kanji": "食べて",
       "kana": "たべて",
       "romaji": "tabete",
       "pt": "comendo (forma て)",
@@ -101,6 +103,7 @@
     },
     {
       "id": "p19-nonde",
+      "kanji": "飲んで",
       "kana": "のんで",
       "romaji": "nonde",
       "pt": "bebendo (forma て)",
@@ -266,6 +269,7 @@
     },
     {
       "id": "p19-motte",
+      "kanji": "持って",
       "kana": "もって",
       "romaji": "motte",
       "pt": "tendo / segurando (forma て)",
@@ -292,14 +296,17 @@
       "id": "p19-frase-1",
       "template": "いま、ごはんを{0}います。",
       "furigana": "いま、ごはんを{0}います。",
-      "resposta": "たべて",
+      "resposta": "食べて",
       "opcoes": [
         "して",
-        "たべて",
-        "のんで",
+        "食べて",
+        "飲んで",
         "います"
       ],
-      "leituras": {},
+      "leituras": {
+        "食べて": "たべて",
+        "飲んで": "のんで"
+      },
       "pt": "Agora estou comendo.",
       "nivel": "N5",
       "usa": [
@@ -310,14 +317,17 @@
       "id": "p19-frase-2",
       "template": "ちちはびょういんで{0}います。",
       "furigana": "ちちはびょういんで{0}います。",
-      "resposta": "はたらいて",
+      "resposta": "働いて",
       "opcoes": [
-        "のんで",
+        "飲んで",
         "います",
         "して",
-        "はたらいて"
+        "働いて"
       ],
-      "leituras": {},
+      "leituras": {
+        "飲んで": "のんで",
+        "働いて": "はたらいて"
+      },
       "pt": "Meu pai trabalha no hospital.",
       "nivel": "N5",
       "usa": [
@@ -368,10 +378,12 @@
       "opcoes": [
         "しって",
         "すんで",
-        "もって",
+        "持って",
         "ふって"
       ],
-      "leituras": {},
+      "leituras": {
+        "持って": "もって"
+      },
       "pt": "Moro em Tóquio.",
       "nivel": "N5",
       "usa": [
@@ -386,10 +398,12 @@
       "opcoes": [
         "けっこんして",
         "すんで",
-        "もって",
+        "持って",
         "ふって"
       ],
-      "leituras": {},
+      "leituras": {
+        "持って": "もって"
+      },
       "pt": "Está chovendo.",
       "nivel": "N5",
       "usa": [
@@ -403,11 +417,13 @@
       "resposta": "しって",
       "opcoes": [
         "けっこんして",
-        "もって",
+        "持って",
         "しって",
         "すんで"
       ],
-      "leituras": {},
+      "leituras": {
+        "持って": "もって"
+      },
       "pt": "Você conhece esta pessoa?",
       "nivel": "N5",
       "usa": [

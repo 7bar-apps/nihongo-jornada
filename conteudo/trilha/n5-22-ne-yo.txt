@@ -34,7 +34,7 @@ gramatica: ね e よ | Vão no fim da frase e dão tom de conversa. ね busca co
 がんばります|がんばります|vou me esforçar|💪
 おつかれさま|おつかれさま|bom trabalho (você se esforçou)|🍵
 じゃあね|じゃあね|tchau (informal)|👋
-きをつけて|きをつけて|cuide-se|🛡️
+気をつけて|きをつけて|cuide-se|🛡️
 
 ## frases
 いいてんきです{0}。|ね|Que tempo bom, né?|よ,か,の

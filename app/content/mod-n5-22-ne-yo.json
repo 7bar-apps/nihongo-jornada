@@ -278,6 +278,7 @@
     },
     {
       "id": "p22-kiwotsukete",
+      "kanji": "気をつけて",
       "kana": "きをつけて",
       "romaji": "kiwotsukete",
       "pt": "cuide-se",
@@ -403,12 +404,14 @@
       "furigana": "これからも{0}。",
       "resposta": "がんばります",
       "opcoes": [
-        "きをつけて",
+        "気をつけて",
         "がんばります",
         "じゃあね",
         "おめでとう"
       ],
-      "leituras": {},
+      "leituras": {
+        "気をつけて": "きをつけて"
+      },
       "pt": "Vou continuar me esforçando.",
       "nivel": "N5",
       "usa": [

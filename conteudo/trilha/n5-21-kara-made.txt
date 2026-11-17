@@ -17,16 +17,16 @@ gramatica: から e まで | から = "de / a partir de" e まで = "até", para
 
 ## Horários
 じゅぎょう|じゅぎょう|aula|🏫
-しごと|しごと|trabalho|💼
-やすみ|やすみ|folga / férias|🏖️
-ひるやすみ|ひるやすみ|intervalo do almoço|🍱
-なつやすみ|なつやすみ|férias de verão|☀️
+仕事|しごと|trabalho|💼
+休み|やすみ|folga / férias|🏖️
+昼休み|ひるやすみ|intervalo do almoço|🍱
+夏休み|なつやすみ|férias de verão|☀️
 
 ## Distâncias
-ちかい|ちかい|perto|📍
-とおい|とおい|longe|🗺️
-じかん|じかん|tempo / horas|⌛
-みち|みち|caminho / rua|🛣️
+近い|ちかい|perto|📍
+遠い|とおい|longe|🗺️
+時間|じかん|tempo / horas|⌛
+道|みち|caminho / rua|🛣️
 くうこう|くうこう|aeroporto|🛫
 
 ## Por quê?
@@ -42,6 +42,6 @@ gramatica: から e まで | から = "de / a partir de" e まで = "até", para
 くうこうまでいちじかん{0}。|かかります|Leva uma hora até o aeroporto.
 じゅぎょうはくじ{0}はじまります。|から|A aula começa às 9.|まで,で,を
 さむいです{0}、うちにいます。|から|Fico em casa porque está frio.|まで,で,ね
-えきはとても{0}です。|ちかい|A estação é bem perto.
+えきはとても{0}です。|近い|A estação é bem perto.
 {0}ですから、ねます。|ねむい|Vou dormir porque estou com sono.
-{0}はなんがつからですか。|なつやすみ|As férias de verão começam em que mês?
+{0}はなんがつからですか。|夏休み|As férias de verão começam em que mês?

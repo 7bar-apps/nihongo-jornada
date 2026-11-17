@@ -27,37 +27,49 @@
       "id": "n5-06-ka-2",
       "titulo": "Mais perguntas",
       "vocab": [
+        "p06-nani",
+        "p06-ima",
         "p06-ikura",
         "p06-dou",
         "p06-doushite",
         "p06-donna",
-        "p06-nani"
+        "p06-nani2"
       ],
       "frases": [
         "p06-frase-3"
       ],
-      "kanji": []
+      "kanji": [
+        "何",
+        "今"
+      ]
     },
     {
       "id": "n5-06-ka-3",
       "titulo": "Na feira",
       "vocab": [
+        "p06-sakana",
+        "p06-en",
         "p06-ringo",
         "p06-mikan",
         "p06-tamago",
-        "p06-sakana",
+        "p06-sakana2",
         "p06-yasai"
       ],
       "frases": [
         "p06-frase-6"
       ],
-      "kanji": []
+      "kanji": [
+        "魚",
+        "円"
+      ]
     },
     {
       "id": "n5-06-ka-4",
       "titulo": "Respostas",
       "vocab": [
-        "p06-en",
+        "p06-taka",
+        "p06-yasu",
+        "p06-en2",
         "p06-soudesu",
         "p06-chigaimasu",
         "p06-wakarimasen",
@@ -66,7 +78,10 @@
       "frases": [
         "p06-frase-7"
       ],
-      "kanji": []
+      "kanji": [
+        "高",
+        "安"
+      ]
     }
   ],
   "vocab": [
@@ -138,6 +153,42 @@
       "emoji": "📅"
     },
     {
+      "id": "p06-nani",
+      "kanji": "何",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "なに",
+        "なん"
+      ]
+    },
+    {
+      "id": "p06-ima",
+      "kanji": "今",
+      "kana": "いま",
+      "romaji": "ima",
+      "pt": "agora",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "コン",
+        "キン"
+      ],
+      "kunyomi": [
+        "いま"
+      ]
+    },
+    {
       "id": "p06-ikura",
       "kana": "いくら",
       "romaji": "ikura",
@@ -182,7 +233,7 @@
       "emoji": "🔍"
     },
     {
-      "id": "p06-nani",
+      "id": "p06-nani2",
       "kana": "なに",
       "romaji": "nani",
       "pt": "o que",
@@ -191,6 +242,41 @@
         "n5-06-ka"
       ],
       "emoji": "❓"
+    },
+    {
+      "id": "p06-sakana",
+      "kanji": "魚",
+      "kana": "さかな",
+      "romaji": "sakana",
+      "pt": "peixe",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "ギョ"
+      ],
+      "kunyomi": [
+        "さかな",
+        "うお"
+      ]
+    },
+    {
+      "id": "p06-en",
+      "kanji": "円",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "iene / círculo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "まる"
+      ]
     },
     {
       "id": "p06-ringo",
@@ -226,7 +312,7 @@
       "emoji": "🥚"
     },
     {
-      "id": "p06-sakana",
+      "id": "p06-sakana2",
       "kana": "さかな",
       "romaji": "sakana",
       "pt": "peixe",
@@ -248,7 +334,41 @@
       "emoji": "🥬"
     },
     {
-      "id": "p06-en",
+      "id": "p06-taka",
+      "kanji": "高",
+      "kana": "たか",
+      "romaji": "taka",
+      "pt": "alto / caro",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "たか"
+      ]
+    },
+    {
+      "id": "p06-yasu",
+      "kanji": "安",
+      "kana": "やす",
+      "romaji": "yasu",
+      "pt": "barato / tranquilo",
+      "nivel": "N5",
+      "tags": [
+        "n5-06-ka"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "やす"
+      ]
+    },
+    {
+      "id": "p06-en2",
       "kana": "えん",
       "romaji": "en",
       "pt": "iene",
@@ -349,12 +469,15 @@
       "furigana": "これは{0}ですか。",
       "resposta": "いくら",
       "opcoes": [
+        "何",
         "いくら",
-        "どうして",
-        "なに",
-        "どう"
+        "今",
+        "どうして"
       ],
-      "leituras": {},
+      "leituras": {
+        "何": "なに",
+        "今": "いま"
+      },
       "pt": "Quanto custa isto?",
       "nivel": "N5",
       "usa": [
@@ -368,9 +491,9 @@
       "resposta": "目",
       "opcoes": [
         "耳",
+        "いつ",
         "どこ",
-        "目",
-        "か"
+        "目"
       ],
       "leituras": {
         "耳": "みみ",
@@ -388,10 +511,10 @@
       "furigana": "それは{0}ですか。",
       "resposta": "耳",
       "opcoes": [
+        "いつ",
         "目",
-        "耳",
-        "どこ",
-        "いつ"
+        "か",
+        "耳"
       ],
       "leituras": {
         "目": "め",
@@ -409,12 +532,14 @@
       "furigana": "{0}はひゃくえんです。",
       "resposta": "りんご",
       "opcoes": [
+        "さかな",
         "たまご",
-        "みかん",
         "りんご",
-        "やさい"
+        "円"
       ],
-      "leituras": {},
+      "leituras": {
+        "円": "えん"
+      },
       "pt": "A maçã custa 100 ienes.",
       "nivel": "N5",
       "usa": [
@@ -430,7 +555,7 @@
         "わかりません",
         "えん",
         "ちがいます",
-        "ほんとう"
+        "そうです"
       ],
       "leituras": {},
       "pt": "Isto é peixe? Não, não é.",
@@ -445,12 +570,13 @@
       "furigana": "しけんは{0}ですか。",
       "resposta": "いつ",
       "opcoes": [
-        "耳",
-        "か",
         "いつ",
-        "どこ"
+        "目",
+        "か",
+        "耳"
       ],
       "leituras": {
+        "目": "め",
         "耳": "みみ"
       },
       "pt": "Quando é a prova?",

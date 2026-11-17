@@ -24,6 +24,8 @@
       "id": "n5-09-numeros-2",
       "titulo": "4 a 10",
       "vocab": [
+        "p09-ichi2",
+        "p09-ni2",
         "p09-yon",
         "p09-go",
         "p09-roku",
@@ -31,12 +33,17 @@
         "p09-hachi"
       ],
       "frases": [],
-      "kanji": []
+      "kanji": [
+        "一",
+        "二"
+      ]
     },
     {
       "id": "n5-09-numeros-3",
       "titulo": "Números grandes",
       "vocab": [
+        "p09-san2",
+        "p09-yon2",
         "p09-kyuu",
         "p09-juu",
         "p09-hyaku",
@@ -46,12 +53,17 @@
       "frases": [
         "p09-frase-3"
       ],
-      "kanji": []
+      "kanji": [
+        "三",
+        "四"
+      ]
     },
     {
       "id": "n5-09-numeros-4",
       "titulo": "Contando coisas",
       "vocab": [
+        "p09-go2",
+        "p09-roku2",
         "p09-hitotsu",
         "p09-futatsu",
         "p09-mittsu",
@@ -63,12 +75,17 @@
         "p09-frase-2",
         "p09-frase-4"
       ],
-      "kanji": []
+      "kanji": [
+        "五",
+        "六"
+      ]
     },
     {
       "id": "n5-09-numeros-5",
       "titulo": "Comprando",
       "vocab": [
+        "p09-nana2",
+        "p09-hachi2",
         "p09-kudasai",
         "p09-zenbude",
         "p09-ikutsu",
@@ -79,7 +96,10 @@
         "p09-frase-7",
         "p09-frase-8"
       ],
-      "kanji": []
+      "kanji": [
+        "七",
+        "八"
+      ]
     }
   ],
   "vocab": [
@@ -152,6 +172,40 @@
       "emoji": "3️⃣"
     },
     {
+      "id": "p09-ichi2",
+      "kanji": "一",
+      "kana": "いち",
+      "romaji": "ichi",
+      "pt": "um",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "イチ"
+      ],
+      "kunyomi": [
+        "ひと"
+      ]
+    },
+    {
+      "id": "p09-ni2",
+      "kanji": "二",
+      "kana": "に",
+      "romaji": "ni",
+      "pt": "dois",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "ニ"
+      ],
+      "kunyomi": [
+        "ふた"
+      ]
+    },
+    {
       "id": "p09-yon",
       "kana": "よん",
       "romaji": "yon",
@@ -207,6 +261,41 @@
       "emoji": "8️⃣"
     },
     {
+      "id": "p09-san2",
+      "kanji": "三",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "três",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "み"
+      ]
+    },
+    {
+      "id": "p09-yon2",
+      "kanji": "四",
+      "kana": "よん",
+      "romaji": "yon",
+      "pt": "quatro",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "よ",
+        "よん"
+      ]
+    },
+    {
       "id": "p09-kyuu",
       "kana": "きゅう",
       "romaji": "kyuu",
@@ -230,6 +319,7 @@
     },
     {
       "id": "p09-hyaku",
+      "kanji": "百",
       "kana": "ひゃく",
       "romaji": "hyaku",
       "pt": "cem (100)",
@@ -241,6 +331,7 @@
     },
     {
       "id": "p09-sen",
+      "kanji": "千",
       "kana": "せん",
       "romaji": "sen",
       "pt": "mil (1000)",
@@ -252,6 +343,7 @@
     },
     {
       "id": "p09-man",
+      "kanji": "万",
       "kana": "まん",
       "romaji": "man",
       "pt": "dez mil",
@@ -262,7 +354,42 @@
       "emoji": "💰"
     },
     {
+      "id": "p09-go2",
+      "kanji": "五",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "cinco",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "いつ"
+      ]
+    },
+    {
+      "id": "p09-roku2",
+      "kanji": "六",
+      "kana": "ろく",
+      "romaji": "roku",
+      "pt": "seis",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "ロク"
+      ],
+      "kunyomi": [
+        "む"
+      ]
+    },
+    {
       "id": "p09-hitotsu",
+      "kanji": "一つ",
       "kana": "ひとつ",
       "romaji": "hitotsu",
       "pt": "um (objeto)",
@@ -274,6 +401,7 @@
     },
     {
       "id": "p09-futatsu",
+      "kanji": "二つ",
       "kana": "ふたつ",
       "romaji": "futatsu",
       "pt": "dois (objetos)",
@@ -285,6 +413,7 @@
     },
     {
       "id": "p09-mittsu",
+      "kanji": "三つ",
       "kana": "みっつ",
       "romaji": "mittsu",
       "pt": "três (objetos)",
@@ -296,6 +425,7 @@
     },
     {
       "id": "p09-hitori",
+      "kanji": "一人",
       "kana": "ひとり",
       "romaji": "hitori",
       "pt": "uma pessoa",
@@ -307,6 +437,7 @@
     },
     {
       "id": "p09-futari",
+      "kanji": "二人",
       "kana": "ふたり",
       "romaji": "futari",
       "pt": "duas pessoas",
@@ -315,6 +446,40 @@
         "n5-09-numeros"
       ],
       "emoji": "👫"
+    },
+    {
+      "id": "p09-nana2",
+      "kanji": "七",
+      "kana": "なな",
+      "romaji": "nana",
+      "pt": "sete",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "シチ"
+      ],
+      "kunyomi": [
+        "なな"
+      ]
+    },
+    {
+      "id": "p09-hachi2",
+      "kanji": "八",
+      "kana": "はち",
+      "romaji": "hachi",
+      "pt": "oito",
+      "nivel": "N5",
+      "tags": [
+        "n5-09-numeros"
+      ],
+      "onyomi": [
+        "ハチ"
+      ],
+      "kunyomi": [
+        "や"
+      ]
     },
     {
       "id": "p09-kudasai",
@@ -351,6 +516,7 @@
     },
     {
       "id": "p09-nannin",
+      "kanji": "何人",
       "kana": "なんにん",
       "romaji": "nannin",
       "pt": "quantas pessoas",
@@ -377,14 +543,19 @@
       "id": "p09-frase-1",
       "template": "りんごを{0}ください。",
       "furigana": "りんごを{0}ください。",
-      "resposta": "みっつ",
+      "resposta": "三つ",
       "opcoes": [
-        "ふたつ",
-        "みっつ",
-        "ひとつ",
-        "ひとり"
+        "二つ",
+        "三つ",
+        "一つ",
+        "五"
       ],
-      "leituras": {},
+      "leituras": {
+        "二つ": "ふたつ",
+        "三つ": "みっつ",
+        "一つ": "ひとつ",
+        "五": "ご"
+      },
       "pt": "Me dê três maçãs, por favor.",
       "nivel": "N5",
       "usa": [
@@ -395,14 +566,19 @@
       "id": "p09-frase-2",
       "template": "みかんを{0}ください。",
       "furigana": "みかんを{0}ください。",
-      "resposta": "ふたつ",
+      "resposta": "二つ",
       "opcoes": [
-        "ふたつ",
-        "ふたり",
-        "ひとつ",
-        "ひとり"
+        "二人",
+        "二つ",
+        "一人",
+        "五"
       ],
-      "leituras": {},
+      "leituras": {
+        "二人": "ふたり",
+        "二つ": "ふたつ",
+        "一人": "ひとり",
+        "五": "ご"
+      },
       "pt": "Me dê duas tangerinas, por favor.",
       "nivel": "N5",
       "usa": [
@@ -413,14 +589,19 @@
       "id": "p09-frase-3",
       "template": "ぜんぶで{0}えんです。",
       "furigana": "ぜんぶで{0}えんです。",
-      "resposta": "ひゃく",
+      "resposta": "百",
       "opcoes": [
-        "せん",
-        "まん",
-        "じゅう",
-        "ひゃく"
+        "三",
+        "百",
+        "千",
+        "万"
       ],
-      "leituras": {},
+      "leituras": {
+        "三": "さん",
+        "百": "ひゃく",
+        "千": "せん",
+        "万": "まん"
+      },
       "pt": "No total são 100 ienes.",
       "nivel": "N5",
       "usa": [
@@ -431,14 +612,19 @@
       "id": "p09-frase-4",
       "template": "かぞくは{0}です。",
       "furigana": "かぞくは{0}です。",
-      "resposta": "ふたり",
+      "resposta": "二人",
       "opcoes": [
-        "ひとつ",
-        "ふたり",
-        "ひとり",
-        "ふたつ"
+        "一人",
+        "二つ",
+        "三つ",
+        "二人"
       ],
-      "leituras": {},
+      "leituras": {
+        "一人": "ひとり",
+        "二つ": "ふたつ",
+        "三つ": "みっつ",
+        "二人": "ふたり"
+      },
       "pt": "Minha família são duas pessoas.",
       "nivel": "N5",
       "usa": [
@@ -452,11 +638,12 @@
       "resposta": "竹",
       "opcoes": [
         "に",
-        "竹",
-        "さん",
-        "いち"
+        "力",
+        "いち",
+        "竹"
       ],
       "leituras": {
+        "力": "ちから",
         "竹": "たけ"
       },
       "pt": "Aquilo é bambu.",
@@ -471,14 +658,14 @@
       "furigana": "すもうは{0}がいります。",
       "resposta": "力",
       "opcoes": [
-        "に",
-        "力",
         "さん",
-        "竹"
+        "竹",
+        "いち",
+        "力"
       ],
       "leituras": {
-        "力": "ちから",
-        "竹": "たけ"
+        "竹": "たけ",
+        "力": "ちから"
       },
       "pt": "Sumô precisa de força.",
       "nivel": "N5",
@@ -492,12 +679,15 @@
       "furigana": "たまごは{0}ありますか。",
       "resposta": "いくつ",
       "opcoes": [
-        "ぜんぶで",
         "いくつ",
-        "ください",
-        "なんにん"
+        "何人",
+        "七",
+        "ください"
       ],
-      "leituras": {},
+      "leituras": {
+        "何人": "なんにん",
+        "七": "なな"
+      },
       "pt": "Quantos ovos tem?",
       "nivel": "N5",
       "usa": [
@@ -510,10 +700,10 @@
       "furigana": "これを{0}。",
       "resposta": "ください",
       "opcoes": [
-        "ます",
-        "か",
         "ください",
-        "です"
+        "です",
+        "か",
+        "ます"
       ],
       "leituras": {},
       "pt": "Me dê isto, por favor.",
