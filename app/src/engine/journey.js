@@ -86,3 +86,17 @@ export function samuraiStop(curriculo, stops, statusMap) {
   const feitas = stops.filter((s) => tipo[s.moduloId] === 'tronco' && !s.lateral && statusMap[s.id] === 'concluida');
   return feitas.length ? feitas[feitas.length - 1].id : stops[0].id;
 }
+
+// Parada logo depois de `id` no caminho dela (tronco no tronco; dentro do ramo
+// no ramo), sem as bolinhas laterais. Bloqueada ou inexistente → null.
+// Usada para o personagem caminhar à próxima lição ao concluir uma.
+export function paradaSeguinte(curriculo, stops, statusMap, id) {
+  const tipo = tipoDoModulo(curriculo);
+  const atual = stops.find((s) => s.id === id);
+  if (!atual) return null;
+  const base = atual.lateral ? stops.find((s) => s.id === atual.parent) || atual : atual;
+  const noTronco = tipo[base.moduloId] === 'tronco';
+  const seq = stops.filter((s) => !s.lateral && (noTronco ? tipo[s.moduloId] === 'tronco' : s.moduloId === base.moduloId));
+  const prox = seq[seq.indexOf(base) + 1];
+  return prox && statusMap[prox.id] !== 'bloqueada' ? prox.id : null;
+}

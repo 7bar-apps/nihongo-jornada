@@ -1,11 +1,13 @@
 // Loja: catálogo (leitura pública), inventário (só o seu), compra e equipar
 // pelas funções do banco — o navegador nunca grava saldo nem posse direto.
 import { getSupabase } from './supabase.js';
+import { emojiSeguro } from '../ui/emoji-seguro.js';
 
 export async function carregarCatalogo() {
   const { data, error } = await getSupabase().from('itens').select('id, nome, slot, icone, moeda, preco, ordem').order('ordem');
   if (error) { console.warn('catálogo:', error.message); return []; }
-  return data || [];
+  // Ícones novos demais viram quadrado no Windows 10: troca por equivalentes.
+  return (data || []).map((it) => ({ ...it, icone: emojiSeguro(it.icone) }));
 }
 
 export async function carregarInventario(userId) {

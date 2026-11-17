@@ -27,7 +27,7 @@ gramatica: Forma de dicionário | É a forma "crua" do verbo, que aparece no dic
 ## Cômodos e móveis (3)
 自|じ|si mesmo|ジ,シ|みずか
 主|しゅ|principal / dono|シュ|ぬし,おも
-鏡|かがみ|espelho|🪞
+鏡|かがみ|espelho|💄
 布団|ふとん|futon|🛏️
 家具|かぐ|móveis
 冷蔵庫|れいぞうこ|geladeira

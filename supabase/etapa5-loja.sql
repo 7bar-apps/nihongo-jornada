@@ -28,7 +28,7 @@ insert into public.itens (id, nome, slot, icone, moeda, preco, ordem) values
   ('haori',          'Haori preto',            'roupa',     '🥋', 'mon',   200, 23),
   ('kimono-seda',    'Quimono de seda dourada','roupa',     '✨', 'koban',   5, 24),
   ('lanterna',       'Lanterna de papel',      'acessorio', '🏮', 'mon',    50, 30),
-  ('leque',          'Leque',                  'acessorio', '🪭', 'mon',    70, 31),
+  ('leque',          'Leque',                  'acessorio', '🎐', 'mon',    70, 31),
   ('wagasa',         'Guarda-chuva wagasa',    'acessorio', '⛱️', 'mon',    90, 32),
   ('katana',         'Katana',                 'acessorio', '⚔️', 'mon',   250, 33),
   ('dragao',         'Companheiro dragão',     'acessorio', '🐉', 'koban',   4, 34)

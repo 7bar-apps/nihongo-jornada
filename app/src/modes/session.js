@@ -239,7 +239,10 @@ export function mountSession(container, { stopId }, deps) {
     const botao = (id, lado) => {
       const txt = porId[id][lado];
       const jp = /[぀-ヿ一-鿿]/.test(txt);
-      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${escapeHtml(txt)}</button>`;
+      // Kanji: a leitura aparece só ao passar o mouse.
+      const it = byId(id);
+      const rotulo = lado === 'esq' && /[一-鿿]/.test(txt) && it && it.kana ? leituraHint(txt, { kana: it.kana }) : escapeHtml(txt);
+      return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${rotulo}</button>`;
     };
     container.innerHTML = `
       ${cabecalho()}
@@ -254,7 +257,11 @@ export function mountSession(container, { stopId }, deps) {
         sel?.classList.remove('par-sel');
         sel = b;
         b.classList.add('par-sel');
-        if (b.dataset.lado === 'esq' && /[぀-ヿ]/.test(b.textContent)) falarJa(b.textContent);
+        if (b.dataset.lado === 'esq') {
+          const it = byId(b.dataset.id);
+          const som = (it && (it.char || it.kana)) || b.textContent;
+          if (/[぀-ヿ]/.test(som)) falarJa(som);
+        }
         return;
       }
       const a = sel; sel = null;
@@ -296,8 +303,8 @@ export function mountSession(container, { stopId }, deps) {
     if (d.lado === 'jp-pt') {
       // Enunciado é a palavra (kanji). Furigana no hover; romaji só se for kana.
       const it = byId(d.itemId);
-      // 1ª vez: furigana visível por cima do kanji; depois, só no hover.
-      promptHtml = nivelSessao === 0 && it && it.kanji && it.kana !== d.prompt ? ruby(d.prompt, it.kana) : leituraHint(d.prompt, { kana: it && it.kana });
+      // Leitura (furigana) só ao passar o mouse, em qualquer nível.
+      promptHtml = leituraHint(d.prompt, { kana: it && it.kana });
     } else {
       // reading (a leitura é a resposta), pt-jp e kana: sem dica (não entregar).
       promptHtml = escapeHtml(d.prompt);

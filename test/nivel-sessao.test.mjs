@@ -14,13 +14,13 @@ const strokes = { 人: { vb: '0 0 109 109', tracos: ['M1'] }, 山: { vb: '0 0 10
 const sessao = (nivel, extra = {}) => buildStopSession({ novos: palavras, revisao: [], frases }, emptyProgress(), 0, { nivel, strokes, rng: Math.random, ...extra });
 const varias = (nivel, n = 40) => Array.from({ length: n }, () => sessao(nivel)).flat();
 
-test('nível 0: só reconhecimento, 3 alternativas, até 8 perguntas', () => {
+test('nível 0: só reconhecimento, 4 alternativas, até 8 perguntas', () => {
   for (let i = 0; i < 20; i++) {
     const s = sessao(0);
     assert.ok(s.length <= 8);
     for (const d of s) {
       assert.ok(!['fill', 'escrever'].includes(d.kind), d.kind);
-      if (d.kind === 'mcq') { assert.ok(!['pt-jp', 'reading', 'romaji-kana'].includes(d.lado), d.lado); assert.equal(d.opcoes.length, 3); }
+      if (d.kind === 'mcq') { assert.ok(!['pt-jp', 'reading', 'romaji-kana'].includes(d.lado), d.lado); assert.equal(d.opcoes.length, 4); }
     }
   }
 });
