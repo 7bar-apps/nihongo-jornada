@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { indexContent } from '../app/src/content.js';
-import { montarSimulado, corrigirSimulado, FORMATO } from '../app/src/engine/simulado.js';
+import { montarSimulado, corrigirSimulado, FORMATO, opcoesLeitura } from '../app/src/engine/simulado.js';
 import { kanjiDe } from '../app/src/engine/kanji-gate.js';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '../app/content');
@@ -35,6 +35,30 @@ for (const nivel of ['N5', 'N4']) {
       for (const q of montarSimulado(content, nivel, semente(k)).questoes) {
         for (const t of [q.prompt, ...q.opcoes]) for (const ch of kanjiDe(String(t || ''))) assert.ok(ok.has(ch), `${ch} em "${t}" (${q.secao}/${q.tipo})`);
       }
+    }
+  });
+}
+
+test('opcoesLeitura revela kanji→hiragana, mas nunca na questão de escrita', () => {
+  const leituras = { 日本: 'にほん', 学校: 'がっこう' };
+  // lacuna/significado etc.: opções em kanji revelam a leitura; kana/particulas ficam de fora.
+  assert.deepEqual(opcoesLeitura('lacuna', ['日本', 'する', '学校'], leituras), { 日本: 'にほん', 学校: 'がっこう' });
+  // escrita: a pergunta é a leitura (kana) e as opções são kanji → revelar entregaria a resposta.
+  assert.deepEqual(opcoesLeitura('escrita', ['日本', '学校'], leituras), {});
+  // leitura: opções já são kana (o romaji sai sozinho na UI) → mapa vazio.
+  assert.deepEqual(opcoesLeitura('leitura', ['にほん', 'がっこう'], leituras), {});
+});
+
+for (const nivel of ['N5', 'N4']) {
+  test(`${nivel}: cada questão traz opcoesLeitura e a de escrita não revela nada`, () => {
+    const s = montarSimulado(content, nivel, semente(7));
+    for (const q of s.questoes) {
+      assert.ok(q.opcoesLeitura && typeof q.opcoesLeitura === 'object', `${q.secao}/${q.tipo}`);
+      // Nenhuma leitura pode ser igual à própria opção (não "revelar" o óbvio).
+      for (const [op, ler] of Object.entries(q.opcoesLeitura)) assert.notEqual(ler, op);
+    }
+    for (const q of s.questoes.filter((x) => x.tipo === 'escrita')) {
+      assert.deepEqual(q.opcoesLeitura, {}, 'escrita não pode revelar a leitura das opções');
     }
   });
 }
