@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildStopSession, sessionPct, selectNewItems, teachOptions } from '../app/src/engine/session-builder.js';
+import { buildStopSession, sessionPct, selectNewItems, teachOptions, escondeLeituraOpcao } from '../app/src/engine/session-builder.js';
 import { emptyProgress, recordResult } from '../app/src/progress.js';
 
 const v = (id, kanji, kana, pt) => ({ id, kanji, kana, pt });
@@ -118,4 +118,15 @@ test('teachOptions de kana devolve romaji, com a correta incluída', () => {
   assert.ok(op.includes('a'));
   assert.ok(op.length >= 2 && op.length <= 4);
   assert.ok(op.every((o) => ['a', 'i', 'u', 'e', 'o'].includes(o)));
+});
+
+test('escondeLeituraOpcao só esconde quando a pergunta é o romaji (romaji→kana)', () => {
+  // romaji-kana: a pergunta é o romaji e as opções são kana; revelar o romaji
+  // nas opções entregaria a resposta.
+  assert.equal(escondeLeituraOpcao('romaji-kana'), true);
+  // Nos demais, revelar a leitura só ajuda a ler e nunca entrega a resposta.
+  assert.equal(escondeLeituraOpcao('reading'), false);
+  assert.equal(escondeLeituraOpcao('pt-jp'), false);
+  assert.equal(escondeLeituraOpcao('fill'), false);
+  assert.equal(escondeLeituraOpcao(undefined), false);
 });

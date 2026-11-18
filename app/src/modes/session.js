@@ -1,11 +1,11 @@
 // Sessão de uma PARADA da jornada. Fluxo: card de gramática (na 1ª lição do
 // módulo) → ensino dos itens novos → prática misturada → resultado gravado na
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
-import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
+import { buildStopSession, selectNewItems, teachOptions, sessionPct, escondeLeituraOpcao } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX, registrarSessao, segundosSessao } from '../progress.js';
 import { tipoExercicio } from '../engine/estatisticas.js';
 import { renderPrompt } from './fill-blank.js';
-import { escapeHtml, leituraHint, kanaToRomaji } from '../ui/ruby.js';
+import { escapeHtml, leituraHint, kanaToRomaji, rotuloOpcao } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
@@ -71,12 +71,13 @@ export function mountSession(container, { stopId }, deps) {
     porPt[it.pt] = it;
     porPalavra[it.kanji || it.kana] = it;
   }
-  const temKana = (s) => /[ぁ-ゖァ-ヺ]/.test(s);
-  function preencherOpcao(botao, op, tipo) {
+  function preencherOpcao(botao, op, tipo, lado) {
     const it = tipo === 'pt' ? porPt[op] : tipo === 'jp' ? porPalavra[op] : null;
-    // Opções em japonês revelam a leitura no hover; kana → romaji, kanji → furigana.
-    const rotulo = tipo === 'jp' ? leituraHint(op, { kana: readingMap[op] })
-      : tipo === 'texto' && temKana(op) ? leituraHint(op, {})
+    // Opções em japonês (jp ou texto) revelam a leitura no hover: kanji → hiragana
+    // (quando conhecida) e kana → romaji. Em 'romaji-kana' a leitura É a resposta,
+    // então `escondeLeituraOpcao` a oculta. Opções em português (pt) ficam puras.
+    const rotulo = (tipo === 'jp' || tipo === 'texto')
+      ? rotuloOpcao(op, { kana: readingMap[op], esconder: escondeLeituraOpcao(lado) })
       : escapeHtml(op);
     botao.dataset.valor = op;
     // Japonês (kanji/kana) nas opções em letra maior, para ler bem o kanji.
@@ -405,7 +406,7 @@ export function mountSession(container, { stopId }, deps) {
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
-      preencherOpcao(b, op, tipoOpcao);
+      preencherOpcao(b, op, tipoOpcao, d.lado);
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.dataset.respondido = '1';
