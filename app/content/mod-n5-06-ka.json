@@ -16,7 +16,8 @@
         "p06-frase-2",
         "p06-frase-4",
         "p06-frase-5",
-        "p06-frase-8"
+        "p06-frase-8",
+        "p06-frase-9"
       ],
       "kanji": [
         "目",
@@ -583,6 +584,25 @@
       "nivel": "N5",
       "usa": [
         "p06-itsu"
+      ]
+    },
+    {
+      "id": "p06-frase-9",
+      "template": "あなたはせんせいです{0}。",
+      "furigana": "あなたはせんせいです{0}。",
+      "resposta": "か",
+      "opcoes": [
+        "か",
+        "ね",
+        "よ",
+        "わ"
+      ],
+      "leituras": {},
+      "pt": "Você é professor(a)?",
+      "nivel": "N5",
+      "usa": [
+        "p06-ka",
+        "p02-sensei"
       ]
     }
   ],

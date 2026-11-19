@@ -13,7 +13,8 @@
       ],
       "frases": [
         "p02-frase-1",
-        "p02-frase-2"
+        "p02-frase-2",
+        "p02-frase-9"
       ],
       "kanji": []
     },
@@ -45,7 +46,8 @@
       ],
       "frases": [
         "p02-frase-5",
-        "p02-frase-6"
+        "p02-frase-6",
+        "p02-frase-10"
       ],
       "kanji": []
     },
@@ -471,6 +473,44 @@
       "nivel": "N5",
       "usa": [
         "p02-dare"
+      ]
+    },
+    {
+      "id": "p02-frase-9",
+      "template": "わたしはせんせい{0}。",
+      "furigana": "わたしはせんせい{0}。",
+      "resposta": "です",
+      "opcoes": [
+        "です",
+        "でした",
+        "じゃありません",
+        "ます"
+      ],
+      "leituras": {},
+      "pt": "Sou professor(a).",
+      "nivel": "N5",
+      "usa": [
+        "p02-sensei",
+        "p02-desu"
+      ]
+    },
+    {
+      "id": "p02-frase-10",
+      "template": "わたしはがくせい{0}。",
+      "furigana": "わたしはがくせい{0}。",
+      "resposta": "じゃありません",
+      "opcoes": [
+        "じゃありません",
+        "です",
+        "でした",
+        "じゃありませんでした"
+      ],
+      "leituras": {},
+      "pt": "Não sou estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p02-gakusei",
+        "p02-jaarimasen"
       ]
     }
   ],
