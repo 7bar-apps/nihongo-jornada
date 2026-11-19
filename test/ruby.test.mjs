@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ruby, escapeHtml, romajiHint, kanaToRomaji, leituraHint, marcarKana } from '../app/src/ui/ruby.js';
+import { ruby, escapeHtml, romajiHint, kanaToRomaji, leituraHint, marcarKana, rotuloOpcao, temKanji } from '../app/src/ui/ruby.js';
 
 test('monta ruby com kanji e leitura', () => {
   assert.equal(ruby('人', 'ひと'), '<ruby>人<rt>ひと</rt></ruby>');
@@ -77,6 +77,36 @@ test('leituraHint usa furigana para kanji e romaji para kana', () => {
 
 test('leituraHint sem leitura útil devolve o texto puro', () => {
   assert.equal(leituraHint('ok', {}), 'ok');
+});
+
+test('temKanji detecta ideograma e ignora kana/romaji', () => {
+  assert.equal(temKanji('日本'), true);
+  assert.equal(temKanji('食べる'), true);
+  assert.equal(temKanji('にほん'), false);
+  assert.equal(temKanji('neko'), false);
+});
+
+test('rotuloOpcao revela o hiragana ao passar o mouse sobre um kanji', () => {
+  const h = rotuloOpcao('日本', { kana: 'にほん' });
+  assert.ok(h.includes('leitura-furi'));
+  assert.ok(h.includes('data-hint="にほん"'));
+  assert.ok(h.includes('日本'));
+});
+
+test('rotuloOpcao revela o romaji ao passar o mouse sobre uma opção em kana', () => {
+  const h = rotuloOpcao('ねこ', {});
+  assert.ok(h.includes('leitura-romaji'));
+  assert.ok(h.includes('data-hint="neko"'));
+});
+
+test('rotuloOpcao com esconder devolve só o texto, sem entregar a dica', () => {
+  const h = rotuloOpcao('き', { esconder: true });
+  assert.equal(h, 'き');
+  assert.ok(!h.includes('leitura-'));
+});
+
+test('rotuloOpcao não inventa dica para kanji sem leitura conhecida', () => {
+  assert.equal(rotuloOpcao('漢字', {}), '漢字');
 });
 
 test('marcarKana envolve sequências de kana e mantém o resto', () => {
