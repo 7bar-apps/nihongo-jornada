@@ -569,7 +569,6 @@ body[data-tela="sessao"] .lateral { display: none; }
 .lat-bloco h3 a { color: var(--fg); text-decoration: none; }
 .lat-bloco h3 a:hover { color: var(--brand); }
 .lat-titulo-duplo { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.lat-titulo-duplo a:last-child { color: #c8442f; }
 .lat-bloco.lat-ativo { background: color-mix(in srgb, var(--brand) 8%, transparent); border-radius: 12px; padding-left: 8px; padding-right: 8px; }
 .lat-eq { text-decoration: none; }
 .lat-nome { color: var(--fg); text-decoration: none; font-weight: 700; display: block; margin-bottom: 4px; word-break: break-word; }
