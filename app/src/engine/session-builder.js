@@ -13,6 +13,14 @@ function shuffle(arr, rng = Math.random) {
 const ehKana = (it) => typeof it.char === 'string';
 const palavra = (it) => it.kanji || it.kana;
 
+// Numa opção de resposta, esconder a dica de leitura (hover) só quando ela seria
+// a própria resposta: em 'romaji-kana' a pergunta é o romaji e as opções são
+// kana, então revelar o romaji das opções entregaria a resposta. Nos demais
+// lados a leitura só ajuda a ler (kanji→hiragana, kana→romaji) sem entregar nada.
+export function escondeLeituraOpcao(lado) {
+  return lado === 'romaji-kana';
+}
+
 // Monta um desafio de múltipla escolha a partir de um item e de um "lado".
 // Vocabulário: jp-pt, pt-jp, reading (só com kanji). Kana: kana-romaji, romaji-kana.
 const LADOS = {

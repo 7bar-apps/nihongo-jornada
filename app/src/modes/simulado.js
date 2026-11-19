@@ -3,7 +3,7 @@
 // até entregar (como no exame). No fim: nota por seção, aprovado/reprovado e revisão.
 import { montarSimulado, corrigirSimulado, FORMATO, NOMES_SECAO } from '../engine/simulado.js';
 import { registrarSimulado, recordResult } from '../progress.js';
-import { escapeHtml, leituraHint } from '../ui/ruby.js';
+import { escapeHtml, leituraHint, rotuloOpcao } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 
 const falar = (t) => speakSequence([{ text: t, lang: 'ja-JP' }]);
@@ -67,7 +67,7 @@ export function mountSimulado(container, { nivel }, deps) {
         ${q.audio ? '<button class="btn secundario" id="ouvir">🔊 Ouvir de novo</button>'
           : `<div class="sim-prompt">${leituraHint(q.prompt, {})}</div>`}
       </div>
-      <div class="opcoes-grade duas" id="opcoes">${q.opcoes.map((o) => `<button class="opcao${respostas[i] === o ? ' sim-marcada' : ''}" data-valor="${escapeHtml(o)}"><span class="opcao-rotulo${/[぀-ヿ一-鿿]/.test(o) ? ' rotulo-jp' : ''}">${escapeHtml(o)}</span></button>`).join('')}</div>
+      <div class="opcoes-grade duas" id="opcoes">${q.opcoes.map((o) => `<button class="opcao${respostas[i] === o ? ' sim-marcada' : ''}" data-valor="${escapeHtml(o)}"><span class="opcao-rotulo${/[぀-ヿ一-鿿]/.test(o) ? ' rotulo-jp' : ''}">${rotuloOpcao(o, { kana: (q.opcoesLeitura || {})[o] })}</span></button>`).join('')}</div>
       <div class="sim-nav">
         <button class="btn secundario" id="ant" ${i === 0 ? 'disabled' : ''}>‹ Anterior</button>
         ${i < sim.questoes.length - 1 ? '<button class="btn secundario" id="prox">Próxima ›</button>' : ''}

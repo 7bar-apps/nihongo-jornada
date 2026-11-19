@@ -92,6 +92,21 @@ export function leituraHint(texto, { kana, romaji } = {}) {
   return `<span class="leitura-hint leitura-romaji" data-hint="${escapeHtml(rom)}" tabindex="0">${t}</span>`;
 }
 
+// temKanji(s): a string tem ao menos um ideograma (kanji)?
+export function temKanji(s) {
+  return /[一-鿿々]/.test(String(s));
+}
+
+// rotuloOpcao(texto, { kana, esconder }): rótulo de uma OPÇÃO de resposta com a
+// dica de leitura no hover — kanji → hiragana (quando a leitura `kana` é
+// conhecida), kana → romaji. `esconder` (quando a leitura seria a própria
+// resposta, ex.: a pergunta já é o romaji/kana) devolve só o texto, sem entregar
+// nada. Sem leitura útil, também devolve só o texto escapado.
+export function rotuloOpcao(texto, { kana, esconder } = {}) {
+  if (esconder) return escapeHtml(texto);
+  return leituraHint(texto, { kana });
+}
+
 // marcarKana(texto): envolve cada sequência de kana com leituraHint (romaji no
 // hover) e escapa o restante (português, pontuação, kanji solto).
 export function marcarKana(texto) {

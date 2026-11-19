@@ -29,6 +29,17 @@ function quatro(resposta, candidatos, rng) {
 const frasePronta = (template, resposta) => template.replace('{0}', resposta);
 const comLacuna = (template) => template.replace('{0}', '＿＿');
 
+// Leitura (hiragana) a revelar no hover das opções em kanji de uma questão.
+// `leituras` mapeia a escrita (kanji) → kana. Na questão de ESCRITA a pergunta já
+// é a leitura e as opções são kanji, então revelar entregaria a resposta → {}.
+// Opções em kana ganham o romaji sozinhas na UI (não entram aqui).
+export function opcoesLeitura(tipo, opcoes, leituras) {
+  if (tipo === 'escrita') return {};
+  const out = {};
+  for (const o of opcoes || []) if (leituras[o] && leituras[o] !== o) out[o] = leituras[o];
+  return out;
+}
+
 export function montarSimulado(content, nivel, rng = Math.random) {
   const fmt = FORMATO[nivel];
   const niveis = [nivel];
@@ -98,7 +109,14 @@ export function montarSimulado(content, nivel, rng = Math.random) {
   const escQ = [...pegar(vocab, Math.ceil(ne / 2), ouvirPalavra)];
   escQ.push(...pegar(frases, ne - escQ.length, ouvirFrase));
 
-  return { nivel, minutos: fmt.minutos, questoes: [...vocQ, ...gramQ, ...leitQ, ...escQ] };
+  // Mapa escrita(kanji) → leitura(kana), para revelar o hiragana no hover das
+  // opções em kanji (ajuda a ler sem entregar a resposta — ver opcoesLeitura).
+  const leituras = {};
+  for (const v of vocab) if (v.escrita && v.kana && v.escrita !== v.kana) leituras[v.escrita] = v.kana;
+  const questoes = [...vocQ, ...gramQ, ...leitQ, ...escQ]
+    .map((q) => ({ ...q, opcoesLeitura: opcoesLeitura(q.tipo, q.opcoes, leituras) }));
+
+  return { nivel, minutos: fmt.minutos, questoes };
 }
 
 // Corrige: acertos por seção e nota no estilo JLPT (Conhecimento+Leitura 0–120,
