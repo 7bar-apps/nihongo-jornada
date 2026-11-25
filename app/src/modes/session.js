@@ -11,6 +11,8 @@ import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 import { aplicarEscrita } from '../engine/kanji-gate.js';
+import { mostrarDoacaoFim } from '../engine/doacao-fim.js';
+import { abrirLateral } from '../ui/laterais.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -509,11 +511,16 @@ export function mountSession(container, { stopId }, deps) {
           <a class="btn" href="#/">Voltar ao mapa</a>
           ${botao ? `<button class="btn secundario" id="denovo">${botao}</button>` : ''}
         </p>
+        ${mostrarDoacaoFim({ stop, concluida, jaConcluida })
+          ? '<p class="fim-apoio"><button class="btn-texto" id="apoiar">♡ Gostou? Apoie o projeto</button></p>' : ''}
       </div>`;
     container.querySelector('#denovo')?.addEventListener('click', () => {
       container.innerHTML = '';
       mountSession(container, { stopId }, deps);
     });
+    // Convite discreto de apoio ao concluir a unidade: abre a lateral de doação,
+    // sem interromper o estudo.
+    container.querySelector('#apoiar')?.addEventListener('click', () => abrirLateral('dir'));
     moedas(pedidoRecompensa({ stop, pct, jaConcluida, concluida }));
   }
 
