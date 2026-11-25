@@ -380,6 +380,17 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .btn-continuar:active { transform: translateY(2px); border-bottom-width: 2px; }
 @keyframes fb-sobe { from { transform: translateY(100%); } to { transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .feedback-bar { animation: none; } }
+/* Mascote na barra de feedback (esquerda) e no fim (grande, centralizado). */
+.feedback-lado { display: flex; align-items: center; gap: 10px; }
+.feedback-mascote { width: 54px; height: 54px; flex: none; }
+.fim-mascote { width: 120px; height: 120px; display: block; margin: 4px auto; }
+.fim-frase { font-weight: 800; color: var(--brand-text); margin: 2px 0 6px; }
+/* Texto revelado dentro da barra de feedback (mesmo estilo do .revelado). */
+.feedback-corpo .rev-kana { color: var(--fg); }
+.feedback-corpo .rev-romaji { color: var(--brand-text); }
+.feedback-corpo .rev-pt { font-weight: 700; color: var(--fg); }
+.feedback-corpo .rev-sep { color: var(--muted); font-weight: 400; }
+.feedback-corpo .rev-resposta { color: var(--brand-text); font-weight: 700; font-size: 1.4rem; }
 
 /* ================= Mapa: caminho de terra e cenário japonês ================= */
 .trilha-borda { stroke: #a48d63; stroke-width: 19; stroke-linecap: round; }
