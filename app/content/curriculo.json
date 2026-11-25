@@ -437,6 +437,16 @@
       "arquivo": "mod-n4-20-mada.json",
       "cena": "Última estação do N4! Você já chegou ou ainda está a caminho?",
       "requer": "n4-19-naru"
+    },
+    {
+      "id": "n3-01-noticias",
+      "titulo": "Notícias",
+      "tema": "notícias e opiniões",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-01-noticias.json",
+      "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
+      "requer": "n4-20-mada"
     }
   ]
 }

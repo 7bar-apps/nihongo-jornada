@@ -1,0 +1,38 @@
+id: n3-01-noticias
+titulo: Notícias
+tema: notícias e opiniões
+cenario: cidade
+prefixo: n301
+nivel: N3
+gramatica: Segundo… (によると) | Para indicar a fonte de uma informação, use 〜によると ("segundo", "de acordo com"): ニュースによると… (segundo as notícias…). Costuma fechar com そうです ("dizem que").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você acompanha as notícias da cidade e dá a sua opinião.
+
+## Notícias
+ニュース|ニュース|notícia|📺
+しんぶん|しんぶん|jornal|📰
+問|もん|questão / perguntar|モン|と
+題|だい|tema / título|ダイ
+問題|もんだい|problema|⚠️
+montar: pt-jp | Segundo as notícias, amanhã chove. | ニュース/に/よると/あした/は/あめ/です | きょう/はれ
+leitura: ニュースによると、あしたは あめ だそうです。 | ニュースによると、あしたは あめ だそうです。
+q: O que diz a notícia? | que amanhã vai chover | que amanhã vai chover/que hoje está sol
+q: De onde vem a informação? | das notícias | das notícias/de um amigo
+
+## Explicando
+説|せつ|teoria / explicar|セツ|と
+明|めい|claro|メイ|あか
+説明|せつめい|explicação|📖
+りゆう|りゆう|motivo|🔎
+かんたん|かんたん|simples|✅
+
+## Opiniões
+考|こう|pensar|コウ|かんが
+考える|かんがえる|pensar / refletir|🧠
+いけん|いけん|opinião|💬
+たぶん|たぶん|talvez|🤔
+そうです|そうです|dizem que|🗣️
+
+## frases
+ニュース{0}、あしたは あめ です。|によると|Segundo as notícias, amanhã chove.|について,のために
+わたしの{0}を 説明（せつめい）します。|いけん|Vou explicar a minha opinião.|りゆう,もんだい
