@@ -455,6 +455,47 @@ export function mountSession(container, { stopId }, deps) {
     });
   }
 
+  // Leitura: texto (furigana conforme o ajuste de romaji) + uma pergunta de
+  // múltipla escolha, no fluxo seleção → Verificar. Não grava SRS.
+  function telaLeitura(d) {
+    const mostrarFur = deps.ctx.progress.settings.romaji;
+    const texto = String(d.furigana || d.texto || '').replace(
+      /([一-鿿々]+)（([^）]*)）/g,
+      (_, k, r) => (mostrarFur ? `<ruby>${escapeHtml(k)}<rt>${escapeHtml(r)}</rt></ruby>` : escapeHtml(k)),
+    );
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="leitura-texto rotulo-jp">${texto}</div>
+      <div class="enunciado"><div class="pergunta">${escapeHtml(d.pergunta)}</div></div>
+      <div class="opcoes-grade" id="opcoes"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
+    const grade = container.querySelector('#opcoes');
+    const verificar = container.querySelector('#verificar');
+    let selecionada = null;
+    d.opcoes.forEach((op) => {
+      const b = document.createElement('button');
+      b.className = 'opcao';
+      b.dataset.valor = op;
+      b.innerHTML = `<span class="opcao-rotulo">${escapeHtml(op)}</span>`;
+      b.addEventListener('click', () => {
+        if (grade.dataset.respondido) return;
+        grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
+        b.classList.add('sel'); selecionada = b; verificar.disabled = false;
+      });
+      grade.appendChild(b);
+    });
+    verificar.addEventListener('click', () => {
+      if (grade.dataset.respondido || !selecionada) return;
+      grade.dataset.respondido = '1'; verificar.disabled = true;
+      const correto = selecionada.dataset.valor === d.resposta;
+      registrarComposto(correto);
+      selecionada.classList.remove('sel');
+      selecionada.classList.add(correto ? 'ok' : 'erro');
+      if (!correto) [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+      mostrarFeedback(correto, d, `<span class="rev-pt">${escapeHtml(d.resposta)}</span>`);
+    });
+  }
+
   // Montar a frase: linha de resposta + banco. Tocar move o bloco; Verificar
   // compara a ordem. Não grava SRS; a barra mostra a frase correta.
   function telaMontar(d) {

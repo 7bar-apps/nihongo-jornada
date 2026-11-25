@@ -335,6 +335,10 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
   transition: transform .06s ease, border-bottom-width .06s ease; }
 .bloco:active { transform: translateY(2px); border-bottom-width: 2px; }
 @media (prefers-reduced-motion: reduce) { .bloco { transition: none; } }
+/* Leitura: bloco de texto com furigana (ruby). */
+.leitura-texto { background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 16px;
+  font-size: 1.25rem; line-height: 2.1; margin: 12px 0; max-height: 46vh; overflow-y: auto; }
+.leitura-texto rt { font-size: 0.6em; color: var(--muted); font-weight: 600; }
 /* Barra de feedback: desliza de baixo ao responder (verde/vermelho). */
 .feedback-bar { position: sticky; bottom: 0; z-index: 6; margin: 10px -16px 0; padding: 16px;
   border-top-left-radius: 20px; border-top-right-radius: 20px;
