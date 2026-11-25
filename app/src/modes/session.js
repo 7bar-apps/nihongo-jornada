@@ -19,9 +19,8 @@ const ehKana = (it) => typeof it.char === 'string';
 
 export function mountSession(container, { stopId }, deps) {
   const { content, stops } = deps.ctx;
-  // Treino dos erros (Premium): parada virtual com os itens que você mais erra.
+  // Treino dos erros (grátis): parada virtual com os itens que você mais erra.
   const ehTreino = stopId === 'treino';
-  if (ehTreino && !(deps.ctx.premium && deps.ctx.premium.ativo)) { deps.go('/premium'); return; }
   const stop = ehTreino ? { id: 'treino', moduloId: null, tipo: 'treino', indice: -1, titulo: 'Treino dos erros' }
     : stops.find((s) => s.id === stopId);
   if (!stop) {
