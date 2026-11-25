@@ -459,9 +459,10 @@ export function mountSession(container, { stopId }, deps) {
   // múltipla escolha, no fluxo seleção → Verificar. Não grava SRS.
   function telaLeitura(d) {
     const mostrarFur = deps.ctx.progress.settings.romaji;
-    const texto = String(d.furigana || d.texto || '').replace(
+    // Escapa TUDO primeiro; depois converte 漢字（よみ） em <ruby> (k/r já escapados).
+    const texto = escapeHtml(String(d.furigana || d.texto || '')).replace(
       /([一-鿿々]+)（([^）]*)）/g,
-      (_, k, r) => (mostrarFur ? `<ruby>${escapeHtml(k)}<rt>${escapeHtml(r)}</rt></ruby>` : escapeHtml(k)),
+      (_, k, r) => (mostrarFur ? `<ruby>${k}<rt>${r}</rt></ruby>` : k),
     );
     container.innerHTML = `
       ${cabecalho()}
