@@ -111,9 +111,8 @@ const ctx = {
   stops: [], // todas as paradas da jornada
   progress: null, // ProgressState
   user: null, // usuário logado (ou null = visitante)
-  personagem: null, // 'samurai' | 'geisha' | null
+  personagem: 'samurai', // fixo: todo jogador é samurai (sem tela de escolha)
   carteira: null, // { mon, koban } quando logado; null = visitante
-  perfilPronto: false, // true depois que o perfil do usuário logado foi lido
   save() { return salvar(); },
 };
 
@@ -124,12 +123,6 @@ const deps = { ctx, go: (path) => (location.hash = '#' + path), atualizarLaterai
 
 function render(handler, params) {
   const rota = location.hash.replace(/^#/, '') || '/';
-  // Logado, perfil já lido e sem personagem → a escolha vem antes de qualquer tela.
-  // (Enquanto o perfil carrega, não força nada: evita prender quem já escolheu.)
-  if (ctx.user && ctx.perfilPronto && !ctx.personagem && rota !== '/personagem') {
-    location.hash = '#/personagem';
-    return;
-  }
   app.className = '';
   app.innerHTML = '';
   window.scrollTo(0, 0);
@@ -168,8 +161,6 @@ async function boot() {
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
       { pattern: '/premium', handler: (c, p, d) => import('./ui/premium.js').then((m) => m.mountPremium(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
-      { pattern: '/personagem', handler: (c, p, d) =>
-        import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
     ],
     { render }
   );
@@ -198,7 +189,6 @@ async function boot() {
       if (uid === atualUid) return;
       atualUid = uid;
       ctx.user = user || null;
-      ctx.perfilPronto = false;
       if (user) {
         try {
           const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
@@ -208,10 +198,6 @@ async function boot() {
           await salvarNuvem(uid, ctx.progress);
           let t;
           salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
-          const { carregarPerfil } = await import('./auth/profile.js');
-          const perfil = await carregarPerfil(uid);
-          ctx.personagem = (perfil && perfil.personagem) || null;
-          ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
           const { carregarCarteira, recompensar, carregarPremium } = await import('./auth/carteira.js');
           [ctx.carteira, ctx.premium] = await Promise.all([carregarCarteira(uid), carregarPremium(uid)]);
           const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
@@ -228,16 +214,12 @@ async function boot() {
         }
         if (atualUid !== uid) return; // trocou de usuário enquanto carregava
       } else {
-        ctx.personagem = null;
         ctx.carteira = null;
         ctx.premium = null;
         ctx.inventario = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
-      // Perfil carregado: se estava na escolha mas já tem personagem, vai ao mapa;
-      // senão re-renderiza (o guard em render() leva à escolha se faltar).
-      if (location.hash === '#/personagem' && (ctx.personagem || !ctx.user)) location.hash = '#/';
-      else router.start();
+      router.start();
     });
   }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }
