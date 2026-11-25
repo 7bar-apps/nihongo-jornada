@@ -106,7 +106,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
   function gramatica() {
-    const html = stop.indice === 0 && !stop.lateral ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
+    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
       <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;

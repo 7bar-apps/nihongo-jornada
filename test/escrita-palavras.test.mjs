@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { escreverPalavraChallenge, buildStopSession } from '../app/src/engine/session-builder.js';
+import { escreverPalavraChallenge } from '../app/src/engine/session-builder.js';
 
 const st = { ね: { vb: '0 0 109 109', tracos: ['M1', 'M2'] }, こ: { vb: '0 0 109 109', tracos: ['M1'] }, 魚: { vb: '0 0 109 109', tracos: ['M1'] } };
 const rng = () => 0.1;
@@ -19,8 +19,4 @@ test('com kanji já ensinado, escreve o kanji; letra sem traços vem pronta', ()
 });
 test('palavra sem nenhum traço disponível não vira exercício', () => {
   assert.equal(escreverPalavraChallenge({ id: 'w', kana: 'ーー', pt: 'x' }, st, rng), null);
-});
-test('sessão só de escrita com palavras usa escrever-palavra', () => {
-  const s = buildStopSession({ novos: [{ id: 'w', kana: 'ねこ', pt: 'gato' }], revisao: [], frases: [] }, { cards: {} }, 0, { soEscrever: true, strokes: st, rng });
-  assert.deepEqual(s.map((d) => d.kind), ['escrever-palavra']);
 });

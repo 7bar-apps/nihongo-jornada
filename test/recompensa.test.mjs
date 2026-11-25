@@ -31,15 +31,13 @@ test('textoGanho junta Mon e Koban e omite zeros', () => {
   assert.equal(textoGanho(null), '');
 });
 
-test('catalogoParadas classifica principal, lateral e desafio', () => {
+test('catalogoParadas classifica lição e desafio', () => {
   const stops = [
     { id: 'a', moduloId: 'm', tipo: 'licao' },
-    { id: 'a-escrita', moduloId: 'm', tipo: 'escrita', lateral: true },
     { id: 'm-desafio', moduloId: 'm', tipo: 'desafio' },
   ];
   assert.deepEqual(catalogoParadas(stops), [
     { id: 'a', modulo: 'm', tipo: 'licao' },
-    { id: 'a-escrita', modulo: 'm', tipo: 'lateral' },
     { id: 'm-desafio', modulo: 'm', tipo: 'desafio' },
   ]);
 });

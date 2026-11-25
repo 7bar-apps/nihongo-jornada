@@ -56,7 +56,7 @@ const tipoDoModulo = (curriculo) => Object.fromEntries(curriculo.modulos.map((m)
 // todo concluído, a primeira não concluída (e liberada) de um ramo; senão null.
 export function nextStop(curriculo, stops, statusMap) {
   const tipo = tipoDoModulo(curriculo);
-  const pendente = (s) => !s.lateral && statusMap[s.id] !== 'concluida' && statusMap[s.id] !== 'bloqueada';
+  const pendente = (s) => statusMap[s.id] !== 'concluida' && statusMap[s.id] !== 'bloqueada';
   const tronco = stops.find((s) => tipo[s.moduloId] === 'tronco' && pendente(s));
   if (tronco) return tronco.id;
   const ramo = stops.find((s) => tipo[s.moduloId] === 'ramo' && pendente(s));
@@ -66,7 +66,7 @@ export function nextStop(curriculo, stops, statusMap) {
 // Onde o samurai está: a última parada concluída do tronco, ou a primeira parada.
 export function samuraiStop(curriculo, stops, statusMap) {
   const tipo = tipoDoModulo(curriculo);
-  const feitas = stops.filter((s) => tipo[s.moduloId] === 'tronco' && !s.lateral && statusMap[s.id] === 'concluida');
+  const feitas = stops.filter((s) => tipo[s.moduloId] === 'tronco' && statusMap[s.id] === 'concluida');
   return feitas.length ? feitas[feitas.length - 1].id : stops[0].id;
 }
 
@@ -77,9 +77,9 @@ export function paradaSeguinte(curriculo, stops, statusMap, id) {
   const tipo = tipoDoModulo(curriculo);
   const atual = stops.find((s) => s.id === id);
   if (!atual) return null;
-  const base = atual.lateral ? stops.find((s) => s.id === atual.parent) || atual : atual;
+  const base = atual;
   const noTronco = tipo[base.moduloId] === 'tronco';
-  const seq = stops.filter((s) => !s.lateral && (noTronco ? tipo[s.moduloId] === 'tronco' : s.moduloId === base.moduloId));
+  const seq = stops.filter((s) => (noTronco ? tipo[s.moduloId] === 'tronco' : s.moduloId === base.moduloId));
   const prox = seq[seq.indexOf(base) + 1];
   return prox && statusMap[prox.id] !== 'bloqueada' ? prox.id : null;
 }
