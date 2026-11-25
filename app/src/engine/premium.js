@@ -9,6 +9,20 @@ export const PLANOS = [
   { id: 'anual', nome: 'Anual', preco: 'R$ 79,90', detalhe: '365 dias · sai por R$ 6,66/mês (33% off)' },
 ];
 
+// Regra única de acesso: só é Premium quem tem assinatura ativa. O estudo
+// (lições, estatísticas, treino de erros) é grátis; o Premium cobre apenas os
+// simulados (e, no futuro, o teste de nivelamento).
+export function ehPremium(premium) {
+  return !!(premium && premium.ativo);
+}
+
+// Benefícios do Premium, como [ícone, título, descrição]. Estatísticas e treino
+// deixaram de ser Premium; restam simulados e o bônus de Mon em dobro.
+export const BENEFICIOS = [
+  ['📝', 'Simulados do JLPT', 'provas no formato do exame, com tempo, nota por seção e revisão'],
+  ['文', 'Mon em dobro', 'todas as moedas Mon que você ganha nas lições valem 2×'],
+];
+
 // { ativo, ate, dias (restantes, arredondado para cima), acabando (≤ 3 dias) }.
 export function estadoPremium(ate, agora = Date.now()) {
   const fim = ate ? Date.parse(ate) : NaN;
