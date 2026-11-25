@@ -1,0 +1,37 @@
+id: n3-02-hazu
+titulo: Deve ser
+tema: はず — expectativa
+cenario: cidade
+prefixo: n302
+nivel: N3
+gramatica: Deve ser… (はず) | Use 〜はず para o que você conclui que deveria ser verdade: 田中（たなか）さんは来（く）るはずです ("o Tanaka deve vir"). Para negar, 〜ないはず: 今日（きょう）は来（こ）ないはずです ("hoje ele não deve vir").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você organiza a agenda e prevê o que deve acontecer na cidade.
+
+## Agenda
+よてい|よてい|plano|📅
+やくそく|やくそく|promessa|🤝
+かならず|かならず|com certeza|💯
+はず|はず|deve ser|💭
+montar: pt-jp | O trem deve chegar às dez. | でんしゃ/は/じゅうじ/に/つく/はず/です | あめ/だから
+leitura: でんしゃは よていどおり、じゅうじに つく はずです。 | でんしゃは よていどおり、じゅうじに つく はずです。
+q: Quando o trem deve chegar? | às dez horas | às dez horas/às nove horas
+q: O trem está no horário? | sim, conforme o plano | sim, conforme o plano/não, está atrasado
+
+## Confiança
+たしか|たしか|certo / seguro|✔️
+きっと|きっと|certamente|🌟
+待|たい|esperar|タイ|ま
+おくれる|おくれる|atrasar-se|🐢
+montar: pt-jp | Ela certamente vem amanhã. | かのじょ/は/きっと/あした/きます | たぶん/ません
+
+## Previsões
+てんき|てんき|tempo (clima)|🌤️
+はれる|はれる|abrir o tempo|☀️
+ぜったい|ぜったい|com toda a certeza|🔒
+むり|むり|impossível|🚫
+
+## frases
+田中（たなか）さんは 今日（きょう）来（く）る{0}です。|はず|O Tanaka deve vir hoje.|よてい,やくそく
+あの 店（みせ）は もう 開（あ）いている{0}。|はず|Aquela loja já deve estar aberta.|つもり,ところ
+かれは {0}来（こ）ないはずだ。|きっと|Ele certamente não virá.|たしか,やくそく

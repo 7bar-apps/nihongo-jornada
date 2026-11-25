@@ -1,0 +1,292 @@
+{
+  "id": "n3-04-youni",
+  "licoes": [
+    {
+      "id": "n3-04-youni-1",
+      "titulo": "Progresso",
+      "vocab": [
+        "n304-nareru",
+        "n304-renshuu",
+        "n304-tsuzukeru",
+        "n304-shi"
+      ],
+      "frases": [
+        "n304-frase-1"
+      ],
+      "kanji": [
+        "使"
+      ],
+      "montar": [
+        {
+          "id": "n3-04-youni-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Passei a conseguir ler kanji.",
+          "blocos": [
+            "かんじ",
+            "が",
+            "よめる",
+            "ように",
+            "なりました"
+          ],
+          "extras": [
+            "かけない",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-04-youni-1-l1",
+          "nivel": "N3",
+          "texto": "まいにち れんしゅうして、かんじが よめる ように なりました。",
+          "furigana": "まいにち れんしゅうして、かんじが よめる ように なりました。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa passou a fazer?",
+              "resposta": "ler kanji",
+              "opcoes": [
+                "ler kanji",
+                "escrever kanji"
+              ]
+            },
+            {
+              "pergunta": "Como conseguiu?",
+              "resposta": "treinando todo dia",
+              "opcoes": [
+                "treinando todo dia",
+                "estudando uma vez só"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-04-youni-2",
+      "titulo": "Hábitos",
+      "vocab": [
+        "n304-mainichi",
+        "n304-yameru",
+        "n304-hayaku",
+        "n304-benri"
+      ],
+      "frases": [
+        "n304-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-04-youni-3",
+      "titulo": "Mudanças",
+      "vocab": [
+        "n304-henka",
+        "n304-seikatsu",
+        "n304-fueru",
+        "n304-jouzu"
+      ],
+      "frases": [
+        "n304-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n304-nareru",
+      "kana": "なれる",
+      "romaji": "nareru",
+      "pt": "acostumar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n304-renshuu",
+      "kana": "れんしゅう",
+      "romaji": "renshuu",
+      "pt": "treino",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "n304-tsuzukeru",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n304-shi",
+      "kanji": "使",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "usar",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "つか"
+      ]
+    },
+    {
+      "id": "n304-mainichi",
+      "kana": "まいにち",
+      "romaji": "mainichi",
+      "pt": "todo dia",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n304-yameru",
+      "kana": "やめる",
+      "romaji": "yameru",
+      "pt": "parar / largar",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "🛑"
+    },
+    {
+      "id": "n304-hayaku",
+      "kana": "はやく",
+      "romaji": "hayaku",
+      "pt": "cedo / rápido",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "n304-benri",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n304-henka",
+      "kana": "へんか",
+      "romaji": "henka",
+      "pt": "mudança",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n304-seikatsu",
+      "kana": "せいかつ",
+      "romaji": "seikatsu",
+      "pt": "vida (cotidiano)",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "🏙️"
+    },
+    {
+      "id": "n304-fueru",
+      "kana": "ふえる",
+      "romaji": "fueru",
+      "pt": "aumentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n304-jouzu",
+      "kana": "じょうず",
+      "romaji": "jouzu",
+      "pt": "habilidoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-04-youni"
+      ],
+      "emoji": "🏅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n304-frase-1",
+      "template": "毎日走って、速く 走れる{0}なりました。",
+      "furigana": "毎日（まいにち）走（はし）って、速（はや）く 走（はし）れる{0}なりました。",
+      "resposta": "ように",
+      "opcoes": [
+        "ことに",
+        "ために",
+        "ように"
+      ],
+      "leituras": {},
+      "pt": "Passei a correr mais rápido treinando todo dia.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n304-frase-2",
+      "template": "やさいを 食べる{0}なりました。",
+      "furigana": "やさいを 食（た）べる{0}なりました。",
+      "resposta": "ように",
+      "opcoes": [
+        "ように",
+        "ところ",
+        "ことに"
+      ],
+      "leituras": {},
+      "pt": "Passei a comer verduras.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n304-frase-3",
+      "template": "日本語で 話せる{0}なりたいです。",
+      "furigana": "日本語（にほんご）で 話（はな）せる{0}なりたいです。",
+      "resposta": "ように",
+      "opcoes": [
+        "ために",
+        "ように",
+        "ことに"
+      ],
+      "leituras": {},
+      "pt": "Quero passar a conseguir falar em japonês.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você percebe o quanto evoluiu desde que chegou à cidade.",
+  "gramatica": {
+    "titulo": "Passar a… (ようになる)",
+    "explicacao_pt": "〜ようになる marca uma mudança: 日本語（にほんご）が話（はな）せるようになりました (\"passei a conseguir falar japonês\"). Com um verbo de potencial, indica uma habilidade nova.",
+    "exemplos": [
+      "n304-frase-1",
+      "n304-frase-2",
+      "n304-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

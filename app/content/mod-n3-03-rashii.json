@@ -1,0 +1,289 @@
+{
+  "id": "n3-03-rashii",
+  "licoes": [
+    {
+      "id": "n3-03-rashii-1",
+      "titulo": "Boatos",
+      "vocab": [
+        "n303-uwasa",
+        "n303-kiku",
+        "n303-rashii",
+        "n303-hontou"
+      ],
+      "frases": [
+        "n303-frase-1",
+        "n303-frase-2",
+        "n303-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-03-rashii-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Parece que aquela loja é barata.",
+          "blocos": [
+            "あの",
+            "みせ",
+            "は",
+            "やすい",
+            "らしい",
+            "です"
+          ],
+          "extras": [
+            "たかい",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-03-rashii-1-l1",
+          "nivel": "N3",
+          "texto": "となりの まちに あたらしい えきが できる らしいです。",
+          "furigana": "となりの まちに あたらしい えきが できる らしいです。",
+          "perguntas": [
+            {
+              "pergunta": "O que vai ser construído?",
+              "resposta": "uma estação nova",
+              "opcoes": [
+                "uma estação nova",
+                "uma loja nova"
+              ]
+            },
+            {
+              "pergunta": "Onde?",
+              "resposta": "na cidade vizinha",
+              "opcoes": [
+                "na cidade vizinha",
+                "nesta cidade"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-03-rashii-2",
+      "titulo": "Novidades",
+      "vocab": [
+        "n303-atarashii",
+        "n303-dekiru",
+        "n303-tonari",
+        "n303-mise"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-03-rashii-3",
+      "titulo": "Reações",
+      "vocab": [
+        "n303-odoroku",
+        "n303-shinjiru",
+        "n303-tabun",
+        "n303-yappari"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n303-uwasa",
+      "kana": "うわさ",
+      "romaji": "uwasa",
+      "pt": "boato",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n303-kiku",
+      "kana": "きく",
+      "romaji": "kiku",
+      "pt": "ouvir / perguntar",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "n303-rashii",
+      "kana": "らしい",
+      "romaji": "rashii",
+      "pt": "parece que",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "n303-hontou",
+      "kana": "ほんとう",
+      "romaji": "hontou",
+      "pt": "verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n303-atarashii",
+      "kana": "あたらしい",
+      "romaji": "atarashii",
+      "pt": "novo",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n303-dekiru",
+      "kana": "できる",
+      "romaji": "dekiru",
+      "pt": "ficar pronto / poder",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🆕"
+    },
+    {
+      "id": "n303-tonari",
+      "kana": "となり",
+      "romaji": "tonari",
+      "pt": "vizinho (ao lado)",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "n303-mise",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🏪"
+    },
+    {
+      "id": "n303-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n303-shinjiru",
+      "kana": "しんじる",
+      "romaji": "shinjiru",
+      "pt": "acreditar",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "n303-tabun",
+      "kana": "たぶん",
+      "romaji": "tabun",
+      "pt": "talvez",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "n303-yappari",
+      "kana": "やっぱり",
+      "romaji": "yappari",
+      "pt": "como eu imaginava",
+      "nivel": "N3",
+      "tags": [
+        "n3-03-rashii"
+      ],
+      "emoji": "💡"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n303-frase-1",
+      "template": "あの レストランは とても 人気{0}。",
+      "furigana": "あの レストランは とても 人気（にんき）{0}。",
+      "resposta": "らしい",
+      "opcoes": [
+        "ようだ",
+        "そうだ",
+        "らしい"
+      ],
+      "leituras": {},
+      "pt": "Parece que aquele restaurante é muito popular.",
+      "nivel": "N3",
+      "usa": [
+        "n303-rashii"
+      ]
+    },
+    {
+      "id": "n303-frase-2",
+      "template": "となりの 犬は 夜よく 鳴く{0}。",
+      "furigana": "となりの 犬（いぬ）は 夜（よる）よく 鳴（な）く{0}。",
+      "resposta": "らしい",
+      "opcoes": [
+        "らしい",
+        "はず",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Parece que o cachorro do vizinho late muito à noite.",
+      "nivel": "N3",
+      "usa": [
+        "n303-rashii"
+      ]
+    },
+    {
+      "id": "n303-frase-3",
+      "template": "田中さんは 来月引っ越す{0}よ。",
+      "furigana": "田中（たなか）さんは 来月（らいげつ）引（ひ）っ越（こ）す{0}よ。",
+      "resposta": "らしい",
+      "opcoes": [
+        "ところ",
+        "らしい",
+        "つもり"
+      ],
+      "leituras": {},
+      "pt": "Dizem que o Tanaka vai se mudar no mês que vem.",
+      "nivel": "N3",
+      "usa": [
+        "n303-rashii"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você troca boatos e novidades com os vizinhos da cidade.",
+  "gramatica": {
+    "titulo": "Parece que… (らしい)",
+    "explicacao_pt": "〜らしい transmite algo que você ouviu ou deduziu: あの店（みせ）は安（やす）いらしい (\"parece que aquela loja é barata\"). Vem depois do verbo ou adjetivo na forma simples.",
+    "exemplos": [
+      "n303-frase-1",
+      "n303-frase-2",
+      "n303-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}
