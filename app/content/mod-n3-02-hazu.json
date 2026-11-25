@@ -1,0 +1,317 @@
+{
+  "id": "n3-02-hazu",
+  "licoes": [
+    {
+      "id": "n3-02-hazu-1",
+      "titulo": "Agenda",
+      "vocab": [
+        "n302-yotei",
+        "n302-yakusoku",
+        "n302-kanarazu",
+        "n302-hazu"
+      ],
+      "frases": [
+        "n302-frase-1",
+        "n302-frase-2"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-02-hazu-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "O trem deve chegar às dez.",
+          "blocos": [
+            "でんしゃ",
+            "は",
+            "じゅうじ",
+            "に",
+            "つく",
+            "はず",
+            "です"
+          ],
+          "extras": [
+            "あめ",
+            "だから"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-02-hazu-1-l1",
+          "nivel": "N3",
+          "texto": "でんしゃは よていどおり、じゅうじに つく はずです。",
+          "furigana": "でんしゃは よていどおり、じゅうじに つく はずです。",
+          "perguntas": [
+            {
+              "pergunta": "Quando o trem deve chegar?",
+              "resposta": "às dez horas",
+              "opcoes": [
+                "às dez horas",
+                "às nove horas"
+              ]
+            },
+            {
+              "pergunta": "O trem está no horário?",
+              "resposta": "sim, conforme o plano",
+              "opcoes": [
+                "sim, conforme o plano",
+                "não, está atrasado"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-02-hazu-2",
+      "titulo": "Confiança",
+      "vocab": [
+        "n302-tashika",
+        "n302-kitto",
+        "n302-tai",
+        "n302-okureru"
+      ],
+      "frases": [
+        "n302-frase-3"
+      ],
+      "kanji": [
+        "待"
+      ],
+      "montar": [
+        {
+          "id": "n3-02-hazu-2-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ela certamente vem amanhã.",
+          "blocos": [
+            "かのじょ",
+            "は",
+            "きっと",
+            "あした",
+            "きます"
+          ],
+          "extras": [
+            "たぶん",
+            "ません"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-02-hazu-3",
+      "titulo": "Previsões",
+      "vocab": [
+        "n302-tenki",
+        "n302-hareru",
+        "n302-zettai",
+        "n302-muri"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n302-yotei",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "plano",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n302-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n302-kanarazu",
+      "kana": "かならず",
+      "romaji": "kanarazu",
+      "pt": "com certeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "n302-hazu",
+      "kana": "はず",
+      "romaji": "hazu",
+      "pt": "deve ser",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "n302-tashika",
+      "kana": "たしか",
+      "romaji": "tashika",
+      "pt": "certo / seguro",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n302-kitto",
+      "kana": "きっと",
+      "romaji": "kitto",
+      "pt": "certamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n302-tai",
+      "kanji": "待",
+      "kana": "たい",
+      "romaji": "tai",
+      "pt": "esperar",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "ま"
+      ]
+    },
+    {
+      "id": "n302-okureru",
+      "kana": "おくれる",
+      "romaji": "okureru",
+      "pt": "atrasar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "id": "n302-tenki",
+      "kana": "てんき",
+      "romaji": "tenki",
+      "pt": "tempo (clima)",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🌤️"
+    },
+    {
+      "id": "n302-hareru",
+      "kana": "はれる",
+      "romaji": "hareru",
+      "pt": "abrir o tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "n302-zettai",
+      "kana": "ぜったい",
+      "romaji": "zettai",
+      "pt": "com toda a certeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🔒"
+    },
+    {
+      "id": "n302-muri",
+      "kana": "むり",
+      "romaji": "muri",
+      "pt": "impossível",
+      "nivel": "N3",
+      "tags": [
+        "n3-02-hazu"
+      ],
+      "emoji": "🚫"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n302-frase-1",
+      "template": "田中さんは 今日来る{0}です。",
+      "furigana": "田中（たなか）さんは 今日（きょう）来（く）る{0}です。",
+      "resposta": "はず",
+      "opcoes": [
+        "よてい",
+        "やくそく",
+        "はず"
+      ],
+      "leituras": {},
+      "pt": "O Tanaka deve vir hoje.",
+      "nivel": "N3",
+      "usa": [
+        "n302-hazu"
+      ]
+    },
+    {
+      "id": "n302-frase-2",
+      "template": "あの 店は もう 開いている{0}。",
+      "furigana": "あの 店（みせ）は もう 開（あ）いている{0}。",
+      "resposta": "はず",
+      "opcoes": [
+        "はず",
+        "つもり",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Aquela loja já deve estar aberta.",
+      "nivel": "N3",
+      "usa": [
+        "n302-hazu"
+      ]
+    },
+    {
+      "id": "n302-frase-3",
+      "template": "かれは {0}来ないはずだ。",
+      "furigana": "かれは {0}来（こ）ないはずだ。",
+      "resposta": "きっと",
+      "opcoes": [
+        "きっと",
+        "たしか",
+        "やくそく"
+      ],
+      "leituras": {},
+      "pt": "Ele certamente não virá.",
+      "nivel": "N3",
+      "usa": [
+        "n302-kitto"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você organiza a agenda e prevê o que deve acontecer na cidade.",
+  "gramatica": {
+    "titulo": "Deve ser… (はず)",
+    "explicacao_pt": "Use 〜はず para o que você conclui que deveria ser verdade: 田中（たなか）さんは来（く）るはずです (\"o Tanaka deve vir\"). Para negar, 〜ないはず: 今日（きょう）は来（こ）ないはずです (\"hoje ele não deve vir\").",
+    "exemplos": [
+      "n302-frase-1",
+      "n302-frase-2",
+      "n302-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

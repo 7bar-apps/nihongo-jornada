@@ -447,6 +447,36 @@
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
       "requer": "n4-20-mada"
+    },
+    {
+      "id": "n3-02-hazu",
+      "titulo": "Deve ser",
+      "tema": "はず — expectativa",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-02-hazu.json",
+      "cena": "Você organiza a agenda e prevê o que deve acontecer na cidade.",
+      "requer": "n3-01-noticias"
+    },
+    {
+      "id": "n3-03-rashii",
+      "titulo": "Parece que",
+      "tema": "らしい — ouvi dizer",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-03-rashii.json",
+      "cena": "Você troca boatos e novidades com os vizinhos da cidade.",
+      "requer": "n3-02-hazu"
+    },
+    {
+      "id": "n3-04-youni",
+      "titulo": "Passar a",
+      "tema": "ようになる — mudança",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-04-youni.json",
+      "cena": "Você percebe o quanto evoluiu desde que chegou à cidade.",
+      "requer": "n3-03-rashii"
     }
   ]
 }
