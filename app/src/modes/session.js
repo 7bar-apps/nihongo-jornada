@@ -11,6 +11,7 @@ import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 import { aplicarEscrita } from '../engine/kanji-gate.js';
+import { textoRevelado } from '../ui/feedback.js';
 import { mostrarDoacaoFim } from '../engine/doacao-fim.js';
 import { abrirLateral } from '../ui/laterais.js';
 
@@ -377,20 +378,9 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   // Ao responder, revela a leitura completa (furigana + romaji) e a tradução.
+  // Regras puras em ui/feedback.js (reutilizadas pela barra de feedback).
   function reveladoHtml(d) {
-    const it = byId(d.itemId);
-    if (!it) return '';
-    // Kana: nunca repete o romaji. Quando a pergunta é "qual é o caractere?",
-    // revela o próprio caractere em azul; no sentido kana→romaji não há o que revelar.
-    if (it.char) return d.lado === 'romaji-kana' ? `<span class="rev-kana rev-resposta">${escapeHtml(it.char)}</span>` : '';
-    const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
-    const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
-    const partes = [
-      kana ? `<span class="rev-kana">${escapeHtml(kana)}</span>` : '',
-      romaji && nivelSessao < 3 ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
-      it.pt ? `<span class="rev-pt">${escapeHtml(it.pt)}</span>` : '',
-    ].filter(Boolean);
-    return partes.length ? partes.join('<span class="rev-sep">·</span>') : '';
+    return textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao });
   }
 
   function telaEscolha(d) {
