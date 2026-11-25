@@ -1,0 +1,36 @@
+id: n3-04-youni
+titulo: Passar a
+tema: ようになる — mudança
+cenario: cidade
+prefixo: n304
+nivel: N3
+gramatica: Passar a… (ようになる) | 〜ようになる marca uma mudança: 日本語（にほんご）が話（はな）せるようになりました ("passei a conseguir falar japonês"). Com um verbo de potencial, indica uma habilidade nova.
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você percebe o quanto evoluiu desde que chegou à cidade.
+
+## Progresso
+なれる|なれる|acostumar-se|🔄
+れんしゅう|れんしゅう|treino|📝
+つづける|つづける|continuar|➡️
+使|し|usar|シ|つか
+montar: pt-jp | Passei a conseguir ler kanji. | かんじ/が/よめる/ように/なりました | かけない/です
+leitura: まいにち れんしゅうして、かんじが よめる ように なりました。 | まいにち れんしゅうして、かんじが よめる ように なりました。
+q: O que a pessoa passou a fazer? | ler kanji | ler kanji/escrever kanji
+q: Como conseguiu? | treinando todo dia | treinando todo dia/estudando uma vez só
+
+## Hábitos
+まいにち|まいにち|todo dia|📅
+やめる|やめる|parar / largar|🛑
+はやく|はやく|cedo / rápido|⏰
+べんり|べんり|prático|👍
+
+## Mudanças
+へんか|へんか|mudança|🔁
+せいかつ|せいかつ|vida (cotidiano)|🏙️
+ふえる|ふえる|aumentar|📈
+じょうず|じょうず|habilidoso|🏅
+
+## frases
+毎日（まいにち）走（はし）って、速（はや）く 走（はし）れる{0}なりました。|ように|Passei a correr mais rápido treinando todo dia.|ことに,ために
+やさいを 食（た）べる{0}なりました。|ように|Passei a comer verduras.|ことに,ところ
+日本語（にほんご）で 話（はな）せる{0}なりたいです。|ように|Quero passar a conseguir falar em japonês.|ことに,ために
