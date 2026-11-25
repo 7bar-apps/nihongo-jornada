@@ -121,10 +121,29 @@ export function validateContent(bundle, { parcial = false } = {}) {
       if (!(Array.isArray(t) && t.length)) errors.push(`${ctx}: kanji "${v.kanji}" (${v.id}) sem traços em strokes.json`);
     }
 
-    // Trilha nova: limite de kanji por aula, meta do nível e link do Tofugu.
+    // montar/leitura (Etapa 3): estrutura mínima — blocos não vazios; resposta nas opções.
+    for (const l of licoes) {
+      for (const mo of l.montar || []) {
+        if (!Array.isArray(mo.blocos) || !mo.blocos.length) errors.push(`${ctx}: montar "${mo.id || '?'}" sem blocos`);
+      }
+      for (const le of l.leitura || []) {
+        for (const q of le.perguntas || []) {
+          if (!Array.isArray(q.opcoes) || !q.opcoes.includes(q.resposta)) {
+            errors.push(`${ctx}: leitura "${le.id || '?'}" tem pergunta cuja resposta não está nas opções`);
+          }
+        }
+      }
+    }
+
+    // Trilha nova: limite de kanji por aula, meta do nível e link de gramática.
+    // N5/N4 exigem o índice do Tofugu; N3+ aceitam qualquer URL (gramática de outra fonte).
     if (mod.nivel) {
-      if (!mod.gramatica || typeof mod.gramatica.link !== 'string' || !mod.gramatica.link.startsWith(TOFUGU)) {
-        errors.push(`${ctx}: módulo da trilha precisa de gramática com link do Tofugu (${TOFUGU}…)`);
+      const link = mod.gramatica && mod.gramatica.link;
+      const linkOk = (mod.nivel === 'N5' || mod.nivel === 'N4')
+        ? (typeof link === 'string' && link.startsWith(TOFUGU))
+        : (typeof link === 'string' && /^https?:\/\//.test(link));
+      if (!mod.gramatica || !linkOk) {
+        errors.push(`${ctx}: módulo da trilha precisa de gramática com link (${mod.nivel === 'N5' || mod.nivel === 'N4' ? `Tofugu ${TOFUGU}…` : 'URL válida'})`);
       }
       for (const l of licoes) {
         const ks = l.kanji || [];
