@@ -1,0 +1,36 @@
+id: n3-06-uchini
+titulo: Enquanto dá
+tema: うちに — antes que mude
+cenario: cidade
+prefixo: n306
+nivel: N3
+gramatica: Enquanto / antes que… (うちに) | 〜うちに marca o tempo em que ainda vale a pena agir: 熱（あつ）いうちに食（た）べてください ("coma enquanto está quente"). Com 〜ないうちに: 雨（あめ）が降（ふ）らないうちに帰（かえ）ります ("volto antes que chova").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você aproveita o momento certo antes que as coisas mudem.
+
+## Momento
+うちに|うちに|enquanto|⏳
+あいだ|あいだ|durante / intervalo|↔️
+はやめに|はやめに|com antecedência|⏰
+きかい|きかい|oportunidade|🍀
+montar: pt-jp | Vamos sair antes que chova. | あめ/が/ふらない/うちに/でかけましょう | はれた/です
+leitura: わかい うちに いろいろな ことに ちょうせんしたいです。 | わかい うちに いろいろな ことに ちょうせんしたいです。
+q: Quando a pessoa quer encarar desafios? | enquanto é jovem | enquanto é jovem/quando ficar velha
+q: O que ela quer fazer? | várias coisas | várias coisas/uma coisa só
+
+## Aproveitar
+わかい|わかい|jovem|🧒
+げんき|げんき|disposto / saudável|😃
+ちょうせん|ちょうせん|desafio|🎯
+いろいろ|いろいろ|vários|🎨
+
+## Antes que
+かわる|かわる|mudar|🔄
+わすれる|わすれる|esquecer|🫥
+さめる|さめる|esfriar|❄️
+いそぐ|いそぐ|ter pressa|🏃
+
+## frases
+子（こ）どもが 寝（ね）ている{0}に、仕事（しごと）を します。|うち|Enquanto a criança dorme, eu trabalho.|あと,まえ
+忘（わす）れない{0}に、メモを します。|うち|Antes de esquecer, faço uma anotação.|あと,ころ
+温（あたた）かい{0}に 食（た）べましょう。|うち|Vamos comer enquanto está quente.|ころ,あいだ
