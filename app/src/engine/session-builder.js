@@ -256,5 +256,13 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
   const escolhidos = par ? base.slice(0, -1) : base;
 
   const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp)).filter(Boolean);
+  // Reforço: garante ESCRITA dentro da lição quando o nível permite (2+) e há
+  // traços — a prática de escrita foi incorporada aqui (não há mais bolinha lateral).
+  if (pode('escrever') && !desafios.some((d) => d.kind === 'escrever' || d.kind === 'escrever-palavra')) {
+    for (const it of escolhidos) {
+      const esc = escreverPalavraChallenge(it, strokes, rng);
+      if (esc) { if (desafios.length) desafios[0] = esc; else desafios.push(esc); break; }
+    }
+  }
   return shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
 }
