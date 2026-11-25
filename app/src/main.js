@@ -8,7 +8,7 @@ import { listStops } from './engine/journey.js';
 import { mergeProgress } from './engine/merge-progress.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
-import { mountSettings } from './ui/settings.js';
+import { mountSettings, aplicarTema } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 import { montarLaterais } from './ui/laterais.js';
 import { navPares } from './engine/pares-nav.js';
@@ -137,6 +137,8 @@ async function boot() {
   ctx.stops = listStops(bundle.curriculo, bundle.modulos);
   // Estados salvos por versões antigas não têm todos os campos.
   ctx.progress = { ...emptyProgress(), ...progress, settings: { ...emptyProgress().settings, ...(progress.settings || {}) } };
+  // Tema salvo no progresso manda (e atualiza o espelho do pré-paint).
+  aplicarTema(ctx.progress.settings.tema);
 
   const router = createRouter(
     [
@@ -194,6 +196,7 @@ async function boot() {
           const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
           const nuvem = await carregarNuvem(uid);
           ctx.progress = mergeProgress(ctx.progress, nuvem);
+          aplicarTema(ctx.progress.settings.tema); // a conta pode ter outro tema
           await salvarNuvem(uid, ctx.progress);
           let t;
           salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
