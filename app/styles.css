@@ -517,11 +517,6 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .auth-links a { color: var(--brand-text); font-size: 0.9rem; }
 
 /* Escolha de personagem (samurai/geisha). */
-.escolha { max-width: 420px; margin: 1rem auto; padding: 0 16px; text-align: center; }
-.escolha-grade { display: flex; gap: 1rem; justify-content: center; margin-top: 1.2rem; }
-.escolha-card { flex: 1; max-width: 170px; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 1rem 0.6rem; border: 2px solid var(--line); border-radius: 16px; background: var(--card); cursor: pointer; font-size: 1.1rem; font-weight: 700; color: var(--fg); }
-.escolha-card:hover, .escolha-card:focus { border-color: var(--brand); }
-.escolha-svg { width: 92px; height: 120px; }
 .conta-logada { position: relative; }
 .conta-logada::after { content: ''; position: absolute; right: 2px; bottom: 2px; width: 9px; height: 9px; border-radius: 50%; background: #2f9e44; border: 2px solid var(--card, #fff); }
 .saldo { display: inline-flex; align-items: center; gap: 0.25rem; font-weight: 700; font-size: 0.9rem; margin-right: 0.4rem; white-space: nowrap; }
