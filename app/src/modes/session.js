@@ -310,7 +310,7 @@ export function mountSession(container, { stopId }, deps) {
           }
           if (total === 0) acertos += 1;
           marcar(total === 0);
-          setTimeout(proximo, 700);
+          setTimeout(() => mostrarFeedback(total === 0, d), 500);
         }
       } else {
         const id = a.dataset.lado === 'esq' ? a.dataset.id : b.dataset.id;
@@ -331,7 +331,7 @@ export function mountSession(container, { stopId }, deps) {
       return `<span class="ep-${cls}">${cls === 'falta' ? '・' : escapeHtml(g.glifo)}</span>`;
     }).join('')}</p>`;
     function proximaLetra() {
-      if (passo >= aFazer.length) { registrar(d.itemId, true); setTimeout(proximo, 900); return; }
+      if (passo >= aFazer.length) { registrar(d.itemId, true); setTimeout(() => mostrarFeedback(true, d), 400); return; }
       const g = d.glifos[aFazer[passo]];
       renderWrite(container, { kanji: g.glifo, vb: g.vb, tracos: g.tracos, modo: d.modo }, it, {
         cabecalho: cabecalho() + palavraHtml(aFazer[passo]),
@@ -344,7 +344,7 @@ export function mountSession(container, { stopId }, deps) {
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
-      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1000); },
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(() => mostrarFeedback(true, d), 400); },
     });
   }
 
@@ -385,9 +385,10 @@ export function mountSession(container, { stopId }, deps) {
     const rev = d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
     const bar = document.createElement('div');
     bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
+    const titulo = correct ? 'Isso mesmo! 🎉' : rev ? 'Veja a resposta' : 'Quase!';
     bar.innerHTML = `
       <div>
-        <div class="feedback-titulo">${correct ? 'Isso mesmo! 🎉' : 'Veja a resposta'}</div>
+        <div class="feedback-titulo">${titulo}</div>
         ${rev ? `<div class="feedback-corpo">${rev}</div>` : ''}
       </div>
       <button class="btn-continuar" id="continuar">Continuar</button>`;
