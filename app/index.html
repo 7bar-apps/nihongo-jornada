@@ -4,9 +4,24 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Nihongo — Estudo de Japonês</title>
-    <meta name="theme-color" content="#2b6cb0" />
+    <meta name="theme-color" content="#3FB36B" />
+    <script>
+      /* Aplica o tema ANTES de pintar, evitando o flash claro/escuro ao abrir.
+         Lê a preferência espelhada em localStorage ('auto' por padrão). A mesma
+         regra pura vive em src/engine/tema.js; aqui é inline por rodar antes dos módulos. */
+      (function () {
+        try {
+          var p = localStorage.getItem('nihongo-tema') || 'auto';
+          var dark = p === 'escuro' || (p !== 'claro' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.tema = dark ? 'escuro' : 'claro';
+        } catch (e) { /* sem storage: cai no @media */ }
+      })();
+    </script>
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>

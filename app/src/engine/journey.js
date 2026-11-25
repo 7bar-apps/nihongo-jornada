@@ -4,33 +4,16 @@ import { stopInfo } from '../progress.js';
 
 export const desafioId = (moduloId) => `${moduloId}-desafio`;
 
-// Grupos de combinações (きゃ etc.) — não têm caractere único para escrever.
-const COMBOS = new Set(['ky', 'sh', 'ch', 'ny', 'hy', 'my', 'ry', 'gy', 'j', 'by', 'py']);
-
 // Todas as paradas, na ordem do currículo: as lições de cada módulo e o Desafio.
-// Nas lições de kana, cada lição ganha duas paradas LATERAIS (opcionais):
-// "escrita" (desenhar os kana da linha) e "palavras" (o vocabulário da lição).
+// A prática de escrita e de palavras vive DENTRO de cada lição (sem paradas
+// laterais): o construtor de sessão garante esses exercícios na própria lição.
 export function listStops(curriculo, modulos) {
   const stops = [];
   for (const m of curriculo.modulos) {
     const mod = modulos[m.id] || {};
     const licoes = mod.licoes || [];
-    const ehKana = mod.fonte === 'kana';
     licoes.forEach((l, i) => {
       stops.push({ id: l.id, moduloId: m.id, tipo: 'licao', indice: i, titulo: l.titulo });
-      if (ehKana) {
-        const grupos = l.grupos || [];
-        const soCombos = grupos.length > 0 && grupos.every((g) => COMBOS.has(g));
-        if (!soCombos) {
-          stops.push({ id: `${l.id}-escrita`, moduloId: m.id, tipo: 'escrita', indice: i, titulo: 'Escrita', parent: l.id, lateral: true });
-        }
-        if ((l.palavras || []).length) {
-          stops.push({ id: `${l.id}-palavras`, moduloId: m.id, tipo: 'palavras', indice: i, titulo: 'Palavras', parent: l.id, lateral: true });
-        }
-      } else if (mod.nivel) {
-        // Lição da trilha: lateral para escrever as palavras novas da aula.
-        stops.push({ id: `${l.id}-escrita`, moduloId: m.id, tipo: 'escrita', indice: i, titulo: 'Escrita', parent: l.id, lateral: true });
-      }
     });
     stops.push({ id: desafioId(m.id), moduloId: m.id, tipo: 'desafio', indice: licoes.length, titulo: 'Desafio' });
   }
@@ -46,15 +29,12 @@ export function isModuleDone(moduloId, state) {
 export function stopStatus(curriculo, stops, state) {
   const modPorId = Object.fromEntries(curriculo.modulos.map((m) => [m.id, m]));
   const status = {};
-  let anterior = null; // última parada PRINCIPAL (não-lateral) do mesmo módulo
+  let anterior = null; // parada anterior do mesmo caminho
 
   for (const stop of stops) {
     const info = stopInfo(state, stop.id);
     let liberada;
-    if (stop.lateral) {
-      // Bolinha lateral (escrita/palavras): abre ao concluir a lição-mãe.
-      liberada = status[stop.parent] === 'concluida';
-    } else if (stop.indice === 0) {
+    if (stop.indice === 0) {
       const requer = modPorId[stop.moduloId].requer;
       liberada = !requer || isModuleDone(requer, state);
     } else {
@@ -65,7 +45,7 @@ export function stopStatus(curriculo, stops, state) {
     else if (!liberada) status[stop.id] = 'bloqueada';
     else status[stop.id] = info.tentada ? 'em-andamento' : 'disponivel';
 
-    if (!stop.lateral) anterior = stop;
+    anterior = stop;
   }
   return status;
 }
@@ -76,7 +56,7 @@ const tipoDoModulo = (curriculo) => Object.fromEntries(curriculo.modulos.map((m)
 // todo concluído, a primeira não concluída (e liberada) de um ramo; senão null.
 export function nextStop(curriculo, stops, statusMap) {
   const tipo = tipoDoModulo(curriculo);
-  const pendente = (s) => !s.lateral && statusMap[s.id] !== 'concluida' && statusMap[s.id] !== 'bloqueada';
+  const pendente = (s) => statusMap[s.id] !== 'concluida' && statusMap[s.id] !== 'bloqueada';
   const tronco = stops.find((s) => tipo[s.moduloId] === 'tronco' && pendente(s));
   if (tronco) return tronco.id;
   const ramo = stops.find((s) => tipo[s.moduloId] === 'ramo' && pendente(s));
@@ -86,7 +66,7 @@ export function nextStop(curriculo, stops, statusMap) {
 // Onde o samurai está: a última parada concluída do tronco, ou a primeira parada.
 export function samuraiStop(curriculo, stops, statusMap) {
   const tipo = tipoDoModulo(curriculo);
-  const feitas = stops.filter((s) => tipo[s.moduloId] === 'tronco' && !s.lateral && statusMap[s.id] === 'concluida');
+  const feitas = stops.filter((s) => tipo[s.moduloId] === 'tronco' && statusMap[s.id] === 'concluida');
   return feitas.length ? feitas[feitas.length - 1].id : stops[0].id;
 }
 
@@ -97,9 +77,9 @@ export function paradaSeguinte(curriculo, stops, statusMap, id) {
   const tipo = tipoDoModulo(curriculo);
   const atual = stops.find((s) => s.id === id);
   if (!atual) return null;
-  const base = atual.lateral ? stops.find((s) => s.id === atual.parent) || atual : atual;
+  const base = atual;
   const noTronco = tipo[base.moduloId] === 'tronco';
-  const seq = stops.filter((s) => !s.lateral && (noTronco ? tipo[s.moduloId] === 'tronco' : s.moduloId === base.moduloId));
+  const seq = stops.filter((s) => (noTronco ? tipo[s.moduloId] === 'tronco' : s.moduloId === base.moduloId));
   const prox = seq[seq.indexOf(base) + 1];
   return prox && statusMap[prox.id] !== 'bloqueada' ? prox.id : null;
 }

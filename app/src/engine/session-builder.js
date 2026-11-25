@@ -189,27 +189,47 @@ export function configNivel(nivel) {
   };
 }
 
+// Montar a frase: linha de resposta (blocos na ordem) + banco embaralhado
+// (blocos corretos + distratores). item = { id, direcao, prompt, blocos, extras }.
+// Sem blocos → null. Não grava SRS (é composto; conta só na nota da sessão).
+export function montarChallenge(item, rng = Math.random) {
+  if (!item || !Array.isArray(item.blocos) || !item.blocos.length) return null;
+  const banco = shuffle([...item.blocos, ...(item.extras || [])], rng);
+  return { kind: 'montar', itemId: item.id, direcao: item.direcao, prompt: item.prompt, blocos: item.blocos, banco };
+}
+
+// Leitura: uma múltipla escolha por pergunta, reexibindo o texto. Descarta
+// pergunta cuja resposta não esteja nas opções. Opções embaralhadas.
+export function leituraChallenge(item, rng = Math.random) {
+  if (!item || !Array.isArray(item.perguntas)) return [];
+  return item.perguntas
+    .filter((p) => Array.isArray(p.opcoes) && p.opcoes.includes(p.resposta))
+    .map((p) => ({ kind: 'leitura', itemId: item.id, texto: item.texto, furigana: item.furigana, pergunta: p.pergunta, resposta: p.resposta, opcoes: shuffle(p.opcoes, rng) }));
+}
+
 // Sessão de uma parada. Recebe { novos, revisao, frases } (de content.stopItems):
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
+// Inclui, quando houver, 1 desafio de montar (substituindo 1 item, para respeitar
+// o tamanho) e as perguntas de 1 leitura, CONTÍGUAS no fim (não entram no shuffle).
+function integrarMontarLeitura(principal, montarItens, leituraItens, rng) {
+  const base = principal.slice();
+  if (montarItens.length) {
+    const mc = montarChallenge(montarItens[Math.floor(rng() * montarItens.length)], rng);
+    if (mc) { if (base.length) base[Math.floor(rng() * base.length)] = mc; else base.push(mc); }
+  }
+  const leit = leituraItens.length ? leituraChallenge(leituraItens[0], rng) : [];
+  return [...base, ...leit];
+}
+
+export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, kanaLicao = false, nivel, desafio = false } = {}) {
   const cfg = configNivel(nivel);
   const length = cfg ? cfg.length : lengthOpt;
   const perm = cfg ? cfg.tipos : null;
   const nOp = cfg ? cfg.nOpcoes : 4;
   const pode = (t) => !perm || perm.has(t);
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
-
-  // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
-  if (soEscrever) {
-    const items = [...novos, ...revisao].filter(valido);
-    const desafios = ordenarPorSrs(items, state)
-      .map((it) => (ehKana(it) ? escreverChallenge(it, strokes, rng) : escreverPalavraChallenge(it, strokes, rng)))
-      .filter(Boolean)
-      .slice(0, length);
-    return shuffle(desafios, rng);
-  }
 
   const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
   const resto = revisao.filter(valido);
@@ -256,5 +276,14 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
   const escolhidos = par ? base.slice(0, -1) : base;
 
   const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp)).filter(Boolean);
-  return shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
+  // Reforço: garante ESCRITA dentro da lição quando o nível permite (2+) e há
+  // traços — a prática de escrita foi incorporada aqui (não há mais bolinha lateral).
+  if (pode('escrever') && !desafios.some((d) => d.kind === 'escrever' || d.kind === 'escrever-palavra')) {
+    for (const it of escolhidos) {
+      const esc = escreverPalavraChallenge(it, strokes, rng);
+      if (esc) { if (desafios.length) desafios[0] = esc; else desafios.push(esc); break; }
+    }
+  }
+  const principal = shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
+  return integrarMontarLeitura(principal, montarItens, leituraItens, rng);
 }

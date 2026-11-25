@@ -11,6 +11,11 @@ import { grammarCardHtml } from '../ui/grammar-card.js';
 import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 import { aplicarEscrita } from '../engine/kanji-gate.js';
+import { textoRevelado } from '../ui/feedback.js';
+import { mascoteDaParada, fraseIncentivo } from '../engine/mascote.js';
+import { svgMascote } from '../ui/mascote-svg.js';
+import { mostrarDoacaoFim } from '../engine/doacao-fim.js';
+import { abrirLateral } from '../ui/laterais.js';
 
 const LENGTH = 12;
 const TEACH_CAP = 8;
@@ -19,9 +24,8 @@ const ehKana = (it) => typeof it.char === 'string';
 
 export function mountSession(container, { stopId }, deps) {
   const { content, stops } = deps.ctx;
-  // Treino dos erros (Premium): parada virtual com os itens que você mais erra.
+  // Treino dos erros (grátis): parada virtual com os itens que você mais erra.
   const ehTreino = stopId === 'treino';
-  if (ehTreino && !(deps.ctx.premium && deps.ctx.premium.ativo)) { deps.go('/premium'); return; }
   const stop = ehTreino ? { id: 'treino', moduloId: null, tipo: 'treino', indice: -1, titulo: 'Treino dos erros' }
     : stops.find((s) => s.id === stopId);
   if (!stop) {
@@ -31,6 +35,7 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   if (!ehTreino) deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
+  const mascoteSessao = mascoteDaParada(stop.id); // o mesmo bichinho acompanha esta lição
   // Nível de domínio ANTES desta sessão: 0 = 1ª vez (fácil); sobe a cada conclusão.
   const nivelSessao = nivelDe(stopInfo(deps.ctx.progress, stop.id));
   const modulo = ehTreino ? { titulo: 'Treino dos erros' } : content.curriculo.modulos.find((m) => m.id === stop.moduloId);
@@ -51,8 +56,6 @@ export function mountSession(container, { stopId }, deps) {
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
   const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
-    : stop.tipo === 'escrita' ? 'Escrita'
-    : stop.tipo === 'palavras' ? 'Palavras'
     : ehTreino ? 'os itens que você mais erra'
     : `Lição ${stop.indice + 1}`;
   const tituloParada = `${modulo.titulo} · ${rotuloParada}`;
@@ -103,7 +106,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- FASE 0: GRAMÁTICA (só na 1ª lição do módulo) ----------
   function gramatica() {
-    const html = stop.indice === 0 && !stop.lateral ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
+    const html = stop.indice === 0 ? grammarCardHtml(content.gramatica(stop.moduloId), fraseVisivel, { cena: (content.modulo(stop.moduloId) || {}).cena, permitidos: brutos.permitidos }) : '';
     if (!html) return ensinar();
     container.innerHTML = `${topo('')}${html}
       <div class="rodape-fixo"><button class="btn" id="continuar">Começar a lição →</button></div>`;
@@ -193,25 +196,13 @@ export function mountSession(container, { stopId }, deps) {
   function praticar() {
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
     const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
-    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio' };
-    if (stop.tipo === 'escrita') {
-      // Bolinha lateral: só desenhar os kana da lição.
-      opts.soEscrever = true;
-      opts.nivel = undefined; // a lateral de escrita é só escrita, em qualquer nível
-      opts.strokes = content.strokes;
-      opts.apenas = undefined;
-      if (!ehKanaMod) opts.length = 6; // trilha: escrever as palavras novas da aula
-    } else if (stop.tipo === 'palavras') {
-      // Bolinha lateral: só as palavras (reconhecimento/vocabulário).
-    } else if (ehKanaMod) {
+    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio', strokes: content.strokes };
+    if (ehKanaMod) {
       // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
       opts.kanaLicao = true;
       opts.length = 16;
-      opts.strokes = content.strokes;
-    } else {
-      // Módulos temáticos (incl. kanji-n5) mantêm a escrita misturada.
-      opts.strokes = content.strokes;
     }
+    // Módulos temáticos mantêm a escrita misturada (reforçada no construtor).
     desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     index = 0;
     acertos = 0;
@@ -247,6 +238,13 @@ export function mountSession(container, { stopId }, deps) {
     salvar(recordResult(deps.ctx.progress, id, correct, Date.now()));
   }
 
+  // Exercícios compostos (montar/leitura): contam na nota e nas estatísticas, mas
+  // NÃO gravam card de SRS (seus ids não são itens do índice de conteúdo).
+  function registrarComposto(correct) {
+    if (correct) acertos += 1;
+    marcar(correct);
+  }
+
   function proximo() {
     index += 1;
     if (index >= desafios.length) fim();
@@ -260,6 +258,8 @@ export function mountSession(container, { stopId }, deps) {
     if (d.kind === 'escrever') return telaEscrever(d);
     if (d.kind === 'escrever-palavra') return telaEscreverPalavra(d);
     if (d.kind === 'pares') return telaPares(d);
+    if (d.kind === 'montar') return telaMontar(d);
+    if (d.kind === 'leitura') return telaLeitura(d);
     return telaEscolha(d);
   }
 
@@ -308,7 +308,7 @@ export function mountSession(container, { stopId }, deps) {
           }
           if (total === 0) acertos += 1;
           marcar(total === 0);
-          setTimeout(proximo, 700);
+          setTimeout(() => mostrarFeedback(total === 0, d), 500);
         }
       } else {
         const id = a.dataset.lado === 'esq' ? a.dataset.id : b.dataset.id;
@@ -329,7 +329,7 @@ export function mountSession(container, { stopId }, deps) {
       return `<span class="ep-${cls}">${cls === 'falta' ? '・' : escapeHtml(g.glifo)}</span>`;
     }).join('')}</p>`;
     function proximaLetra() {
-      if (passo >= aFazer.length) { registrar(d.itemId, true); setTimeout(proximo, 900); return; }
+      if (passo >= aFazer.length) { registrar(d.itemId, true); setTimeout(() => mostrarFeedback(true, d), 400); return; }
       const g = d.glifos[aFazer[passo]];
       renderWrite(container, { kanji: g.glifo, vb: g.vb, tracos: g.tracos, modo: d.modo }, it, {
         cabecalho: cabecalho() + palavraHtml(aFazer[passo]),
@@ -342,7 +342,7 @@ export function mountSession(container, { stopId }, deps) {
   function telaEscrever(d) {
     renderWrite(container, d, byId(d.itemId), {
       cabecalho: cabecalho(),
-      onConcluido: () => { registrar(d.itemId, true); setTimeout(proximo, 1000); },
+      onConcluido: () => { registrar(d.itemId, true); setTimeout(() => mostrarFeedback(true, d), 400); },
     });
   }
 
@@ -375,57 +375,162 @@ export function mountSession(container, { stopId }, deps) {
     return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 
-  // Ao responder, revela a leitura completa (furigana + romaji) e a tradução.
-  function reveladoHtml(d) {
-    const it = byId(d.itemId);
-    if (!it) return '';
-    // Kana: nunca repete o romaji. Quando a pergunta é "qual é o caractere?",
-    // revela o próprio caractere em azul; no sentido kana→romaji não há o que revelar.
-    if (it.char) return d.lado === 'romaji-kana' ? `<span class="rev-kana rev-resposta">${escapeHtml(it.char)}</span>` : '';
-    const kana = it.kana && it.kana !== (it.kanji || '') ? it.kana : null;
-    const romaji = it.romaji || (it.kana ? kanaToRomaji(it.kana) : '');
-    const partes = [
-      kana ? `<span class="rev-kana">${escapeHtml(kana)}</span>` : '',
-      romaji && nivelSessao < 3 ? `<span class="rev-romaji">${escapeHtml(romaji)}</span>` : '',
-      it.pt ? `<span class="rev-pt">${escapeHtml(it.pt)}</span>` : '',
-    ].filter(Boolean);
-    return partes.length ? partes.join('<span class="rev-sep">·</span>') : '';
+  // Barra de feedback compartilhada: desliza de baixo com o resultado, a resposta
+  // revelada (quando faz sentido) e um "Continuar" que avança. Usada por mcq/fill,
+  // pares e escrita. Remove o rodapé de Verificar, se houver.
+  function mostrarFeedback(correct, d, revOverride) {
+    container.querySelector('.rodape-fixo')?.remove();
+    // Revelação: própria (montar/leitura passam a frase/opção certa) ou, para os
+    // itens do índice, a leitura/tradução via textoRevelado.
+    const rev = revOverride !== undefined ? revOverride
+      : d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
+    const bar = document.createElement('div');
+    bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
+    const frase = fraseIncentivo(correct ? 'acerto' : 'erro') || (correct ? 'Isso mesmo!' : 'Veja a resposta');
+    const mascoteSvg = svgMascote(mascoteSessao, correct ? 'comemorando' : 'pensativo', 'feedback-mascote');
+    bar.innerHTML = `
+      <div class="feedback-lado">
+        ${mascoteSvg}
+        <div>
+          <div class="feedback-titulo">${frase}</div>
+          ${rev ? `<div class="feedback-corpo">${rev}</div>` : ''}
+        </div>
+      </div>
+      <button class="btn-continuar" id="continuar">Continuar</button>`;
+    container.appendChild(bar);
+    container.querySelector('#continuar').addEventListener('click', proximo);
   }
 
   function telaEscolha(d) {
-    const rev = reveladoHtml(d);
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
-      ${rev ? `<div class="revelado oculto" id="revelado">${rev}</div>` : ''}
-      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
+      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
 
     const grade = container.querySelector('#opcoes');
+    const verificar = container.querySelector('#verificar');
     const tipoOpcao = d.kind !== 'mcq' ? 'texto' : d.lado === 'pt-jp' ? 'jp' : d.lado === 'jp-pt' ? 'pt' : 'texto';
+    let selecionada = null;
 
+    // Tocar numa opção apenas SELECIONA (uma por vez); não corrige nada ainda.
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
       preencherOpcao(b, op, tipoOpcao, d.lado);
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
-        grade.dataset.respondido = '1';
-        const correct = op === d.resposta;
-        registrar(d.itemId, correct);
-        if (correct) {
-          b.classList.add('ok');
-          if (d.kind === 'fill') {
-            const fr = container.querySelector('#frase');
-            if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
-          }
-        } else {
-          b.classList.add('erro');
-          [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+        grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
+        b.classList.add('sel');
+        selecionada = b;
+        verificar.disabled = false;
+        if (d.kind === 'fill') {
+          const fr = container.querySelector('#frase');
+          if (fr) fr.textContent = renderPrompt(d.template, b.dataset.valor);
         }
-        container.querySelector('#revelado')?.classList.remove('oculto');
-        setTimeout(proximo, correct ? 1000 : 1700);
       });
       grade.appendChild(b);
+    });
+
+    // Verificar: corrige a seleção uma única vez, pinta e mostra a barra.
+    verificar.addEventListener('click', () => {
+      if (grade.dataset.respondido || !selecionada) return;
+      grade.dataset.respondido = '1';
+      verificar.disabled = true;
+      const op = selecionada.dataset.valor;
+      const correct = op === d.resposta;
+      registrar(d.itemId, correct);
+      selecionada.classList.remove('sel');
+      if (correct) {
+        selecionada.classList.add('ok');
+      } else {
+        selecionada.classList.add('erro');
+        [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+      }
+      if (d.kind === 'fill') {
+        const fr = container.querySelector('#frase');
+        if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
+      }
+      mostrarFeedback(correct, d);
+    });
+  }
+
+  // Leitura: texto (furigana conforme o ajuste de romaji) + uma pergunta de
+  // múltipla escolha, no fluxo seleção → Verificar. Não grava SRS.
+  function telaLeitura(d) {
+    const mostrarFur = deps.ctx.progress.settings.romaji;
+    // Escapa TUDO primeiro; depois converte 漢字（よみ） em <ruby> (k/r já escapados).
+    const texto = escapeHtml(String(d.furigana || d.texto || '')).replace(
+      /([一-鿿々]+)（([^）]*)）/g,
+      (_, k, r) => (mostrarFur ? `<ruby>${k}<rt>${r}</rt></ruby>` : k),
+    );
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="leitura-texto rotulo-jp">${texto}</div>
+      <div class="enunciado"><div class="pergunta">${escapeHtml(d.pergunta)}</div></div>
+      <div class="opcoes-grade" id="opcoes"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
+    const grade = container.querySelector('#opcoes');
+    const verificar = container.querySelector('#verificar');
+    let selecionada = null;
+    d.opcoes.forEach((op) => {
+      const b = document.createElement('button');
+      b.className = 'opcao';
+      b.dataset.valor = op;
+      b.innerHTML = `<span class="opcao-rotulo">${escapeHtml(op)}</span>`;
+      b.addEventListener('click', () => {
+        if (grade.dataset.respondido) return;
+        grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
+        b.classList.add('sel'); selecionada = b; verificar.disabled = false;
+      });
+      grade.appendChild(b);
+    });
+    verificar.addEventListener('click', () => {
+      if (grade.dataset.respondido || !selecionada) return;
+      grade.dataset.respondido = '1'; verificar.disabled = true;
+      const correto = selecionada.dataset.valor === d.resposta;
+      registrarComposto(correto);
+      selecionada.classList.remove('sel');
+      selecionada.classList.add(correto ? 'ok' : 'erro');
+      if (!correto) [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+      mostrarFeedback(correto, d, `<span class="rev-pt">${escapeHtml(d.resposta)}</span>`);
+    });
+  }
+
+  // Montar a frase: linha de resposta + banco. Tocar move o bloco; Verificar
+  // compara a ordem. Não grava SRS; a barra mostra a frase correta.
+  function telaMontar(d) {
+    const rotulo = d.direcao === 'jp-pt' ? 'Monte a tradução em português' : 'Monte a frase em japonês';
+    const sep = d.direcao === 'jp-pt' ? ' ' : '';
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="enunciado"><div class="pergunta">${rotulo}</div><div class="frase-jp frase-kanji">${escapeHtml(d.prompt)}</div></div>
+      <div class="montar-resposta" id="resposta" aria-label="Sua resposta"></div>
+      <div class="montar-banco" id="banco"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
+    const resposta = container.querySelector('#resposta');
+    const banco = container.querySelector('#banco');
+    const verificar = container.querySelector('#verificar');
+    const addChip = (txt) => {
+      const b = document.createElement('button');
+      b.className = 'bloco';
+      b.textContent = txt;
+      b.addEventListener('click', () => {
+        if (resposta.dataset.respondido) return;
+        (b.parentElement === banco ? resposta : banco).appendChild(b);
+        verificar.disabled = resposta.children.length === 0;
+      });
+      banco.appendChild(b);
+    };
+    d.banco.forEach(addChip);
+    verificar.addEventListener('click', () => {
+      if (resposta.dataset.respondido || !resposta.children.length) return;
+      resposta.dataset.respondido = '1';
+      verificar.disabled = true;
+      const montada = [...resposta.children].map((c) => c.textContent);
+      const correto = montada.length === d.blocos.length && montada.every((t, i) => t === d.blocos[i]);
+      registrarComposto(correto);
+      mostrarFeedback(correto, d, `<span class="rev-resposta">${escapeHtml(d.blocos.join(sep))}</span>`);
     });
   }
 
@@ -499,9 +604,12 @@ export function mountSession(container, { stopId }, deps) {
       botao = 'Tentar de novo';
     }
 
+    const bomResultado = pct >= PASS_PCT;
     container.innerHTML = `
       <div class="fim">
+        ${svgMascote(mascoteSessao, bomResultado ? 'comemorando' : 'pensativo', 'fim-mascote')}
         <h1>${titulo}</h1>
+        <p class="fim-frase">${fraseIncentivo(bomResultado ? 'fimBom' : 'fimFraco')}</p>
         <p class="fim-pct">${pct}%</p>
         <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
         ${nivelHtml}
@@ -510,11 +618,16 @@ export function mountSession(container, { stopId }, deps) {
           <a class="btn" href="#/">Voltar ao mapa</a>
           ${botao ? `<button class="btn secundario" id="denovo">${botao}</button>` : ''}
         </p>
+        ${mostrarDoacaoFim({ stop, concluida, jaConcluida })
+          ? '<p class="fim-apoio"><button class="btn-texto" id="apoiar">♡ Gostou? Apoie o projeto</button></p>' : ''}
       </div>`;
     container.querySelector('#denovo')?.addEventListener('click', () => {
       container.innerHTML = '';
       mountSession(container, { stopId }, deps);
     });
+    // Convite discreto de apoio ao concluir a unidade: abre a lateral de doação,
+    // sem interromper o estudo.
+    container.querySelector('#apoiar')?.addEventListener('click', () => abrirLateral('dir'));
     moedas(pedidoRecompensa({ stop, pct, jaConcluida, concluida }));
   }
 

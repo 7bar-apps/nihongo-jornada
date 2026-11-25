@@ -30,6 +30,6 @@ export function catalogoParadas(stops) {
   return stops.map((s) => ({
     id: s.id,
     modulo: s.moduloId,
-    tipo: s.tipo === 'desafio' ? 'desafio' : s.lateral ? 'lateral' : 'licao',
+    tipo: s.tipo === 'desafio' ? 'desafio' : 'licao',
   }));
 }

@@ -55,7 +55,7 @@ export function montarLaterais(deps) {
       <p class="lat-stat"><strong>${st.dominados}</strong> de ${st.totalItens} itens dominados</p>
       <div class="barra"><div class="barra-fill" style="width:${Math.round(st.pctGeral * 100)}%"></div></div>
       <a class="lat-link" href="#/progresso">Ver progresso completo</a>
-      ${prem && prem.ativo ? '<a class="lat-link" href="#/treino">🎯 Treinar meus erros</a>' : ''}
+      <a class="lat-link" href="#/treino">🎯 Treinar meus erros</a>
     </section>` : ''}
     <section class="lat-bloco${ativo('/simulado') ? ' lat-ativo' : ''}">
       <h3><a href="#/simulados">📝 Simulados JLPT</a>${prem && prem.ativo ? '' : ' <span class="lat-cadeado" title="Premium">🔒</span>'}</h3>
@@ -63,6 +63,7 @@ export function montarLaterais(deps) {
         const u = [...((ctx.progress && ctx.progress.simulados) || [])].reverse().find((r) => r.nivel === n);
         return `<a class="lat-sim" href="${prem && prem.ativo ? `#/simulado/${n.toLowerCase()}` : '#/premium'}">${n}${u ? ` <span class="${u.aprovado ? 'c-bom' : 'c-ruim'}">${u.total}</span>` : ''}</a>`;
       }).join('')}</div>
+      <a class="lat-link" href="${prem && prem.ativo ? '#/nivelamento' : '#/premium'}">🎚️ Teste de nivelamento</a>
     </section>
     <section class="lat-bloco lat-ajustes${ativo('/ajustes') ? ' lat-ativo' : ''}">
       <h3><a href="#/ajustes">⚙️ Ajustes</a></h3>
@@ -74,7 +75,7 @@ export function montarLaterais(deps) {
       ${prem && prem.ativo
         ? `<p>Ativo até <strong>${dataBR(prem.ate)}</strong>.${prem.acabando ? ` <span class="premium-aviso">Acaba em ${prem.dias} ${prem.dias === 1 ? 'dia' : 'dias'}.</span>` : ''}</p>
            <a class="btn${prem.acabando ? '' : ' secundario'}" href="#/premium">Renovar</a>`
-        : `<p>Estatísticas completas, simulados do JLPT, treino dos seus erros e Mon em dobro.</p>
+        : `<p>Simulados do JLPT no formato do exame, com tempo e nota por seção, e Mon em dobro.</p>
            <p class="premium-precos">R$ 9,90/mês · R$ 79,90/ano</p>
            <a class="btn" href="#/premium">Conhecer o Premium</a>`}
     </section>

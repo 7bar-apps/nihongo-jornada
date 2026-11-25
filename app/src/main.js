@@ -8,7 +8,7 @@ import { listStops } from './engine/journey.js';
 import { mergeProgress } from './engine/merge-progress.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
-import { mountSettings } from './ui/settings.js';
+import { mountSettings, aplicarTema } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 import { montarLaterais } from './ui/laterais.js';
 import { navPares } from './engine/pares-nav.js';
@@ -41,8 +41,10 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
+  // Com a barra de feedback aberta (pares já concluídos), NÃO trata o teclado aqui:
+  // deixa o Enter cair no "Continuar" lá embaixo (senão o teclado trava nos pares).
   const pares = app.querySelector('.pares');
-  if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
+  if (pares && !app.querySelector('.feedback-bar') && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
     // Grade de 2 colunas (esq, dir, esq, dir…): ↑/↓ pulam os já ligados.
     const todos = [...pares.querySelectorAll('.par-item')];
     const livres = todos.map((b) => !b.disabled);
@@ -70,9 +72,15 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (e.key === 'Enter') {
+    // Fluxo da questão: 1º Enter seleciona (ou muda para) a opção focada;
+    // com uma opção já selecionada, Enter aciona Verificar; depois, Continuar.
     if (grade && !grade.dataset.respondido) {
       const foc = grade.querySelector('.opcao.focado');
-      if (foc) { foc.click(); e.preventDefault(); return; }
+      if (foc && !foc.classList.contains('sel')) { foc.click(); e.preventDefault(); return; }
+      const verificar = app.querySelector('#verificar');
+      if (grade.querySelector('.opcao.sel') && verificar && !verificar.disabled) {
+        verificar.click(); e.preventDefault(); return;
+      }
     }
     const cont = app.querySelector('#continuar');
     if (cont && cont.offsetParent !== null) { cont.click(); e.preventDefault(); }
@@ -103,9 +111,8 @@ const ctx = {
   stops: [], // todas as paradas da jornada
   progress: null, // ProgressState
   user: null, // usuário logado (ou null = visitante)
-  personagem: null, // 'samurai' | 'geisha' | null
+  personagem: 'samurai', // fixo: todo jogador é samurai (sem tela de escolha)
   carteira: null, // { mon, koban } quando logado; null = visitante
-  perfilPronto: false, // true depois que o perfil do usuário logado foi lido
   save() { return salvar(); },
 };
 
@@ -116,12 +123,6 @@ const deps = { ctx, go: (path) => (location.hash = '#' + path), atualizarLaterai
 
 function render(handler, params) {
   const rota = location.hash.replace(/^#/, '') || '/';
-  // Logado, perfil já lido e sem personagem → a escolha vem antes de qualquer tela.
-  // (Enquanto o perfil carrega, não força nada: evita prender quem já escolheu.)
-  if (ctx.user && ctx.perfilPronto && !ctx.personagem && rota !== '/personagem') {
-    location.hash = '#/personagem';
-    return;
-  }
   app.className = '';
   app.innerHTML = '';
   window.scrollTo(0, 0);
@@ -137,6 +138,14 @@ async function boot() {
   ctx.stops = listStops(bundle.curriculo, bundle.modulos);
   // Estados salvos por versões antigas não têm todos os campos.
   ctx.progress = { ...emptyProgress(), ...progress, settings: { ...emptyProgress().settings, ...(progress.settings || {}) } };
+  // Tema salvo no progresso manda (e atualiza o espelho do pré-paint).
+  aplicarTema(ctx.progress.settings.tema);
+  // Com o tema em "auto", acompanha a troca de tema do sistema ao vivo.
+  try {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      if ((ctx.progress.settings.tema || 'auto') === 'auto') aplicarTema('auto');
+    });
+  } catch { /* navegador sem matchMedia/addEventListener */ }
 
   const router = createRouter(
     [
@@ -145,6 +154,7 @@ async function boot() {
       { pattern: '/treino', handler: (c, p, d) => mountSession(c, { stopId: 'treino' }, d) },
       { pattern: '/simulados', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulados(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/simulado/:nivel', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulado(c, { nivel: p.nivel }, d)).catch(() => d.go('/')) },
+      { pattern: '/nivelamento', handler: (c, p, d) => import('./modes/nivelamento.js').then((m) => m.mountNivelamento(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
       // Tela de conta carregada sob demanda (não pesa no boot nem depende do CDN).
@@ -158,8 +168,6 @@ async function boot() {
       { pattern: '/loja', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'loja')).catch(() => d.go('/')) },
       { pattern: '/premium', handler: (c, p, d) => import('./ui/premium.js').then((m) => m.mountPremium(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/inventario', handler: (c, p, d) => import('./ui/loja.js').then((m) => m.mountLoja(c, p, d, 'inventario')).catch(() => d.go('/')) },
-      { pattern: '/personagem', handler: (c, p, d) =>
-        import('./ui/escolha-personagem.js').then((m) => m.mountEscolha(c, p, d)).catch(() => d.go('/')) },
     ],
     { render }
   );
@@ -188,19 +196,15 @@ async function boot() {
       if (uid === atualUid) return;
       atualUid = uid;
       ctx.user = user || null;
-      ctx.perfilPronto = false;
       if (user) {
         try {
           const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
           const nuvem = await carregarNuvem(uid);
           ctx.progress = mergeProgress(ctx.progress, nuvem);
+          aplicarTema(ctx.progress.settings.tema); // a conta pode ter outro tema
           await salvarNuvem(uid, ctx.progress);
           let t;
           salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
-          const { carregarPerfil } = await import('./auth/profile.js');
-          const perfil = await carregarPerfil(uid);
-          ctx.personagem = (perfil && perfil.personagem) || null;
-          ctx.perfilPronto = !!perfil; // perfil lido de verdade (null = erro de rede)
           const { carregarCarteira, recompensar, carregarPremium } = await import('./auth/carteira.js');
           [ctx.carteira, ctx.premium] = await Promise.all([carregarCarteira(uid), carregarPremium(uid)]);
           const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
@@ -217,16 +221,12 @@ async function boot() {
         }
         if (atualUid !== uid) return; // trocou de usuário enquanto carregava
       } else {
-        ctx.personagem = null;
         ctx.carteira = null;
         ctx.premium = null;
         ctx.inventario = null;
         salvar = async () => { await saveProgress(ctx.progress); };
       }
-      // Perfil carregado: se estava na escolha mas já tem personagem, vai ao mapa;
-      // senão re-renderiza (o guard em render() leva à escolha se faltar).
-      if (location.hash === '#/personagem' && (ctx.personagem || !ctx.user)) location.hash = '#/';
-      else router.start();
+      router.start();
     });
   }).catch(() => { /* offline/sem conta: segue salvando no aparelho */ });
 }

@@ -181,3 +181,26 @@ test('kana: palavra da lição 1 usando kana de lição posterior é recusada', 
   const b = kanaWordsBundle('かお'); // か é do grupo k (lição 2), mas está na lição 1
   assert.match(erros(b), /か|ensinado/);
 });
+
+test('N3: link de gramática pode não ser do Tofugu', () => {
+  const b = validBundle();
+  b.modulos.apresentacoes.nivel = 'N3';
+  b.modulos.apresentacoes.gramatica.link = 'https://example.com/n3';
+  assert.doesNotMatch(erros(b), /Tofugu/);
+});
+test('N4: link de gramática fora do Tofugu é recusado', () => {
+  const b = validBundle();
+  b.modulos.apresentacoes.nivel = 'N4';
+  b.modulos.apresentacoes.gramatica.link = 'https://example.com/x';
+  assert.match(erros(b), /Tofugu/);
+});
+test('montar com blocos vazio é recusado', () => {
+  const b = validBundle();
+  b.modulos.apresentacoes.licoes[0].montar = [{ id: 'm1', direcao: 'pt-jp', prompt: 'x', blocos: [], extras: [] }];
+  assert.match(erros(b), /m1/);
+});
+test('leitura com resposta fora das opcoes e recusada', () => {
+  const b = validBundle();
+  b.modulos.apresentacoes.licoes[0].leitura = [{ id: 'l1', texto: 't', furigana: 't', perguntas: [{ pergunta: 'p', resposta: 'x', opcoes: ['a', 'b'] }] }];
+  assert.match(erros(b), /l1/);
+});

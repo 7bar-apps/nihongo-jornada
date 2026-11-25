@@ -1,0 +1,345 @@
+{
+  "id": "n3-01-noticias",
+  "licoes": [
+    {
+      "id": "n3-01-noticias-1",
+      "titulo": "Notícias",
+      "vocab": [
+        "n301-nyuusu",
+        "n301-shinbun",
+        "n301-mon",
+        "n301-dai",
+        "n301-mondai"
+      ],
+      "frases": [
+        "n301-frase-1"
+      ],
+      "kanji": [
+        "問",
+        "題"
+      ],
+      "montar": [
+        {
+          "id": "n3-01-noticias-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Segundo as notícias, amanhã chove.",
+          "blocos": [
+            "ニュース",
+            "に",
+            "よると",
+            "あした",
+            "は",
+            "あめ",
+            "です"
+          ],
+          "extras": [
+            "きょう",
+            "はれ"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-01-noticias-1-l1",
+          "nivel": "N3",
+          "texto": "ニュースによると、あしたは あめ だそうです。",
+          "furigana": "ニュースによると、あしたは あめ だそうです。",
+          "perguntas": [
+            {
+              "pergunta": "O que diz a notícia?",
+              "resposta": "que amanhã vai chover",
+              "opcoes": [
+                "que amanhã vai chover",
+                "que hoje está sol"
+              ]
+            },
+            {
+              "pergunta": "De onde vem a informação?",
+              "resposta": "das notícias",
+              "opcoes": [
+                "das notícias",
+                "de um amigo"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-01-noticias-2",
+      "titulo": "Explicando",
+      "vocab": [
+        "n301-setsu",
+        "n301-mei",
+        "n301-setsumei",
+        "n301-riyuu",
+        "n301-kantan"
+      ],
+      "frases": [],
+      "kanji": [
+        "説",
+        "明"
+      ]
+    },
+    {
+      "id": "n3-01-noticias-3",
+      "titulo": "Opiniões",
+      "vocab": [
+        "n301-kou",
+        "n301-kangaeru",
+        "n301-iken",
+        "n301-tabun",
+        "n301-soudesu"
+      ],
+      "frases": [
+        "n301-frase-2"
+      ],
+      "kanji": [
+        "考"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n301-nyuusu",
+      "kana": "ニュース",
+      "romaji": "nyuusu",
+      "pt": "notícia",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "📺"
+    },
+    {
+      "id": "n301-shinbun",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "pt": "jornal",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "n301-mon",
+      "kanji": "問",
+      "kana": "もん",
+      "romaji": "mon",
+      "pt": "questão / perguntar",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "n301-dai",
+      "kanji": "題",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "tema / título",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "n301-mondai",
+      "kanji": "問題",
+      "kana": "もんだい",
+      "romaji": "mondai",
+      "pt": "problema",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n301-setsu",
+      "kanji": "説",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "teoria / explicar",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "と"
+      ]
+    },
+    {
+      "id": "n301-mei",
+      "kanji": "明",
+      "kana": "めい",
+      "romaji": "mei",
+      "pt": "claro",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "あか"
+      ]
+    },
+    {
+      "id": "n301-setsumei",
+      "kanji": "説明",
+      "kana": "せつめい",
+      "romaji": "setsumei",
+      "pt": "explicação",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "n301-riyuu",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n301-kantan",
+      "kana": "かんたん",
+      "romaji": "kantan",
+      "pt": "simples",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n301-kou",
+      "kanji": "考",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "pensar",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かんが"
+      ]
+    },
+    {
+      "id": "n301-kangaeru",
+      "kanji": "考える",
+      "kana": "かんがえる",
+      "romaji": "kangaeru",
+      "pt": "pensar / refletir",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n301-iken",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "n301-tabun",
+      "kana": "たぶん",
+      "romaji": "tabun",
+      "pt": "talvez",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "n301-soudesu",
+      "kana": "そうです",
+      "romaji": "soudesu",
+      "pt": "dizem que",
+      "nivel": "N3",
+      "tags": [
+        "n3-01-noticias"
+      ],
+      "emoji": "🗣️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n301-frase-1",
+      "template": "ニュース{0}、あしたは あめ です。",
+      "furigana": "ニュース{0}、あしたは あめ です。",
+      "resposta": "によると",
+      "opcoes": [
+        "について",
+        "によると",
+        "のために"
+      ],
+      "leituras": {},
+      "pt": "Segundo as notícias, amanhã chove.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n301-frase-2",
+      "template": "わたしの{0}を 説明します。",
+      "furigana": "わたしの{0}を 説明（せつめい）します。",
+      "resposta": "いけん",
+      "opcoes": [
+        "いけん",
+        "りゆう",
+        "もんだい"
+      ],
+      "leituras": {},
+      "pt": "Vou explicar a minha opinião.",
+      "nivel": "N3",
+      "usa": [
+        "n301-iken"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
+  "gramatica": {
+    "titulo": "Segundo… (によると)",
+    "explicacao_pt": "Para indicar a fonte de uma informação, use 〜によると (\"segundo\", \"de acordo com\"): ニュースによると… (segundo as notícias…). Costuma fechar com そうです (\"dizem que\").",
+    "exemplos": [
+      "n301-frase-1",
+      "n301-frase-2"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}
