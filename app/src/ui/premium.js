@@ -1,13 +1,6 @@
 // Página do Premium: o que inclui, os planos (passe mensal/anual) e a validade.
 // A compra abre o checkout do Mercado Pago; quem libera é o webhook no servidor.
-import { PLANOS, dataBR } from '../engine/premium.js';
-
-const BENEFICIOS = [
-  ['📊', 'Estatísticas completas', 'cada kanji, hiragana e katakana com seu % de acerto, tempo de estudo, sequência de dias e mais'],
-  ['📝', 'Simulados do JLPT', 'provas N5 e N4 no formato do exame, com tempo, nota por seção e revisão'],
-  ['🎯', 'Treino dos seus erros', 'uma sessão só com o que você mais erra'],
-  ['文', 'Mon em dobro', 'todas as moedas Mon que você ganha nas lições valem 2×'],
-];
+import { PLANOS, dataBR, BENEFICIOS } from '../engine/premium.js';
 
 export async function mountPremium(container, _params, deps) {
   const { ctx } = deps;
