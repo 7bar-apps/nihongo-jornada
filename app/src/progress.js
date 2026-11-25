@@ -6,7 +6,7 @@ const DIA_MS = 86400000;
 const MASTER_BOX = 4;
 
 export function emptyProgress() {
-  return { cards: {}, settings: { romaji: true }, paradas: {} };
+  return { cards: {}, settings: { romaji: true, tema: 'auto', som: false }, paradas: {} };
 }
 
 // ---- Paradas da jornada ----
@@ -40,6 +40,28 @@ export function recordStop(state, stopId, pct, cobriuTudo = true) {
     vezes: concluida && pct >= PASS_PCT ? base + 1 : base,
   };
   return { ...state, paradas: { ...(state.paradas || {}), [stopId]: parada } };
+}
+
+// Marca paradas como CONCLUÍDAS diretamente (sem a trava de pct/cobriuTudo) —
+// usado pelo teste de nivelamento para liberar unidades. Imutável.
+export function marcarConcluidas(state, stopIds) {
+  const paradas = { ...(state.paradas || {}) };
+  for (const id of stopIds) {
+    const ant = paradas[id] || {};
+    paradas[id] = { concluida: true, melhorPct: Math.max(ant.melhorPct || 0, 100), vezes: Math.max(ant.vezes || 0, 1) };
+  }
+  return { ...state, paradas };
+}
+
+// Semeia cards de SRS para itens ainda SEM card, numa caixa inicial alta e com
+// dueAt no futuro (não inunda a fila de revisão). Não sobrescreve cards existentes.
+export function semearCards(state, itemIds, box = 2, now = Date.now()) {
+  const cards = { ...state.cards };
+  for (const id of itemIds) {
+    if (cards[id]) continue;
+    cards[id] = { box, dueAt: now + intervalForBox(box) * DIA_MS, acertos: 0, erros: 0, ultimaVez: now };
+  }
+  return { ...state, cards };
 }
 
 // Registra um resultado para um item e devolve um NOVO estado (não muta o anterior).

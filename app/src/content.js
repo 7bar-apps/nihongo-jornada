@@ -47,18 +47,18 @@ export function indexContent(bundle) {
     const licao = licoes[stop.indice];
     if (!licao) return { novos: [], revisao: [], frases: [] };
 
-    // Paradas laterais de kana: só escrita (caracteres) ou só palavras.
-    if (stop.tipo === 'escrita') return { novos: itensDaLicao(mod, licao), revisao: [], frases: [] };
-    if (stop.tipo === 'palavras') return { novos: palavrasDaLicao(licao), revisao: [], frases: [] };
-
     // Lição na trilha principal. Em kana, também as palavras desta lição e das
     // anteriores (todas formadas só com sílabas já estudadas), para a lição mista.
+    // `montar`/`leitura` são exercícios compostos da lição (Etapa 3); a leitura é
+    // renderizada como autorada (texto natural com furigana), sem passar pela trava.
     return {
       novos: itensDaLicao(mod, licao),
       revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
       // Frases desta aula e, como revisão, as das aulas anteriores do módulo.
       frases: [...frasesDaLicao(licao), ...licoes.slice(0, stop.indice).flatMap(frasesDaLicao)],
       palavras: mod.fonte === 'kana' ? licoes.slice(0, stop.indice + 1).flatMap(palavrasDaLicao) : [],
+      montar: licao.montar || [],
+      leitura: licao.leitura || [],
     };
   }
 
@@ -78,7 +78,7 @@ export function indexContent(bundle) {
   function treinoItems(progress, stops) {
     const todos = [...kana, ...Object.values(modulos).flatMap((m) => m.vocab || [])];
     const revisao = piores(progress.cards || {}, todos, 15);
-    const feitas = stops.filter((s) => !s.lateral && progress.paradas && progress.paradas[s.id] && progress.paradas[s.id].concluida);
+    const feitas = stops.filter((s) => progress.paradas && progress.paradas[s.id] && progress.paradas[s.id].concluida);
     const ate = feitas[feitas.length - 1];
     const permitidos = ate ? kanjiPermitidos(bundle.curriculo, modulos, ate) : new Set();
     return { novos: [], revisao, frases: [], palavras: [], permitidos };

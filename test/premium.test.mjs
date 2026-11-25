@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { estadoPremium, PLANOS } from '../app/src/engine/premium.js';
+import { estadoPremium, PLANOS, ehPremium, BENEFICIOS } from '../app/src/engine/premium.js';
 import { textoGanho } from '../app/src/engine/recompensa.js';
 
 const DIA = 86400000;
@@ -22,4 +22,16 @@ test('planos: mensal R$ 9,90 e anual R$ 79,90', () => {
 test('texto do ganho marca o dobro do premium', () => {
   assert.equal(textoGanho({ ganhoMon: 20, ganhoKoban: 0, premium: true }), '+20 Mon (×2 Premium)');
   assert.equal(textoGanho({ ganhoMon: 10, ganhoKoban: 1, premium: false }), '+10 Mon · +1 Koban');
+});
+test('ehPremium: só com assinatura ativa', () => {
+  assert.equal(ehPremium(null), false);
+  assert.equal(ehPremium(undefined), false);
+  assert.equal(ehPremium({ ativo: false }), false);
+  assert.equal(ehPremium({ ativo: true }), true);
+});
+test('BENEFICIOS lista simulados e NÃO lista estatísticas nem treino', () => {
+  const titulos = BENEFICIOS.map((b) => b[1].toLowerCase());
+  assert.ok(titulos.some((t) => t.includes('simulado')));
+  assert.ok(!titulos.some((t) => t.includes('estatística')));
+  assert.ok(!titulos.some((t) => t.includes('treino')));
 });

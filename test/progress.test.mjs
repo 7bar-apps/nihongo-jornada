@@ -1,8 +1,24 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { emptyProgress, recordResult, isMastered, aulaProgress } from '../app/src/progress.js';
+import { emptyProgress, recordResult, isMastered, aulaProgress, marcarConcluidas, semearCards } from '../app/src/progress.js';
 
 const DIA = 86400000;
+
+test('marcarConcluidas conclui as paradas dadas (sem a trava de 80%)', () => {
+  const s = marcarConcluidas(emptyProgress(), ['a-1', 'a-desafio']);
+  assert.equal(stopInfo(s, 'a-1').concluida, true);
+  assert.equal(stopInfo(s, 'a-desafio').concluida, true);
+  assert.equal(stopInfo(s, 'a-1').melhorPct, 100);
+  assert.equal(stopInfo(s, 'outra').concluida, false);
+});
+test('semearCards cria cards em caixa alta com dueAt futuro, sem sobrescrever', () => {
+  const now = 1000 * DIA;
+  let s = recordResult(emptyProgress(), 'x', true, now); // x já tem card
+  s = semearCards(s, ['x', 'y', 'z'], 2, now);
+  assert.equal(s.cards.y.box, 2);
+  assert.ok(s.cards.y.dueAt > now, 'dueAt no futuro (não inunda a revisão)');
+  assert.equal(s.cards.x.box, 1, 'card existente de x não foi sobrescrito'); // recordResult levou x à box 1
+});
 
 test('emptyProgress tem cards vazios e romaji ligado', () => {
   const s = emptyProgress();

@@ -39,6 +39,12 @@ test('nível 2: pode haver escrita; até 12', () => {
   assert.ok(sessao(2).length <= 12);
 });
 
+test('reforço: toda lição nível 2+ com traços traz escrita (incorporada na lição)', () => {
+  const temEscrita = (s) => s.some((d) => d.kind === 'escrever' || d.kind === 'escrever-palavra');
+  assert.ok(Array.from({ length: 15 }, () => sessao(2)).every(temEscrita), 'nível 2 sempre com escrita');
+  assert.ok(Array.from({ length: 15 }, () => sessao(3)).every(temEscrita), 'nível 3 sempre com escrita');
+});
+
 test('nível 3: pode haver leitura de kanji', () => {
   assert.ok(varias(3).some((d) => d.kind === 'mcq' && d.lado === 'reading'));
   assert.ok(!varias(2).some((d) => d.kind === 'mcq' && d.lado === 'reading'));

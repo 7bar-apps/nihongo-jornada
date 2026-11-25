@@ -14,6 +14,11 @@ gramatica: Cumprimentos e pronomes | Comece pelas frases prontas: こんにち�
 こんばんは|こんばんは|boa noite (ao chegar)|🌙
 さようなら|さようなら|tchau / adeus|👋
 またね|またね|até logo|🙌
+montar: pt-jp | Olá, professor. | こんにちは/せんせい | さようなら/おはよう
+montar: jp-pt | さようなら | tchau | olá/bom dia
+leitura: こんにちは。わたしはマリアです。 | こんにちは。わたしはマリアです。
+q: Como ela se chama? | Maria | Maria/Tanaka
+q: O que ela diz primeiro? | olá | olá/tchau
 
 ## Por favor e obrigado
 ありがとう|ありがとう|obrigado(a)|🙏

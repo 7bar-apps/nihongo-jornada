@@ -33,6 +33,27 @@ export function parseFonte(texto) {
     }
     const m = linha.match(/^([a-z]+):\s*(.*)$/);
     if (!secao && m && CAMPOS.includes(m[1])) { meta[m[1]] = m[2].trim(); continue; }
+    // Blocos especiais dentro de uma lição: montar, leitura e as perguntas (q:).
+    if (secao === 'licao') {
+      const lic = licoes[licoes.length - 1];
+      if (linha.startsWith('montar:')) {
+        const [dir, prompt, blocos, extras] = linha.slice(7).split('|').map((s) => s.trim());
+        (lic.montar = lic.montar || []).push({ direcao: dir, prompt, blocos: (blocos || '').split('/').map((s) => s.trim()).filter(Boolean), extras: (extras || '').split('/').map((s) => s.trim()).filter(Boolean) });
+        continue;
+      }
+      if (linha.startsWith('leitura:')) {
+        const [texto, furigana] = linha.slice(8).split('|').map((s) => s.trim());
+        (lic.leitura = lic.leitura || []).push({ texto, furigana: furigana || texto, perguntas: [] });
+        continue;
+      }
+      if (linha.startsWith('q:')) {
+        const le = (lic.leitura || [])[lic.leitura.length - 1];
+        if (!le) throw new Error(`"q:" sem "leitura:" antes na lição "${lic.titulo}"`);
+        const [pergunta, resposta, opcoes] = linha.slice(2).split('|').map((s) => s.trim());
+        le.perguntas.push({ pergunta, resposta, opcoes: (opcoes || '').split('/').map((s) => s.trim()).filter(Boolean) });
+        continue;
+      }
+    }
     const p = linha.split('|').map((s) => s.trim());
     if (secao === 'licao') licoes[licoes.length - 1].itens.push(p);
     else if (secao === 'frases') frases.push(p);
@@ -93,7 +114,14 @@ export function montarModulo(texto) {
     });
     // Kanji ensinados nesta aula = linhas de kanji (com on'yomi) da aula.
     const kanji = ids.map((id) => vocab.find((v) => v.id === id)).filter((v) => v.onyomi && v.kanji).map((v) => v.kanji);
-    return { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [], kanji };
+    const licJson = { id: `${meta.id}-${i + 1}`, titulo: l.titulo, vocab: ids, frases: [], kanji };
+    if (l.montar && l.montar.length) {
+      licJson.montar = l.montar.map((mo, j) => ({ id: `${meta.id}-${i + 1}-m${j + 1}`, direcao: mo.direcao, prompt: mo.prompt, blocos: mo.blocos, extras: mo.extras }));
+    }
+    if (l.leitura && l.leitura.length) {
+      licJson.leitura = l.leitura.map((le, j) => ({ id: `${meta.id}-${i + 1}-l${j + 1}`, nivel, texto: le.texto, furigana: le.furigana, perguntas: le.perguntas }));
+    }
+    return licJson;
   });
 
   const rng = semente(meta.id);
