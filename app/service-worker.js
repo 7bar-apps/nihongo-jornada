@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v24';
+const CACHE = 'nihongo-v25';
 const CORE = [
   './',
   './index.html',
@@ -16,10 +16,12 @@ const CORE = [
   './src/srs.js',
   './src/progress.js',
   './src/engine/journey.js',
-  './src/engine/trilha.js',
+  './src/engine/map-layout.js',
+  './src/engine/cenarios.js',
   './src/engine/session-builder.js',
   './src/engine/stroke.js',
   './src/ui/map.js',
+  './src/ui/scenery.js',
   './src/ui/samurai.js',
   './src/ui/grammar-card.js',
   './src/ui/settings.js',
