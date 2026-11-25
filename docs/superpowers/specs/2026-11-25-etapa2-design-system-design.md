@@ -173,6 +173,20 @@ dividi-la em partes testáveis e entregáveis (tokens+tema → componentes+fluxo
 lição → mascotes+frases → remoção do personagem → trilha vertical), mostrando o
 antes/depois ao fim de cada parte.
 
+## 8d. Refinamentos da trilha (Parte 5, decididos com o Eduardo)
+
+- **Trilha 100% limpa, sem cabeçalhos** de nível nem de unidade: coluna vertical
+  em zig-zag, nós com estado (concluída / atual / bloqueada) e o **Desafio do Dojo**
+  fechando cada unidade. O nome do nível/unidade/lição aparece **no painel ao tocar
+  um nó** (reusa `stopPanelModel`), não como faixa.
+- **Sem práticas laterais na trilha:** as paradas laterais `escrita` e `palavras`
+  deixam de existir (`journey.js` para de gerá-las). O conteúdo delas é
+  **incorporado na própria lição**: o construtor de sessão é **reforçado** para
+  garantir escrita e exercícios de palavras dentro de cada lição. Os caminhos mortos
+  de `soEscrever`/`palavras` saem de `session.js`.
+- Preservar o **desbloqueio** de `journey.js` (ordem, `requer`, Desafio conclui a
+  unidade) e o progresso por id de parada das lições/desafios.
+
 ## 9. Fica a cargo do builder
 
 - Desenho final dos SVGs dos mascotes e das 4 expressões de cada um.
