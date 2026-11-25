@@ -61,9 +61,25 @@ Um módulo pode declarar, além de `vocab`/`frases`/`gramatica`:
 - **`leitura`**: lista de `{ id, nivel, texto, furigana, perguntas: [{ pergunta, resposta, opcoes }] }`
   — `texto`/`furigana` como nas frases (`漢字（かんじ）`); cada pergunta vira um desafio.
 
-A escrita (kanji só depois de ensinado) e o furigana seguem as regras existentes
-(`kanji-gate`, `ruby`). Conteúdo de amostra é hand-authored num JSON pequeno;
-o pipeline de fontes compactas para o conteúdo real fica para a Etapa 4.
+Kanji/furigana:
+- **Blocos do `montar`** seguem a trava "kanji só depois de ensinado" (como frases
+  curtas), via `kanji-gate`/`ruby`.
+- **Textos de `leitura` são isentos da trava** (japonês natural com furigana,
+  desligável), conforme a decisão do design-mãe (§14): renderizados como autorados,
+  **não** passam pelo rebaixamento de kanji.
+
+Conteúdo de amostra é hand-authored num JSON pequeno; o pipeline de fontes
+compactas para o conteúdo real fica para a Etapa 4.
+
+### 6b. Progresso, feedback e estatísticas (decisões do builder)
+- **`montar`/`leitura` NÃO gravam cards de SRS.** Seus ids não são itens do índice
+  de conteúdo; gravar `recordResult` criaria cards órfãos no progresso (contra a
+  meta "preservar progresso"). Eles contam **só na nota da sessão** (acertos/total)
+  e nas estatísticas por tipo — via um caminho de registro **sem** `recordResult`.
+- **Feedback:** a barra recebe uma revelação **própria** (a frase correta no
+  `montar`; a opção certa na `leitura`), não `textoRevelado(byId)` — que só serve a
+  itens do índice. `mostrarFeedback` ganha um parâmetro opcional de revelação.
+- **Estatísticas:** `tipoExercicio` ganha categorias `montar` e `leitura`.
 
 ## 7. Comportamento (telas)
 
