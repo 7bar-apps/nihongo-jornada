@@ -217,29 +217,19 @@ function integrarMontarLeitura(principal, montarItens, leituraItens, rng) {
   const base = principal.slice();
   if (montarItens.length) {
     const mc = montarChallenge(montarItens[Math.floor(rng() * montarItens.length)], rng);
-    if (mc) { if (base.length) base[0] = mc; else base.push(mc); }
+    if (mc) { if (base.length) base[Math.floor(rng() * base.length)] = mc; else base.push(mc); }
   }
   const leit = leituraItens.length ? leituraChallenge(leituraItens[0], rng) : [];
   return [...base, ...leit];
 }
 
-export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
+export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, kanaLicao = false, nivel, desafio = false } = {}) {
   const cfg = configNivel(nivel);
   const length = cfg ? cfg.length : lengthOpt;
   const perm = cfg ? cfg.tipos : null;
   const nOp = cfg ? cfg.nOpcoes : 4;
   const pode = (t) => !perm || perm.has(t);
   const valido = (it) => ehKana(it) || (it.pt && palavra(it));
-
-  // Parada só de escrita: cada item vira um desafio de desenhar (sombra/faltantes).
-  if (soEscrever) {
-    const items = [...novos, ...revisao].filter(valido);
-    const desafios = ordenarPorSrs(items, state)
-      .map((it) => (ehKana(it) ? escreverChallenge(it, strokes, rng) : escreverPalavraChallenge(it, strokes, rng)))
-      .filter(Boolean)
-      .slice(0, length);
-    return shuffle(desafios, rng);
-  }
 
   const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
   const resto = revisao.filter(valido);

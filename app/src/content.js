@@ -78,7 +78,7 @@ export function indexContent(bundle) {
   function treinoItems(progress, stops) {
     const todos = [...kana, ...Object.values(modulos).flatMap((m) => m.vocab || [])];
     const revisao = piores(progress.cards || {}, todos, 15);
-    const feitas = stops.filter((s) => !s.lateral && progress.paradas && progress.paradas[s.id] && progress.paradas[s.id].concluida);
+    const feitas = stops.filter((s) => progress.paradas && progress.paradas[s.id] && progress.paradas[s.id].concluida);
     const ate = feitas[feitas.length - 1];
     const permitidos = ate ? kanjiPermitidos(bundle.curriculo, modulos, ate) : new Set();
     return { novos: [], revisao, frases: [], palavras: [], permitidos };
