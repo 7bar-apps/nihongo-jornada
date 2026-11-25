@@ -176,10 +176,12 @@ ruby rt { font-size: 0.5em; color: var(--muted); font-weight: 600; user-select: 
 .opcao {
   font-family: inherit; font-size: 1.2rem; font-weight: 600;
   background: var(--card); color: var(--fg);
-  border: 2px solid var(--line); border-radius: 14px; padding: 16px; cursor: pointer;
-  transition: transform .06s ease, border-color .1s ease, background .1s ease;
+  border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 14px; padding: 16px; cursor: pointer;
+  transition: transform .06s ease, border-color .1s ease, background .1s ease, border-bottom-width .06s ease;
 }
-.opcao:active { transform: scale(0.98); }
+/* Afunda ao toque e quando selecionada (borda inferior "sólida" que encolhe). */
+.opcao:active, .opcao.sel { transform: translateY(3px); border-bottom-width: 2px; }
+.opcao.sel { border-color: var(--azul); background: color-mix(in srgb, var(--azul) 12%, var(--card)); }
 .opcao.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 16%, var(--card)); }
 .opcao.erro { border-color: var(--err); background: color-mix(in srgb, var(--err) 16%, var(--card)); opacity: .6; }
 
@@ -355,6 +357,29 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
   background: linear-gradient(to bottom, transparent, var(--bg) 40%);
 }
 .rodape-fixo .btn { min-width: 72%; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+/* Botão Verificar: verde, largo, com borda inferior "sólida" que afunda. */
+.btn-verificar { min-width: 72%; font-family: inherit; font-size: 1.1rem; font-weight: 800;
+  color: var(--brand-ink); background: var(--brand); border: 0; border-bottom: 5px solid var(--brand-dark);
+  border-radius: 16px; padding: 15px; cursor: pointer; transition: transform .06s ease, border-bottom-width .06s ease; }
+.btn-verificar:active { transform: translateY(3px); border-bottom-width: 2px; }
+.btn-verificar:disabled { opacity: .5; cursor: default; }
+/* Barra de feedback: desliza de baixo ao responder (verde/vermelho). */
+.feedback-bar { position: sticky; bottom: 0; z-index: 6; margin: 10px -16px 0; padding: 16px;
+  border-top-left-radius: 20px; border-top-right-radius: 20px;
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px;
+  transform: translateY(0); animation: fb-sobe .22s ease; }
+.feedback-bar.ok { background: color-mix(in srgb, var(--ok) 18%, var(--card)); }
+.feedback-bar.erro { background: color-mix(in srgb, var(--err) 18%, var(--card)); }
+.feedback-titulo { font-weight: 800; }
+.feedback-bar.ok .feedback-titulo { color: var(--brand-text); }
+.feedback-bar.erro .feedback-titulo { color: var(--err-text); }
+.feedback-corpo { font-size: 1.05rem; }
+.btn-continuar { font-family: inherit; font-weight: 800; color: var(--brand-ink); background: var(--brand);
+  border: 0; border-bottom: 4px solid var(--brand-dark); border-radius: 14px; padding: 12px 20px; cursor: pointer; }
+.feedback-bar.erro .btn-continuar { background: var(--err); border-bottom-color: var(--err-dark); }
+.btn-continuar:active { transform: translateY(2px); border-bottom-width: 2px; }
+@keyframes fb-sobe { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .feedback-bar { animation: none; } }
 
 /* ================= Mapa: caminho de terra e cenário japonês ================= */
 .trilha-borda { stroke: #a48d63; stroke-width: 19; stroke-linecap: round; }
