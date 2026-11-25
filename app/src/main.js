@@ -70,9 +70,15 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (e.key === 'Enter') {
+    // Fluxo da questão: 1º Enter seleciona (ou muda para) a opção focada;
+    // com uma opção já selecionada, Enter aciona Verificar; depois, Continuar.
     if (grade && !grade.dataset.respondido) {
       const foc = grade.querySelector('.opcao.focado');
-      if (foc) { foc.click(); e.preventDefault(); return; }
+      if (foc && !foc.classList.contains('sel')) { foc.click(); e.preventDefault(); return; }
+      const verificar = app.querySelector('#verificar');
+      if (grade.querySelector('.opcao.sel') && verificar && !verificar.disabled) {
+        verificar.click(); e.preventDefault(); return;
+      }
     }
     const cont = app.querySelector('#continuar');
     if (cont && cont.offsetParent !== null) { cont.click(); e.preventDefault(); }
