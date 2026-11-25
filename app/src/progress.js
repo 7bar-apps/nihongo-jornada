@@ -6,7 +6,7 @@ const DIA_MS = 86400000;
 const MASTER_BOX = 4;
 
 export function emptyProgress() {
-  return { cards: {}, settings: { romaji: true }, paradas: {} };
+  return { cards: {}, settings: { romaji: true, tema: 'auto', som: false }, paradas: {} };
 }
 
 // ---- Paradas da jornada ----
