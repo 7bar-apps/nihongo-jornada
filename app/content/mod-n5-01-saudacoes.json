@@ -17,14 +17,57 @@
       ],
       "kanji": [],
       "montar": [
-        { "id": "m-n5-01-1a", "direcao": "pt-jp", "prompt": "Olá, professor.", "blocos": ["こんにちは", "せんせい"], "extras": ["さようなら", "おはよう"] },
-        { "id": "m-n5-01-1b", "direcao": "jp-pt", "prompt": "さようなら", "blocos": ["tchau"], "extras": ["olá", "bom dia"] }
+        {
+          "id": "n5-01-saudacoes-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Olá, professor.",
+          "blocos": [
+            "こんにちは",
+            "せんせい"
+          ],
+          "extras": [
+            "さようなら",
+            "おはよう"
+          ]
+        },
+        {
+          "id": "n5-01-saudacoes-1-m2",
+          "direcao": "jp-pt",
+          "prompt": "さようなら",
+          "blocos": [
+            "tchau"
+          ],
+          "extras": [
+            "olá",
+            "bom dia"
+          ]
+        }
       ],
       "leitura": [
-        { "id": "l-n5-01-1", "nivel": "N5", "texto": "こんにちは。わたしはマリアです。", "furigana": "こんにちは。わたしはマリアです。", "perguntas": [
-          { "pergunta": "Como ela se chama?", "resposta": "Maria", "opcoes": ["Maria", "Tanaka"] },
-          { "pergunta": "O que ela diz primeiro?", "resposta": "olá", "opcoes": ["olá", "tchau"] }
-        ] }
+        {
+          "id": "n5-01-saudacoes-1-l1",
+          "nivel": "N5",
+          "texto": "こんにちは。わたしはマリアです。",
+          "furigana": "こんにちは。わたしはマリアです。",
+          "perguntas": [
+            {
+              "pergunta": "Como ela se chama?",
+              "resposta": "Maria",
+              "opcoes": [
+                "Maria",
+                "Tanaka"
+              ]
+            },
+            {
+              "pergunta": "O que ela diz primeiro?",
+              "resposta": "olá",
+              "opcoes": [
+                "olá",
+                "tchau"
+              ]
+            }
+          ]
+        }
       ]
     },
     {
