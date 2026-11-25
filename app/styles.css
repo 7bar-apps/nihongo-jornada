@@ -1,32 +1,39 @@
 /* Nihongo — estilo limpo e claro (inspirado em apps de estudo).
    Tema claro/escuro via prefers-color-scheme. Base; a Tarefa 9 refina. */
 :root {
-  --bg: #f7f9fc;
-  --card: #ffffff;
-  --fg: #1a202c;
-  --muted: #718096;
-  --brand: #2b6cb0;
-  --brand-ink: #ffffff;
-  --ok: #38a169;
-  --err: #e53e3e;
-  --line: #e2e8f0;
-  --radius: 16px;
+  --bg: #FBF7F0;
+  --card: #FFFFFF;
+  --fg: #2B2B32;
+  --muted: #6B6B76;
+  --brand: #3FB36B;
+  --brand-dark: #2E9A55;
+  --brand-ink: #FFFFFF;
+  --ok: #3FB36B;
+  --err: #E5706B;
+  --err-dark: #C85450;
+  --azul: #3C8DD6;
+  --amarelo: #F2C14E;
+  --laranja: #EC8A3C;
+  --indigo: #3B4C9E;
+  --line: #E7E0D4;
+  --radius: 18px;
 }
+/* Modo escuro automático (preferência do sistema). A escolha manual via
+   [data-tema] é tratada na Task 3 e vence este bloco. */
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #12161d;
-    --card: #1c222c;
-    --fg: #edf2f7;
-    --muted: #a0aec0;
-    --brand: #4299e1;
-    --line: #2d3748;
+  :root:not([data-tema="claro"]) {
+    --bg: #1E1F24;
+    --card: #2A2C33;
+    --fg: #ECECEC;
+    --muted: #A0A0AC;
+    --line: #3A3C44;
   }
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "Nunito", "Noto Sans JP", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background: var(--bg);
   color: var(--fg);
   -webkit-tap-highlight-color: transparent;
@@ -639,11 +646,7 @@ body[data-tela="sessao"] .lateral { display: none; }
 @media (max-width: 480px) { .premium-planos { grid-template-columns: 1fr; } }
 
 /* ---------- Estatísticas completas (Premium) ---------- */
-.stat-premium { position: relative; margin: 1rem 0; }
-.stat-premium.bloqueado .stat-premium-corpo { filter: blur(5px); pointer-events: none; user-select: none; max-height: 520px; overflow: hidden; }
-.bloqueio { position: absolute; z-index: 2; top: 70px; left: 50%; transform: translateX(-50%); width: min(92%, 420px);
-  background: var(--card); border: 2px solid var(--ouro); border-radius: var(--radius); padding: 16px; text-align: center;
-  box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+.stat-detalhada { margin: 1rem 0; }
 .stat-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .stat-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-align: center; }
 .stat-card strong { display: block; font-size: 1.25rem; }
