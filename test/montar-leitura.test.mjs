@@ -1,8 +1,25 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { montarChallenge, leituraChallenge } from '../app/src/engine/session-builder.js';
+import { montarChallenge, leituraChallenge, buildStopSession } from '../app/src/engine/session-builder.js';
+import { emptyProgress } from '../app/src/progress.js';
 
 const rng = () => 0.1;
+const palavras = [
+  { id: 'a', kanji: '人', kana: 'ひと', pt: 'pessoa' }, { id: 'b', kanji: '日', kana: 'ひ', pt: 'sol' },
+  { id: 'c', kana: 'ねこ', pt: 'gato' }, { id: 'd', kana: 'いぬ', pt: 'cão' },
+];
+const montarItens = [{ id: 'm1', direcao: 'pt-jp', prompt: 'Eu sou pessoa.', blocos: ['わたし', 'は', 'ひと', 'です'], extras: ['ねこ'] }];
+const leituraItens = [{ id: 'l1', texto: 'これはねこです。', furigana: 'これはねこです。', perguntas: [{ pergunta: 'O que é?', resposta: 'gato', opcoes: ['gato', 'cão'] }] }];
+
+test('buildStopSession inclui montar e leitura quando presentes', () => {
+  const s = buildStopSession({ novos: palavras, revisao: [], frases: [], montar: montarItens, leitura: leituraItens }, emptyProgress(), 0, { nivel: 1, strokes: {}, rng: Math.random });
+  assert.ok(s.some((d) => d.kind === 'montar'), 'faltou montar');
+  assert.ok(s.some((d) => d.kind === 'leitura'), 'faltou leitura');
+});
+test('sem montar/leitura a sessão não os traz', () => {
+  const s = buildStopSession({ novos: palavras, revisao: [], frases: [] }, emptyProgress(), 0, { nivel: 1, strokes: {} });
+  assert.ok(!s.some((d) => d.kind === 'montar' || d.kind === 'leitura'));
+});
 
 test('montarChallenge: banco traz blocos + extras; blocos na ordem; kind/itemId', () => {
   const item = { id: 'm1', direcao: 'pt-jp', prompt: 'Eu sou estudante.', blocos: ['わたし', 'は', 'がくせい', 'です'], extras: ['ねこ', 'を'] };
