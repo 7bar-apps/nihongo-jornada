@@ -44,8 +44,9 @@ const CORPOS = {
 const EXPRESSOES = ['feliz', 'comemorando', 'triste', 'pensativo'];
 
 // SVG de um mascote numa expressão. Id/expressão desconhecidos caem no gato feliz.
-export function svgMascote(id, expressao) {
+// `cls` acrescenta classes (ex.: 'feedback-mascote' ou 'fim-mascote') para o tamanho.
+export function svgMascote(id, expressao, cls = '') {
   const corpo = CORPOS[id] || CORPOS.neko;
   const expr = EXPRESSOES.includes(expressao) ? expressao : 'feliz';
-  return `<svg class="mascote" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${corpo()}${face(expr)}</svg>`;
+  return `<svg class="mascote${cls ? ' ' + cls : ''}" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${corpo()}${face(expr)}</svg>`;
 }

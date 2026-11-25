@@ -12,6 +12,8 @@ import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 import { aplicarEscrita } from '../engine/kanji-gate.js';
 import { textoRevelado } from '../ui/feedback.js';
+import { mascoteDaParada, fraseIncentivo } from '../engine/mascote.js';
+import { svgMascote } from '../ui/mascote-svg.js';
 import { mostrarDoacaoFim } from '../engine/doacao-fim.js';
 import { abrirLateral } from '../ui/laterais.js';
 
@@ -33,6 +35,7 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   if (!ehTreino) deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
+  const mascoteSessao = mascoteDaParada(stop.id); // o mesmo bichinho acompanha esta lição
   // Nível de domínio ANTES desta sessão: 0 = 1ª vez (fácil); sobe a cada conclusão.
   const nivelSessao = nivelDe(stopInfo(deps.ctx.progress, stop.id));
   const modulo = ehTreino ? { titulo: 'Treino dos erros' } : content.curriculo.modulos.find((m) => m.id === stop.moduloId);
@@ -385,11 +388,15 @@ export function mountSession(container, { stopId }, deps) {
     const rev = d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
     const bar = document.createElement('div');
     bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
-    const titulo = correct ? 'Isso mesmo! 🎉' : rev ? 'Veja a resposta' : 'Quase!';
+    const frase = fraseIncentivo(correct ? 'acerto' : 'erro') || (correct ? 'Isso mesmo!' : 'Veja a resposta');
+    const mascoteSvg = svgMascote(mascoteSessao, correct ? 'comemorando' : 'pensativo', 'feedback-mascote');
     bar.innerHTML = `
-      <div>
-        <div class="feedback-titulo">${titulo}</div>
-        ${rev ? `<div class="feedback-corpo">${rev}</div>` : ''}
+      <div class="feedback-lado">
+        ${mascoteSvg}
+        <div>
+          <div class="feedback-titulo">${frase}</div>
+          ${rev ? `<div class="feedback-corpo">${rev}</div>` : ''}
+        </div>
       </div>
       <button class="btn-continuar" id="continuar">Continuar</button>`;
     container.appendChild(bar);
@@ -520,9 +527,12 @@ export function mountSession(container, { stopId }, deps) {
       botao = 'Tentar de novo';
     }
 
+    const bomResultado = pct >= PASS_PCT;
     container.innerHTML = `
       <div class="fim">
+        ${svgMascote(mascoteSessao, bomResultado ? 'comemorando' : 'pensativo', 'fim-mascote')}
         <h1>${titulo}</h1>
+        <p class="fim-frase">${fraseIncentivo(bomResultado ? 'fimBom' : 'fimFraco')}</p>
         <p class="fim-pct">${pct}%</p>
         <p class="sub">Você acertou ${acertos} de ${desafios.length}. ${texto}</p>
         ${nivelHtml}
