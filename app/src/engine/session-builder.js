@@ -189,6 +189,24 @@ export function configNivel(nivel) {
   };
 }
 
+// Montar a frase: linha de resposta (blocos na ordem) + banco embaralhado
+// (blocos corretos + distratores). item = { id, direcao, prompt, blocos, extras }.
+// Sem blocos → null. Não grava SRS (é composto; conta só na nota da sessão).
+export function montarChallenge(item, rng = Math.random) {
+  if (!item || !Array.isArray(item.blocos) || !item.blocos.length) return null;
+  const banco = shuffle([...item.blocos, ...(item.extras || [])], rng);
+  return { kind: 'montar', itemId: item.id, direcao: item.direcao, prompt: item.prompt, blocos: item.blocos, banco };
+}
+
+// Leitura: uma múltipla escolha por pergunta, reexibindo o texto. Descarta
+// pergunta cuja resposta não esteja nas opções. Opções embaralhadas.
+export function leituraChallenge(item, rng = Math.random) {
+  if (!item || !Array.isArray(item.perguntas)) return [];
+  return item.perguntas
+    .filter((p) => Array.isArray(p.opcoes) && p.opcoes.includes(p.resposta))
+    .map((p) => ({ kind: 'leitura', itemId: item.id, texto: item.texto, furigana: item.furigana, pergunta: p.pergunta, resposta: p.resposta, opcoes: shuffle(p.opcoes, rng) }));
+}
+
 // Sessão de uma parada. Recebe { novos, revisao, frases } (de content.stopItems):
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
