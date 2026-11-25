@@ -238,6 +238,13 @@ export function mountSession(container, { stopId }, deps) {
     salvar(recordResult(deps.ctx.progress, id, correct, Date.now()));
   }
 
+  // Exercícios compostos (montar/leitura): contam na nota e nas estatísticas, mas
+  // NÃO gravam card de SRS (seus ids não são itens do índice de conteúdo).
+  function registrarComposto(correct) {
+    if (correct) acertos += 1;
+    marcar(correct);
+  }
+
   function proximo() {
     index += 1;
     if (index >= desafios.length) fim();
@@ -251,6 +258,8 @@ export function mountSession(container, { stopId }, deps) {
     if (d.kind === 'escrever') return telaEscrever(d);
     if (d.kind === 'escrever-palavra') return telaEscreverPalavra(d);
     if (d.kind === 'pares') return telaPares(d);
+    if (d.kind === 'montar') return telaMontar(d);
+    if (d.kind === 'leitura') return telaLeitura(d);
     return telaEscolha(d);
   }
 
@@ -369,9 +378,12 @@ export function mountSession(container, { stopId }, deps) {
   // Barra de feedback compartilhada: desliza de baixo com o resultado, a resposta
   // revelada (quando faz sentido) e um "Continuar" que avança. Usada por mcq/fill,
   // pares e escrita. Remove o rodapé de Verificar, se houver.
-  function mostrarFeedback(correct, d) {
+  function mostrarFeedback(correct, d, revOverride) {
     container.querySelector('.rodape-fixo')?.remove();
-    const rev = d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
+    // Revelação: própria (montar/leitura passam a frase/opção certa) ou, para os
+    // itens do índice, a leitura/tradução via textoRevelado.
+    const rev = revOverride !== undefined ? revOverride
+      : d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
     const bar = document.createElement('div');
     bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
     const frase = fraseIncentivo(correct ? 'acerto' : 'erro') || (correct ? 'Isso mesmo!' : 'Veja a resposta');
@@ -440,6 +452,43 @@ export function mountSession(container, { stopId }, deps) {
         if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
       }
       mostrarFeedback(correct, d);
+    });
+  }
+
+  // Montar a frase: linha de resposta + banco. Tocar move o bloco; Verificar
+  // compara a ordem. Não grava SRS; a barra mostra a frase correta.
+  function telaMontar(d) {
+    const rotulo = d.direcao === 'jp-pt' ? 'Monte a tradução em português' : 'Monte a frase em japonês';
+    const sep = d.direcao === 'jp-pt' ? ' ' : '';
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="enunciado"><div class="pergunta">${rotulo}</div><div class="frase-jp frase-kanji">${escapeHtml(d.prompt)}</div></div>
+      <div class="montar-resposta" id="resposta" aria-label="Sua resposta"></div>
+      <div class="montar-banco" id="banco"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
+    const resposta = container.querySelector('#resposta');
+    const banco = container.querySelector('#banco');
+    const verificar = container.querySelector('#verificar');
+    const addChip = (txt) => {
+      const b = document.createElement('button');
+      b.className = 'bloco';
+      b.textContent = txt;
+      b.addEventListener('click', () => {
+        if (resposta.dataset.respondido) return;
+        (b.parentElement === banco ? resposta : banco).appendChild(b);
+        verificar.disabled = resposta.children.length === 0;
+      });
+      banco.appendChild(b);
+    };
+    d.banco.forEach(addChip);
+    verificar.addEventListener('click', () => {
+      if (resposta.dataset.respondido || !resposta.children.length) return;
+      resposta.dataset.respondido = '1';
+      verificar.disabled = true;
+      const montada = [...resposta.children].map((c) => c.textContent);
+      const correto = montada.length === d.blocos.length && montada.every((t, i) => t === d.blocos[i]);
+      registrarComposto(correto);
+      mostrarFeedback(correto, d, `<span class="rev-resposta">${escapeHtml(d.blocos.join(sep))}</span>`);
     });
   }
 
