@@ -63,7 +63,7 @@ export function montarLaterais(deps) {
         const u = [...((ctx.progress && ctx.progress.simulados) || [])].reverse().find((r) => r.nivel === n);
         return `<a class="lat-sim" href="${prem && prem.ativo ? `#/simulado/${n.toLowerCase()}` : '#/premium'}">${n}${u ? ` <span class="${u.aprovado ? 'c-bom' : 'c-ruim'}">${u.total}</span>` : ''}</a>`;
       }).join('')}</div>
-      <a class="lat-link" href="${prem && prem.ativo ? '#/nivelamento' : '#/premium'}">🎚️ Teste de nivelamento</a>
+      <h3><a href="${prem && prem.ativo ? '#/nivelamento' : '#/premium'}">🎚️ Teste de nivelamento</a></h3>
     </section>
     <section class="lat-bloco lat-ajustes${ativo('/ajustes') ? ' lat-ativo' : ''}">
       <h3><a href="#/ajustes">⚙️ Ajustes</a></h3>
