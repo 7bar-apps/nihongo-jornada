@@ -140,6 +140,12 @@ async function boot() {
   ctx.progress = { ...emptyProgress(), ...progress, settings: { ...emptyProgress().settings, ...(progress.settings || {}) } };
   // Tema salvo no progresso manda (e atualiza o espelho do pré-paint).
   aplicarTema(ctx.progress.settings.tema);
+  // Com o tema em "auto", acompanha a troca de tema do sistema ao vivo.
+  try {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      if ((ctx.progress.settings.tema || 'auto') === 'auto') aplicarTema('auto');
+    });
+  } catch { /* navegador sem matchMedia/addEventListener */ }
 
   const router = createRouter(
     [
