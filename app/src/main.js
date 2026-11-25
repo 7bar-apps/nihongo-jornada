@@ -41,8 +41,10 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   // Ligar pares: setas andam entre os quadrados (pela posição na tela) e Enter seleciona.
+  // Com a barra de feedback aberta (pares já concluídos), NÃO trata o teclado aqui:
+  // deixa o Enter cair no "Continuar" lá embaixo (senão o teclado trava nos pares).
   const pares = app.querySelector('.pares');
-  if (pares && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
+  if (pares && !app.querySelector('.feedback-bar') && (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown'].includes(e.key) || e.key === 'Enter')) {
     // Grade de 2 colunas (esq, dir, esq, dir…): ↑/↓ pulam os já ligados.
     const todos = [...pares.querySelectorAll('.par-item')];
     const livres = todos.map((b) => !b.disabled);
