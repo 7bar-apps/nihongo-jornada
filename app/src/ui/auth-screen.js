@@ -30,7 +30,7 @@ export function mountAuth(container, _params, deps) {
         <p class="sub">${escapeHtml(email)}</p>
         ${carteira}
         <dl class="conta-dados">
-          <dt>Personagem</dt><dd>${ctx.personagem === 'geisha' ? 'Geisha' : 'Samurai'} · <a href="#/personagem">trocar</a></dd>
+          <dt>Personagem</dt><dd>Samurai</dd>
           <dt>Progresso</dt><dd>salvo na nuvem · <a href="#/progresso">ver</a></dd>
           <dt>Itens</dt><dd>${(ctx.inventario || []).length} na sacola · <a href="#/inventario">inventário</a></dd>
         </dl>
