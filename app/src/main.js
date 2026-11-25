@@ -148,6 +148,7 @@ async function boot() {
       { pattern: '/treino', handler: (c, p, d) => mountSession(c, { stopId: 'treino' }, d) },
       { pattern: '/simulados', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulados(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/simulado/:nivel', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulado(c, { nivel: p.nivel }, d)).catch(() => d.go('/')) },
+      { pattern: '/nivelamento', handler: (c, p, d) => import('./modes/nivelamento.js').then((m) => m.mountNivelamento(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
       // Tela de conta carregada sob demanda (não pesa no boot nem depende do CDN).
