@@ -325,6 +325,16 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
   border-radius: 16px; padding: 15px; cursor: pointer; transition: transform .06s ease, border-bottom-width .06s ease; }
 .btn-verificar:active { transform: translateY(3px); border-bottom-width: 2px; }
 .btn-verificar:disabled { opacity: .5; cursor: default; }
+/* Montar a frase: linha de resposta + banco de blocos (tocar para montar). */
+.montar-resposta { min-height: 58px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  background: var(--card); border: 2px dashed var(--line); border-radius: 14px; padding: 12px; margin: 12px 0; }
+.montar-resposta:empty::before { content: 'Toque nos blocos abaixo'; color: var(--muted); font-size: .9rem; }
+.montar-banco { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 4px 0 12px; }
+.bloco { font-family: inherit; font-size: 1.15rem; font-weight: 700; color: var(--fg); background: var(--card);
+  border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 12px; padding: 10px 14px; cursor: pointer;
+  transition: transform .06s ease, border-bottom-width .06s ease; }
+.bloco:active { transform: translateY(2px); border-bottom-width: 2px; }
+@media (prefers-reduced-motion: reduce) { .bloco { transition: none; } }
 /* Barra de feedback: desliza de baixo ao responder (verde/vermelho). */
 .feedback-bar { position: sticky; bottom: 0; z-index: 6; margin: 10px -16px 0; padding: 16px;
   border-top-left-radius: 20px; border-top-right-radius: 20px;
