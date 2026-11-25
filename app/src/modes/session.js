@@ -377,46 +377,75 @@ export function mountSession(container, { stopId }, deps) {
     return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
   }
 
-  // Ao responder, revela a leitura completa (furigana + romaji) e a tradução.
-  // Regras puras em ui/feedback.js (reutilizadas pela barra de feedback).
-  function reveladoHtml(d) {
-    return textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao });
+  // Barra de feedback compartilhada: desliza de baixo com o resultado, a resposta
+  // revelada (quando faz sentido) e um "Continuar" que avança. Usada por mcq/fill,
+  // pares e escrita. Remove o rodapé de Verificar, se houver.
+  function mostrarFeedback(correct, d) {
+    container.querySelector('.rodape-fixo')?.remove();
+    const rev = d && d.kind !== 'pares' ? textoRevelado(byId(d.itemId), { lado: d.lado, nivel: nivelSessao }) : '';
+    const bar = document.createElement('div');
+    bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
+    bar.innerHTML = `
+      <div>
+        <div class="feedback-titulo">${correct ? 'Isso mesmo! 🎉' : 'Veja a resposta'}</div>
+        ${rev ? `<div class="feedback-corpo">${rev}</div>` : ''}
+      </div>
+      <button class="btn-continuar" id="continuar">Continuar</button>`;
+    container.appendChild(bar);
+    container.querySelector('#continuar').addEventListener('click', proximo);
   }
 
   function telaEscolha(d) {
-    const rev = reveladoHtml(d);
     container.innerHTML = `
       ${cabecalho()}
       <div class="enunciado">${promptHtmlDe(d)}</div>
-      ${rev ? `<div class="revelado oculto" id="revelado">${rev}</div>` : ''}
-      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
+      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
 
     const grade = container.querySelector('#opcoes');
+    const verificar = container.querySelector('#verificar');
     const tipoOpcao = d.kind !== 'mcq' ? 'texto' : d.lado === 'pt-jp' ? 'jp' : d.lado === 'jp-pt' ? 'pt' : 'texto';
+    let selecionada = null;
 
+    // Tocar numa opção apenas SELECIONA (uma por vez); não corrige nada ainda.
     d.opcoes.forEach((op) => {
       const b = document.createElement('button');
       b.className = 'opcao';
       preencherOpcao(b, op, tipoOpcao, d.lado);
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
-        grade.dataset.respondido = '1';
-        const correct = op === d.resposta;
-        registrar(d.itemId, correct);
-        if (correct) {
-          b.classList.add('ok');
-          if (d.kind === 'fill') {
-            const fr = container.querySelector('#frase');
-            if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
-          }
-        } else {
-          b.classList.add('erro');
-          [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+        grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
+        b.classList.add('sel');
+        selecionada = b;
+        verificar.disabled = false;
+        if (d.kind === 'fill') {
+          const fr = container.querySelector('#frase');
+          if (fr) fr.textContent = renderPrompt(d.template, b.dataset.valor);
         }
-        container.querySelector('#revelado')?.classList.remove('oculto');
-        setTimeout(proximo, correct ? 1000 : 1700);
       });
       grade.appendChild(b);
+    });
+
+    // Verificar: corrige a seleção uma única vez, pinta e mostra a barra.
+    verificar.addEventListener('click', () => {
+      if (grade.dataset.respondido || !selecionada) return;
+      grade.dataset.respondido = '1';
+      verificar.disabled = true;
+      const op = selecionada.dataset.valor;
+      const correct = op === d.resposta;
+      registrar(d.itemId, correct);
+      selecionada.classList.remove('sel');
+      if (correct) {
+        selecionada.classList.add('ok');
+      } else {
+        selecionada.classList.add('erro');
+        [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
+      }
+      if (d.kind === 'fill') {
+        const fr = container.querySelector('#frase');
+        if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
+      }
+      mostrarFeedback(correct, d);
     });
   }
 
