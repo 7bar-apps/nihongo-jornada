@@ -70,7 +70,7 @@ function barrasHtml(porDia) {
 const situacaoHtml = (c) => `<div class="situacao"><span class="c-bom">${c.dominado} dominados</span><span class="c-medio">${c.aprendendo} aprendendo</span><span class="c-novo">${c.novo} não vistos</span></div>`;
 const piorHtml = (x) => `<li><span class="glifo">${escapeHtml(x.char || x.kanji || x.kana)}</span> ${escapeHtml(x.char ? x.romaji : x.kana)}${x.pt ? ` · ${escapeHtml(x.pt)}` : ''} <span class="c-ruim">${Math.round(x.taxa * 100)}% de erro</span></li>`;
 
-function premiumHtml(content, progress) {
+function detalhadaHtml(content, progress) {
   const agora = Date.now();
   const tempo = statsTempo(progress, agora);
   const desemp = statsDesempenho(progress);
@@ -119,10 +119,9 @@ function premiumHtml(content, progress) {
 }
 
 export function mountStats(container, _params, deps) {
-  const { content, progress, premium } = deps.ctx;
+  const { content, progress } = deps.ctx;
   const m = statsModel(content, progress);
   const pctParadas = m.totalParadas ? Math.round((m.paradasConcluidas / m.totalParadas) * 100) : 0;
-  const ehPremium = !!(premium && premium.ativo);
 
   const linhas = m.porModulo
     .map((a) => {
@@ -147,10 +146,9 @@ export function mountStats(container, _params, deps) {
       <div class="stat-numero">${m.dominados}<span>/${m.totalItens}</span></div>
       <div class="sub">palavras e caracteres dominados</div>
     </div>
-    <section class="stat-premium${ehPremium ? '' : ' bloqueado'}">
-      <h2 class="stat-sub">金 Estatísticas completas</h2>
-      ${ehPremium ? '' : '<div class="bloqueio"><p>Veja seu % de acerto em cada kanji, hiragana e katakana, tempo de estudo, sequência de dias e treine seus erros.</p><a class="btn" href="#/premium">Ver com Premium</a></div>'}
-      <div class="stat-premium-corpo"${ehPremium ? '' : ' aria-hidden="true" inert'}>${premiumHtml(content, progress)}</div>
+    <section class="stat-detalhada">
+      <h2 class="stat-sub">Estatísticas detalhadas</h2>
+      <div class="stat-detalhada-corpo">${detalhadaHtml(content, progress)}</div>
     </section>
     <h2 class="stat-sub">Paradas por módulo</h2>${linhas}`;
 
