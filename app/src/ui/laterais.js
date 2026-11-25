@@ -74,7 +74,7 @@ export function montarLaterais(deps) {
       ${prem && prem.ativo
         ? `<p>Ativo até <strong>${dataBR(prem.ate)}</strong>.${prem.acabando ? ` <span class="premium-aviso">Acaba em ${prem.dias} ${prem.dias === 1 ? 'dia' : 'dias'}.</span>` : ''}</p>
            <a class="btn${prem.acabando ? '' : ' secundario'}" href="#/premium">Renovar</a>`
-        : `<p>Estatísticas completas, simulados do JLPT, treino dos seus erros e Mon em dobro.</p>
+        : `<p>Simulados do JLPT no formato do exame, com tempo e nota por seção, e Mon em dobro.</p>
            <p class="premium-precos">R$ 9,90/mês · R$ 79,90/ano</p>
            <a class="btn" href="#/premium">Conhecer o Premium</a>`}
     </section>

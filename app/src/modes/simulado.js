@@ -5,9 +5,9 @@ import { montarSimulado, corrigirSimulado, FORMATO, NOMES_SECAO } from '../engin
 import { registrarSimulado, recordResult } from '../progress.js';
 import { escapeHtml, leituraHint, rotuloOpcao } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
+import { ehPremium } from '../engine/premium.js';
 
 const falar = (t) => speakSequence([{ text: t, lang: 'ja-JP' }]);
-const ehPremium = (ctx) => !!(ctx.premium && ctx.premium.ativo);
 
 export function mountSimulados(container, _p, deps) {
   const { ctx } = deps;
@@ -19,7 +19,7 @@ export function mountSimulados(container, _p, deps) {
       <h2>JLPT ${nivel}</h2>
       <p class="sub">${n} questões · ${f.minutos} minutos · vocabulário, gramática, leitura e escuta</p>
       ${u ? `<p>Última nota: <strong class="${u.aprovado ? 'c-bom' : 'c-ruim'}">${u.total}/180</strong> (${u.aprovado ? 'aprovado' : 'reprovado'})</p>` : ''}
-      ${ehPremium(ctx) ? `<a class="btn" href="#/simulado/${nivel.toLowerCase()}">Começar simulado</a>`
+      ${ehPremium(ctx.premium) ? `<a class="btn" href="#/simulado/${nivel.toLowerCase()}">Começar simulado</a>`
         : '<a class="btn" href="#/premium">🔒 Liberar com Premium</a>'}
     </div>`;
   };
@@ -34,7 +34,7 @@ export function mountSimulado(container, { nivel }, deps) {
   const { ctx } = deps;
   const N = String(nivel || '').toUpperCase();
   if (!FORMATO[N]) { deps.go('/simulados'); return; }
-  if (!ehPremium(ctx)) { deps.go('/premium'); return; }
+  if (!ehPremium(ctx.premium)) { deps.go('/premium'); return; }
 
   const sim = montarSimulado(ctx.content, N);
   const respostas = new Array(sim.questoes.length).fill(null);
