@@ -93,7 +93,7 @@ test('gramatica devolve a do módulo, ou undefined em kana', () => {
   assert.equal(c.gramatica('hiragana'), undefined);
 });
 
-test('lição de kana (trilha): só caracteres; laterais: escrita (kana) e palavras', () => {
+test('lição de kana (trilha): caracteres do grupo; palavras em campo separado', () => {
   const c2 = indexContent({
     curriculo: { modulos: [{ id: 'hiragana', titulo: 'H', tipo: 'tronco' }] },
     modulos: {
@@ -116,13 +116,8 @@ test('lição de kana (trilha): só caracteres; laterais: escrita (kana) e palav
   const licao = c2.stopItems({ id: 'hiragana-1', moduloId: 'hiragana', tipo: 'licao', indice: 0 });
   const nL = licao.novos.map((x) => x.id);
   assert.ok(nL.includes('hira-a') && nL.includes('hira-o'), 'kana do grupo na lição');
-  assert.ok(!nL.includes('w-ao'), 'lição NÃO traz palavras (vão para a lateral)');
-
-  const escrita = c2.stopItems({ id: 'hiragana-1-escrita', moduloId: 'hiragana', tipo: 'escrita', indice: 0 });
-  assert.deepEqual(escrita.novos.map((x) => x.id).sort(), ['hira-a', 'hira-o']);
-
-  const palavras = c2.stopItems({ id: 'hiragana-1-palavras', moduloId: 'hiragana', tipo: 'palavras', indice: 0 });
-  assert.deepEqual(palavras.novos.map((x) => x.id), ['w-ao']);
+  assert.ok(!nL.includes('w-ao'), 'as palavras não entram em "novos" (vêm no campo palavras)');
+  assert.deepEqual((licao.palavras || []).map((x) => x.id), ['w-ao'], 'palavras da lição no campo próprio');
 });
 
 test('parada de módulo desconhecido devolve listas vazias', () => {

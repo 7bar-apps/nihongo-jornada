@@ -211,7 +211,19 @@ export function leituraChallenge(item, rng = Math.random) {
 // entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
 // frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
 // lição é grande e só parte dela foi ensinada nesta sessão.
-export function buildStopSession({ novos, revisao, frases, palavras = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
+// Inclui, quando houver, 1 desafio de montar (substituindo 1 item, para respeitar
+// o tamanho) e as perguntas de 1 leitura, CONTÍGUAS no fim (não entram no shuffle).
+function integrarMontarLeitura(principal, montarItens, leituraItens, rng) {
+  const base = principal.slice();
+  if (montarItens.length) {
+    const mc = montarChallenge(montarItens[Math.floor(rng() * montarItens.length)], rng);
+    if (mc) { if (base.length) base[0] = mc; else base.push(mc); }
+  }
+  const leit = leituraItens.length ? leituraChallenge(leituraItens[0], rng) : [];
+  return [...base, ...leit];
+}
+
+export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, soEscrever = false, kanaLicao = false, nivel, desafio = false } = {}) {
   const cfg = configNivel(nivel);
   const length = cfg ? cfg.length : lengthOpt;
   const perm = cfg ? cfg.tipos : null;
@@ -282,5 +294,6 @@ export function buildStopSession({ novos, revisao, frases, palavras = [] }, stat
       if (esc) { if (desafios.length) desafios[0] = esc; else desafios.push(esc); break; }
     }
   }
-  return shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
+  const principal = shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
+  return integrarMontarLeitura(principal, montarItens, leituraItens, rng);
 }
