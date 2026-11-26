@@ -44,3 +44,6 @@ n3-01-noticias
 n3-02-hazu
 n3-03-rashii
 n3-04-youni
+n3-05-bahodo
+n3-06-uchini
+n3-07-baai

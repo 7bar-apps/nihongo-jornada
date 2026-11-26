@@ -1,0 +1,36 @@
+id: n3-07-baai
+titulo: No caso de
+tema: 場合 — situações
+cenario: cidade
+prefixo: n307
+nivel: N3
+gramatica: No caso de… (場合) | 〜場合（ばあい）apresenta uma situação e o que fazer nela: 地震（じしん）の場合（ばあい）は、エレベーターを使（つか）わないでください ("em caso de terremoto, não use o elevador").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você aprende o que fazer em cada situação na cidade.
+
+## Situações
+ばあい|ばあい|caso / situação|📂
+場|じょう|lugar|ジョウ|ば
+じしん|じしん|terremoto|🌊
+ひなん|ひなん|evacuação|🚪
+montar: pt-jp | Em caso de incêndio, use a escada. | かじ/の/ばあい/は/かいだん/を/つかって/ください | みず/です
+leitura: ちこくする ばあいは、かならず れんらくして ください。 | ちこくする ばあいは、かならず れんらくして ください。
+q: O que fazer se for se atrasar? | avisar sempre | avisar sempre/não fazer nada
+q: A frase fala sobre o quê? | sobre atraso | sobre atraso/sobre férias
+
+## Avisos
+れんらく|れんらく|aviso / contato|📞
+きをつける|きをつける|tomar cuidado|⚠️
+きけん|きけん|perigo|☢️
+あんぜん|あんぜん|segurança|🦺
+
+## Instruções
+まもる|まもる|proteger / cumprir|🛡️
+したがう|したがう|seguir / obedecer|➡️
+おちつく|おちつく|manter a calma|😌
+たすける|たすける|ajudar|🤝
+
+## frases
+道（みち）が 分（わ）からない{0}は、駅（えき）で 聞（き）いて ください。|ばあい|Se não souber o caminho, pergunte na estação.|つもり,ところ
+お金（かね）が 足（た）りない{0}は、カードを 使（つか）います。|ばあい|Caso falte dinheiro, uso o cartão.|ところ,から
+雨（あめ）の{0}は、試合（しあい）は 中止（ちゅうし）です。|ばあい|Em caso de chuva, o jogo é cancelado.|ために,のに

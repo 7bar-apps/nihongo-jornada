@@ -1,0 +1,299 @@
+{
+  "id": "n3-07-baai",
+  "licoes": [
+    {
+      "id": "n3-07-baai-1",
+      "titulo": "Situações",
+      "vocab": [
+        "n307-baai",
+        "n307-jou",
+        "n307-jishin",
+        "n307-hinan"
+      ],
+      "frases": [
+        "n307-frase-1",
+        "n307-frase-2",
+        "n307-frase-3"
+      ],
+      "kanji": [
+        "場"
+      ],
+      "montar": [
+        {
+          "id": "n3-07-baai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Em caso de incêndio, use a escada.",
+          "blocos": [
+            "かじ",
+            "の",
+            "ばあい",
+            "は",
+            "かいだん",
+            "を",
+            "つかって",
+            "ください"
+          ],
+          "extras": [
+            "みず",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-07-baai-1-l1",
+          "nivel": "N3",
+          "texto": "ちこくする ばあいは、かならず れんらくして ください。",
+          "furigana": "ちこくする ばあいは、かならず れんらくして ください。",
+          "perguntas": [
+            {
+              "pergunta": "O que fazer se for se atrasar?",
+              "resposta": "avisar sempre",
+              "opcoes": [
+                "avisar sempre",
+                "não fazer nada"
+              ]
+            },
+            {
+              "pergunta": "A frase fala sobre o quê?",
+              "resposta": "sobre atraso",
+              "opcoes": [
+                "sobre atraso",
+                "sobre férias"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-07-baai-2",
+      "titulo": "Avisos",
+      "vocab": [
+        "n307-renraku",
+        "n307-kiwotsukeru",
+        "n307-kiken",
+        "n307-anzen"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-07-baai-3",
+      "titulo": "Instruções",
+      "vocab": [
+        "n307-mamoru",
+        "n307-shitagau",
+        "n307-ochitsuku",
+        "n307-tasukeru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n307-baai",
+      "kana": "ばあい",
+      "romaji": "baai",
+      "pt": "caso / situação",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "n307-jou",
+      "kanji": "場",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "lugar",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "ば"
+      ]
+    },
+    {
+      "id": "n307-jishin",
+      "kana": "じしん",
+      "romaji": "jishin",
+      "pt": "terremoto",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "n307-hinan",
+      "kana": "ひなん",
+      "romaji": "hinan",
+      "pt": "evacuação",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "n307-renraku",
+      "kana": "れんらく",
+      "romaji": "renraku",
+      "pt": "aviso / contato",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "📞"
+    },
+    {
+      "id": "n307-kiwotsukeru",
+      "kana": "きをつける",
+      "romaji": "kiwotsukeru",
+      "pt": "tomar cuidado",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n307-kiken",
+      "kana": "きけん",
+      "romaji": "kiken",
+      "pt": "perigo",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "☢️"
+    },
+    {
+      "id": "n307-anzen",
+      "kana": "あんぜん",
+      "romaji": "anzen",
+      "pt": "segurança",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "🦺"
+    },
+    {
+      "id": "n307-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "proteger / cumprir",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n307-shitagau",
+      "kana": "したがう",
+      "romaji": "shitagau",
+      "pt": "seguir / obedecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n307-ochitsuku",
+      "kana": "おちつく",
+      "romaji": "ochitsuku",
+      "pt": "manter a calma",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "n307-tasukeru",
+      "kana": "たすける",
+      "romaji": "tasukeru",
+      "pt": "ajudar",
+      "nivel": "N3",
+      "tags": [
+        "n3-07-baai"
+      ],
+      "emoji": "🤝"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n307-frase-1",
+      "template": "道が 分からない{0}は、駅で 聞いて ください。",
+      "furigana": "道（みち）が 分（わ）からない{0}は、駅（えき）で 聞（き）いて ください。",
+      "resposta": "ばあい",
+      "opcoes": [
+        "ばあい",
+        "つもり",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Se não souber o caminho, pergunte na estação.",
+      "nivel": "N3",
+      "usa": [
+        "n307-baai"
+      ]
+    },
+    {
+      "id": "n307-frase-2",
+      "template": "お金が 足りない{0}は、カードを 使います。",
+      "furigana": "お金（かね）が 足（た）りない{0}は、カードを 使（つか）います。",
+      "resposta": "ばあい",
+      "opcoes": [
+        "ところ",
+        "から",
+        "ばあい"
+      ],
+      "leituras": {},
+      "pt": "Caso falte dinheiro, uso o cartão.",
+      "nivel": "N3",
+      "usa": [
+        "n307-baai"
+      ]
+    },
+    {
+      "id": "n307-frase-3",
+      "template": "雨の{0}は、試合は 中止です。",
+      "furigana": "雨（あめ）の{0}は、試合（しあい）は 中止（ちゅうし）です。",
+      "resposta": "ばあい",
+      "opcoes": [
+        "ばあい",
+        "ために",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Em caso de chuva, o jogo é cancelado.",
+      "nivel": "N3",
+      "usa": [
+        "n307-baai"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você aprende o que fazer em cada situação na cidade.",
+  "gramatica": {
+    "titulo": "No caso de… (場合)",
+    "explicacao_pt": "〜場合（ばあい）apresenta uma situação e o que fazer nela: 地震（じしん）の場合（ばあい）は、エレベーターを使（つか）わないでください (\"em caso de terremoto, não use o elevador\").",
+    "exemplos": [
+      "n307-frase-1",
+      "n307-frase-2",
+      "n307-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

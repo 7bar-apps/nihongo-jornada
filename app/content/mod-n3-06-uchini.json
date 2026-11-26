@@ -1,0 +1,284 @@
+{
+  "id": "n3-06-uchini",
+  "licoes": [
+    {
+      "id": "n3-06-uchini-1",
+      "titulo": "Momento",
+      "vocab": [
+        "n306-uchini",
+        "n306-aida",
+        "n306-hayameni",
+        "n306-kikai"
+      ],
+      "frases": [
+        "n306-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-06-uchini-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Vamos sair antes que chova.",
+          "blocos": [
+            "あめ",
+            "が",
+            "ふらない",
+            "うちに",
+            "でかけましょう"
+          ],
+          "extras": [
+            "はれた",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-06-uchini-1-l1",
+          "nivel": "N3",
+          "texto": "わかい うちに いろいろな ことに ちょうせんしたいです。",
+          "furigana": "わかい うちに いろいろな ことに ちょうせんしたいです。",
+          "perguntas": [
+            {
+              "pergunta": "Quando a pessoa quer encarar desafios?",
+              "resposta": "enquanto é jovem",
+              "opcoes": [
+                "enquanto é jovem",
+                "quando ficar velha"
+              ]
+            },
+            {
+              "pergunta": "O que ela quer fazer?",
+              "resposta": "várias coisas",
+              "opcoes": [
+                "várias coisas",
+                "uma coisa só"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-06-uchini-2",
+      "titulo": "Aproveitar",
+      "vocab": [
+        "n306-wakai",
+        "n306-genki",
+        "n306-chousen",
+        "n306-iroiro"
+      ],
+      "frases": [
+        "n306-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-06-uchini-3",
+      "titulo": "Antes que",
+      "vocab": [
+        "n306-kawaru",
+        "n306-wasureru",
+        "n306-sameru",
+        "n306-isogu"
+      ],
+      "frases": [
+        "n306-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n306-uchini",
+      "kana": "うちに",
+      "romaji": "uchini",
+      "pt": "enquanto",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "n306-aida",
+      "kana": "あいだ",
+      "romaji": "aida",
+      "pt": "durante / intervalo",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n306-hayameni",
+      "kana": "はやめに",
+      "romaji": "hayameni",
+      "pt": "com antecedência",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "n306-kikai",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "oportunidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🍀"
+    },
+    {
+      "id": "n306-wakai",
+      "kana": "わかい",
+      "romaji": "wakai",
+      "pt": "jovem",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "n306-genki",
+      "kana": "げんき",
+      "romaji": "genki",
+      "pt": "disposto / saudável",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "😃"
+    },
+    {
+      "id": "n306-chousen",
+      "kana": "ちょうせん",
+      "romaji": "chousen",
+      "pt": "desafio",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n306-iroiro",
+      "kana": "いろいろ",
+      "romaji": "iroiro",
+      "pt": "vários",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "n306-kawaru",
+      "kana": "かわる",
+      "romaji": "kawaru",
+      "pt": "mudar",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n306-wasureru",
+      "kana": "わすれる",
+      "romaji": "wasureru",
+      "pt": "esquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "n306-sameru",
+      "kana": "さめる",
+      "romaji": "sameru",
+      "pt": "esfriar",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "❄️"
+    },
+    {
+      "id": "n306-isogu",
+      "kana": "いそぐ",
+      "romaji": "isogu",
+      "pt": "ter pressa",
+      "nivel": "N3",
+      "tags": [
+        "n3-06-uchini"
+      ],
+      "emoji": "🏃"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n306-frase-1",
+      "template": "子どもが 寝ている{0}に、仕事を します。",
+      "furigana": "子（こ）どもが 寝（ね）ている{0}に、仕事（しごと）を します。",
+      "resposta": "うち",
+      "opcoes": [
+        "うち",
+        "まえ",
+        "あと"
+      ],
+      "leituras": {},
+      "pt": "Enquanto a criança dorme, eu trabalho.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n306-frase-2",
+      "template": "忘れない{0}に、メモを します。",
+      "furigana": "忘（わす）れない{0}に、メモを します。",
+      "resposta": "うち",
+      "opcoes": [
+        "ころ",
+        "あと",
+        "うち"
+      ],
+      "leituras": {},
+      "pt": "Antes de esquecer, faço uma anotação.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n306-frase-3",
+      "template": "温かい{0}に 食べましょう。",
+      "furigana": "温（あたた）かい{0}に 食（た）べましょう。",
+      "resposta": "うち",
+      "opcoes": [
+        "うち",
+        "あいだ",
+        "ころ"
+      ],
+      "leituras": {},
+      "pt": "Vamos comer enquanto está quente.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você aproveita o momento certo antes que as coisas mudem.",
+  "gramatica": {
+    "titulo": "Enquanto / antes que… (うちに)",
+    "explicacao_pt": "〜うちに marca o tempo em que ainda vale a pena agir: 熱（あつ）いうちに食（た）べてください (\"coma enquanto está quente\"). Com 〜ないうちに: 雨（あめ）が降（ふ）らないうちに帰（かえ）ります (\"volto antes que chova\").",
+    "exemplos": [
+      "n306-frase-1",
+      "n306-frase-2",
+      "n306-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}
