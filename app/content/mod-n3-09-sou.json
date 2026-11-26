@@ -1,0 +1,283 @@
+{
+  "id": "n3-09-sou",
+  "licoes": [
+    {
+      "id": "n3-09-sou-1",
+      "titulo": "No céu",
+      "vocab": [
+        "n309-ame",
+        "n309-furu",
+        "n309-sora",
+        "n309-kumori"
+      ],
+      "frases": [
+        "n309-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-09-sou-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Parece que vai cair agora.",
+          "blocos": [
+            "いまにも",
+            "ふり",
+            "そう",
+            "です"
+          ],
+          "extras": [
+            "きのう",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-09-sou-1-l1",
+          "nivel": "N3",
+          "texto": "そらが くらくなって、いまにも あめが ふりそうです。",
+          "furigana": "そらが くらくなって、いまにも あめが ふりそうです。",
+          "perguntas": [
+            {
+              "pergunta": "O que parece que vai acontecer?",
+              "resposta": "vai chover",
+              "opcoes": [
+                "vai chover",
+                "vai fazer sol"
+              ]
+            },
+            {
+              "pergunta": "Como está o céu?",
+              "resposta": "escurecendo",
+              "opcoes": [
+                "escurecendo",
+                "claro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-09-sou-2",
+      "titulo": "Na mesa",
+      "vocab": [
+        "n309-oishii",
+        "n309-amai",
+        "n309-karai",
+        "n309-taberu"
+      ],
+      "frases": [
+        "n309-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-09-sou-3",
+      "titulo": "Sensações",
+      "vocab": [
+        "n309-tsukareru",
+        "n309-tanoshii",
+        "n309-samui",
+        "n309-taoreru"
+      ],
+      "frases": [
+        "n309-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n309-ame",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🌧️"
+    },
+    {
+      "id": "n309-furu",
+      "kana": "ふる",
+      "romaji": "furu",
+      "pt": "cair (chuva)",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "☔"
+    },
+    {
+      "id": "n309-sora",
+      "kana": "そら",
+      "romaji": "sora",
+      "pt": "céu",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🌤️"
+    },
+    {
+      "id": "n309-kumori",
+      "kana": "くもり",
+      "romaji": "kumori",
+      "pt": "nublado",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "n309-oishii",
+      "kana": "おいしい",
+      "romaji": "oishii",
+      "pt": "gostoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "😋"
+    },
+    {
+      "id": "n309-amai",
+      "kana": "あまい",
+      "romaji": "amai",
+      "pt": "doce",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "n309-karai",
+      "kana": "からい",
+      "romaji": "karai",
+      "pt": "picante",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "n309-taberu",
+      "kana": "たべる",
+      "romaji": "taberu",
+      "pt": "comer",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🍴"
+    },
+    {
+      "id": "n309-tsukareru",
+      "kana": "つかれる",
+      "romaji": "tsukareru",
+      "pt": "cansar",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "n309-tanoshii",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "n309-samui",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "n309-taoreru",
+      "kana": "たおれる",
+      "romaji": "taoreru",
+      "pt": "desabar",
+      "nivel": "N3",
+      "tags": [
+        "n3-09-sou"
+      ],
+      "emoji": "⬇️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n309-frase-1",
+      "template": "この ケーキは とても おいし{0}です。",
+      "furigana": "この ケーキは とても おいし{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "そう",
+        "みたい",
+        "らしい"
+      ],
+      "leituras": {},
+      "pt": "Este bolo parece muito gostoso.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n309-frase-2",
+      "template": "かれは つかれて、今にも たおれ{0}です。",
+      "furigana": "かれは つかれて、今（いま）にも たおれ{0}です。",
+      "resposta": "そう",
+      "opcoes": [
+        "そう",
+        "ため",
+        "らしい"
+      ],
+      "leituras": {},
+      "pt": "Ele parece que vai desabar de cansaço.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n309-frase-3",
+      "template": "子どもが うれし{0}に わらっています。",
+      "furigana": "子（こ）どもが うれし{0}に わらっています。",
+      "resposta": "そう",
+      "opcoes": [
+        "らしく",
+        "そう",
+        "みたい"
+      ],
+      "leituras": {},
+      "pt": "A criança ri parecendo feliz.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você olha o céu e a comida e adivinha o que vem.",
+  "gramatica": {
+    "titulo": "Parece que… (そう)",
+    "explicacao_pt": "A forma 〜そう (tirando a última parte do adjetivo, ou do verbo na forma ます) mostra o que você deduz vendo: 雨（あめ）が降（ふ）りそうです (\"parece que vai chover\"); おいしそうです (\"parece gostoso\").",
+    "exemplos": [
+      "n309-frase-1",
+      "n309-frase-2",
+      "n309-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

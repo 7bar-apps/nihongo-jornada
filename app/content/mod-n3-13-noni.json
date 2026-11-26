@@ -1,0 +1,286 @@
+{
+  "id": "n3-13-noni",
+  "licoes": [
+    {
+      "id": "n3-13-noni-1",
+      "titulo": "Contrastes",
+      "vocab": [
+        "n313-noni",
+        "n313-keredo",
+        "n313-zannen",
+        "n313-bikkuri"
+      ],
+      "frases": [
+        "n313-frase-1",
+        "n313-frase-2",
+        "n313-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-13-noni-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Apesar de ser domingo, trabalho.",
+          "blocos": [
+            "にちようび",
+            "なのに",
+            "はたらきます"
+          ],
+          "extras": [
+            "あした",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-13-noni-1-l1",
+          "nivel": "N3",
+          "texto": "たくさん べんきょうした のに、テストは だめでした。",
+          "furigana": "たくさん べんきょうした のに、テストは だめでした。",
+          "perguntas": [
+            {
+              "pergunta": "Como foi a prova?",
+              "resposta": "foi mal",
+              "opcoes": [
+                "foi mal",
+                "foi bem"
+              ]
+            },
+            {
+              "pergunta": "A pessoa estudou?",
+              "resposta": "sim, bastante",
+              "opcoes": [
+                "sim, bastante",
+                "quase nada"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-13-noni-2",
+      "titulo": "Tempo",
+      "vocab": [
+        "n313-hare",
+        "n313-samui",
+        "n313-atsui",
+        "n313-kisetsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-13-noni-3",
+      "titulo": "Sentimentos",
+      "vocab": [
+        "n313-okoru",
+        "n313-naku",
+        "n313-warau",
+        "n313-gakkari"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n313-noni",
+      "kana": "のに",
+      "romaji": "noni",
+      "pt": "embora",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "n313-keredo",
+      "kana": "けれど",
+      "romaji": "keredo",
+      "pt": "mas",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "n313-zannen",
+      "kana": "ざんねん",
+      "romaji": "zannen",
+      "pt": "que pena",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "😞"
+    },
+    {
+      "id": "n313-bikkuri",
+      "kana": "びっくり",
+      "romaji": "bikkuri",
+      "pt": "surpresa",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "😲"
+    },
+    {
+      "id": "n313-hare",
+      "kana": "はれ",
+      "romaji": "hare",
+      "pt": "tempo bom",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "n313-samui",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "n313-atsui",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n313-kisetsu",
+      "kana": "きせつ",
+      "romaji": "kisetsu",
+      "pt": "estação do ano",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "🍂"
+    },
+    {
+      "id": "n313-okoru",
+      "kana": "おこる",
+      "romaji": "okoru",
+      "pt": "zangar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "n313-naku",
+      "kana": "なく",
+      "romaji": "naku",
+      "pt": "chorar",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "n313-warau",
+      "kana": "わらう",
+      "romaji": "warau",
+      "pt": "rir",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "😂"
+    },
+    {
+      "id": "n313-gakkari",
+      "kana": "がっかり",
+      "romaji": "gakkari",
+      "pt": "decepção",
+      "nivel": "N3",
+      "tags": [
+        "n3-13-noni"
+      ],
+      "emoji": "💧"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n313-frase-1",
+      "template": "もう 春な{0}、まだ とても さむいです。",
+      "furigana": "もう 春（はる）な{0}、まだ とても さむいです。",
+      "resposta": "のに",
+      "opcoes": [
+        "のに",
+        "ので",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Apesar de já ser primavera, ainda faz muito frio.",
+      "nivel": "N3",
+      "usa": [
+        "n313-noni"
+      ]
+    },
+    {
+      "id": "n313-frase-2",
+      "template": "約束した{0}、かれは 来なかった。",
+      "furigana": "約束（やくそく）した{0}、かれは 来（こ）なかった。",
+      "resposta": "のに",
+      "opcoes": [
+        "から",
+        "ため",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Embora tenha prometido, ele não veio.",
+      "nivel": "N3",
+      "usa": [
+        "n313-noni"
+      ]
+    },
+    {
+      "id": "n313-frase-3",
+      "template": "この 店は 高い{0}、あまり おいしくない。",
+      "furigana": "この 店（みせ）は 高（たか）い{0}、あまり おいしくない。",
+      "resposta": "のに",
+      "opcoes": [
+        "のに",
+        "ので",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Apesar de caro, este lugar não é muito gostoso.",
+      "nivel": "N3",
+      "usa": [
+        "n313-noni"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você comenta as pequenas surpresas do dia na cidade.",
+  "gramatica": {
+    "titulo": "Embora / apesar de… (のに)",
+    "explicacao_pt": "〜のに liga dois fatos que contrastam, com surpresa ou queixa: 薬（くすり）を飲（の）んだのに、治（なお）らない (\"tomei remédio, mas não melhoro\").",
+    "exemplos": [
+      "n313-frase-1",
+      "n313-frase-2",
+      "n313-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

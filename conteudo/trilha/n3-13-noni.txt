@@ -1,0 +1,36 @@
+id: n3-13-noni
+titulo: Embora (のに)
+tema: のに — contraste
+cenario: cidade
+prefixo: n313
+nivel: N3
+gramatica: Embora / apesar de… (のに) | 〜のに liga dois fatos que contrastam, com surpresa ou queixa: 薬（くすり）を飲（の）んだのに、治（なお）らない ("tomei remédio, mas não melhoro").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você comenta as pequenas surpresas do dia na cidade.
+
+## Contrastes
+のに|のに|embora|🔀
+けれど|けれど|mas|↩️
+ざんねん|ざんねん|que pena|😞
+びっくり|びっくり|surpresa|😲
+montar: pt-jp | Apesar de ser domingo, trabalho. | にちようび/なのに/はたらきます | あした/でした
+leitura: たくさん べんきょうした のに、テストは だめでした。 | たくさん べんきょうした のに、テストは だめでした。
+q: Como foi a prova? | foi mal | foi mal/foi bem
+q: A pessoa estudou? | sim, bastante | sim, bastante/quase nada
+
+## Tempo
+はれ|はれ|tempo bom|☀️
+さむい|さむい|frio|🥶
+あつい|あつい|quente|🔥
+きせつ|きせつ|estação do ano|🍂
+
+## Sentimentos
+おこる|おこる|zangar-se|😠
+なく|なく|chorar|😢
+わらう|わらう|rir|😂
+がっかり|がっかり|decepção|💧
+
+## frases
+もう 春（はる）な{0}、まだ とても さむいです。|のに|Apesar de já ser primavera, ainda faz muito frio.|から,ので
+約束（やくそく）した{0}、かれは 来（こ）なかった。|のに|Embora tenha prometido, ele não veio.|から,ため
+この 店（みせ）は 高（たか）い{0}、あまり おいしくない。|のに|Apesar de caro, este lugar não é muito gostoso.|ので,から

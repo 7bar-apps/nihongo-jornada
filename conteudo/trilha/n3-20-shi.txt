@@ -1,0 +1,36 @@
+id: n3-20-shi
+titulo: E ainda (し)
+tema: し — listar motivos
+cenario: cidade
+prefixo: n320
+nivel: N3
+gramatica: E ainda / além de… (し) | 〜し junta razões ou qualidades: この店（みせ）は安（やす）いし、おいしい ("esta loja é barata e ainda gostosa"). Dá a entender que há mais motivos.
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você dá vários motivos para gostar das coisas da cidade.
+
+## Motivos
+し|し|e ainda|➕
+やすい|やすい|barato|💴
+べんり|べんり|prático|👍
+ちかい|ちかい|perto|📍
+montar: pt-jp | É barato e ainda gostoso. | やすい/し/おいしい/です | たかい/でした
+leitura: この アパートは えきに ちかいし、きれいだし、やすいです。 | この アパートは えきに ちかいし、きれいだし、やすいです。
+q: Como é o apartamento? | perto, bonito e barato | perto, bonito e barato/longe e caro
+q: Quantos motivos são dados? | três | três/um
+
+## Qualidades
+きれい|きれい|bonito|🌸
+しずか|しずか|quieto|🤫
+ひろい|ひろい|espaçoso|📐
+あかるい|あかるい|claro / iluminado|💡
+
+## Decisões
+きめる|きめる|decidir|✔️
+えらぶ|えらぶ|escolher|🤔
+すすめる|すすめる|recomendar|📣
+きにいる|きにいる|gostar de|❤️
+
+## frases
+きょうは あめだ{0}、さむいから、家（いえ）に います。|し|Hoje chove e ainda está frio, então fico em casa.|のに,ため
+あの 先生（せんせい）は やさしい{0}、せつめいも 上手（じょうず）です。|し|Aquele professor é gentil e ainda explica bem.|のに,から
+お金（かね）も ない{0}、時間（じかん）も ないです。|し|Não tenho dinheiro nem tempo.|ので,ところ

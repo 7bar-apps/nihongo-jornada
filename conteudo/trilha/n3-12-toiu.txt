@@ -1,0 +1,36 @@
+id: n3-12-toiu
+titulo: Chamado / que (という)
+tema: という — nome e citação
+cenario: cidade
+prefixo: n312
+nivel: N3
+gramatica: Chamado… / o fato de… (という) | 〜という apresenta um nome ou o conteúdo: 「さくら」というカフェ ("um café chamado Sakura"); 彼（かれ）が来（く）るということ ("o fato de que ele vem").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você apresenta lugares e notícias da cidade pelo nome.
+
+## Nomes
+なまえ|なまえ|nome|📛
+という|という|chamado / que|🏷️
+みせ|みせ|loja|🏪
+ばしょ|ばしょ|lugar|📍
+montar: pt-jp | Há um café chamado Sakura. | さくら/という/カフェ/が/あります | きのう/でした
+leitura: えきの ちかくに 「ひまわり」という 本屋（ほんや）が あります。 | えきの ちかくに 「ひまわり」という 本屋（ほんや）が あります。
+q: Como se chama a livraria? | Himawari | Himawari/Sakura
+q: Onde ela fica? | perto da estação | perto da estação/no parque
+
+## Conteúdo
+うわさ|うわさ|boato|🗣️
+しらせ|しらせ|aviso / notícia|📨
+いみ|いみ|significado|📖
+ことば|ことば|palavra|💬
+
+## Reações
+おどろく|おどろく|surpreender-se|😮
+しる|しる|saber|🧠
+きく|きく|ouvir|👂
+つたえる|つたえる|transmitir|📣
+
+## frases
+田中（たなか）さんが やめる{0}うわさを ききました。|という|Ouvi o boato de que o Tanaka vai sair.|について,のため
+これは 「さくら」{0}花（はな）です。|という|Esta é uma flor chamada "sakura".|について,みたい
+日本語（にほんご）が むずかしい{0}ことは ありません。|という|Não é verdade que o japonês seja difícil.|ために,らしい

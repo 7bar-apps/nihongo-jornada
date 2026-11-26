@@ -1,0 +1,36 @@
+id: n3-11-nitsuite
+titulo: Sobre (について)
+tema: について — assunto
+cenario: cidade
+prefixo: n311
+nivel: N3
+gramatica: Sobre… (について) | 〜について marca o assunto: 日本（にほん）の文化（ぶんか）について話（はな）します ("vou falar sobre a cultura do Japão"). Equivale a "a respeito de".
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você conversa sobre vários assuntos da cidade.
+
+## Assuntos
+ぶんか|ぶんか|cultura|🎎
+れきし|れきし|história|📜
+について|について|sobre|💬
+はなす|はなす|falar|🗣️
+montar: pt-jp | Vou falar sobre o Japão. | にほん/について/はなします | あした/でした
+leitura: せんせいは 日本の れきしに ついて くわしく せつめいしました。 | せんせいは 日本の れきしに ついて くわしく せつめいしました。
+q: Sobre o que o professor falou? | sobre a história do Japão | sobre a história do Japão/sobre a comida
+q: Como ele explicou? | em detalhe | em detalhe/rápido
+
+## Pesquisa
+しらべる|しらべる|pesquisar|🔎
+しつもん|しつもん|pergunta|❓
+こたえる|こたえる|responder|💡
+いけん|いけん|opinião|🧠
+
+## Comunicar
+せつめい|せつめい|explicação|📖
+はっぴょう|はっぴょう|apresentação|📊
+きく|きく|ouvir / perguntar|👂
+つたえる|つたえる|transmitir|📨
+
+## frases
+環境（かんきょう）もんだい{0}、みんなで 考（かんが）えましょう。|について|Vamos pensar juntos sobre os problemas ambientais.|のために,として
+この 本（ほん）は 日本（にほん）の 食（た）べ物（もの）{0}です。|について|Este livro é sobre a comida do Japão.|によると,のため
+あなたの ゆめ{0}、教（おし）えてください。|について|Me conte sobre o seu sonho.|のために,という
