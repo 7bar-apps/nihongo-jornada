@@ -52,6 +52,10 @@ export function mountSession(container, { stopId }, deps) {
     return f && f.template ? aplicarEscrita({ frases: [f] }, brutos.permitidos).frases[0] : f;
   };
   const pool = [...itens.novos, ...itens.revisao];
+  // Fallback de distratores (todo o módulo + kana), para o ensino sempre ter 4
+  // alternativas mesmo quando a parada tem poucos itens novos.
+  const fallbackEnsino = ehTreino ? pool
+    : [...((content.modulo(stop.moduloId) || {}).vocab || []), ...content.kana];
   const byId = content.byId;
   const romajiOn = deps.ctx.progress.settings.romaji;
   const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
@@ -128,7 +132,7 @@ export function mountSession(container, { stopId }, deps) {
     const frente = kana ? it.char : it.kanji || it.kana;
     const som = kana ? it.char : it.kana;
     const correta = kana ? it.romaji : it.pt;
-    const opcoes = teachOptions(it, pool);
+    const opcoes = teachOptions(it, pool, undefined, fallbackEnsino);
 
     container.innerHTML = `
       ${cabecalho()}
@@ -416,6 +420,12 @@ export function mountSession(container, { stopId }, deps) {
       const b = document.createElement('button');
       b.className = 'opcao';
       preencherOpcao(b, op, tipoOpcao, d.lado);
+      // Ouvir a alternativa em japonês ao passar o mouse / focar.
+      if (/[぀-ヿ一-鿿]/.test(op)) {
+        const ouvir = () => { if (!grade.dataset.respondido) falarJa(op); };
+        b.addEventListener('mouseenter', ouvir);
+        b.addEventListener('focus', ouvir);
+      }
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
         grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
@@ -515,6 +525,7 @@ export function mountSession(container, { stopId }, deps) {
       b.textContent = txt;
       b.addEventListener('click', () => {
         if (resposta.dataset.respondido) return;
+        if (/[぀-ヿ一-鿿]/.test(txt)) falarJa(txt); // ouve a parte da frase ao tocar
         (b.parentElement === banco ? resposta : banco).appendChild(b);
         verificar.disabled = resposta.children.length === 0;
       });
