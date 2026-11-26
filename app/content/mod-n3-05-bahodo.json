@@ -1,0 +1,287 @@
+{
+  "id": "n3-05-bahodo",
+  "licoes": [
+    {
+      "id": "n3-05-bahodo-1",
+      "titulo": "Esforço",
+      "vocab": [
+        "n305-renshuu",
+        "n305-ganbaru",
+        "n305-jouzu",
+        "n305-hodo"
+      ],
+      "frases": [
+        "n305-frase-1",
+        "n305-frase-2",
+        "n305-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-05-bahodo-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Quanto mais eu estudo, mais entendo.",
+          "blocos": [
+            "べんきょう",
+            "すれば",
+            "するほど",
+            "わかります"
+          ],
+          "extras": [
+            "たべれば",
+            "ません"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-05-bahodo-1-l1",
+          "nivel": "N3",
+          "texto": "にほんごは はなせば はなすほど じょうずに なります。",
+          "furigana": "にほんごは はなせば はなすほど じょうずに なります。",
+          "perguntas": [
+            {
+              "pergunta": "O que melhora ao falar mais?",
+              "resposta": "o japonês",
+              "opcoes": [
+                "o japonês",
+                "a leitura"
+              ]
+            },
+            {
+              "pergunta": "Qual é a ideia da frase?",
+              "resposta": "quanto mais pratica, melhor",
+              "opcoes": [
+                "quanto mais pratica, melhor",
+                "quanto menos pratica, melhor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-05-bahodo-2",
+      "titulo": "Estudo",
+      "vocab": [
+        "n305-benkyou",
+        "n305-oboeru",
+        "n305-wakaru",
+        "n305-muzukashii"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-05-bahodo-3",
+      "titulo": "Resultados",
+      "vocab": [
+        "n305-kekka",
+        "n305-dandan",
+        "n305-motto",
+        "n305-tanoshii"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n305-renshuu",
+      "kana": "れんしゅう",
+      "romaji": "renshuu",
+      "pt": "treino",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "n305-ganbaru",
+      "kana": "がんばる",
+      "romaji": "ganbaru",
+      "pt": "esforçar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n305-jouzu",
+      "kana": "じょうず",
+      "romaji": "jouzu",
+      "pt": "habilidoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "n305-hodo",
+      "kana": "ほど",
+      "romaji": "hodo",
+      "pt": "grau / quanto",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "n305-benkyou",
+      "kana": "べんきょう",
+      "romaji": "benkyou",
+      "pt": "estudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "n305-oboeru",
+      "kana": "おぼえる",
+      "romaji": "oboeru",
+      "pt": "memorizar",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n305-wakaru",
+      "kana": "わかる",
+      "romaji": "wakaru",
+      "pt": "entender",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n305-muzukashii",
+      "kana": "むずかしい",
+      "romaji": "muzukashii",
+      "pt": "difícil",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "n305-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n305-dandan",
+      "kana": "だんだん",
+      "romaji": "dandan",
+      "pt": "aos poucos",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "🔼"
+    },
+    {
+      "id": "n305-motto",
+      "kana": "もっと",
+      "romaji": "motto",
+      "pt": "mais",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n305-tanoshii",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido",
+      "nivel": "N3",
+      "tags": [
+        "n3-05-bahodo"
+      ],
+      "emoji": "😄"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n305-frase-1",
+      "template": "本を 読めば 読む{0}、言葉を 覚えます。",
+      "furigana": "本（ほん）を 読（よ）めば 読（よ）む{0}、言葉（ことば）を 覚（おぼ）えます。",
+      "resposta": "ほど",
+      "opcoes": [
+        "ほど",
+        "だけ",
+        "まで"
+      ],
+      "leituras": {},
+      "pt": "Quanto mais livros você lê, mais palavras aprende.",
+      "nivel": "N3",
+      "usa": [
+        "n305-hodo"
+      ]
+    },
+    {
+      "id": "n305-frase-2",
+      "template": "考えれば 考える{0}、分からなくなります。",
+      "furigana": "考（かんが）えれば 考（かんが）える{0}、分（わ）からなくなります。",
+      "resposta": "ほど",
+      "opcoes": [
+        "ので",
+        "から",
+        "ほど"
+      ],
+      "leituras": {},
+      "pt": "Quanto mais penso, menos entendo.",
+      "nivel": "N3",
+      "usa": [
+        "n305-hodo"
+      ]
+    },
+    {
+      "id": "n305-frase-3",
+      "template": "安ければ 安い{0}、よく 売れます。",
+      "furigana": "安（やす）ければ 安（やす）い{0}、よく 売（う）れます。",
+      "resposta": "ほど",
+      "opcoes": [
+        "だけ",
+        "しか",
+        "ほど"
+      ],
+      "leituras": {},
+      "pt": "Quanto mais barato, mais vende.",
+      "nivel": "N3",
+      "usa": [
+        "n305-hodo"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você percebe que, quanto mais pratica, mais melhora.",
+  "gramatica": {
+    "titulo": "Quanto mais… mais… (ば〜ほど)",
+    "explicacao_pt": "〜ば〜ほど liga duas mudanças que crescem juntas: 練習（れんしゅう）すればするほど上手（じょうず）になります (\"quanto mais você treina, melhor fica\"). Repete o verbo na forma ば e depois na forma simples + ほど.",
+    "exemplos": [
+      "n305-frase-1",
+      "n305-frase-2",
+      "n305-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

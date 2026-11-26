@@ -477,6 +477,36 @@
       "arquivo": "mod-n3-04-youni.json",
       "cena": "Você percebe o quanto evoluiu desde que chegou à cidade.",
       "requer": "n3-03-rashii"
+    },
+    {
+      "id": "n3-05-bahodo",
+      "titulo": "Quanto mais",
+      "tema": "ば〜ほど — proporção",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-05-bahodo.json",
+      "cena": "Você percebe que, quanto mais pratica, mais melhora.",
+      "requer": "n3-04-youni"
+    },
+    {
+      "id": "n3-06-uchini",
+      "titulo": "Enquanto dá",
+      "tema": "うちに — antes que mude",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-06-uchini.json",
+      "cena": "Você aproveita o momento certo antes que as coisas mudem.",
+      "requer": "n3-05-bahodo"
+    },
+    {
+      "id": "n3-07-baai",
+      "titulo": "No caso de",
+      "tema": "場合 — situações",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-07-baai.json",
+      "cena": "Você aprende o que fazer em cada situação na cidade.",
+      "requer": "n3-06-uchini"
     }
   ]
 }

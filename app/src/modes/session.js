@@ -12,8 +12,8 @@ import { renderWrite } from '../ui/write-canvas.js';
 import { pedidoRecompensa, textoGanho } from '../engine/recompensa.js';
 import { aplicarEscrita } from '../engine/kanji-gate.js';
 import { textoRevelado } from '../ui/feedback.js';
-import { mascoteDaParada, fraseIncentivo } from '../engine/mascote.js';
-import { svgMascote } from '../ui/mascote-svg.js';
+import { fraseIncentivo } from '../engine/mascote.js';
+import { rostoFaixa } from '../ui/mascote-svg.js';
 import { mostrarDoacaoFim } from '../engine/doacao-fim.js';
 import { abrirLateral } from '../ui/laterais.js';
 
@@ -35,7 +35,6 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   if (!ehTreino) deps.ctx.ultimaParada = stop.id; // o mapa volta com o personagem aqui
-  const mascoteSessao = mascoteDaParada(stop.id); // o mesmo bichinho acompanha esta lição
   // Nível de domínio ANTES desta sessão: 0 = 1ª vez (fácil); sobe a cada conclusão.
   const nivelSessao = nivelDe(stopInfo(deps.ctx.progress, stop.id));
   const modulo = ehTreino ? { titulo: 'Treino dos erros' } : content.curriculo.modulos.find((m) => m.id === stop.moduloId);
@@ -99,8 +98,8 @@ export function mountSession(container, { stopId }, deps) {
     deps.ctx.save();
   };
   const topo = (sub) => `
-    <header class="topo">
-      <a class="voltar" href="#/">‹ Mapa</a>
+    <header class="topo topo-sessao">
+      <a class="voltar" href="#/" aria-label="Voltar ao mapa">‹</a>
       <p class="sub">${escapeHtml(tituloParada)}${sub ? ` · ${sub}` : ''}</p>
     </header>`;
 
@@ -132,7 +131,7 @@ export function mountSession(container, { stopId }, deps) {
     const opcoes = teachOptions(it, pool);
 
     container.innerHTML = `
-      ${topo(`Aprendendo ${iEnsino + 1} de ${aEnsinar.length}`)}
+      ${cabecalho()}
       <div class="ensino">
         <p class="ensino-rotulo">${kana ? 'Caractere novo' : 'Palavra nova'}</p>
         <button class="ensino-palavra${kana ? ' ensino-kana' : ''}" id="palavra" title="Ver a resposta">
@@ -213,10 +212,9 @@ export function mountSession(container, { stopId }, deps) {
   function cabecalho() {
     const pct = Math.round((index / desafios.length) * 100);
     return `
-      <header class="topo">
-        <a class="voltar" href="#/">‹ Mapa</a>
+      <header class="topo topo-sessao">
+        <a class="voltar" href="#/" aria-label="Voltar ao mapa">‹</a>
         <div class="barra barra-sessao"><div class="barra-fill" style="width:${pct}%"></div></div>
-        <p class="sub">${escapeHtml(tituloParada)} · ${index + 1} de ${desafios.length}</p>
       </header>`;
   }
 
@@ -387,7 +385,7 @@ export function mountSession(container, { stopId }, deps) {
     const bar = document.createElement('div');
     bar.className = `feedback-bar ${correct ? 'ok' : 'erro'}`;
     const frase = fraseIncentivo(correct ? 'acerto' : 'erro') || (correct ? 'Isso mesmo!' : 'Veja a resposta');
-    const mascoteSvg = svgMascote(mascoteSessao, correct ? 'comemorando' : 'pensativo', 'feedback-mascote');
+    const mascoteSvg = rostoFaixa(correct ? 'feliz' : 'triste', 'feedback-mascote');
     bar.innerHTML = `
       <div class="feedback-lado">
         ${mascoteSvg}
@@ -607,7 +605,7 @@ export function mountSession(container, { stopId }, deps) {
     const bomResultado = pct >= PASS_PCT;
     container.innerHTML = `
       <div class="fim">
-        ${svgMascote(mascoteSessao, bomResultado ? 'comemorando' : 'pensativo', 'fim-mascote')}
+        ${rostoFaixa(bomResultado ? 'feliz' : 'triste', 'fim-mascote')}
         <h1>${titulo}</h1>
         <p class="fim-frase">${fraseIncentivo(bomResultado ? 'fimBom' : 'fimFraco')}</p>
         <p class="fim-pct">${pct}%</p>

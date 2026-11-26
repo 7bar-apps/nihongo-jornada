@@ -50,3 +50,23 @@ export function svgMascote(id, expressao, cls = '') {
   const expr = EXPRESSOES.includes(expressao) ? expressao : 'feliz';
   return `<svg class="mascote${cls ? ' ' + cls : ''}" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${corpo()}${face(expr)}</svg>`;
 }
+
+// Mascote-samurai: rosto amarelo redondo com faixa (hachimaki), estilo da
+// referência. Estados feliz (faixa vermelha), triste (faixa cinza) e neutro
+// (faixa bege). Usado na barra de feedback e no resultado da lição.
+const FAIXA = {
+  feliz: { banda: '#D23B36', no: '#B22E2A', expr: 'feliz' },
+  triste: { banda: '#9AA0A6', no: '#7E848A', expr: 'triste' },
+  neutro: { banda: '#C8B89A', no: '#B0A184', expr: 'pensativo' },
+};
+
+export function rostoFaixa(estado = 'feliz', cls = '') {
+  const f = FAIXA[estado] || FAIXA.feliz;
+  return `<svg class="mascote${cls ? ' ' + cls : ''}" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <circle cx="50" cy="57" r="30" fill="#F7CE68"/>
+    <path d="M79 33 l18 -5 -5 9 8 5 -16 3 Z" fill="${f.no}"/>
+    <rect x="18" y="33" width="62" height="11" rx="5.5" fill="${f.banda}"/>
+    <circle cx="49" cy="38.5" r="3.4" fill="#fff"/>
+    ${face(f.expr)}
+  </svg>`;
+}
