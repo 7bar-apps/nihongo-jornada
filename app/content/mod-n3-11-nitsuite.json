@@ -1,0 +1,286 @@
+{
+  "id": "n3-11-nitsuite",
+  "licoes": [
+    {
+      "id": "n3-11-nitsuite-1",
+      "titulo": "Assuntos",
+      "vocab": [
+        "n311-bunka",
+        "n311-rekishi",
+        "n311-nitsuite",
+        "n311-hanasu"
+      ],
+      "frases": [
+        "n311-frase-1",
+        "n311-frase-2",
+        "n311-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-11-nitsuite-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Vou falar sobre o Japão.",
+          "blocos": [
+            "にほん",
+            "について",
+            "はなします"
+          ],
+          "extras": [
+            "あした",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-11-nitsuite-1-l1",
+          "nivel": "N3",
+          "texto": "せんせいは 日本の れきしに ついて くわしく せつめいしました。",
+          "furigana": "せんせいは 日本の れきしに ついて くわしく せつめいしました。",
+          "perguntas": [
+            {
+              "pergunta": "Sobre o que o professor falou?",
+              "resposta": "sobre a história do Japão",
+              "opcoes": [
+                "sobre a história do Japão",
+                "sobre a comida"
+              ]
+            },
+            {
+              "pergunta": "Como ele explicou?",
+              "resposta": "em detalhe",
+              "opcoes": [
+                "em detalhe",
+                "rápido"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-11-nitsuite-2",
+      "titulo": "Pesquisa",
+      "vocab": [
+        "n311-shiraberu",
+        "n311-shitsumon",
+        "n311-kotaeru",
+        "n311-iken"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-11-nitsuite-3",
+      "titulo": "Comunicar",
+      "vocab": [
+        "n311-setsumei",
+        "n311-happyou",
+        "n311-kiku",
+        "n311-tsutaeru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n311-bunka",
+      "kana": "ぶんか",
+      "romaji": "bunka",
+      "pt": "cultura",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "🎎"
+    },
+    {
+      "id": "n311-rekishi",
+      "kana": "れきし",
+      "romaji": "rekishi",
+      "pt": "história",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "📜"
+    },
+    {
+      "id": "n311-nitsuite",
+      "kana": "について",
+      "romaji": "nitsuite",
+      "pt": "sobre",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "n311-hanasu",
+      "kana": "はなす",
+      "romaji": "hanasu",
+      "pt": "falar",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n311-shiraberu",
+      "kana": "しらべる",
+      "romaji": "shiraberu",
+      "pt": "pesquisar",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n311-shitsumon",
+      "kana": "しつもん",
+      "romaji": "shitsumon",
+      "pt": "pergunta",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "n311-kotaeru",
+      "kana": "こたえる",
+      "romaji": "kotaeru",
+      "pt": "responder",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n311-iken",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n311-setsumei",
+      "kana": "せつめい",
+      "romaji": "setsumei",
+      "pt": "explicação",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "n311-happyou",
+      "kana": "はっぴょう",
+      "romaji": "happyou",
+      "pt": "apresentação",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "n311-kiku",
+      "kana": "きく",
+      "romaji": "kiku",
+      "pt": "ouvir / perguntar",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "n311-tsutaeru",
+      "kana": "つたえる",
+      "romaji": "tsutaeru",
+      "pt": "transmitir",
+      "nivel": "N3",
+      "tags": [
+        "n3-11-nitsuite"
+      ],
+      "emoji": "📨"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n311-frase-1",
+      "template": "環境もんだい{0}、みんなで 考えましょう。",
+      "furigana": "環境（かんきょう）もんだい{0}、みんなで 考（かんが）えましょう。",
+      "resposta": "について",
+      "opcoes": [
+        "について",
+        "のために",
+        "として"
+      ],
+      "leituras": {},
+      "pt": "Vamos pensar juntos sobre os problemas ambientais.",
+      "nivel": "N3",
+      "usa": [
+        "n311-nitsuite"
+      ]
+    },
+    {
+      "id": "n311-frase-2",
+      "template": "この 本は 日本の 食べ物{0}です。",
+      "furigana": "この 本（ほん）は 日本（にほん）の 食（た）べ物（もの）{0}です。",
+      "resposta": "について",
+      "opcoes": [
+        "のため",
+        "について",
+        "によると"
+      ],
+      "leituras": {},
+      "pt": "Este livro é sobre a comida do Japão.",
+      "nivel": "N3",
+      "usa": [
+        "n311-nitsuite"
+      ]
+    },
+    {
+      "id": "n311-frase-3",
+      "template": "あなたの ゆめ{0}、教えてください。",
+      "furigana": "あなたの ゆめ{0}、教（おし）えてください。",
+      "resposta": "について",
+      "opcoes": [
+        "のために",
+        "という",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Me conte sobre o seu sonho.",
+      "nivel": "N3",
+      "usa": [
+        "n311-nitsuite"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você conversa sobre vários assuntos da cidade.",
+  "gramatica": {
+    "titulo": "Sobre… (について)",
+    "explicacao_pt": "〜について marca o assunto: 日本（にほん）の文化（ぶんか）について話（はな）します (\"vou falar sobre a cultura do Japão\"). Equivale a \"a respeito de\".",
+    "exemplos": [
+      "n311-frase-1",
+      "n311-frase-2",
+      "n311-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

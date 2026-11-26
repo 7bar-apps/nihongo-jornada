@@ -1,0 +1,36 @@
+id: n3-17-tokoro
+titulo: Prestes a / recém (ところ)
+tema: ところ — momento da ação
+cenario: cidade
+prefixo: n317
+nivel: N3
+gramatica: Prestes a / bem na hora… (ところ) | 〜ところ marca o momento: 今（いま）から食（た）べるところ ("estou prestes a comer"); 食（た）べているところ ("estou comendo agora"); 食（た）べたところ ("acabei de comer").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você conta em que ponto de cada tarefa você está.
+
+## Momentos
+ところ|ところ|momento / ponto|⏱️
+いまから|いまから|a partir de agora|▶️
+ちょうど|ちょうど|exatamente|🎯
+さっき|さっき|há pouco|⏪
+montar: pt-jp | Eu estava prestes a sair. | いま/でかける/ところ/でした | きのう/です
+leitura: ちょうど いま、ばんごはんを たべている ところです。 | ちょうど いま、ばんごはんを たべている ところです。
+q: O que a pessoa está fazendo? | jantando agora | jantando agora/dormindo
+q: Quando? | exatamente agora | exatamente agora/amanhã
+
+## Fases
+はじめる|はじめる|começar|🚩
+おわる|おわる|terminar|🏁
+とちゅう|とちゅう|no meio|🔁
+じゅんび|じゅんび|preparação|🧰
+
+## Rotina
+おきる|おきる|acordar|⏰
+ねる|ねる|dormir|😴
+でかける|でかける|sair|🚶
+かえる|かえる|voltar|🔙
+
+## frases
+えきに ついた{0}で、電話（でんわ）が なりました。|ところ|Bem quando cheguei à estação, o telefone tocou.|はず,ため
+今（いま）、しゅくだいを やっている{0}です。|ところ|Estou fazendo a lição agora mesmo.|そう,まま
+これから 出（で）かける{0}だったのに、雨（あめ）が ふってきた。|ところ|Eu ia sair agora, mas começou a chover.|はず,まま

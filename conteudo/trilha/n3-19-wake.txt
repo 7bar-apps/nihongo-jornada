@@ -1,0 +1,36 @@
+id: n3-19-wake
+titulo: Por isso (わけ)
+tema: わけ — conclusão lógica
+cenario: cidade
+prefixo: n319
+nivel: N3
+gramatica: Então é por isso… (わけ) | 〜わけだ mostra uma conclusão natural: 10年（ねん）住（す）んだのか、日本語（にほんご）が上手（じょうず）なわけだ ("morou 10 anos, faz sentido que fale bem"). 〜わけがない = "não tem como".
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você junta as pistas e tira conclusões sobre a cidade.
+
+## Conclusões
+わけ|わけ|razão / motivo|🧩
+だから|だから|por isso|➡️
+なるほど|なるほど|faz sentido|💡
+つまり|つまり|ou seja|🔁
+montar: pt-jp | Então é por isso que faz frio. | さむい/わけ/です | あつい/ました
+leitura: まどが あいていた のか。どうりで へやが さむい わけです。 | まどが あいていた のか。どうりで へやが さむい わけです。
+q: Por que o quarto está frio? | a janela estava aberta | a janela estava aberta/a luz estava acesa
+q: O que a pessoa entendeu? | o motivo do frio | o motivo do frio/o motivo do calor
+
+## Lógica
+りゆう|りゆう|motivo|🔎
+けっか|けっか|resultado|📈
+げんいん|げんいん|causa|🌱
+あたりまえ|あたりまえ|óbvio|✅
+
+## Dúvidas
+ふしぎ|ふしぎ|misterioso|🌀
+なぜ|なぜ|por quê|❓
+もちろん|もちろん|claro|👍
+たしか|たしか|certo|✔️
+
+## frases
+毎日（まいにち）れんしゅうした。上手（じょうず）になった{0}だ。|わけ|Treinou todo dia. Faz sentido que tenha melhorado.|そう,ため
+そんな かんたんに できる{0}が ない。|わけ|Não tem como ser tão fácil assim.|はず,ところ
+かれが おこっている{0}が わからない。|わけ|Não entendo o motivo de ele estar bravo.|ところ,まま

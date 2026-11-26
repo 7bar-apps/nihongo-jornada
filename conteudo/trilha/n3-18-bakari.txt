@@ -1,0 +1,36 @@
+id: n3-18-bakari
+titulo: Só / recém (ばかり)
+tema: ばかり — apenas / acabou de
+cenario: cidade
+prefixo: n318
+nivel: N3
+gramatica: Só / acabou de… (ばかり) | 〜ばかり indica "só isso" (ゲームばかりしている, "só fica jogando") ou "recém" com 〜たばかり: 日本（にほん）に来（き）たばかり ("acabei de chegar ao Japão").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você fala do que anda fazendo demais e do que é novidade.
+
+## Só isso
+ばかり|ばかり|só / apenas|🔂
+ゲーム|ゲーム|jogo|🎮
+いつも|いつも|sempre|🔁
+また|また|de novo|↩️
+montar: pt-jp | Ele só fica jogando. | かれ/は/ゲーム/ばかり/しています | べんきょう/ました
+leitura: おとうとは テレビばかり みて、ぜんぜん べんきょうしません。 | おとうとは テレビばかり みて、ぜんぜん べんきょうしません。
+q: O que o irmão só faz? | assistir TV | assistir TV/estudar
+q: Ele estuda? | não, nada | não, nada/sim, muito
+
+## Novidade
+あたらしい|あたらしい|novo|✨
+はじめる|はじめる|começar|🚩
+なれる|なれる|acostumar-se|🔄
+まだ|まだ|ainda|⏳
+
+## Hábitos
+あまい|あまい|doce|🍬
+からだ|からだ|corpo|🧍
+うんどう|うんどう|exercício|🏃
+やすむ|やすむ|descansar|☕
+
+## frases
+この 町（まち）に ひっこして きた{0}です。|ばかり|Acabei de me mudar para esta cidade.|ところ,まま
+あまい もの{0}食（た）べると、からだに わるいです。|ばかり|Se você só come doce, faz mal à saúde.|だけで,しか
+さっき ごはんを 食（た）べた{0}なのに、もう おなかが すいた。|ばかり|Acabei de comer, mas já estou com fome.|ところ,ため

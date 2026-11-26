@@ -1,0 +1,36 @@
+id: n3-14-temo
+titulo: Mesmo que (ても)
+tema: ても — concessão
+cenario: cidade
+prefixo: n314
+nivel: N3
+gramatica: Mesmo que / ainda que… (ても) | 〜ても diz que o resultado não muda: 雨（あめ）が降（ふ）っても行（い）きます ("mesmo que chova, eu vou"). Com adjetivo: 高（たか）くても買（か）う ("mesmo caro, eu compro").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você mostra que não desiste, aconteça o que acontecer.
+
+## Firmeza
+ても|ても|mesmo que|💪
+あきらめる|あきらめる|desistir|🏳️
+つづける|つづける|continuar|➡️
+きっと|きっと|com certeza|🌟
+montar: pt-jp | Mesmo que chova, eu vou. | あめ/が/ふっ/ても/いきます | はれ/ました
+leitura: どんなに つかれても、まいにち にほんごを べんきょうします。 | どんなに つかれても、まいにち にほんごを べんきょうします。
+q: O que a pessoa faz todo dia? | estuda japonês | estuda japonês/descansa
+q: O cansaço a impede? | não | não/sim
+
+## Desafios
+むずかしい|むずかしい|difícil|😣
+たかい|たかい|caro / alto|💰
+とおい|とおい|longe|🛣️
+いそがしい|いそがしい|ocupado|📅
+
+## Decisão
+きめる|きめる|decidir|✔️
+やくそく|やくそく|promessa|🤝
+ゆめ|ゆめ|sonho|⭐
+しんじる|しんじる|acreditar|🙏
+
+## frases
+いくら 高（たか）く{0}、これが ほしいです。|ても|Por mais caro que seja, eu quero isto.|のに,から
+何度（なんど）しっぱいし{0}、あきらめません。|ても|Não importa quantas vezes eu falhe, não desisto.|のに,ため
+だれが 反対（はんたい）し{0}、わたしは やります。|ても|Mesmo que alguém seja contra, eu faço.|のに,ので

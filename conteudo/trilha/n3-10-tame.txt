@@ -1,0 +1,36 @@
+id: n3-10-tame
+titulo: Para / por causa (ため)
+tema: ため — objetivo e causa
+cenario: cidade
+prefixo: n310
+nivel: N3
+gramatica: Para / por causa de… (ため) | 〜ために indica objetivo (健康（けんこう）のために歩（ある）きます, "ando pela saúde") ou causa (雨（あめ）のために中止（ちゅうし）です, "cancelado por causa da chuva").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você explica por que faz cada coisa na cidade.
+
+## Objetivos
+けんこう|けんこう|saúde|💪
+ため|ため|para / por causa|🎯
+しょうらい|しょうらい|futuro|🔮
+ゆめ|ゆめ|sonho|💫
+montar: pt-jp | Estudo para o meu futuro. | しょうらい/の/ため/に/べんきょうします | きのう/でした
+leitura: けんこうの ために、まいあさ やさいジュースを のんでいます。 | けんこうの ために、まいあさ やさいジュースを のんでいます。
+q: Por que a pessoa bebe suco? | pela saúde | pela saúde/pelo trabalho
+q: Quando bebe? | toda manhã | toda manhã/toda noite
+
+## Causas
+りゆう|りゆう|motivo|🔎
+じこ|じこ|acidente|🚗
+おくれる|おくれる|atrasar|🐢
+ちゅうし|ちゅうし|cancelamento|🚫
+
+## Esforços
+がんばる|がんばる|esforçar-se|🔥
+ちょきん|ちょきん|poupança|🐖
+まもる|まもる|proteger|🛡️
+べんきょう|べんきょう|estudo|📚
+
+## frases
+家族（かぞく）の{0}に、いっしょうけんめい はたらきます。|ため|Trabalho com todas as forças pela família.|から,ので
+事故（じこ）の{0}、電車（でんしゃ）が おくれました。|ために|Por causa do acidente, o trem atrasou.|のに,けれど
+試験（しけん）に ごうかくする{0}に、毎日（まいにち）べんきょうします。|ため|Estudo todo dia para passar na prova.|から,ところ

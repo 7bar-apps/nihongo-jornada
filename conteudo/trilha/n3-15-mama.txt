@@ -1,0 +1,36 @@
+id: n3-15-mama
+titulo: Do jeito que está (まま)
+tema: まま — estado mantido
+cenario: cidade
+prefixo: n315
+nivel: N3
+gramatica: Do jeito que está… (まま) | 〜まま mostra que um estado continua sem mudar: 窓（まど）を開（あ）けたまま寝（ね）た ("dormi com a janela aberta"); そのままでいい ("pode deixar assim").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você nota as coisas que ficaram do mesmo jeito na cidade.
+
+## Estados
+まま|まま|do jeito que está|🧊
+そのまま|そのまま|assim mesmo|⏸️
+あける|あける|abrir|📂
+しめる|しめる|fechar|🚪
+montar: pt-jp | Dormi com a luz acesa. | でんき/を/つけた/まま/ねました | けして/でした
+leitura: くつを はいた まま、へやに 入（はい）らないで ください。 | くつを はいた まま、へやに 入（はい）らないで ください。
+q: O que não se deve fazer? | entrar de sapatos | entrar de sapatos/abrir a janela
+q: Onde? | no quarto | no quarto/na cozinha
+
+## Objetos
+まど|まど|janela|🖼️
+でんき|でんき|luz / eletricidade|💡
+くつ|くつ|sapato|👟
+かぎ|かぎ|chave|🔑
+
+## Ações
+つける|つける|ligar / acender|🔛
+けす|けす|apagar|🔇
+わすれる|わすれる|esquecer|🫥
+のこる|のこる|sobrar / ficar|📌
+
+## frases
+テレビを つけた{0}、ねて しまいました。|まま|Acabei dormindo com a TV ligada.|のに,ため
+立（た）った{0}で 食（た）べないで ください。|まま|Não coma em pé.|ので,から
+むかしの{0}の 町（まち）が すきです。|まま|Gosto da cidade do jeito antigo que era.|ように,という

@@ -47,3 +47,16 @@ n3-04-youni
 n3-05-bahodo
 n3-06-uchini
 n3-07-baai
+n3-08-mitai
+n3-09-sou
+n3-10-tame
+n3-11-nitsuite
+n3-12-toiu
+n3-13-noni
+n3-14-temo
+n3-15-mama
+n3-16-beki
+n3-17-tokoro
+n3-18-bakari
+n3-19-wake
+n3-20-shi

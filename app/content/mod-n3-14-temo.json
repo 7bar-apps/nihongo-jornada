@@ -1,0 +1,288 @@
+{
+  "id": "n3-14-temo",
+  "licoes": [
+    {
+      "id": "n3-14-temo-1",
+      "titulo": "Firmeza",
+      "vocab": [
+        "n314-temo",
+        "n314-akirameru",
+        "n314-tsuzukeru",
+        "n314-kitto"
+      ],
+      "frases": [
+        "n314-frase-1",
+        "n314-frase-2",
+        "n314-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-14-temo-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Mesmo que chova, eu vou.",
+          "blocos": [
+            "あめ",
+            "が",
+            "ふっ",
+            "ても",
+            "いきます"
+          ],
+          "extras": [
+            "はれ",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-14-temo-1-l1",
+          "nivel": "N3",
+          "texto": "どんなに つかれても、まいにち にほんごを べんきょうします。",
+          "furigana": "どんなに つかれても、まいにち にほんごを べんきょうします。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa faz todo dia?",
+              "resposta": "estuda japonês",
+              "opcoes": [
+                "estuda japonês",
+                "descansa"
+              ]
+            },
+            {
+              "pergunta": "O cansaço a impede?",
+              "resposta": "não",
+              "opcoes": [
+                "não",
+                "sim"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-14-temo-2",
+      "titulo": "Desafios",
+      "vocab": [
+        "n314-muzukashii",
+        "n314-takai",
+        "n314-tooi",
+        "n314-isogashii"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-14-temo-3",
+      "titulo": "Decisão",
+      "vocab": [
+        "n314-kimeru",
+        "n314-yakusoku",
+        "n314-yume",
+        "n314-shinjiru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n314-temo",
+      "kana": "ても",
+      "romaji": "temo",
+      "pt": "mesmo que",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n314-akirameru",
+      "kana": "あきらめる",
+      "romaji": "akirameru",
+      "pt": "desistir",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "🏳️"
+    },
+    {
+      "id": "n314-tsuzukeru",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n314-kitto",
+      "kana": "きっと",
+      "romaji": "kitto",
+      "pt": "com certeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n314-muzukashii",
+      "kana": "むずかしい",
+      "romaji": "muzukashii",
+      "pt": "difícil",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "n314-takai",
+      "kana": "たかい",
+      "romaji": "takai",
+      "pt": "caro / alto",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "n314-tooi",
+      "kana": "とおい",
+      "romaji": "tooi",
+      "pt": "longe",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "🛣️"
+    },
+    {
+      "id": "n314-isogashii",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n314-kimeru",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n314-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n314-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "n314-shinjiru",
+      "kana": "しんじる",
+      "romaji": "shinjiru",
+      "pt": "acreditar",
+      "nivel": "N3",
+      "tags": [
+        "n3-14-temo"
+      ],
+      "emoji": "🙏"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n314-frase-1",
+      "template": "いくら 高く{0}、これが ほしいです。",
+      "furigana": "いくら 高（たか）く{0}、これが ほしいです。",
+      "resposta": "ても",
+      "opcoes": [
+        "ても",
+        "から",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Por mais caro que seja, eu quero isto.",
+      "nivel": "N3",
+      "usa": [
+        "n314-temo"
+      ]
+    },
+    {
+      "id": "n314-frase-2",
+      "template": "何度しっぱいし{0}、あきらめません。",
+      "furigana": "何度（なんど）しっぱいし{0}、あきらめません。",
+      "resposta": "ても",
+      "opcoes": [
+        "ても",
+        "ため",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Não importa quantas vezes eu falhe, não desisto.",
+      "nivel": "N3",
+      "usa": [
+        "n314-temo"
+      ]
+    },
+    {
+      "id": "n314-frase-3",
+      "template": "だれが 反対し{0}、わたしは やります。",
+      "furigana": "だれが 反対（はんたい）し{0}、わたしは やります。",
+      "resposta": "ても",
+      "opcoes": [
+        "ので",
+        "のに",
+        "ても"
+      ],
+      "leituras": {},
+      "pt": "Mesmo que alguém seja contra, eu faço.",
+      "nivel": "N3",
+      "usa": [
+        "n314-temo"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você mostra que não desiste, aconteça o que acontecer.",
+  "gramatica": {
+    "titulo": "Mesmo que / ainda que… (ても)",
+    "explicacao_pt": "〜ても diz que o resultado não muda: 雨（あめ）が降（ふ）っても行（い）きます (\"mesmo que chova, eu vou\"). Com adjetivo: 高（たか）くても買（か）う (\"mesmo caro, eu compro\").",
+    "exemplos": [
+      "n314-frase-1",
+      "n314-frase-2",
+      "n314-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

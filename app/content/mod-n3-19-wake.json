@@ -1,0 +1,286 @@
+{
+  "id": "n3-19-wake",
+  "licoes": [
+    {
+      "id": "n3-19-wake-1",
+      "titulo": "Conclusões",
+      "vocab": [
+        "n319-wake",
+        "n319-dakara",
+        "n319-naruhodo",
+        "n319-tsumari"
+      ],
+      "frases": [
+        "n319-frase-1",
+        "n319-frase-2",
+        "n319-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-19-wake-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Então é por isso que faz frio.",
+          "blocos": [
+            "さむい",
+            "わけ",
+            "です"
+          ],
+          "extras": [
+            "あつい",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-19-wake-1-l1",
+          "nivel": "N3",
+          "texto": "まどが あいていた のか。どうりで へやが さむい わけです。",
+          "furigana": "まどが あいていた のか。どうりで へやが さむい わけです。",
+          "perguntas": [
+            {
+              "pergunta": "Por que o quarto está frio?",
+              "resposta": "a janela estava aberta",
+              "opcoes": [
+                "a janela estava aberta",
+                "a luz estava acesa"
+              ]
+            },
+            {
+              "pergunta": "O que a pessoa entendeu?",
+              "resposta": "o motivo do frio",
+              "opcoes": [
+                "o motivo do frio",
+                "o motivo do calor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-19-wake-2",
+      "titulo": "Lógica",
+      "vocab": [
+        "n319-riyuu",
+        "n319-kekka",
+        "n319-genin",
+        "n319-atarimae"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-19-wake-3",
+      "titulo": "Dúvidas",
+      "vocab": [
+        "n319-fushigi",
+        "n319-naze",
+        "n319-mochiron",
+        "n319-tashika"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n319-wake",
+      "kana": "わけ",
+      "romaji": "wake",
+      "pt": "razão / motivo",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "n319-dakara",
+      "kana": "だから",
+      "romaji": "dakara",
+      "pt": "por isso",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n319-naruhodo",
+      "kana": "なるほど",
+      "romaji": "naruhodo",
+      "pt": "faz sentido",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n319-tsumari",
+      "kana": "つまり",
+      "romaji": "tsumari",
+      "pt": "ou seja",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n319-riyuu",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n319-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n319-genin",
+      "kana": "げんいん",
+      "romaji": "genin",
+      "pt": "causa",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "id": "n319-atarimae",
+      "kana": "あたりまえ",
+      "romaji": "atarimae",
+      "pt": "óbvio",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n319-fushigi",
+      "kana": "ふしぎ",
+      "romaji": "fushigi",
+      "pt": "misterioso",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "🌀"
+    },
+    {
+      "id": "n319-naze",
+      "kana": "なぜ",
+      "romaji": "naze",
+      "pt": "por quê",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "n319-mochiron",
+      "kana": "もちろん",
+      "romaji": "mochiron",
+      "pt": "claro",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n319-tashika",
+      "kana": "たしか",
+      "romaji": "tashika",
+      "pt": "certo",
+      "nivel": "N3",
+      "tags": [
+        "n3-19-wake"
+      ],
+      "emoji": "✔️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n319-frase-1",
+      "template": "毎日れんしゅうした。上手になった{0}だ。",
+      "furigana": "毎日（まいにち）れんしゅうした。上手（じょうず）になった{0}だ。",
+      "resposta": "わけ",
+      "opcoes": [
+        "そう",
+        "わけ",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Treinou todo dia. Faz sentido que tenha melhorado.",
+      "nivel": "N3",
+      "usa": [
+        "n319-wake"
+      ]
+    },
+    {
+      "id": "n319-frase-2",
+      "template": "そんな かんたんに できる{0}が ない。",
+      "furigana": "そんな かんたんに できる{0}が ない。",
+      "resposta": "わけ",
+      "opcoes": [
+        "はず",
+        "ところ",
+        "わけ"
+      ],
+      "leituras": {},
+      "pt": "Não tem como ser tão fácil assim.",
+      "nivel": "N3",
+      "usa": [
+        "n319-wake"
+      ]
+    },
+    {
+      "id": "n319-frase-3",
+      "template": "かれが おこっている{0}が わからない。",
+      "furigana": "かれが おこっている{0}が わからない。",
+      "resposta": "わけ",
+      "opcoes": [
+        "まま",
+        "わけ",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Não entendo o motivo de ele estar bravo.",
+      "nivel": "N3",
+      "usa": [
+        "n319-wake"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você junta as pistas e tira conclusões sobre a cidade.",
+  "gramatica": {
+    "titulo": "Então é por isso… (わけ)",
+    "explicacao_pt": "〜わけだ mostra uma conclusão natural: 10年（ねん）住（す）んだのか、日本語（にほんご）が上手（じょうず）なわけだ (\"morou 10 anos, faz sentido que fale bem\"). 〜わけがない = \"não tem como\".",
+    "exemplos": [
+      "n319-frase-1",
+      "n319-frase-2",
+      "n319-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

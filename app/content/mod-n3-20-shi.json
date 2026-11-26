@@ -1,0 +1,287 @@
+{
+  "id": "n3-20-shi",
+  "licoes": [
+    {
+      "id": "n3-20-shi-1",
+      "titulo": "Motivos",
+      "vocab": [
+        "n320-shi",
+        "n320-yasui",
+        "n320-benri",
+        "n320-chikai"
+      ],
+      "frases": [
+        "n320-frase-1",
+        "n320-frase-2",
+        "n320-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-20-shi-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "É barato e ainda gostoso.",
+          "blocos": [
+            "やすい",
+            "し",
+            "おいしい",
+            "です"
+          ],
+          "extras": [
+            "たかい",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-20-shi-1-l1",
+          "nivel": "N3",
+          "texto": "この アパートは えきに ちかいし、きれいだし、やすいです。",
+          "furigana": "この アパートは えきに ちかいし、きれいだし、やすいです。",
+          "perguntas": [
+            {
+              "pergunta": "Como é o apartamento?",
+              "resposta": "perto, bonito e barato",
+              "opcoes": [
+                "perto, bonito e barato",
+                "longe e caro"
+              ]
+            },
+            {
+              "pergunta": "Quantos motivos são dados?",
+              "resposta": "três",
+              "opcoes": [
+                "três",
+                "um"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-20-shi-2",
+      "titulo": "Qualidades",
+      "vocab": [
+        "n320-kirei",
+        "n320-shizuka",
+        "n320-hiroi",
+        "n320-akarui"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-20-shi-3",
+      "titulo": "Decisões",
+      "vocab": [
+        "n320-kimeru",
+        "n320-erabu",
+        "n320-susumeru",
+        "n320-kiniiru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n320-shi",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "e ainda",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n320-yasui",
+      "kana": "やすい",
+      "romaji": "yasui",
+      "pt": "barato",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "n320-benri",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n320-chikai",
+      "kana": "ちかい",
+      "romaji": "chikai",
+      "pt": "perto",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "n320-kirei",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "n320-shizuka",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "pt": "quieto",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "n320-hiroi",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "espaçoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "n320-akarui",
+      "kana": "あかるい",
+      "romaji": "akarui",
+      "pt": "claro / iluminado",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n320-kimeru",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n320-erabu",
+      "kana": "えらぶ",
+      "romaji": "erabu",
+      "pt": "escolher",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "n320-susumeru",
+      "kana": "すすめる",
+      "romaji": "susumeru",
+      "pt": "recomendar",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n320-kiniiru",
+      "kana": "きにいる",
+      "romaji": "kiniiru",
+      "pt": "gostar de",
+      "nivel": "N3",
+      "tags": [
+        "n3-20-shi"
+      ],
+      "emoji": "❤️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n320-frase-1",
+      "template": "きょうは あめだ{0}、さむいから、家に います。",
+      "furigana": "きょうは あめだ{0}、さむいから、家（いえ）に います。",
+      "resposta": "し",
+      "opcoes": [
+        "ため",
+        "のに",
+        "し"
+      ],
+      "leituras": {},
+      "pt": "Hoje chove e ainda está frio, então fico em casa.",
+      "nivel": "N3",
+      "usa": [
+        "n320-shi"
+      ]
+    },
+    {
+      "id": "n320-frase-2",
+      "template": "あの 先生は やさしい{0}、せつめいも 上手です。",
+      "furigana": "あの 先生（せんせい）は やさしい{0}、せつめいも 上手（じょうず）です。",
+      "resposta": "し",
+      "opcoes": [
+        "のに",
+        "し",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Aquele professor é gentil e ainda explica bem.",
+      "nivel": "N3",
+      "usa": [
+        "n320-shi"
+      ]
+    },
+    {
+      "id": "n320-frase-3",
+      "template": "お金も ない{0}、時間も ないです。",
+      "furigana": "お金（かね）も ない{0}、時間（じかん）も ないです。",
+      "resposta": "し",
+      "opcoes": [
+        "ので",
+        "し",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Não tenho dinheiro nem tempo.",
+      "nivel": "N3",
+      "usa": [
+        "n320-shi"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você dá vários motivos para gostar das coisas da cidade.",
+  "gramatica": {
+    "titulo": "E ainda / além de… (し)",
+    "explicacao_pt": "〜し junta razões ou qualidades: この店（みせ）は安（やす）いし、おいしい (\"esta loja é barata e ainda gostosa\"). Dá a entender que há mais motivos.",
+    "exemplos": [
+      "n320-frase-1",
+      "n320-frase-2",
+      "n320-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

@@ -1,0 +1,36 @@
+id: n3-09-sou
+titulo: Parece que vai (そう)
+tema: そう — aparência
+cenario: cidade
+prefixo: n309
+nivel: N3
+gramatica: Parece que… (そう) | A forma 〜そう (tirando a última parte do adjetivo, ou do verbo na forma ます) mostra o que você deduz vendo: 雨（あめ）が降（ふ）りそうです ("parece que vai chover"); おいしそうです ("parece gostoso").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você olha o céu e a comida e adivinha o que vem.
+
+## No céu
+あめ|あめ|chuva|🌧️
+ふる|ふる|cair (chuva)|☔
+そら|そら|céu|🌤️
+くもり|くもり|nublado|☁️
+montar: pt-jp | Parece que vai cair agora. | いまにも/ふり/そう/です | きのう/ました
+leitura: そらが くらくなって、いまにも あめが ふりそうです。 | そらが くらくなって、いまにも あめが ふりそうです。
+q: O que parece que vai acontecer? | vai chover | vai chover/vai fazer sol
+q: Como está o céu? | escurecendo | escurecendo/claro
+
+## Na mesa
+おいしい|おいしい|gostoso|😋
+あまい|あまい|doce|🍬
+からい|からい|picante|🌶️
+たべる|たべる|comer|🍴
+
+## Sensações
+つかれる|つかれる|cansar|😩
+たのしい|たのしい|divertido|😄
+さむい|さむい|frio|🥶
+たおれる|たおれる|desabar|⬇️
+
+## frases
+この ケーキは とても おいし{0}です。|そう|Este bolo parece muito gostoso.|らしい,みたい
+かれは つかれて、今（いま）にも たおれ{0}です。|そう|Ele parece que vai desabar de cansaço.|らしい,ため
+子（こ）どもが うれし{0}に わらっています。|そう|A criança ri parecendo feliz.|らしく,みたい
