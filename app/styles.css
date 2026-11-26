@@ -441,8 +441,8 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .feedback-bar.ok .feedback-titulo { color: var(--brand-text); }
 .feedback-bar.erro .feedback-titulo { color: var(--err-text); }
 .feedback-corpo { font-size: 1rem; color: var(--muted); }
-.btn-continuar { font-family: inherit; font-weight: 800; color: var(--brand-ink); background: var(--brand);
-  border: 0; border-bottom: 4px solid var(--brand-dark); border-radius: var(--radius); padding: 12px 20px; cursor: pointer; }
+.btn-continuar { font-family: inherit; font-weight: 800; font-size: 1.05rem; color: var(--brand-ink); background: var(--brand);
+  border: 0; border-bottom: 4px solid var(--brand-dark); border-radius: var(--radius); padding: 15px 30px; min-height: 52px; cursor: pointer; }
 .feedback-bar.erro .btn-continuar { background: var(--err); border-bottom-color: var(--err-dark); }
 .btn-continuar:active { transform: translateY(2px); border-bottom-width: 2px; }
 @keyframes fb-sobe { from { transform: translateY(12px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
@@ -464,13 +464,14 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .opcoes-kana .opcao { min-height: 76px; }
 /* Uma grade só (esquerda/direita por linha), todas as linhas da mesma altura. */
 .pares { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 10px 12px; margin-top: 8px; }
-.par-item.par-foco { outline: 3px solid var(--brand); outline-offset: 2px; }
-.par-item { min-height: 64px; padding: 10px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+.par-item.par-foco { outline: 3px solid var(--azul); outline-offset: 2px; }
+.par-item { min-height: 64px; padding: 10px 8px; border: 2px solid var(--line); border-bottom-width: 4px; border-radius: var(--radius); background: var(--card); color: var(--fg); font-size: 1.05rem; font-weight: 700; cursor: pointer; transition: transform .06s ease, border-color .1s ease, border-bottom-width .06s ease; }
+.par-item:active:not(:disabled) { transform: translateY(2px); border-bottom-width: 2px; }
 .par-item.par-jp { font-size: 1.6rem; font-weight: 500; }
-.par-item:hover:not(:disabled) { border-color: var(--brand); }
-.par-item.par-sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
-.par-item.par-ok { border-color: #2f9e44; background: color-mix(in srgb, #2f9e44 14%, var(--card)); opacity: 0.55; cursor: default; }
-.par-item.par-erro { border-color: #d64545; animation: par-tremer 0.35s; }
+.par-item:hover:not(:disabled) { background: #F4F1EB; }
+.par-item.par-sel { border-color: var(--azul); border-bottom-color: var(--azul-dark); background: color-mix(in srgb, var(--azul) 10%, var(--card)); }
+.par-item.par-ok { border-color: var(--brand); border-bottom-color: var(--brand-dark); background: var(--brand-light); opacity: 0.55; cursor: default; }
+.par-item.par-erro { border-color: var(--err); border-bottom-color: var(--err-dark); background: var(--err-light); animation: par-tremer 0.35s; }
 @keyframes par-tremer { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (prefers-reduced-motion: reduce) { .par-item.par-erro { animation: none; } }
 .opcao .rotulo-jp { font-size: 1.9rem; font-weight: 600; line-height: 1.3; }
@@ -680,6 +681,8 @@ body[data-tela="sessao"] .lateral { display: none; }
 .conta-dados { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; text-align: left; margin: 12px auto 18px; max-width: 300px; }
 .conta-dados dt { color: var(--muted); font-size: 0.85rem; }
 .conta-dados dd { margin: 0; font-size: 0.9rem; }
+.conta-link { color: var(--brand-text); font-weight: 800; text-decoration: none; }
+.conta-link:hover { text-decoration: underline; }
 /* Loja: abas por tipo e cartões com o botão sempre no rodapé (alinhados). */
 .loja-tipos { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px; margin-top: 6px; }
 .loja-tipo { flex: none; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--fg); font-weight: 600; font-size: 0.88rem; cursor: pointer; white-space: nowrap; }

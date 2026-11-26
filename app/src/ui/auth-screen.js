@@ -3,7 +3,6 @@
 import { signInGoogle, signInEmail, signUpEmail, resetPassword, signOut } from '../auth/session.js';
 import { escapeHtml } from './ruby.js';
 import { nomeDoUsuario } from './laterais.js';
-import { personagemSvg, equipDe } from './samurai.js';
 
 function traduzErro(m = '') {
   if (/invalid login credentials/i.test(m)) return 'E-mail ou senha incorretos.';
@@ -25,14 +24,12 @@ export function mountAuth(container, _params, deps) {
     container.innerHTML = `
       <header class="topo"><a class="voltar" href="#/">‹ Mapa</a><p class="sub">Conta</p></header>
       <div class="auth conta">
-        <svg viewBox="-26 -62 52 68" class="conta-boneco" aria-hidden="true">${personagemSvg(ctx.personagem, equipDe(ctx.inventario, ctx.catalogo))}</svg>
         <h1 class="auth-titulo">${escapeHtml(nome)}</h1>
         <p class="sub">${escapeHtml(email)}</p>
         ${carteira}
         <dl class="conta-dados">
-          <dt>Personagem</dt><dd>Samurai</dd>
-          <dt>Progresso</dt><dd>salvo na nuvem · <a href="#/progresso">ver</a></dd>
-          <dt>Itens</dt><dd>${(ctx.inventario || []).length} na sacola · <a href="#/inventario">inventário</a></dd>
+          <dt><a class="conta-link" href="#/progresso">Progresso</a></dt><dd>salvo na nuvem</dd>
+          <dt><a class="conta-link" href="#/inventario">Itens</a></dt><dd>${(ctx.inventario || []).length} na sacola</dd>
         </dl>
         <button class="btn secundario" id="sair">Sair</button>
       </div>`;
