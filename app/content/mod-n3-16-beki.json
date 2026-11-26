@@ -1,0 +1,287 @@
+{
+  "id": "n3-16-beki",
+  "licoes": [
+    {
+      "id": "n3-16-beki-1",
+      "titulo": "Deveres",
+      "vocab": [
+        "n316-beki",
+        "n316-mamoru",
+        "n316-ruuru",
+        "n316-taisetsu"
+      ],
+      "frases": [
+        "n316-frase-1",
+        "n316-frase-2",
+        "n316-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-16-beki-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Você deveria estudar mais.",
+          "blocos": [
+            "もっと",
+            "べんきょうする",
+            "べき",
+            "です"
+          ],
+          "extras": [
+            "きのう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-16-beki-1-l1",
+          "nivel": "N3",
+          "texto": "こまっている 人（ひと）が いたら、たすける べきです。",
+          "furigana": "こまっている 人（ひと）が いたら、たすける べきです。",
+          "perguntas": [
+            {
+              "pergunta": "O que se deve fazer?",
+              "resposta": "ajudar quem precisa",
+              "opcoes": [
+                "ajudar quem precisa",
+                "ignorar"
+              ]
+            },
+            {
+              "pergunta": "A frase fala sobre o quê?",
+              "resposta": "sobre ajudar",
+              "opcoes": [
+                "sobre ajudar",
+                "sobre dinheiro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-16-beki-2",
+      "titulo": "Certo e errado",
+      "vocab": [
+        "n316-tadashii",
+        "n316-machigai",
+        "n316-yakusoku",
+        "n316-sekinin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-16-beki-3",
+      "titulo": "Atitudes",
+      "vocab": [
+        "n316-ayamaru",
+        "n316-kangaeru",
+        "n316-kimeru",
+        "n316-shitagau"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n316-beki",
+      "kana": "べき",
+      "romaji": "beki",
+      "pt": "deveria",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "n316-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "cumprir / proteger",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n316-ruuru",
+      "kana": "ルール",
+      "romaji": "ruuru",
+      "pt": "regra",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "n316-taisetsu",
+      "kana": "たいせつ",
+      "romaji": "taisetsu",
+      "pt": "importante",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "n316-tadashii",
+      "kana": "ただしい",
+      "romaji": "tadashii",
+      "pt": "correto",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n316-machigai",
+      "kana": "まちがい",
+      "romaji": "machigai",
+      "pt": "erro",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "✖️"
+    },
+    {
+      "id": "n316-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n316-sekinin",
+      "kana": "せきにん",
+      "romaji": "sekinin",
+      "pt": "responsabilidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "n316-ayamaru",
+      "kana": "あやまる",
+      "romaji": "ayamaru",
+      "pt": "pedir desculpa",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "n316-kangaeru",
+      "kana": "かんがえる",
+      "romaji": "kangaeru",
+      "pt": "pensar",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n316-kimeru",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n316-shitagau",
+      "kana": "したがう",
+      "romaji": "shitagau",
+      "pt": "obedecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-16-beki"
+      ],
+      "emoji": "➡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n316-frase-1",
+      "template": "人の わるぐちは 言う{0}では ない。",
+      "furigana": "人（ひと）の わるぐちは 言（い）う{0}では ない。",
+      "resposta": "べき",
+      "opcoes": [
+        "べき",
+        "はず",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Não se deve falar mal dos outros.",
+      "nivel": "N3",
+      "usa": [
+        "n316-beki"
+      ]
+    },
+    {
+      "id": "n316-frase-2",
+      "template": "学生は もっと 本を 読む{0}だ。",
+      "furigana": "学生（がくせい）は もっと 本（ほん）を 読（よ）む{0}だ。",
+      "resposta": "べき",
+      "opcoes": [
+        "べき",
+        "みたい",
+        "そう"
+      ],
+      "leituras": {},
+      "pt": "Os estudantes deveriam ler mais.",
+      "nivel": "N3",
+      "usa": [
+        "n316-beki"
+      ]
+    },
+    {
+      "id": "n316-frase-3",
+      "template": "間違えたら、すぐ あやまる{0}です。",
+      "furigana": "間違（まちが）えたら、すぐ あやまる{0}です。",
+      "resposta": "べき",
+      "opcoes": [
+        "ところ",
+        "らしい",
+        "べき"
+      ],
+      "leituras": {},
+      "pt": "Se errou, deve pedir desculpa logo.",
+      "nivel": "N3",
+      "usa": [
+        "n316-beki"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala sobre o que é certo fazer na cidade.",
+  "gramatica": {
+    "titulo": "Deveria… (べき)",
+    "explicacao_pt": "〜べき diz o que é certo fazer: 約束（やくそく）は守（まも）るべきです (\"deve-se cumprir as promessas\"). Na negativa, 〜べきではない (\"não se deve\").",
+    "exemplos": [
+      "n316-frase-1",
+      "n316-frase-2",
+      "n316-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

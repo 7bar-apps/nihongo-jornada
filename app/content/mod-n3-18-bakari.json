@@ -1,0 +1,288 @@
+{
+  "id": "n3-18-bakari",
+  "licoes": [
+    {
+      "id": "n3-18-bakari-1",
+      "titulo": "Só isso",
+      "vocab": [
+        "n318-bakari",
+        "n318-geemu",
+        "n318-itsumo",
+        "n318-mata"
+      ],
+      "frases": [
+        "n318-frase-1",
+        "n318-frase-2",
+        "n318-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-18-bakari-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele só fica jogando.",
+          "blocos": [
+            "かれ",
+            "は",
+            "ゲーム",
+            "ばかり",
+            "しています"
+          ],
+          "extras": [
+            "べんきょう",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-18-bakari-1-l1",
+          "nivel": "N3",
+          "texto": "おとうとは テレビばかり みて、ぜんぜん べんきょうしません。",
+          "furigana": "おとうとは テレビばかり みて、ぜんぜん べんきょうしません。",
+          "perguntas": [
+            {
+              "pergunta": "O que o irmão só faz?",
+              "resposta": "assistir TV",
+              "opcoes": [
+                "assistir TV",
+                "estudar"
+              ]
+            },
+            {
+              "pergunta": "Ele estuda?",
+              "resposta": "não, nada",
+              "opcoes": [
+                "não, nada",
+                "sim, muito"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-18-bakari-2",
+      "titulo": "Novidade",
+      "vocab": [
+        "n318-atarashii",
+        "n318-hajimeru",
+        "n318-nareru",
+        "n318-mada"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-18-bakari-3",
+      "titulo": "Hábitos",
+      "vocab": [
+        "n318-amai",
+        "n318-karada",
+        "n318-undou",
+        "n318-yasumu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n318-bakari",
+      "kana": "ばかり",
+      "romaji": "bakari",
+      "pt": "só / apenas",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🔂"
+    },
+    {
+      "id": "n318-geemu",
+      "kana": "ゲーム",
+      "romaji": "geemu",
+      "pt": "jogo",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🎮"
+    },
+    {
+      "id": "n318-itsumo",
+      "kana": "いつも",
+      "romaji": "itsumo",
+      "pt": "sempre",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n318-mata",
+      "kana": "また",
+      "romaji": "mata",
+      "pt": "de novo",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "n318-atarashii",
+      "kana": "あたらしい",
+      "romaji": "atarashii",
+      "pt": "novo",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n318-hajimeru",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "n318-nareru",
+      "kana": "なれる",
+      "romaji": "nareru",
+      "pt": "acostumar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n318-mada",
+      "kana": "まだ",
+      "romaji": "mada",
+      "pt": "ainda",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "n318-amai",
+      "kana": "あまい",
+      "romaji": "amai",
+      "pt": "doce",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "n318-karada",
+      "kana": "からだ",
+      "romaji": "karada",
+      "pt": "corpo",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "n318-undou",
+      "kana": "うんどう",
+      "romaji": "undou",
+      "pt": "exercício",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "n318-yasumu",
+      "kana": "やすむ",
+      "romaji": "yasumu",
+      "pt": "descansar",
+      "nivel": "N3",
+      "tags": [
+        "n3-18-bakari"
+      ],
+      "emoji": "☕"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n318-frase-1",
+      "template": "この 町に ひっこして きた{0}です。",
+      "furigana": "この 町（まち）に ひっこして きた{0}です。",
+      "resposta": "ばかり",
+      "opcoes": [
+        "まま",
+        "ところ",
+        "ばかり"
+      ],
+      "leituras": {},
+      "pt": "Acabei de me mudar para esta cidade.",
+      "nivel": "N3",
+      "usa": [
+        "n318-bakari"
+      ]
+    },
+    {
+      "id": "n318-frase-2",
+      "template": "あまい もの{0}食べると、からだに わるいです。",
+      "furigana": "あまい もの{0}食（た）べると、からだに わるいです。",
+      "resposta": "ばかり",
+      "opcoes": [
+        "だけで",
+        "しか",
+        "ばかり"
+      ],
+      "leituras": {},
+      "pt": "Se você só come doce, faz mal à saúde.",
+      "nivel": "N3",
+      "usa": [
+        "n318-bakari"
+      ]
+    },
+    {
+      "id": "n318-frase-3",
+      "template": "さっき ごはんを 食べた{0}なのに、もう おなかが すいた。",
+      "furigana": "さっき ごはんを 食（た）べた{0}なのに、もう おなかが すいた。",
+      "resposta": "ばかり",
+      "opcoes": [
+        "ばかり",
+        "ため",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Acabei de comer, mas já estou com fome.",
+      "nivel": "N3",
+      "usa": [
+        "n318-bakari"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala do que anda fazendo demais e do que é novidade.",
+  "gramatica": {
+    "titulo": "Só / acabou de… (ばかり)",
+    "explicacao_pt": "〜ばかり indica \"só isso\" (ゲームばかりしている, \"só fica jogando\") ou \"recém\" com 〜たばかり: 日本（にほん）に来（き）たばかり (\"acabei de chegar ao Japão\").",
+    "exemplos": [
+      "n318-frase-1",
+      "n318-frase-2",
+      "n318-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

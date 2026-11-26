@@ -1,0 +1,288 @@
+{
+  "id": "n3-08-mitai",
+  "licoes": [
+    {
+      "id": "n3-08-mitai-1",
+      "titulo": "Aparências",
+      "vocab": [
+        "n308-kumo",
+        "n308-mitai",
+        "n308-sokkuri",
+        "n308-marude"
+      ],
+      "frases": [
+        "n308-frase-1",
+        "n308-frase-2",
+        "n308-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-08-mitai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ela parece uma criança.",
+          "blocos": [
+            "かのじょ",
+            "は",
+            "こども",
+            "みたい",
+            "です"
+          ],
+          "extras": [
+            "おとな",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-08-mitai-1-l1",
+          "nivel": "N3",
+          "texto": "この ケーキは おもちゃ みたいで、たべるのが もったいないです。",
+          "furigana": "この ケーキは おもちゃ みたいで、たべるのが もったいないです。",
+          "perguntas": [
+            {
+              "pergunta": "Com o que o bolo se parece?",
+              "resposta": "com um brinquedo",
+              "opcoes": [
+                "com um brinquedo",
+                "com uma flor"
+              ]
+            },
+            {
+              "pergunta": "Por que é uma pena comer?",
+              "resposta": "porque parece um brinquedo",
+              "opcoes": [
+                "porque parece um brinquedo",
+                "porque está velho"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-08-mitai-2",
+      "titulo": "Comparando",
+      "vocab": [
+        "n308-onaji",
+        "n308-chigau",
+        "n308-kanji",
+        "n308-yume"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-08-mitai-3",
+      "titulo": "Impressões",
+      "vocab": [
+        "n308-shizuka",
+        "n308-nigiyaka",
+        "n308-kirei",
+        "n308-hen"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n308-kumo",
+      "kana": "くも",
+      "romaji": "kumo",
+      "pt": "nuvem",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "n308-mitai",
+      "kana": "みたい",
+      "romaji": "mitai",
+      "pt": "parece",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "n308-sokkuri",
+      "kana": "そっくり",
+      "romaji": "sokkuri",
+      "pt": "idêntico",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "👯"
+    },
+    {
+      "id": "n308-marude",
+      "kana": "まるで",
+      "romaji": "marude",
+      "pt": "como se",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n308-onaji",
+      "kana": "おなじ",
+      "romaji": "onaji",
+      "pt": "igual",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "🟰"
+    },
+    {
+      "id": "n308-chigau",
+      "kana": "ちがう",
+      "romaji": "chigau",
+      "pt": "diferente",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n308-kanji",
+      "kana": "かんじ",
+      "romaji": "kanji",
+      "pt": "impressão / sensação",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "n308-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "💤"
+    },
+    {
+      "id": "n308-shizuka",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "pt": "quieto",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "n308-nigiyaka",
+      "kana": "にぎやか",
+      "romaji": "nigiyaka",
+      "pt": "animado",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "n308-kirei",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito / limpo",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "n308-hen",
+      "kana": "へん",
+      "romaji": "hen",
+      "pt": "estranho",
+      "nivel": "N3",
+      "tags": [
+        "n3-08-mitai"
+      ],
+      "emoji": "❓"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n308-frase-1",
+      "template": "今日は 春{0}あたたかいです。",
+      "furigana": "今日（きょう）は 春（はる）{0}あたたかいです。",
+      "resposta": "みたい",
+      "opcoes": [
+        "みたい",
+        "そうに",
+        "らしく"
+      ],
+      "leituras": {},
+      "pt": "Hoje está quente, parece primavera.",
+      "nivel": "N3",
+      "usa": [
+        "n308-mitai"
+      ]
+    },
+    {
+      "id": "n308-frase-2",
+      "template": "あの 人は 日本人{0}です。",
+      "furigana": "あの 人（ひと）は 日本人（にほんじん）{0}です。",
+      "resposta": "みたい",
+      "opcoes": [
+        "そうな",
+        "ために",
+        "みたい"
+      ],
+      "leituras": {},
+      "pt": "Aquela pessoa parece japonesa.",
+      "nivel": "N3",
+      "usa": [
+        "n308-mitai"
+      ]
+    },
+    {
+      "id": "n308-frase-3",
+      "template": "子どもが 泣いている{0}です。",
+      "furigana": "子（こ）どもが 泣（な）いている{0}です。",
+      "resposta": "みたい",
+      "opcoes": [
+        "らしく",
+        "みたい",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "Parece que a criança está chorando.",
+      "nivel": "N3",
+      "usa": [
+        "n308-mitai"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você descreve as coisas da cidade pela aparência delas.",
+  "gramatica": {
+    "titulo": "Parece… (みたい)",
+    "explicacao_pt": "〜みたい diz que algo se parece com outra coisa ou dá essa impressão: あの雲（くも）は犬（いぬ）みたいです (\"aquela nuvem parece um cachorro\"). É mais informal que 〜ようだ.",
+    "exemplos": [
+      "n308-frase-1",
+      "n308-frase-2",
+      "n308-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

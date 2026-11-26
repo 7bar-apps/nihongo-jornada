@@ -1,0 +1,287 @@
+{
+  "id": "n3-17-tokoro",
+  "licoes": [
+    {
+      "id": "n3-17-tokoro-1",
+      "titulo": "Momentos",
+      "vocab": [
+        "n317-tokoro",
+        "n317-imakara",
+        "n317-choudo",
+        "n317-sakki"
+      ],
+      "frases": [
+        "n317-frase-1",
+        "n317-frase-2",
+        "n317-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-17-tokoro-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Eu estava prestes a sair.",
+          "blocos": [
+            "いま",
+            "でかける",
+            "ところ",
+            "でした"
+          ],
+          "extras": [
+            "きのう",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-17-tokoro-1-l1",
+          "nivel": "N3",
+          "texto": "ちょうど いま、ばんごはんを たべている ところです。",
+          "furigana": "ちょうど いま、ばんごはんを たべている ところです。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa está fazendo?",
+              "resposta": "jantando agora",
+              "opcoes": [
+                "jantando agora",
+                "dormindo"
+              ]
+            },
+            {
+              "pergunta": "Quando?",
+              "resposta": "exatamente agora",
+              "opcoes": [
+                "exatamente agora",
+                "amanhã"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-17-tokoro-2",
+      "titulo": "Fases",
+      "vocab": [
+        "n317-hajimeru",
+        "n317-owaru",
+        "n317-tochuu",
+        "n317-junbi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-17-tokoro-3",
+      "titulo": "Rotina",
+      "vocab": [
+        "n317-okiru",
+        "n317-neru",
+        "n317-dekakeru",
+        "n317-kaeru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n317-tokoro",
+      "kana": "ところ",
+      "romaji": "tokoro",
+      "pt": "momento / ponto",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "n317-imakara",
+      "kana": "いまから",
+      "romaji": "imakara",
+      "pt": "a partir de agora",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "▶️"
+    },
+    {
+      "id": "n317-choudo",
+      "kana": "ちょうど",
+      "romaji": "choudo",
+      "pt": "exatamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n317-sakki",
+      "kana": "さっき",
+      "romaji": "sakki",
+      "pt": "há pouco",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "⏪"
+    },
+    {
+      "id": "n317-hajimeru",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "n317-owaru",
+      "kana": "おわる",
+      "romaji": "owaru",
+      "pt": "terminar",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "n317-tochuu",
+      "kana": "とちゅう",
+      "romaji": "tochuu",
+      "pt": "no meio",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n317-junbi",
+      "kana": "じゅんび",
+      "romaji": "junbi",
+      "pt": "preparação",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🧰"
+    },
+    {
+      "id": "n317-okiru",
+      "kana": "おきる",
+      "romaji": "okiru",
+      "pt": "acordar",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "n317-neru",
+      "kana": "ねる",
+      "romaji": "neru",
+      "pt": "dormir",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "n317-dekakeru",
+      "kana": "でかける",
+      "romaji": "dekakeru",
+      "pt": "sair",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "n317-kaeru",
+      "kana": "かえる",
+      "romaji": "kaeru",
+      "pt": "voltar",
+      "nivel": "N3",
+      "tags": [
+        "n3-17-tokoro"
+      ],
+      "emoji": "🔙"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n317-frase-1",
+      "template": "えきに ついた{0}で、電話が なりました。",
+      "furigana": "えきに ついた{0}で、電話（でんわ）が なりました。",
+      "resposta": "ところ",
+      "opcoes": [
+        "ところ",
+        "はず",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Bem quando cheguei à estação, o telefone tocou.",
+      "nivel": "N3",
+      "usa": [
+        "n317-tokoro"
+      ]
+    },
+    {
+      "id": "n317-frase-2",
+      "template": "今、しゅくだいを やっている{0}です。",
+      "furigana": "今（いま）、しゅくだいを やっている{0}です。",
+      "resposta": "ところ",
+      "opcoes": [
+        "そう",
+        "ところ",
+        "まま"
+      ],
+      "leituras": {},
+      "pt": "Estou fazendo a lição agora mesmo.",
+      "nivel": "N3",
+      "usa": [
+        "n317-tokoro"
+      ]
+    },
+    {
+      "id": "n317-frase-3",
+      "template": "これから 出かける{0}だったのに、雨が ふってきた。",
+      "furigana": "これから 出（で）かける{0}だったのに、雨（あめ）が ふってきた。",
+      "resposta": "ところ",
+      "opcoes": [
+        "ところ",
+        "はず",
+        "まま"
+      ],
+      "leituras": {},
+      "pt": "Eu ia sair agora, mas começou a chover.",
+      "nivel": "N3",
+      "usa": [
+        "n317-tokoro"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você conta em que ponto de cada tarefa você está.",
+  "gramatica": {
+    "titulo": "Prestes a / bem na hora… (ところ)",
+    "explicacao_pt": "〜ところ marca o momento: 今（いま）から食（た）べるところ (\"estou prestes a comer\"); 食（た）べているところ (\"estou comendo agora\"); 食（た）べたところ (\"acabei de comer\").",
+    "exemplos": [
+      "n317-frase-1",
+      "n317-frase-2",
+      "n317-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}
