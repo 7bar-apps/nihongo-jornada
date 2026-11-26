@@ -147,17 +147,21 @@ function desafioPara(item, pool, rng, strokes, perm, nOp = 4) {
 
 // Opções do card de ensino: a correta + até 3 distratores.
 // Vocabulário → traduções; kana → romaji.
-export function teachOptions(item, pool, rng = Math.random) {
+export function teachOptions(item, pool, rng = Math.random, fallback = []) {
   const valor = ehKana(item) ? (o) => o.romaji : (o) => o.pt;
   const correct = valor(item);
-  const distratores = shuffle(
-    pool
-      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
-      .map(valor)
-      .filter((x) => x && x !== correct),
-    rng
-  );
-  return shuffle([correct, ...[...new Set(distratores)].slice(0, 3)], rng);
+  // Distratores do mesmo tipo (kana↔romaji ou palavra↔tradução), sem repetir.
+  const tira = (lista) => lista
+    .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+    .map(valor)
+    .filter((x) => x && x !== correct);
+  let distratores = [...new Set(shuffle(tira(pool), rng))];
+  // Se a parada tem poucos itens, completa com o resto do módulo para sempre
+  // oferecer 4 alternativas.
+  if (distratores.length < 3) {
+    distratores = [...new Set([...distratores, ...shuffle(tira(fallback), rng)])];
+  }
+  return shuffle([correct, ...distratores.slice(0, 3)], rng);
 }
 
 // Itens nunca estudados (sem card no progresso), para a fase de ensino.
