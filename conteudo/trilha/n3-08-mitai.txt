@@ -1,0 +1,36 @@
+id: n3-08-mitai
+titulo: Parece (みたい)
+tema: みたい — aparência
+cenario: cidade
+prefixo: n308
+nivel: N3
+gramatica: Parece… (みたい) | 〜みたい diz que algo se parece com outra coisa ou dá essa impressão: あの雲（くも）は犬（いぬ）みたいです ("aquela nuvem parece um cachorro"). É mais informal que 〜ようだ.
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você descreve as coisas da cidade pela aparência delas.
+
+## Aparências
+くも|くも|nuvem|☁️
+みたい|みたい|parece|🔍
+そっくり|そっくり|idêntico|👯
+まるで|まるで|como se|✨
+montar: pt-jp | Ela parece uma criança. | かのじょ/は/こども/みたい/です | おとな/ました
+leitura: この ケーキは おもちゃ みたいで、たべるのが もったいないです。 | この ケーキは おもちゃ みたいで、たべるのが もったいないです。
+q: Com o que o bolo se parece? | com um brinquedo | com um brinquedo/com uma flor
+q: Por que é uma pena comer? | porque parece um brinquedo | porque parece um brinquedo/porque está velho
+
+## Comparando
+おなじ|おなじ|igual|🟰
+ちがう|ちがう|diferente|↔️
+かんじ|かんじ|impressão / sensação|💭
+ゆめ|ゆめ|sonho|💤
+
+## Impressões
+しずか|しずか|quieto|🤫
+にぎやか|にぎやか|animado|🎉
+きれい|きれい|bonito / limpo|🌸
+へん|へん|estranho|❓
+
+## frases
+今日（きょう）は 春（はる）{0}あたたかいです。|みたい|Hoje está quente, parece primavera.|らしく,そうに
+あの 人（ひと）は 日本人（にほんじん）{0}です。|みたい|Aquela pessoa parece japonesa.|そうな,ために
+子（こ）どもが 泣（な）いている{0}です。|みたい|Parece que a criança está chorando.|らしく,という

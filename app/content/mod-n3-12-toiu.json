@@ -1,0 +1,288 @@
+{
+  "id": "n3-12-toiu",
+  "licoes": [
+    {
+      "id": "n3-12-toiu-1",
+      "titulo": "Nomes",
+      "vocab": [
+        "n312-namae",
+        "n312-toiu",
+        "n312-mise",
+        "n312-basho"
+      ],
+      "frases": [
+        "n312-frase-1",
+        "n312-frase-2",
+        "n312-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-12-toiu-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Há um café chamado Sakura.",
+          "blocos": [
+            "さくら",
+            "という",
+            "カフェ",
+            "が",
+            "あります"
+          ],
+          "extras": [
+            "きのう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-12-toiu-1-l1",
+          "nivel": "N3",
+          "texto": "えきの ちかくに 「ひまわり」という 本屋（ほんや）が あります。",
+          "furigana": "えきの ちかくに 「ひまわり」という 本屋（ほんや）が あります。",
+          "perguntas": [
+            {
+              "pergunta": "Como se chama a livraria?",
+              "resposta": "Himawari",
+              "opcoes": [
+                "Himawari",
+                "Sakura"
+              ]
+            },
+            {
+              "pergunta": "Onde ela fica?",
+              "resposta": "perto da estação",
+              "opcoes": [
+                "perto da estação",
+                "no parque"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-12-toiu-2",
+      "titulo": "Conteúdo",
+      "vocab": [
+        "n312-uwasa",
+        "n312-shirase",
+        "n312-imi",
+        "n312-kotoba"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-12-toiu-3",
+      "titulo": "Reações",
+      "vocab": [
+        "n312-odoroku",
+        "n312-shiru",
+        "n312-kiku",
+        "n312-tsutaeru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n312-namae",
+      "kana": "なまえ",
+      "romaji": "namae",
+      "pt": "nome",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "📛"
+    },
+    {
+      "id": "n312-toiu",
+      "kana": "という",
+      "romaji": "toiu",
+      "pt": "chamado / que",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "n312-mise",
+      "kana": "みせ",
+      "romaji": "mise",
+      "pt": "loja",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "🏪"
+    },
+    {
+      "id": "n312-basho",
+      "kana": "ばしょ",
+      "romaji": "basho",
+      "pt": "lugar",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "n312-uwasa",
+      "kana": "うわさ",
+      "romaji": "uwasa",
+      "pt": "boato",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n312-shirase",
+      "kana": "しらせ",
+      "romaji": "shirase",
+      "pt": "aviso / notícia",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "📨"
+    },
+    {
+      "id": "n312-imi",
+      "kana": "いみ",
+      "romaji": "imi",
+      "pt": "significado",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "n312-kotoba",
+      "kana": "ことば",
+      "romaji": "kotoba",
+      "pt": "palavra",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "n312-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n312-shiru",
+      "kana": "しる",
+      "romaji": "shiru",
+      "pt": "saber",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n312-kiku",
+      "kana": "きく",
+      "romaji": "kiku",
+      "pt": "ouvir",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "n312-tsutaeru",
+      "kana": "つたえる",
+      "romaji": "tsutaeru",
+      "pt": "transmitir",
+      "nivel": "N3",
+      "tags": [
+        "n3-12-toiu"
+      ],
+      "emoji": "📣"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n312-frase-1",
+      "template": "田中さんが やめる{0}うわさを ききました。",
+      "furigana": "田中（たなか）さんが やめる{0}うわさを ききました。",
+      "resposta": "という",
+      "opcoes": [
+        "について",
+        "という",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Ouvi o boato de que o Tanaka vai sair.",
+      "nivel": "N3",
+      "usa": [
+        "n312-toiu"
+      ]
+    },
+    {
+      "id": "n312-frase-2",
+      "template": "これは 「さくら」{0}花です。",
+      "furigana": "これは 「さくら」{0}花（はな）です。",
+      "resposta": "という",
+      "opcoes": [
+        "という",
+        "みたい",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Esta é uma flor chamada \"sakura\".",
+      "nivel": "N3",
+      "usa": [
+        "n312-toiu"
+      ]
+    },
+    {
+      "id": "n312-frase-3",
+      "template": "日本語が むずかしい{0}ことは ありません。",
+      "furigana": "日本語（にほんご）が むずかしい{0}ことは ありません。",
+      "resposta": "という",
+      "opcoes": [
+        "ために",
+        "らしい",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "Não é verdade que o japonês seja difícil.",
+      "nivel": "N3",
+      "usa": [
+        "n312-toiu"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você apresenta lugares e notícias da cidade pelo nome.",
+  "gramatica": {
+    "titulo": "Chamado… / o fato de… (という)",
+    "explicacao_pt": "〜という apresenta um nome ou o conteúdo: 「さくら」というカフェ (\"um café chamado Sakura\"); 彼（かれ）が来（く）るということ (\"o fato de que ele vem\").",
+    "exemplos": [
+      "n312-frase-1",
+      "n312-frase-2",
+      "n312-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

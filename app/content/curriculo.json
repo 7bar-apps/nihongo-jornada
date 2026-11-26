@@ -507,6 +507,136 @@
       "arquivo": "mod-n3-07-baai.json",
       "cena": "Você aprende o que fazer em cada situação na cidade.",
       "requer": "n3-06-uchini"
+    },
+    {
+      "id": "n3-08-mitai",
+      "titulo": "Parece (みたい)",
+      "tema": "みたい — aparência",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-08-mitai.json",
+      "cena": "Você descreve as coisas da cidade pela aparência delas.",
+      "requer": "n3-07-baai"
+    },
+    {
+      "id": "n3-09-sou",
+      "titulo": "Parece que vai (そう)",
+      "tema": "そう — aparência",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-09-sou.json",
+      "cena": "Você olha o céu e a comida e adivinha o que vem.",
+      "requer": "n3-08-mitai"
+    },
+    {
+      "id": "n3-10-tame",
+      "titulo": "Para / por causa (ため)",
+      "tema": "ため — objetivo e causa",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-10-tame.json",
+      "cena": "Você explica por que faz cada coisa na cidade.",
+      "requer": "n3-09-sou"
+    },
+    {
+      "id": "n3-11-nitsuite",
+      "titulo": "Sobre (について)",
+      "tema": "について — assunto",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-11-nitsuite.json",
+      "cena": "Você conversa sobre vários assuntos da cidade.",
+      "requer": "n3-10-tame"
+    },
+    {
+      "id": "n3-12-toiu",
+      "titulo": "Chamado / que (という)",
+      "tema": "という — nome e citação",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-12-toiu.json",
+      "cena": "Você apresenta lugares e notícias da cidade pelo nome.",
+      "requer": "n3-11-nitsuite"
+    },
+    {
+      "id": "n3-13-noni",
+      "titulo": "Embora (のに)",
+      "tema": "のに — contraste",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-13-noni.json",
+      "cena": "Você comenta as pequenas surpresas do dia na cidade.",
+      "requer": "n3-12-toiu"
+    },
+    {
+      "id": "n3-14-temo",
+      "titulo": "Mesmo que (ても)",
+      "tema": "ても — concessão",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-14-temo.json",
+      "cena": "Você mostra que não desiste, aconteça o que acontecer.",
+      "requer": "n3-13-noni"
+    },
+    {
+      "id": "n3-15-mama",
+      "titulo": "Do jeito que está (まま)",
+      "tema": "まま — estado mantido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-15-mama.json",
+      "cena": "Você nota as coisas que ficaram do mesmo jeito na cidade.",
+      "requer": "n3-14-temo"
+    },
+    {
+      "id": "n3-16-beki",
+      "titulo": "Deveria (べき)",
+      "tema": "べき — dever",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-16-beki.json",
+      "cena": "Você fala sobre o que é certo fazer na cidade.",
+      "requer": "n3-15-mama"
+    },
+    {
+      "id": "n3-17-tokoro",
+      "titulo": "Prestes a / recém (ところ)",
+      "tema": "ところ — momento da ação",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-17-tokoro.json",
+      "cena": "Você conta em que ponto de cada tarefa você está.",
+      "requer": "n3-16-beki"
+    },
+    {
+      "id": "n3-18-bakari",
+      "titulo": "Só / recém (ばかり)",
+      "tema": "ばかり — apenas / acabou de",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-18-bakari.json",
+      "cena": "Você fala do que anda fazendo demais e do que é novidade.",
+      "requer": "n3-17-tokoro"
+    },
+    {
+      "id": "n3-19-wake",
+      "titulo": "Por isso (わけ)",
+      "tema": "わけ — conclusão lógica",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-19-wake.json",
+      "cena": "Você junta as pistas e tira conclusões sobre a cidade.",
+      "requer": "n3-18-bakari"
+    },
+    {
+      "id": "n3-20-shi",
+      "titulo": "E ainda (し)",
+      "tema": "し — listar motivos",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-20-shi.json",
+      "cena": "Você dá vários motivos para gostar das coisas da cidade.",
+      "requer": "n3-19-wake"
     }
   ]
 }

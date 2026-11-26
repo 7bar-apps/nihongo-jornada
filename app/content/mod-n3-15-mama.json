@@ -1,0 +1,288 @@
+{
+  "id": "n3-15-mama",
+  "licoes": [
+    {
+      "id": "n3-15-mama-1",
+      "titulo": "Estados",
+      "vocab": [
+        "n315-mama",
+        "n315-sonomama",
+        "n315-akeru",
+        "n315-shimeru"
+      ],
+      "frases": [
+        "n315-frase-1",
+        "n315-frase-2",
+        "n315-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-15-mama-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Dormi com a luz acesa.",
+          "blocos": [
+            "でんき",
+            "を",
+            "つけた",
+            "まま",
+            "ねました"
+          ],
+          "extras": [
+            "けして",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-15-mama-1-l1",
+          "nivel": "N3",
+          "texto": "くつを はいた まま、へやに 入（はい）らないで ください。",
+          "furigana": "くつを はいた まま、へやに 入（はい）らないで ください。",
+          "perguntas": [
+            {
+              "pergunta": "O que não se deve fazer?",
+              "resposta": "entrar de sapatos",
+              "opcoes": [
+                "entrar de sapatos",
+                "abrir a janela"
+              ]
+            },
+            {
+              "pergunta": "Onde?",
+              "resposta": "no quarto",
+              "opcoes": [
+                "no quarto",
+                "na cozinha"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-15-mama-2",
+      "titulo": "Objetos",
+      "vocab": [
+        "n315-mado",
+        "n315-denki",
+        "n315-kutsu",
+        "n315-kagi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-15-mama-3",
+      "titulo": "Ações",
+      "vocab": [
+        "n315-tsukeru",
+        "n315-kesu",
+        "n315-wasureru",
+        "n315-nokoru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n315-mama",
+      "kana": "まま",
+      "romaji": "mama",
+      "pt": "do jeito que está",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "n315-sonomama",
+      "kana": "そのまま",
+      "romaji": "sonomama",
+      "pt": "assim mesmo",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "⏸️"
+    },
+    {
+      "id": "n315-akeru",
+      "kana": "あける",
+      "romaji": "akeru",
+      "pt": "abrir",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "n315-shimeru",
+      "kana": "しめる",
+      "romaji": "shimeru",
+      "pt": "fechar",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "n315-mado",
+      "kana": "まど",
+      "romaji": "mado",
+      "pt": "janela",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "n315-denki",
+      "kana": "でんき",
+      "romaji": "denki",
+      "pt": "luz / eletricidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n315-kutsu",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "pt": "sapato",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "n315-kagi",
+      "kana": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "n315-tsukeru",
+      "kana": "つける",
+      "romaji": "tsukeru",
+      "pt": "ligar / acender",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🔛"
+    },
+    {
+      "id": "n315-kesu",
+      "kana": "けす",
+      "romaji": "kesu",
+      "pt": "apagar",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🔇"
+    },
+    {
+      "id": "n315-wasureru",
+      "kana": "わすれる",
+      "romaji": "wasureru",
+      "pt": "esquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "n315-nokoru",
+      "kana": "のこる",
+      "romaji": "nokoru",
+      "pt": "sobrar / ficar",
+      "nivel": "N3",
+      "tags": [
+        "n3-15-mama"
+      ],
+      "emoji": "📌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n315-frase-1",
+      "template": "テレビを つけた{0}、ねて しまいました。",
+      "furigana": "テレビを つけた{0}、ねて しまいました。",
+      "resposta": "まま",
+      "opcoes": [
+        "のに",
+        "まま",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Acabei dormindo com a TV ligada.",
+      "nivel": "N3",
+      "usa": [
+        "n315-mama"
+      ]
+    },
+    {
+      "id": "n315-frase-2",
+      "template": "立った{0}で 食べないで ください。",
+      "furigana": "立（た）った{0}で 食（た）べないで ください。",
+      "resposta": "まま",
+      "opcoes": [
+        "まま",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Não coma em pé.",
+      "nivel": "N3",
+      "usa": [
+        "n315-mama"
+      ]
+    },
+    {
+      "id": "n315-frase-3",
+      "template": "むかしの{0}の 町が すきです。",
+      "furigana": "むかしの{0}の 町（まち）が すきです。",
+      "resposta": "まま",
+      "opcoes": [
+        "ように",
+        "という",
+        "まま"
+      ],
+      "leituras": {},
+      "pt": "Gosto da cidade do jeito antigo que era.",
+      "nivel": "N3",
+      "usa": [
+        "n315-mama"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você nota as coisas que ficaram do mesmo jeito na cidade.",
+  "gramatica": {
+    "titulo": "Do jeito que está… (まま)",
+    "explicacao_pt": "〜まま mostra que um estado continua sem mudar: 窓（まど）を開（あ）けたまま寝（ね）た (\"dormi com a janela aberta\"); そのままでいい (\"pode deixar assim\").",
+    "exemplos": [
+      "n315-frase-1",
+      "n315-frase-2",
+      "n315-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}

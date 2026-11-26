@@ -1,0 +1,36 @@
+id: n3-16-beki
+titulo: Deveria (べき)
+tema: べき — dever
+cenario: cidade
+prefixo: n316
+nivel: N3
+gramatica: Deveria… (べき) | 〜べき diz o que é certo fazer: 約束（やくそく）は守（まも）るべきです ("deve-se cumprir as promessas"). Na negativa, 〜べきではない ("não se deve").
+tofugu: https://jlptsensei.com/jlpt-n3-grammar-list/
+cena: Você fala sobre o que é certo fazer na cidade.
+
+## Deveres
+べき|べき|deveria|⚖️
+まもる|まもる|cumprir / proteger|🛡️
+ルール|ルール|regra|📏
+たいせつ|たいせつ|importante|💎
+montar: pt-jp | Você deveria estudar mais. | もっと/べんきょうする/べき/です | きのう/でした
+leitura: こまっている 人（ひと）が いたら、たすける べきです。 | こまっている 人（ひと）が いたら、たすける べきです。
+q: O que se deve fazer? | ajudar quem precisa | ajudar quem precisa/ignorar
+q: A frase fala sobre o quê? | sobre ajudar | sobre ajudar/sobre dinheiro
+
+## Certo e errado
+ただしい|ただしい|correto|✔️
+まちがい|まちがい|erro|✖️
+やくそく|やくそく|promessa|🤝
+せきにん|せきにん|responsabilidade|🎖️
+
+## Atitudes
+あやまる|あやまる|pedir desculpa|🙇
+かんがえる|かんがえる|pensar|🧠
+きめる|きめる|decidir|✔️
+したがう|したがう|obedecer|➡️
+
+## frases
+人（ひと）の わるぐちは 言（い）う{0}では ない。|べき|Não se deve falar mal dos outros.|はず,ため
+学生（がくせい）は もっと 本（ほん）を 読（よ）む{0}だ。|べき|Os estudantes deveriam ler mais.|そう,みたい
+間違（まちが）えたら、すぐ あやまる{0}です。|べき|Se errou, deve pedir desculpa logo.|らしい,ところ

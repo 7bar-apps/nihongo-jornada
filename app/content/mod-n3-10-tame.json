@@ -1,0 +1,287 @@
+{
+  "id": "n3-10-tame",
+  "licoes": [
+    {
+      "id": "n3-10-tame-1",
+      "titulo": "Objetivos",
+      "vocab": [
+        "n310-kenkou",
+        "n310-tame",
+        "n310-shourai",
+        "n310-yume"
+      ],
+      "frases": [
+        "n310-frase-1",
+        "n310-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n3-10-tame-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Estudo para o meu futuro.",
+          "blocos": [
+            "しょうらい",
+            "の",
+            "ため",
+            "に",
+            "べんきょうします"
+          ],
+          "extras": [
+            "きのう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n3-10-tame-1-l1",
+          "nivel": "N3",
+          "texto": "けんこうの ために、まいあさ やさいジュースを のんでいます。",
+          "furigana": "けんこうの ために、まいあさ やさいジュースを のんでいます。",
+          "perguntas": [
+            {
+              "pergunta": "Por que a pessoa bebe suco?",
+              "resposta": "pela saúde",
+              "opcoes": [
+                "pela saúde",
+                "pelo trabalho"
+              ]
+            },
+            {
+              "pergunta": "Quando bebe?",
+              "resposta": "toda manhã",
+              "opcoes": [
+                "toda manhã",
+                "toda noite"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n3-10-tame-2",
+      "titulo": "Causas",
+      "vocab": [
+        "n310-riyuu",
+        "n310-jiko",
+        "n310-okureru",
+        "n310-chuushi"
+      ],
+      "frases": [
+        "n310-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-10-tame-3",
+      "titulo": "Esforços",
+      "vocab": [
+        "n310-ganbaru",
+        "n310-chokin",
+        "n310-mamoru",
+        "n310-benkyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n310-kenkou",
+      "kana": "けんこう",
+      "romaji": "kenkou",
+      "pt": "saúde",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n310-tame",
+      "kana": "ため",
+      "romaji": "tame",
+      "pt": "para / por causa",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n310-shourai",
+      "kana": "しょうらい",
+      "romaji": "shourai",
+      "pt": "futuro",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "n310-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "💫"
+    },
+    {
+      "id": "n310-riyuu",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n310-jiko",
+      "kana": "じこ",
+      "romaji": "jiko",
+      "pt": "acidente",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "n310-okureru",
+      "kana": "おくれる",
+      "romaji": "okureru",
+      "pt": "atrasar",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "id": "n310-chuushi",
+      "kana": "ちゅうし",
+      "romaji": "chuushi",
+      "pt": "cancelamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n310-ganbaru",
+      "kana": "がんばる",
+      "romaji": "ganbaru",
+      "pt": "esforçar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n310-chokin",
+      "kana": "ちょきん",
+      "romaji": "chokin",
+      "pt": "poupança",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🐖"
+    },
+    {
+      "id": "n310-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "proteger",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n310-benkyou",
+      "kana": "べんきょう",
+      "romaji": "benkyou",
+      "pt": "estudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-10-tame"
+      ],
+      "emoji": "📚"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n310-frase-1",
+      "template": "家族の{0}に、いっしょうけんめい はたらきます。",
+      "furigana": "家族（かぞく）の{0}に、いっしょうけんめい はたらきます。",
+      "resposta": "ため",
+      "opcoes": [
+        "から",
+        "ので",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Trabalho com todas as forças pela família.",
+      "nivel": "N3",
+      "usa": [
+        "n310-tame"
+      ]
+    },
+    {
+      "id": "n310-frase-2",
+      "template": "事故の{0}、電車が おくれました。",
+      "furigana": "事故（じこ）の{0}、電車（でんしゃ）が おくれました。",
+      "resposta": "ために",
+      "opcoes": [
+        "けれど",
+        "ために",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Por causa do acidente, o trem atrasou.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "n310-frase-3",
+      "template": "試験に ごうかくする{0}に、毎日べんきょうします。",
+      "furigana": "試験（しけん）に ごうかくする{0}に、毎日（まいにち）べんきょうします。",
+      "resposta": "ため",
+      "opcoes": [
+        "ため",
+        "から",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Estudo todo dia para passar na prova.",
+      "nivel": "N3",
+      "usa": [
+        "n310-tame"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você explica por que faz cada coisa na cidade.",
+  "gramatica": {
+    "titulo": "Para / por causa de… (ため)",
+    "explicacao_pt": "〜ために indica objetivo (健康（けんこう）のために歩（ある）きます, \"ando pela saúde\") ou causa (雨（あめ）のために中止（ちゅうし）です, \"cancelado por causa da chuva\").",
+    "exemplos": [
+      "n310-frase-1",
+      "n310-frase-2",
+      "n310-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n3-grammar-list/"
+  }
+}
