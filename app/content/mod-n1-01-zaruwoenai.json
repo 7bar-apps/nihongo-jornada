@@ -1,0 +1,282 @@
+{
+  "id": "n1-01-zaruwoenai",
+  "licoes": [
+    {
+      "id": "n1-01-zaruwoenai-1",
+      "titulo": "Obrigação",
+      "vocab": [
+        "n101-shikatanai",
+        "n101-mitomeru",
+        "n101-shitagau",
+        "n101-akirameru"
+      ],
+      "frases": [
+        "n101-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-01-zaruwoenai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Não há escolha senão admitir.",
+          "blocos": [
+            "みとめ",
+            "ざるを",
+            "えない"
+          ],
+          "extras": [
+            "たのしみ",
+            "ました"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-01-zaruwoenai-1-l1",
+          "nivel": "N1",
+          "texto": "ルールだから、したがわざるを えない。",
+          "furigana": "ルールだから、したがわざるを えない。",
+          "perguntas": [
+            {
+              "pergunta": "Por que precisa obedecer?",
+              "resposta": "porque é a regra",
+              "opcoes": [
+                "porque é a regra",
+                "porque quer"
+              ]
+            },
+            {
+              "pergunta": "A pessoa quer obedecer?",
+              "resposta": "não, mas é obrigada",
+              "opcoes": [
+                "não, mas é obrigada",
+                "sim, com gosto"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-01-zaruwoenai-2",
+      "titulo": "Situações",
+      "vocab": [
+        "n101-kisoku",
+        "n101-meirei",
+        "n101-sekinin",
+        "n101-jijou"
+      ],
+      "frases": [
+        "n101-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-01-zaruwoenai-3",
+      "titulo": "Aceitar",
+      "vocab": [
+        "n101-ukeireru",
+        "n101-gaman",
+        "n101-kesshin",
+        "n101-nattoku"
+      ],
+      "frases": [
+        "n101-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n101-shikatanai",
+      "kana": "しかたない",
+      "romaji": "shikatanai",
+      "pt": "não tem jeito",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "n101-mitomeru",
+      "kana": "みとめる",
+      "romaji": "mitomeru",
+      "pt": "admitir",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n101-shitagau",
+      "kana": "したがう",
+      "romaji": "shitagau",
+      "pt": "obedecer",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n101-akirameru",
+      "kana": "あきらめる",
+      "romaji": "akirameru",
+      "pt": "desistir",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "🏳️"
+    },
+    {
+      "id": "n101-kisoku",
+      "kana": "きそく",
+      "romaji": "kisoku",
+      "pt": "regulamento",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "n101-meirei",
+      "kana": "めいれい",
+      "romaji": "meirei",
+      "pt": "ordem",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n101-sekinin",
+      "kana": "せきにん",
+      "romaji": "sekinin",
+      "pt": "responsabilidade",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "n101-jijou",
+      "kana": "じじょう",
+      "romaji": "jijou",
+      "pt": "circunstância",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n101-ukeireru",
+      "kana": "うけいれる",
+      "romaji": "ukeireru",
+      "pt": "aceitar",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n101-gaman",
+      "kana": "がまん",
+      "romaji": "gaman",
+      "pt": "aguentar",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "n101-kesshin",
+      "kana": "けっしん",
+      "romaji": "kesshin",
+      "pt": "determinação",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n101-nattoku",
+      "kana": "なっとく",
+      "romaji": "nattoku",
+      "pt": "convencer-se",
+      "nivel": "N1",
+      "tags": [
+        "n1-01-zaruwoenai"
+      ],
+      "emoji": "💡"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n101-frase-1",
+      "template": "しょうこが ある いじょう、みとめ{0}。",
+      "furigana": "しょうこが ある いじょう、みとめ{0}。",
+      "resposta": "ざるをえない",
+      "opcoes": [
+        "ざるをえない",
+        "はずだ",
+        "かもしれない"
+      ],
+      "leituras": {},
+      "pt": "Já que há provas, não há escolha senão admitir.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n101-frase-2",
+      "template": "みんなが きめた ことだから、したがわ{0}。",
+      "furigana": "みんなが きめた ことだから、したがわ{0}。",
+      "resposta": "ざるをえない",
+      "opcoes": [
+        "ざるをえない",
+        "たがる",
+        "ことだ"
+      ],
+      "leituras": {},
+      "pt": "Como foi decidido por todos, não há senão obedecer.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n101-frase-3",
+      "template": "けがを したので、しあいを やめ{0}。",
+      "furigana": "けがを したので、しあいを やめ{0}。",
+      "resposta": "ざるをえなかった",
+      "opcoes": [
+        "ところだ",
+        "ざるをえなかった",
+        "たかった"
+      ],
+      "leituras": {},
+      "pt": "Como me machuquei, não tive escolha senão deixar o jogo.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você aceita o que não dá para evitar.",
+  "gramatica": {
+    "titulo": "Não há escolha senão… (ざるを得ない)",
+    "explicacao_pt": "〜ざるを得（え）ない expressa algo que você é obrigado a fazer, mesmo sem querer: 台風（たいふう）だから中止（ちゅうし）せざるを得（え）ない (\"como é tufão, não há escolha senão cancelar\"). Formal.",
+    "exemplos": [
+      "n101-frase-1",
+      "n101-frase-2",
+      "n101-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

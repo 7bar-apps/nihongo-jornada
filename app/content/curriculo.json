@@ -637,6 +637,66 @@
       "arquivo": "mod-n3-20-shi.json",
       "cena": "Você dá vários motivos para gostar das coisas da cidade.",
       "requer": "n3-19-wake"
+    },
+    {
+      "id": "n2-01-okagede",
+      "titulo": "Graças a (おかげで)",
+      "tema": "おかげで・せいで — causa",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-01-okagede.json",
+      "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
+      "requer": "n3-20-shi"
+    },
+    {
+      "id": "n2-02-nitaishite",
+      "titulo": "Em relação a (に対して)",
+      "tema": "に対して — alvo / contraste",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-02-nitaishite.json",
+      "cena": "Na costa, você observa como as pessoas tratam umas às outras.",
+      "requer": "n2-01-okagede"
+    },
+    {
+      "id": "n2-03-nichigainai",
+      "titulo": "Deve ser (に違いない)",
+      "tema": "に違いない — certeza",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-03-nichigainai.json",
+      "cena": "Na costa, você deduz com convicção o que aconteceu.",
+      "requer": "n2-02-nitaishite"
+    },
+    {
+      "id": "n1-01-zaruwoenai",
+      "titulo": "Não há escolha (ざるを得ない)",
+      "tema": "ざるを得ない — obrigação",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-01-zaruwoenai.json",
+      "cena": "Em Kyoto, você aceita o que não dá para evitar.",
+      "requer": "n2-03-nichigainai"
+    },
+    {
+      "id": "n1-02-nisuginai",
+      "titulo": "Não passa de (に過ぎない)",
+      "tema": "に過ぎない — apenas isso",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-02-nisuginai.json",
+      "cena": "Em Kyoto, você relativiza o tamanho das coisas.",
+      "requer": "n1-01-zaruwoenai"
+    },
+    {
+      "id": "n1-03-dokoroka",
+      "titulo": "Longe de (どころか)",
+      "tema": "どころか — pelo contrário",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-03-dokoroka.json",
+      "cena": "Em Kyoto, as coisas saem o oposto do que você esperava.",
+      "requer": "n1-02-nisuginai"
     }
   ]
 }

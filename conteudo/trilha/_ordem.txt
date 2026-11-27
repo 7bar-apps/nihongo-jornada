@@ -60,3 +60,9 @@ n3-17-tokoro
 n3-18-bakari
 n3-19-wake
 n3-20-shi
+n2-01-okagede
+n2-02-nitaishite
+n2-03-nichigainai
+n1-01-zaruwoenai
+n1-02-nisuginai
+n1-03-dokoroka

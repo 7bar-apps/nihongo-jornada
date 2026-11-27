@@ -1,0 +1,36 @@
+id: n2-03-nichigainai
+titulo: Deve ser (に違いない)
+tema: に違いない — certeza
+cenario: costa
+prefixo: n203
+nivel: N2
+gramatica: Com certeza / deve ser… (に違いない) | 〜に違（ちが）いない mostra forte convicção: 犯人（はんにん）は彼（かれ）に違（ちが）いない ("o culpado deve ser ele, com certeza"). É mais forte que 〜はず.
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você deduz com convicção o que aconteceu.
+
+## Convicção
+ちがいない|ちがいない|sem dúvida|💯
+きっと|きっと|certamente|🌟
+はんにん|はんにん|culpado|🕵️
+しょうこ|しょうこ|prova / evidência|🔍
+montar: pt-jp | Ele deve estar em casa. | かれ/は/いえ/に/いる/に/ちがいない | でしょう/でした
+leitura: でんきが ついている。だれか いえに いるに ちがいない。 | でんきが ついている。だれか いえに いるに ちがいない。
+q: O que a pessoa conclui? | tem alguém em casa | tem alguém em casa/a casa está vazia
+q: Qual é a pista? | a luz acesa | a luz acesa/a porta aberta
+
+## Deduzir
+たしか|たしか|certo|✔️
+おそらく|おそらく|provavelmente|🤔
+かんがえる|かんがえる|pensar|🧠
+きづく|きづく|perceber|💡
+
+## Mistério
+ふしぎ|ふしぎ|misterioso|🌀
+うそ|うそ|mentira|🤥
+ほんとう|ほんとう|verdade|✅
+なぞ|なぞ|enigma|❓
+
+## frases
+この 字（じ）は 田中（たなか）さんが 書（か）いた{0}。|にちがいない|Esta letra deve ter sido escrita pelo Tanaka, sem dúvida.|かもしれない,そうだ
+あんなに 練習（れんしゅう）したのだ。合格（ごうかく）する{0}。|にちがいない|Treinou tanto. Com certeza vai passar.|わけがない,ところ
+かのじょは とても つかれている{0}。|にちがいない|Ela deve estar muito cansada, com certeza.|ことになる,ところ

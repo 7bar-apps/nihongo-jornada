@@ -1,0 +1,36 @@
+id: n1-01-zaruwoenai
+titulo: Não há escolha (ざるを得ない)
+tema: ざるを得ない — obrigação
+cenario: kyoto
+prefixo: n101
+nivel: N1
+gramatica: Não há escolha senão… (ざるを得ない) | 〜ざるを得（え）ない expressa algo que você é obrigado a fazer, mesmo sem querer: 台風（たいふう）だから中止（ちゅうし）せざるを得（え）ない ("como é tufão, não há escolha senão cancelar"). Formal.
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você aceita o que não dá para evitar.
+
+## Obrigação
+しかたない|しかたない|não tem jeito|🤷
+みとめる|みとめる|admitir|✔️
+したがう|したがう|obedecer|➡️
+あきらめる|あきらめる|desistir|🏳️
+montar: pt-jp | Não há escolha senão admitir. | みとめ/ざるを/えない | たのしみ/ました
+leitura: ルールだから、したがわざるを えない。 | ルールだから、したがわざるを えない。
+q: Por que precisa obedecer? | porque é a regra | porque é a regra/porque quer
+q: A pessoa quer obedecer? | não, mas é obrigada | não, mas é obrigada/sim, com gosto
+
+## Situações
+きそく|きそく|regulamento|📋
+めいれい|めいれい|ordem|📣
+せきにん|せきにん|responsabilidade|🎖️
+じじょう|じじょう|circunstância|🔎
+
+## Aceitar
+うけいれる|うけいれる|aceitar|🤝
+がまん|がまん|aguentar|😤
+けっしん|けっしん|determinação|💪
+なっとく|なっとく|convencer-se|💡
+
+## frases
+しょうこが ある いじょう、みとめ{0}。|ざるをえない|Já que há provas, não há escolha senão admitir.|かもしれない,はずだ
+みんなが きめた ことだから、したがわ{0}。|ざるをえない|Como foi decidido por todos, não há senão obedecer.|たがる,ことだ
+けがを したので、しあいを やめ{0}。|ざるをえなかった|Como me machuquei, não tive escolha senão deixar o jogo.|たかった,ところだ

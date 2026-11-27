@@ -2,7 +2,7 @@
 // kana na vila de partida, N5 no interior (arrozais, casas de madeira), N4 numa
 // cidade maior (prédios, lojas, estação). Planejado para depois: N3 em Tóquio,
 // N2 em Osaka e o N1 de volta a uma cidade do interior.
-export const CENARIO_NIVEL = { N5: 'interior', N4: 'cidade', N3: 'tokyo', N2: 'osaka', N1: 'interior-n1' };
+export const CENARIO_NIVEL = { N5: 'interior', N4: 'cidade', N3: 'montanha', N2: 'costa', N1: 'kyoto' };
 export const ROTULO_NIVEL = { N5: 'JLPT N5', N4: 'JLPT N4', N3: 'JLPT N3', N2: 'JLPT N2', N1: 'JLPT N1' };
 
 export function cenarioDoModulo(mod = {}) {

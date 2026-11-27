@@ -8,24 +8,24 @@ import { layoutMap } from '../app/src/engine/map-layout.js';
 import { listStops } from '../app/src/engine/journey.js';
 import { sceneryPlan } from '../app/src/ui/scenery.js';
 
-test('cenário pelo nível: kana na vila, N5 no interior, N4 na cidade (N3 Tóquio, N2 Osaka, N1 interior)', () => {
+test('cenário pelo nível: kana na vila, N5 interior, N4 cidade, N3 montanha, N2 costa, N1 Kyoto', () => {
   assert.equal(cenarioDoModulo({ fonte: 'kana' }), 'vila');
   assert.equal(cenarioDoModulo({ nivel: 'N5' }), 'interior');
   assert.equal(cenarioDoModulo({ nivel: 'N4' }), 'cidade');
-  assert.equal(cenarioDoModulo({ nivel: 'N3' }), 'tokyo');
-  assert.equal(cenarioDoModulo({ nivel: 'N2' }), 'osaka');
-  assert.equal(cenarioDoModulo({ nivel: 'N1' }), 'interior-n1');
+  assert.equal(cenarioDoModulo({ nivel: 'N3' }), 'montanha');
+  assert.equal(cenarioDoModulo({ nivel: 'N2' }), 'costa');
+  assert.equal(cenarioDoModulo({ nivel: 'N1' }), 'kyoto');
   assert.match(ROTULO_NIVEL.N4, /N4/);
 });
 
-test('mapa real: faixas (vila, interior N5, cidade N4, Tóquio N3) na ordem do caminho', () => {
+test('mapa real: faixas (vila, interior N5, cidade N4, montanha N3) na ordem do caminho', () => {
   const dir = join(dirname(fileURLToPath(import.meta.url)), '../app/content');
   const ler = (n) => JSON.parse(readFileSync(join(dir, n), 'utf8'));
   const cur = ler('curriculo.json');
   const mods = Object.fromEntries(cur.modulos.map((m) => [m.id, ler(m.arquivo)]));
   const c2 = curriculoComCenarios(cur, mods);
   const mapa = layoutMap(c2, listStops(c2, mods));
-  assert.deepEqual(mapa.faixas.map((f) => [f.cenario, f.nivel || null]), [['vila', null], ['interior', 'N5'], ['cidade', 'N4'], ['tokyo', 'N3']]);
+  assert.deepEqual(mapa.faixas.map((f) => [f.cenario, f.nivel || null]), [['vila', null], ['interior', 'N5'], ['cidade', 'N4'], ['montanha', 'N3'], ['costa', 'N2'], ['kyoto', 'N1']]);
   const cidade = sceneryPlan(mapa.faixas, mapa.nodes, mapa.width).filter((p) => p.grande);
   assert.ok(cidade.some((p) => p.peca === 'predio'), 'a cidade tem prédios');
 });

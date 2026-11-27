@@ -302,10 +302,17 @@ svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
 }
 
 /* Mapa por nível: interior (N5) → cidade (N4) → Tóquio (N3) */
-:root { --cen-interior: #dcedc8; --cen-cidade: #dfe4ec; }
-@media (prefers-color-scheme: dark) { :root { --cen-interior: #1e2b1b; --cen-cidade: #1d2230; } }
+:root { --cen-interior: #dcedc8; --cen-cidade: #dfe4ec; --cen-montanha: #e3ecdf; --cen-costa: #d6ecf0; --cen-kyoto: #f1e6d8; }
+@media (prefers-color-scheme: dark) { :root {
+  --cen-interior: #1e2b1b; --cen-cidade: #1d2230; --cen-montanha: #202a22; --cen-costa: #182a2e; --cen-kyoto: #2a2318; } }
 .faixa.cen-interior { fill: var(--cen-interior); }
 .faixa.cen-tokyo, .faixa.cen-osaka { fill: var(--cen-cidade); } .faixa.cen-interior-n1 { fill: var(--cen-interior); }
+.faixa.cen-montanha { fill: var(--cen-montanha); }
+.faixa.cen-costa { fill: var(--cen-costa); }
+.faixa.cen-kyoto { fill: var(--cen-kyoto); }
+.d-fuji { fill: #8ea2c4; } .d-fuji-neve { fill: #f3f6fb; }
+.d-barco { fill: #8a5a3c; } .d-mastro { fill: #6b4630; } .d-vela { fill: #f6eedb; stroke: #d9cdb3; stroke-width: .6; }
+@media (prefers-color-scheme: dark) { .d-fuji { fill: #55617d; } .d-fuji-neve { fill: #c9d2e2; } .d-vela { fill: #cfc3a8; } }
 .d-predio { fill: #b8c2d1; } .d-predio-topo { fill: #8795aa; } .d-janela { fill: #fdf6c8; stroke: #8795aa; stroke-width: .6; }
 .d-porta { fill: #6b4630; } .d-vitrine { fill: #cfe6f3; stroke: #7a8aa0; stroke-width: .8; }
 .d-noren { fill: #2b5c9e; } .d-noren-linha { fill: none; stroke: #fff; stroke-width: 1; }

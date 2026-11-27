@@ -1,0 +1,36 @@
+id: n1-02-nisuginai
+titulo: Não passa de (に過ぎない)
+tema: に過ぎない — apenas isso
+cenario: kyoto
+prefixo: n102
+nivel: N1
+gramatica: Não passa de… (に過ぎない) | 〜に過（す）ぎない diminui algo, dizendo que é "só isso e nada mais": それは言（い）い訳（わけ）に過（す）ぎない ("isso não passa de uma desculpa").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você relativiza o tamanho das coisas.
+
+## Minimizar
+すぎない|すぎない|não passa de|🔽
+ただ|ただ|apenas|☝️
+いいわけ|いいわけ|desculpa|🙊
+うわさ|うわさ|boato|🗣️
+montar: pt-jp | Isso é só uma desculpa. | それ/は/いいわけ/に/すぎない | ほんとう/でした
+leitura: かれは ただの がくせいに すぎないが、かんがえは するどい。 | かれは ただの がくせいに すぎないが、かんがえは するどい。
+q: O que ele é? | só um estudante | só um estudante/um professor
+q: Como é o pensamento dele? | afiado | afiado/fraco
+
+## Partes
+いちぶ|いちぶ|uma parte|🧩
+わずか|わずか|pouquíssimo|🔬
+たんなる|たんなる|mero|⚪
+けっか|けっか|resultado|📈
+
+## Verdade
+じじつ|じじつ|fato|📌
+ほんしつ|ほんしつ|essência|🎯
+みとめる|みとめる|admitir|✔️
+おおげさ|おおげさ|exagerado|📢
+
+## frases
+これは はじまり{0}。まだ さきは ながい。|にすぎない|Isto não passa de um começo. O caminho ainda é longo.|かもしれない,だろう
+かれの せいこうは ぐうぜん{0}。|にすぎない|O sucesso dele não passa de um acaso.|にちがいない,そうだ
+わたしは いけんを いった{0}。きめるのは あなたです。|にすぎない|Eu apenas dei uma opinião. Quem decide é você.|わけがない,ところだ

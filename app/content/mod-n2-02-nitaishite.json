@@ -1,0 +1,284 @@
+{
+  "id": "n2-02-nitaishite",
+  "licoes": [
+    {
+      "id": "n2-02-nitaishite-1",
+      "titulo": "Atitudes",
+      "vocab": [
+        "n202-taido",
+        "n202-shitsurei",
+        "n202-teinei",
+        "n202-kotaeru"
+      ],
+      "frases": [
+        "n202-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-02-nitaishite-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele é gentil com todos.",
+          "blocos": [
+            "かれ",
+            "は",
+            "みんな",
+            "にたいして",
+            "やさしい"
+          ],
+          "extras": [
+            "から",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-02-nitaishite-1-l1",
+          "nivel": "N2",
+          "texto": "せんせいは がくせいに たいして いつも ていねいに こたえます。",
+          "furigana": "せんせいは がくせいに たいして いつも ていねいに こたえます。",
+          "perguntas": [
+            {
+              "pergunta": "Como o professor trata os alunos?",
+              "resposta": "com educação",
+              "opcoes": [
+                "com educação",
+                "com grosseria"
+              ]
+            },
+            {
+              "pergunta": "Quando?",
+              "resposta": "sempre",
+              "opcoes": [
+                "sempre",
+                "às vezes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-02-nitaishite-2",
+      "titulo": "Pessoas",
+      "vocab": [
+        "n202-aite",
+        "n202-kyaku",
+        "n202-meue",
+        "n202-nakama"
+      ],
+      "frases": [
+        "n202-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-02-nitaishite-3",
+      "titulo": "Contraste",
+      "vocab": [
+        "n202-hantai",
+        "n202-ippou",
+        "n202-kuraberu",
+        "n202-chigai"
+      ],
+      "frases": [
+        "n202-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n202-taido",
+      "kana": "たいど",
+      "romaji": "taido",
+      "pt": "atitude",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "😐"
+    },
+    {
+      "id": "n202-shitsurei",
+      "kana": "しつれい",
+      "romaji": "shitsurei",
+      "pt": "falta de educação",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "n202-teinei",
+      "kana": "ていねい",
+      "romaji": "teinei",
+      "pt": "educado",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "n202-kotaeru",
+      "kana": "こたえる",
+      "romaji": "kotaeru",
+      "pt": "responder",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "n202-aite",
+      "kana": "あいて",
+      "romaji": "aite",
+      "pt": "interlocutor",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n202-kyaku",
+      "kana": "きゃく",
+      "romaji": "kyaku",
+      "pt": "cliente",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "id": "n202-meue",
+      "kana": "めうえ",
+      "romaji": "meue",
+      "pt": "superior",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "n202-nakama",
+      "kana": "なかま",
+      "romaji": "nakama",
+      "pt": "companheiro",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n202-hantai",
+      "kana": "はんたい",
+      "romaji": "hantai",
+      "pt": "oposto",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n202-ippou",
+      "kana": "いっぽう",
+      "romaji": "ippou",
+      "pt": "por outro lado",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "n202-kuraberu",
+      "kana": "くらべる",
+      "romaji": "kuraberu",
+      "pt": "comparar",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "n202-chigai",
+      "kana": "ちがい",
+      "romaji": "chigai",
+      "pt": "diferença",
+      "nivel": "N2",
+      "tags": [
+        "n2-02-nitaishite"
+      ],
+      "emoji": "📏"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n202-frase-1",
+      "template": "お客さん{0}、ていねいな ことばを 使います。",
+      "furigana": "お客（きゃく）さん{0}、ていねいな ことばを 使（つか）います。",
+      "resposta": "にたいして",
+      "opcoes": [
+        "について",
+        "にたいして",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Com os clientes, usamos palavras educadas.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n202-frase-2",
+      "template": "その しつもん{0}、かれは 正直に こたえた。",
+      "furigana": "その しつもん{0}、かれは 正直（しょうじき）に こたえた。",
+      "resposta": "にたいして",
+      "opcoes": [
+        "という",
+        "にたいして",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Em relação àquela pergunta, ele respondeu com sinceridade.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n202-frase-3",
+      "template": "兄は スポーツが すきな{0}、弟は 本が すきだ。",
+      "furigana": "兄（あに）は スポーツが すきな{0}、弟（おとうと）は 本（ほん）が すきだ。",
+      "resposta": "のにたいして",
+      "opcoes": [
+        "から",
+        "のにたいして",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "O irmão gosta de esporte, enquanto o irmão mais novo gosta de livros.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você observa como as pessoas tratam umas às outras.",
+  "gramatica": {
+    "titulo": "Em relação a / para com… (に対して)",
+    "explicacao_pt": "〜に対（たい）して marca o alvo de uma atitude: 先生（せんせい）に対（たい）して失礼（しつれい）だ (\"é falta de respeito para com o professor\"). Também mostra contraste entre dois lados.",
+    "exemplos": [
+      "n202-frase-1",
+      "n202-frase-2",
+      "n202-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}
