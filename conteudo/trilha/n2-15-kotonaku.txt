@@ -1,0 +1,36 @@
+id: n2-15-kotonaku
+titulo: Sem (ことなく)
+tema: ことなく — sem a outra ação
+cenario: costa
+prefixo: n215
+nivel: N2
+gramatica: Sem (fazer)… (ことなく) | 〜ことなく indica fazer algo sem que a outra ação ocorra, de modo formal: 一度（いちど）も休（やす）むことなく働（はたら）いた ("trabalhou sem descansar uma vez sequer").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você admira quem segue firme sem parar.
+
+## Sem parar
+ことなく|ことなく|sem (fazer)|🚫
+ずっと|ずっと|o tempo todo|➿
+いちども|いちども|nem uma vez|📛
+つづける|つづける|continuar|➡️
+montar: pt-jp | Continuou sem parar. | とまる/ことなく/つづけた | すぐに/でした
+leitura: かれは あきらめる ことなく、さいごまで たたかいました。 | かれは あきらめる ことなく、さいごまで たたかいました。
+q: O que ele não fez? | desistir | desistir/descansar
+q: Até quando lutou? | até o fim | até o fim/até o meio
+
+## Firmeza
+やすまず|やすまず|sem descansar|💪
+とめる|とめる|parar|🛑
+まよう|まよう|hesitar|🤔
+すすむ|すすむ|avançar|⏩
+
+## Esforço
+けっして|けっして|de forma alguma|🚫
+むだ|むだ|desperdício|🗑️
+せいこう|せいこう|sucesso|🏆
+どりょく|どりょく|esforço|🔥
+
+## frases
+かのじょは なにも 言（い）う{0}、へやを 出（で）て いった。|ことなく|Ela saiu do quarto sem dizer nada.|ために,ので
+いちども やすむ{0}、しごとを つづけた。|ことなく|Trabalhou sem descansar nem uma vez.|ように,そうに
+かれらは あらそう{0}、なかよく くらしている。|ことなく|Eles vivem em harmonia, sem brigar.|ために,けれど

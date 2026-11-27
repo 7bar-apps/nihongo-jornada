@@ -1,0 +1,286 @@
+{
+  "id": "n1-11-shidai",
+  "licoes": [
+    {
+      "id": "n1-11-shidai-1",
+      "titulo": "Assim que",
+      "vocab": [
+        "n111-shidai",
+        "n111-sugu",
+        "n111-renraku",
+        "n111-kekka"
+      ],
+      "frases": [
+        "n111-frase-1",
+        "n111-frase-2",
+        "n111-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-11-shidai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Aviso assim que chegar.",
+          "blocos": [
+            "つき",
+            "しだい",
+            "れんらくします"
+          ],
+          "extras": [
+            "きのう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-11-shidai-1-l1",
+          "nivel": "N1",
+          "texto": "じゅんびが でき しだい、はじめましょう。",
+          "furigana": "じゅんびが でき しだい、はじめましょう。",
+          "perguntas": [
+            {
+              "pergunta": "Quando vão começar?",
+              "resposta": "assim que ficar pronto",
+              "opcoes": [
+                "assim que ficar pronto",
+                "amanhã"
+              ]
+            },
+            {
+              "pergunta": "O que falta?",
+              "resposta": "a preparação",
+              "opcoes": [
+                "a preparação",
+                "o dinheiro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-11-shidai-2",
+      "titulo": "Depender",
+      "vocab": [
+        "n111-jouken",
+        "n111-baai",
+        "n111-kimeru",
+        "n111-kawaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-11-shidai-3",
+      "titulo": "Comunicar",
+      "vocab": [
+        "n111-shiraseru",
+        "n111-todoku",
+        "n111-kakunin",
+        "n111-henji"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n111-shidai",
+      "kana": "しだい",
+      "romaji": "shidai",
+      "pt": "assim que",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "▶️"
+    },
+    {
+      "id": "n111-sugu",
+      "kana": "すぐ",
+      "romaji": "sugu",
+      "pt": "logo",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "n111-renraku",
+      "kana": "れんらく",
+      "romaji": "renraku",
+      "pt": "aviso",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📞"
+    },
+    {
+      "id": "n111-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n111-jouken",
+      "kana": "じょうけん",
+      "romaji": "jouken",
+      "pt": "condição",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "n111-baai",
+      "kana": "ばあい",
+      "romaji": "baai",
+      "pt": "caso",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "n111-kimeru",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n111-kawaru",
+      "kana": "かわる",
+      "romaji": "kawaru",
+      "pt": "mudar",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n111-shiraseru",
+      "kana": "しらせる",
+      "romaji": "shiraseru",
+      "pt": "avisar",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n111-todoku",
+      "kana": "とどく",
+      "romaji": "todoku",
+      "pt": "chegar (coisa)",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "n111-kakunin",
+      "kana": "かくにん",
+      "romaji": "kakunin",
+      "pt": "confirmação",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n111-henji",
+      "kana": "へんじ",
+      "romaji": "henji",
+      "pt": "resposta",
+      "nivel": "N1",
+      "tags": [
+        "n1-11-shidai"
+      ],
+      "emoji": "💬"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n111-frase-1",
+      "template": "しょうひんが とどき{0}、すぐに おくります。",
+      "furigana": "しょうひんが とどき{0}、すぐに おくります。",
+      "resposta": "しだい",
+      "opcoes": [
+        "について",
+        "しだい",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Assim que o produto chegar, envio logo.",
+      "nivel": "N1",
+      "usa": [
+        "n111-shidai"
+      ]
+    },
+    {
+      "id": "n111-frase-2",
+      "template": "あめが やみ{0}、しゅっぱつします。",
+      "furigana": "あめが やみ{0}、しゅっぱつします。",
+      "resposta": "しだい",
+      "opcoes": [
+        "ので",
+        "しだい",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Assim que a chuva parar, partimos.",
+      "nivel": "N1",
+      "usa": [
+        "n111-shidai"
+      ]
+    },
+    {
+      "id": "n111-frase-3",
+      "template": "けっかは あなたの どりょく{0}です。",
+      "furigana": "けっかは あなたの どりょく{0}です。",
+      "resposta": "しだい",
+      "opcoes": [
+        "という",
+        "のため",
+        "しだい"
+      ],
+      "leituras": {},
+      "pt": "O resultado depende do seu esforço.",
+      "nivel": "N1",
+      "usa": [
+        "n111-shidai"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, cada passo depende do anterior.",
+  "gramatica": {
+    "titulo": "Assim que / dependendo de… (次第)",
+    "explicacao_pt": "〜次第（しだい）, com o verbo na forma ます, significa \"logo que\": 着（つ）き次第（しだい）、連絡（れんらく）する (\"assim que chegar, aviso\"). Com nome, 〜次第（しだい）で = \"dependendo de\".",
+    "exemplos": [
+      "n111-frase-1",
+      "n111-frase-2",
+      "n111-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

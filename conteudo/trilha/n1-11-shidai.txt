@@ -1,0 +1,36 @@
+id: n1-11-shidai
+titulo: Assim que (次第)
+tema: 次第 — logo que / depender
+cenario: kyoto
+prefixo: n111
+nivel: N1
+gramatica: Assim que / dependendo de… (次第) | 〜次第（しだい）, com o verbo na forma ます, significa "logo que": 着（つ）き次第（しだい）、連絡（れんらく）する ("assim que chegar, aviso"). Com nome, 〜次第（しだい）で = "dependendo de".
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, cada passo depende do anterior.
+
+## Assim que
+しだい|しだい|assim que|▶️
+すぐ|すぐ|logo|⏱️
+れんらく|れんらく|aviso|📞
+けっか|けっか|resultado|📈
+montar: pt-jp | Aviso assim que chegar. | つき/しだい/れんらくします | きのう/でした
+leitura: じゅんびが でき しだい、はじめましょう。 | じゅんびが でき しだい、はじめましょう。
+q: Quando vão começar? | assim que ficar pronto | assim que ficar pronto/amanhã
+q: O que falta? | a preparação | a preparação/o dinheiro
+
+## Depender
+じょうけん|じょうけん|condição|📋
+ばあい|ばあい|caso|📂
+きめる|きめる|decidir|✔️
+かわる|かわる|mudar|🔄
+
+## Comunicar
+しらせる|しらせる|avisar|📣
+とどく|とどく|chegar (coisa)|📦
+かくにん|かくにん|confirmação|✅
+へんじ|へんじ|resposta|💬
+
+## frases
+しょうひんが とどき{0}、すぐに おくります。|しだい|Assim que o produto chegar, envio logo.|のため,について
+あめが やみ{0}、しゅっぱつします。|しだい|Assim que a chuva parar, partimos.|ので,から
+けっかは あなたの どりょく{0}です。|しだい|O resultado depende do seu esforço.|のため,という

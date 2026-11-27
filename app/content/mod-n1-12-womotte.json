@@ -1,0 +1,282 @@
+{
+  "id": "n1-12-womotte",
+  "licoes": [
+    {
+      "id": "n1-12-womotte-1",
+      "titulo": "A partir de",
+      "vocab": [
+        "n112-motte",
+        "n112-honjitsu",
+        "n112-shuuryou",
+        "n112-seishiki"
+      ],
+      "frases": [
+        "n112-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-12-womotte-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Encerramos a partir de hoje.",
+          "blocos": [
+            "ほんじつ",
+            "をもって",
+            "しゅうりょうします"
+          ],
+          "extras": [
+            "あした",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-12-womotte-1-l1",
+          "nivel": "N1",
+          "texto": "これをもって、ほんじつの かいぎを おわります。",
+          "furigana": "これをもって、ほんじつの かいぎを おわります。",
+          "perguntas": [
+            {
+              "pergunta": "O que termina?",
+              "resposta": "a reunião de hoje",
+              "opcoes": [
+                "a reunião de hoje",
+                "o evento de amanhã"
+              ]
+            },
+            {
+              "pergunta": "O tom é formal?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-12-womotte-2",
+      "titulo": "Formalidade",
+      "vocab": [
+        "n112-aisatsu",
+        "n112-happyou",
+        "n112-kiroku",
+        "n112-kekka"
+      ],
+      "frases": [
+        "n112-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-12-womotte-3",
+      "titulo": "Meios",
+      "vocab": [
+        "n112-doryoku",
+        "n112-jitsuryoku",
+        "n112-shinnen",
+        "n112-kokoro"
+      ],
+      "frases": [
+        "n112-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n112-motte",
+      "kana": "もって",
+      "romaji": "motte",
+      "pt": "com / a partir de",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "n112-honjitsu",
+      "kana": "ほんじつ",
+      "romaji": "honjitsu",
+      "pt": "hoje (formal)",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n112-shuuryou",
+      "kana": "しゅうりょう",
+      "romaji": "shuuryou",
+      "pt": "encerramento",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "n112-seishiki",
+      "kana": "せいしき",
+      "romaji": "seishiki",
+      "pt": "oficial",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🏛️"
+    },
+    {
+      "id": "n112-aisatsu",
+      "kana": "あいさつ",
+      "romaji": "aisatsu",
+      "pt": "saudação",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "n112-happyou",
+      "kana": "はっぴょう",
+      "romaji": "happyou",
+      "pt": "anúncio",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n112-kiroku",
+      "kana": "きろく",
+      "romaji": "kiroku",
+      "pt": "registro",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "n112-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n112-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n112-jitsuryoku",
+      "kana": "じつりょく",
+      "romaji": "jitsuryoku",
+      "pt": "habilidade real",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n112-shinnen",
+      "kana": "しんねん",
+      "romaji": "shinnen",
+      "pt": "convicção",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "id": "n112-kokoro",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração",
+      "nivel": "N1",
+      "tags": [
+        "n1-12-womotte"
+      ],
+      "emoji": "❤️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n112-frase-1",
+      "template": "ぜんりょく{0}、とりくみます。",
+      "furigana": "ぜんりょく{0}、とりくみます。",
+      "resposta": "をもって",
+      "opcoes": [
+        "について",
+        "のため",
+        "をもって"
+      ],
+      "leituras": {},
+      "pt": "Vou me dedicar com todas as forças.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n112-frase-2",
+      "template": "しけんの もうしこみは らいしゅう{0}、しめきります。",
+      "furigana": "しけんの もうしこみは らいしゅう{0}、しめきります。",
+      "resposta": "をもって",
+      "opcoes": [
+        "によって",
+        "をもって",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "As inscrições da prova encerram a partir da semana que vem.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n112-frase-3",
+      "template": "かれの どりょく{0}、チームは ゆうしょうした。",
+      "furigana": "かれの どりょく{0}、チームは ゆうしょうした。",
+      "resposta": "をもって",
+      "opcoes": [
+        "について",
+        "のため",
+        "をもって"
+      ],
+      "leituras": {},
+      "pt": "Por meio do esforço dele, o time foi campeão.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, anúncios formais marcam o começo e o fim.",
+  "gramatica": {
+    "titulo": "Com / por meio de / a partir de… (をもって)",
+    "explicacao_pt": "〜をもって indica meio ou marco formal: 本日（ほんじつ）をもって閉店（へいてん）します (\"encerramos as atividades a partir de hoje\").",
+    "exemplos": [
+      "n112-frase-1",
+      "n112-frase-2",
+      "n112-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

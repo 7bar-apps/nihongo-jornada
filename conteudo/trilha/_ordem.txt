@@ -69,6 +69,12 @@ n2-06-wakeniha
 n2-07-nitotte
 n2-08-ippoude
 n2-09-sae
+n2-10-ueni
+n2-11-saini
+n2-12-kawarini
+n2-13-totan
+n2-14-ppoi
+n2-15-kotonaku
 n1-01-zaruwoenai
 n1-02-nisuginai
 n1-03-dokoroka
@@ -78,3 +84,9 @@ n1-06-kagiri
 n1-07-nimotozuite
 n1-08-womegutte
 n1-09-tohaie
+n1-10-monono
+n1-11-shidai
+n1-12-womotte
+n1-13-nisaishite
+n1-14-nagaramo
+n1-15-zunihairarenai

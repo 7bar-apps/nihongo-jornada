@@ -1,0 +1,286 @@
+{
+  "id": "n2-15-kotonaku",
+  "licoes": [
+    {
+      "id": "n2-15-kotonaku-1",
+      "titulo": "Sem parar",
+      "vocab": [
+        "n215-kotonaku",
+        "n215-zutto",
+        "n215-ichidomo",
+        "n215-tsuzukeru"
+      ],
+      "frases": [
+        "n215-frase-1",
+        "n215-frase-2",
+        "n215-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-15-kotonaku-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Continuou sem parar.",
+          "blocos": [
+            "とまる",
+            "ことなく",
+            "つづけた"
+          ],
+          "extras": [
+            "すぐに",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-15-kotonaku-1-l1",
+          "nivel": "N2",
+          "texto": "かれは あきらめる ことなく、さいごまで たたかいました。",
+          "furigana": "かれは あきらめる ことなく、さいごまで たたかいました。",
+          "perguntas": [
+            {
+              "pergunta": "O que ele não fez?",
+              "resposta": "desistir",
+              "opcoes": [
+                "desistir",
+                "descansar"
+              ]
+            },
+            {
+              "pergunta": "Até quando lutou?",
+              "resposta": "até o fim",
+              "opcoes": [
+                "até o fim",
+                "até o meio"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-15-kotonaku-2",
+      "titulo": "Firmeza",
+      "vocab": [
+        "n215-yasumazu",
+        "n215-tomeru",
+        "n215-mayou",
+        "n215-susumu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-15-kotonaku-3",
+      "titulo": "Esforço",
+      "vocab": [
+        "n215-kesshite",
+        "n215-muda",
+        "n215-seikou",
+        "n215-doryoku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n215-kotonaku",
+      "kana": "ことなく",
+      "romaji": "kotonaku",
+      "pt": "sem (fazer)",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n215-zutto",
+      "kana": "ずっと",
+      "romaji": "zutto",
+      "pt": "o tempo todo",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "➿"
+    },
+    {
+      "id": "n215-ichidomo",
+      "kana": "いちども",
+      "romaji": "ichidomo",
+      "pt": "nem uma vez",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "📛"
+    },
+    {
+      "id": "n215-tsuzukeru",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n215-yasumazu",
+      "kana": "やすまず",
+      "romaji": "yasumazu",
+      "pt": "sem descansar",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n215-tomeru",
+      "kana": "とめる",
+      "romaji": "tomeru",
+      "pt": "parar",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🛑"
+    },
+    {
+      "id": "n215-mayou",
+      "kana": "まよう",
+      "romaji": "mayou",
+      "pt": "hesitar",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "n215-susumu",
+      "kana": "すすむ",
+      "romaji": "susumu",
+      "pt": "avançar",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "⏩"
+    },
+    {
+      "id": "n215-kesshite",
+      "kana": "けっして",
+      "romaji": "kesshite",
+      "pt": "de forma alguma",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n215-muda",
+      "kana": "むだ",
+      "romaji": "muda",
+      "pt": "desperdício",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🗑️"
+    },
+    {
+      "id": "n215-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "n215-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N2",
+      "tags": [
+        "n2-15-kotonaku"
+      ],
+      "emoji": "🔥"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n215-frase-1",
+      "template": "かのじょは なにも 言う{0}、へやを 出て いった。",
+      "furigana": "かのじょは なにも 言（い）う{0}、へやを 出（で）て いった。",
+      "resposta": "ことなく",
+      "opcoes": [
+        "ので",
+        "ために",
+        "ことなく"
+      ],
+      "leituras": {},
+      "pt": "Ela saiu do quarto sem dizer nada.",
+      "nivel": "N2",
+      "usa": [
+        "n215-kotonaku"
+      ]
+    },
+    {
+      "id": "n215-frase-2",
+      "template": "いちども やすむ{0}、しごとを つづけた。",
+      "furigana": "いちども やすむ{0}、しごとを つづけた。",
+      "resposta": "ことなく",
+      "opcoes": [
+        "ように",
+        "ことなく",
+        "そうに"
+      ],
+      "leituras": {},
+      "pt": "Trabalhou sem descansar nem uma vez.",
+      "nivel": "N2",
+      "usa": [
+        "n215-kotonaku"
+      ]
+    },
+    {
+      "id": "n215-frase-3",
+      "template": "かれらは あらそう{0}、なかよく くらしている。",
+      "furigana": "かれらは あらそう{0}、なかよく くらしている。",
+      "resposta": "ことなく",
+      "opcoes": [
+        "けれど",
+        "ために",
+        "ことなく"
+      ],
+      "leituras": {},
+      "pt": "Eles vivem em harmonia, sem brigar.",
+      "nivel": "N2",
+      "usa": [
+        "n215-kotonaku"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você admira quem segue firme sem parar.",
+  "gramatica": {
+    "titulo": "Sem (fazer)… (ことなく)",
+    "explicacao_pt": "〜ことなく indica fazer algo sem que a outra ação ocorra, de modo formal: 一度（いちど）も休（やす）むことなく働（はたら）いた (\"trabalhou sem descansar uma vez sequer\").",
+    "exemplos": [
+      "n215-frase-1",
+      "n215-frase-2",
+      "n215-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

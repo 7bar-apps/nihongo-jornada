@@ -1,0 +1,36 @@
+id: n1-10-monono
+titulo: Embora (ものの)
+tema: ものの — contraste
+cenario: kyoto
+prefixo: n110
+nivel: N1
+gramatica: Embora / ainda que… (ものの) | 〜ものの admite um fato, mas o resultado não corresponde: 買（か）ったものの、一度（いちど）も使（つか）っていない ("comprei, mas não usei nem uma vez").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, o que você começa nem sempre termina como esperava.
+
+## Embora
+ものの|ものの|embora|🔀
+しかし|しかし|porém|↩️
+けっきょく|けっきょく|no fim|🏁
+じっさい|じっさい|na verdade|📍
+montar: pt-jp | Comprei, mas não uso. | かった/ものの/つかわない | ので/でした
+leitura: にほんごを ならった ものの、ほとんど わすれて しまった。 | にほんごを ならった ものの、ほとんど わすれて しまった。
+q: O que aconteceu com o japonês aprendido? | quase esqueceu | quase esqueceu/lembra bem
+q: A pessoa estudou japonês? | sim | sim/não
+
+## Expectativa
+よそう|よそう|previsão|🔮
+きたい|きたい|expectativa|🌟
+けっか|けっか|resultado|📈
+むり|むり|impossível|⛔
+
+## Ações
+やくそく|やくそく|promessa|🤝
+はじめる|はじめる|começar|🚩
+あきらめる|あきらめる|desistir|🏳️
+つづく|つづく|durar|➡️
+
+## frases
+うんどうを はじめた{0}、なかなか つづかない。|ものの|Embora tenha começado a me exercitar, não consigo manter.|ために,ので
+へんじは した{0}、やる きは なさそうだ。|ものの|Embora tenha respondido, não parece ter vontade de fazer.|ので,から
+よやくは した{0}、いく かどうか まよっている。|ものの|Embora tenha reservado, estou na dúvida se vou.|ために,けれど

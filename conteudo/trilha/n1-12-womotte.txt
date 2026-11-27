@@ -1,0 +1,36 @@
+id: n1-12-womotte
+titulo: A partir de / por meio de (をもって)
+tema: をもって — meio / marco
+cenario: kyoto
+prefixo: n112
+nivel: N1
+gramatica: Com / por meio de / a partir de… (をもって) | 〜をもって indica meio ou marco formal: 本日（ほんじつ）をもって閉店（へいてん）します ("encerramos as atividades a partir de hoje").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, anúncios formais marcam o começo e o fim.
+
+## A partir de
+もって|もって|com / a partir de|🔑
+ほんじつ|ほんじつ|hoje (formal)|📅
+しゅうりょう|しゅうりょう|encerramento|🏁
+せいしき|せいしき|oficial|🏛️
+montar: pt-jp | Encerramos a partir de hoje. | ほんじつ/をもって/しゅうりょうします | あした/でした
+leitura: これをもって、ほんじつの かいぎを おわります。 | これをもって、ほんじつの かいぎを おわります。
+q: O que termina? | a reunião de hoje | a reunião de hoje/o evento de amanhã
+q: O tom é formal? | sim | sim/não
+
+## Formalidade
+あいさつ|あいさつ|saudação|🙇
+はっぴょう|はっぴょう|anúncio|📣
+きろく|きろく|registro|📄
+けっか|けっか|resultado|📈
+
+## Meios
+どりょく|どりょく|esforço|🔥
+じつりょく|じつりょく|habilidade real|💪
+しんねん|しんねん|convicção|🧭
+こころ|こころ|coração|❤️
+
+## frases
+ぜんりょく{0}、とりくみます。|をもって|Vou me dedicar com todas as forças.|について,のため
+しけんの もうしこみは らいしゅう{0}、しめきります。|をもって|As inscrições da prova encerram a partir da semana que vem.|によって,という
+かれの どりょく{0}、チームは ゆうしょうした。|をもって|Por meio do esforço dele, o time foi campeão.|について,のため

@@ -1,0 +1,36 @@
+id: n2-12-kawarini
+titulo: Em vez de (かわりに)
+tema: かわりに — substituição
+cenario: costa
+prefixo: n212
+nivel: N2
+gramatica: Em vez de / em troca de… (かわりに) | 〜かわりに mostra substituição ou compensação: 父（ちち）のかわりに私（わたし）が行（い）く ("vou eu em vez do meu pai").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, um ajuda no lugar do outro.
+
+## Substituir
+かわりに|かわりに|em vez de|🔁
+だいり|だいり|substituto|🧑
+こうかん|こうかん|troca|↔️
+てつだう|てつだう|ajudar|🤝
+montar: pt-jp | Eu vou em vez dele. | かれ/の/かわりに/わたしが/いきます | いっしょ/でした
+leitura: きょうは せんせいの かわりに、わたしが せつめいします。 | きょうは せんせいの かわりに、わたしが せつめいします。
+q: Quem vai explicar hoje? | eu, no lugar do professor | eu, no lugar do professor/o professor
+q: Por quê? | no lugar do professor | no lugar do professor/porque quero
+
+## Compensação
+おれい|おれい|agradecimento|🙏
+てつだい|てつだい|ajuda|🛠️
+やくそく|やくそく|promessa|🤝
+めんどう|めんどう|trabalho / cuidado|😓
+
+## Opções
+えらぶ|えらぶ|escolher|🖐️
+やめる|やめる|parar|🛑
+つかう|つかう|usar|🔧
+ほか|ほか|outro|➡️
+
+## frases
+にくの{0}、さかなを つかっても いいです。|かわりに|Em vez de carne, pode usar peixe.|ために,ので
+てつだって くれた{0}、ごはんを おごります。|かわりに|Em troca de me ajudar, eu pago a comida.|ので,から
+でんわする{0}、メールを おくりました。|かわりに|Em vez de ligar, mandei um e-mail.|ために,けれど

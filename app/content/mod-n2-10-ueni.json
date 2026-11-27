@@ -1,0 +1,287 @@
+{
+  "id": "n2-10-ueni",
+  "licoes": [
+    {
+      "id": "n2-10-ueni-1",
+      "titulo": "Além disso",
+      "vocab": [
+        "n210-ueni",
+        "n210-shikamo",
+        "n210-sarani",
+        "n210-soreni"
+      ],
+      "frases": [
+        "n210-frase-1",
+        "n210-frase-2",
+        "n210-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-10-ueni-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "É barato e, além disso, gostoso.",
+          "blocos": [
+            "やすい",
+            "うえに",
+            "おいしい",
+            "です"
+          ],
+          "extras": [
+            "たかい",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-10-ueni-1-l1",
+          "nivel": "N2",
+          "texto": "かれは あたまが いい うえに、せいかくも やさしいです。",
+          "furigana": "かれは あたまが いい うえに、せいかくも やさしいです。",
+          "perguntas": [
+            {
+              "pergunta": "Como ele é?",
+              "resposta": "inteligente e gentil",
+              "opcoes": [
+                "inteligente e gentil",
+                "burro e rude"
+              ]
+            },
+            {
+              "pergunta": "São duas qualidades?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-10-ueni-2",
+      "titulo": "Qualidades",
+      "vocab": [
+        "n210-benri",
+        "n210-kirei",
+        "n210-hiroi",
+        "n210-shizuka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-10-ueni-3",
+      "titulo": "Acúmulo",
+      "vocab": [
+        "n210-tsukareru",
+        "n210-isogashii",
+        "n210-samui",
+        "n210-kurai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n210-ueni",
+      "kana": "うえに",
+      "romaji": "ueni",
+      "pt": "além de",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n210-shikamo",
+      "kana": "しかも",
+      "romaji": "shikamo",
+      "pt": "e ainda",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n210-sarani",
+      "kana": "さらに",
+      "romaji": "sarani",
+      "pt": "além disso",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "⏫"
+    },
+    {
+      "id": "n210-soreni",
+      "kana": "それに",
+      "romaji": "soreni",
+      "pt": "e também",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "n210-benri",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n210-kirei",
+      "kana": "きれい",
+      "romaji": "kirei",
+      "pt": "bonito",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "n210-hiroi",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "espaçoso",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "n210-shizuka",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "pt": "quieto",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "n210-tsukareru",
+      "kana": "つかれる",
+      "romaji": "tsukareru",
+      "pt": "cansar",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "n210-isogashii",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n210-samui",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "n210-kurai",
+      "kana": "くらい",
+      "romaji": "kurai",
+      "pt": "escuro",
+      "nivel": "N2",
+      "tags": [
+        "n2-10-ueni"
+      ],
+      "emoji": "🌑"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n210-frase-1",
+      "template": "この へやは せまい{0}、くらいです。",
+      "furigana": "この へやは せまい{0}、くらいです。",
+      "resposta": "うえに",
+      "opcoes": [
+        "のに",
+        "うえに",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Este quarto é apertado e, além disso, escuro.",
+      "nivel": "N2",
+      "usa": [
+        "n210-ueni"
+      ]
+    },
+    {
+      "id": "n210-frase-2",
+      "template": "かのじょは うたが じょうずな{0}、ダンスも できる。",
+      "furigana": "かのじょは うたが じょうずな{0}、ダンスも できる。",
+      "resposta": "うえに",
+      "opcoes": [
+        "けれど",
+        "うえに",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Ela canta bem e, além disso, sabe dançar.",
+      "nivel": "N2",
+      "usa": [
+        "n210-ueni"
+      ]
+    },
+    {
+      "id": "n210-frase-3",
+      "template": "みちに まよった{0}、あめまで ふってきた。",
+      "furigana": "みちに まよった{0}、あめまで ふってきた。",
+      "resposta": "うえに",
+      "opcoes": [
+        "から",
+        "うえに",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Além de me perder, ainda começou a chover.",
+      "nivel": "N2",
+      "usa": [
+        "n210-ueni"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você soma qualidades (e defeitos) das coisas.",
+  "gramatica": {
+    "titulo": "Além de… (うえに)",
+    "explicacao_pt": "〜うえに acrescenta algo na mesma direção: この店（みせ）は安（やす）いうえに、おいしい (\"esta loja é barata e, além disso, gostosa\").",
+    "exemplos": [
+      "n210-frase-1",
+      "n210-frase-2",
+      "n210-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

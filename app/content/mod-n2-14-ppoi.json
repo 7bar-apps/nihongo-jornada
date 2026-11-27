@@ -1,0 +1,285 @@
+{
+  "id": "n2-14-ppoi",
+  "licoes": [
+    {
+      "id": "n2-14-ppoi-1",
+      "titulo": "Jeitão",
+      "vocab": [
+        "n214-ppoi",
+        "n214-otona",
+        "n214-kodomo",
+        "n214-kibun"
+      ],
+      "frases": [
+        "n214-frase-1",
+        "n214-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-14-ppoi-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele é meio infantil.",
+          "blocos": [
+            "かれ",
+            "は",
+            "こども",
+            "っぽい",
+            "です"
+          ],
+          "extras": [
+            "おとな",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-14-ppoi-1-l1",
+          "nivel": "N2",
+          "texto": "この シャツは しろっぽい いろで、なつに ぴったりです。",
+          "furigana": "この シャツは しろっぽい いろで、なつに ぴったりです。",
+          "perguntas": [
+            {
+              "pergunta": "De que cor é a camisa?",
+              "resposta": "esbranquiçada",
+              "opcoes": [
+                "esbranquiçada",
+                "preta"
+              ]
+            },
+            {
+              "pergunta": "Combina com qual estação?",
+              "resposta": "verão",
+              "opcoes": [
+                "verão",
+                "inverno"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-14-ppoi-2",
+      "titulo": "Aparência",
+      "vocab": [
+        "n214-akappoi",
+        "n214-aburappoi",
+        "n214-yasuppoi",
+        "n214-mizuppoi"
+      ],
+      "frases": [
+        "n214-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-14-ppoi-3",
+      "titulo": "Personalidade",
+      "vocab": [
+        "n214-wasureppoi",
+        "n214-okorippoi",
+        "n214-akippoi",
+        "n214-shinpai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n214-ppoi",
+      "kana": "っぽい",
+      "romaji": "ppoi",
+      "pt": "parece / tende a",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🎭"
+    },
+    {
+      "id": "n214-otona",
+      "kana": "おとな",
+      "romaji": "otona",
+      "pt": "adulto",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n214-kodomo",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "n214-kibun",
+      "kana": "きぶん",
+      "romaji": "kibun",
+      "pt": "humor",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "n214-akappoi",
+      "kana": "あかっぽい",
+      "romaji": "akappoi",
+      "pt": "avermelhado",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🔴"
+    },
+    {
+      "id": "n214-aburappoi",
+      "kana": "あぶらっぽい",
+      "romaji": "aburappoi",
+      "pt": "gorduroso",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🍟"
+    },
+    {
+      "id": "n214-yasuppoi",
+      "kana": "やすっぽい",
+      "romaji": "yasuppoi",
+      "pt": "de aparência barata",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "n214-mizuppoi",
+      "kana": "みずっぽい",
+      "romaji": "mizuppoi",
+      "pt": "aguado",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "n214-wasureppoi",
+      "kana": "わすれっぽい",
+      "romaji": "wasureppoi",
+      "pt": "esquecido",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "n214-okorippoi",
+      "kana": "おこりっぽい",
+      "romaji": "okorippoi",
+      "pt": "irritadiço",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "n214-akippoi",
+      "kana": "あきっぽい",
+      "romaji": "akippoi",
+      "pt": "que enjoa rápido",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "😔"
+    },
+    {
+      "id": "n214-shinpai",
+      "kana": "しんぱい",
+      "romaji": "shinpai",
+      "pt": "preocupação",
+      "nivel": "N2",
+      "tags": [
+        "n2-14-ppoi"
+      ],
+      "emoji": "😟"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n214-frase-1",
+      "template": "さいきん、ちちは おこり{0}なった。",
+      "furigana": "さいきん、ちちは おこり{0}なった。",
+      "resposta": "っぽく",
+      "opcoes": [
+        "っぽく",
+        "そうに",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Ultimamente, meu pai ficou irritadiço.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n214-frase-2",
+      "template": "この りょうりは あぶら{0}、すこし おもいです。",
+      "furigana": "この りょうりは あぶら{0}、すこし おもいです。",
+      "resposta": "っぽくて",
+      "opcoes": [
+        "っぽくて",
+        "ので",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Este prato é gorduroso e um pouco pesado.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n214-frase-3",
+      "template": "かれは あき{0}せいかくで、なんでも すぐ やめる。",
+      "furigana": "かれは あき{0}せいかくで、なんでも すぐ やめる。",
+      "resposta": "っぽい",
+      "opcoes": [
+        "っぽい",
+        "そうな",
+        "ような"
+      ],
+      "leituras": {},
+      "pt": "Ele tem um jeito que enjoa rápido e larga tudo logo.",
+      "nivel": "N2",
+      "usa": [
+        "n214-ppoi"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você descreve as pessoas pelo jeitão delas.",
+  "gramatica": {
+    "titulo": "Parece / tende a… (っぽい)",
+    "explicacao_pt": "〜っぽい dá uma impressão ou tendência: 子（こ）どもっぽい (\"infantil / parece criança\"); 忘（わす）れっぽい (\"esquecido / tende a esquecer\").",
+    "exemplos": [
+      "n214-frase-1",
+      "n214-frase-2",
+      "n214-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}
