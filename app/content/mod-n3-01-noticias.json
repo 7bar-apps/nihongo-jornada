@@ -306,9 +306,12 @@
       "opcoes": [
         "について",
         "によると",
-        "のために"
+        "のために",
+        "問"
       ],
-      "leituras": {},
+      "leituras": {
+        "問": "もん"
+      },
       "pt": "Segundo as notícias, amanhã chove.",
       "nivel": "N3",
       "usa": []
@@ -319,11 +322,14 @@
       "furigana": "わたしの{0}を 説明（せつめい）します。",
       "resposta": "いけん",
       "opcoes": [
+        "考",
         "いけん",
-        "りゆう",
-        "もんだい"
+        "もんだい",
+        "りゆう"
       ],
-      "leituras": {},
+      "leituras": {
+        "考": "こう"
+      },
       "pt": "Vou explicar a minha opinião.",
       "nivel": "N3",
       "usa": [

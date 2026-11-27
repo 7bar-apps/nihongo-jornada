@@ -228,9 +228,10 @@
       "furigana": "あの レストランは とても 人気（にんき）{0}。",
       "resposta": "らしい",
       "opcoes": [
-        "ようだ",
         "そうだ",
-        "らしい"
+        "らしい",
+        "ようだ",
+        "きく"
       ],
       "leituras": {},
       "pt": "Parece que aquele restaurante é muito popular.",
@@ -247,6 +248,7 @@
       "opcoes": [
         "らしい",
         "はず",
+        "うわさ",
         "つもり"
       ],
       "leituras": {},
@@ -262,9 +264,10 @@
       "furigana": "田中（たなか）さんは 来月（らいげつ）引（ひ）っ越（こ）す{0}よ。",
       "resposta": "らしい",
       "opcoes": [
-        "ところ",
+        "つもり",
+        "きく",
         "らしい",
-        "つもり"
+        "ところ"
       ],
       "leituras": {},
       "pt": "Dizem que o Tanaka vai se mudar no mês que vem.",

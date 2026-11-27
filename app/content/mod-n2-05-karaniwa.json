@@ -227,6 +227,7 @@
       "opcoes": [
         "ので",
         "のに",
+        "さいご",
         "からには"
       ],
       "leituras": {},
@@ -242,9 +243,10 @@
       "furigana": "しあいに でる{0}、かつために がんばる。",
       "resposta": "からには",
       "opcoes": [
-        "けれど",
         "からには",
-        "ために"
+        "ために",
+        "やくそく",
+        "けれど"
       ],
       "leituras": {},
       "pt": "Já que vou entrar no jogo, me esforço para vencer.",
@@ -259,9 +261,10 @@
       "furigana": "やくそくした{0}、かならず まもるべきだ。",
       "resposta": "からには",
       "opcoes": [
-        "からには",
         "から",
-        "ので"
+        "ので",
+        "からには",
+        "かならず"
       ],
       "leituras": {},
       "pt": "Já que prometeu, deve cumprir sem falta.",

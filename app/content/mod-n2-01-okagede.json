@@ -228,9 +228,10 @@
       "furigana": "薬（くすり）の{0}、はやく よくなりました。",
       "resposta": "おかげで",
       "opcoes": [
-        "おかげで",
+        "せいこう",
         "ために",
-        "せいで"
+        "せいで",
+        "おかげで"
       ],
       "leituras": {},
       "pt": "Graças ao remédio, melhorei rápido.",
@@ -243,9 +244,10 @@
       "furigana": "台風（たいふう）の{0}、電車（でんしゃ）が とまった。",
       "resposta": "せいで",
       "opcoes": [
+        "について",
         "せいで",
-        "おかげで",
-        "について"
+        "しっぱい",
+        "おかげで"
       ],
       "leituras": {},
       "pt": "Por causa do tufão, o trem parou.",
@@ -258,9 +260,10 @@
       "furigana": "家族（かぞく）の{0}で、がんばれます。",
       "resposta": "おかげ",
       "opcoes": [
-        "せい",
         "おかげ",
-        "ため"
+        "ため",
+        "ごうかく",
+        "せい"
       ],
       "leituras": {},
       "pt": "Graças à família, consigo me esforçar.",

@@ -227,9 +227,10 @@
       "furigana": "その はつげんは ごかいを まねき{0}。",
       "resposta": "かねない",
       "opcoes": [
-        "そうだ",
+        "じこ",
+        "はずだ",
         "かねない",
-        "はずだ"
+        "そうだ"
       ],
       "leituras": {},
       "pt": "Essa declaração é capaz de causar mal-entendidos.",
@@ -245,6 +246,7 @@
       "resposta": "かねない",
       "opcoes": [
         "ようだ",
+        "きけん",
         "ところだ",
         "かねない"
       ],
@@ -261,9 +263,10 @@
       "furigana": "いまの ままでは、しっぱいし{0}。",
       "resposta": "かねない",
       "opcoes": [
+        "きけん",
         "ことだ",
-        "にちがいない",
-        "かねない"
+        "かねない",
+        "にちがいない"
       ],
       "leituras": {},
       "pt": "Do jeito que está, é capaz de dar errado.",

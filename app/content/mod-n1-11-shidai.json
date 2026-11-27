@@ -225,8 +225,9 @@
       "furigana": "しょうひんが とどき{0}、すぐに おくります。",
       "resposta": "しだい",
       "opcoes": [
-        "について",
         "しだい",
+        "について",
+        "けっか",
         "のため"
       ],
       "leituras": {},
@@ -242,9 +243,10 @@
       "furigana": "あめが やみ{0}、しゅっぱつします。",
       "resposta": "しだい",
       "opcoes": [
+        "から",
         "ので",
-        "しだい",
-        "から"
+        "れんらく",
+        "しだい"
       ],
       "leituras": {},
       "pt": "Assim que a chuva parar, partimos.",
@@ -260,8 +262,9 @@
       "resposta": "しだい",
       "opcoes": [
         "という",
-        "のため",
-        "しだい"
+        "れんらく",
+        "しだい",
+        "のため"
       ],
       "leituras": {},
       "pt": "O resultado depende do seu esforço.",

@@ -225,9 +225,10 @@
       "furigana": "たいりょくが つづく{0}、はしり つづけます。",
       "resposta": "かぎり",
       "opcoes": [
-        "かぎり",
         "ので",
-        "から"
+        "から",
+        "かぎり",
+        "できるだけ"
       ],
       "leituras": {},
       "pt": "Enquanto a energia durar, continuo correndo.",
@@ -242,8 +243,9 @@
       "furigana": "あやまらない{0}、ゆるしません。",
       "resposta": "かぎり",
       "opcoes": [
-        "ために",
         "けれど",
+        "じょうけん",
+        "ために",
         "かぎり"
       ],
       "leituras": {},
@@ -261,7 +263,8 @@
       "opcoes": [
         "ところ",
         "ので",
-        "かぎり"
+        "かぎり",
+        "できるだけ"
       ],
       "leituras": {},
       "pt": "Quero ajudar o máximo possível.",

@@ -226,9 +226,10 @@
       "furigana": "むかしの ぶんかが、しだいに きえ{0}。",
       "resposta": "つつある",
       "opcoes": [
+        "ところだ",
         "そうだ",
-        "つつある",
-        "ところだ"
+        "だんだん",
+        "つつある"
       ],
       "leituras": {},
       "pt": "A cultura antiga está desaparecendo aos poucos.",
@@ -243,9 +244,10 @@
       "furigana": "あたらしい ぎじゅつが、せいかつを かえ{0}。",
       "resposta": "つつある",
       "opcoes": [
-        "ことだ",
         "ばかりだ",
-        "つつある"
+        "ことだ",
+        "つつある",
+        "すすむ"
       ],
       "leituras": {},
       "pt": "As novas tecnologias estão mudando a vida aos poucos.",
@@ -261,6 +263,7 @@
       "resposta": "つつある",
       "opcoes": [
         "そうだ",
+        "へんか",
         "つつある",
         "ところだ"
       ],

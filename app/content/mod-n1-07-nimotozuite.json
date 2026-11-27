@@ -228,8 +228,9 @@
       "furigana": "けいけん{0}、アドバイスを します。",
       "resposta": "にもとづいて",
       "opcoes": [
-        "にもとづいて",
+        "もとづく",
         "のため",
+        "にもとづいて",
         "について"
       ],
       "leituras": {},
@@ -243,9 +244,10 @@
       "furigana": "ほうりつ{0}、こうへいに さばきます。",
       "resposta": "にもとづいて",
       "opcoes": [
+        "ほうこく",
         "という",
-        "によって",
-        "にもとづいて"
+        "にもとづいて",
+        "によって"
       ],
       "leituras": {},
       "pt": "Julgamos com justiça com base na lei.",
@@ -258,9 +260,10 @@
       "furigana": "この しょうせつは じじつ{0}かかれた。",
       "resposta": "にもとづいて",
       "opcoes": [
+        "けいかく",
         "について",
-        "のため",
-        "にもとづいて"
+        "にもとづいて",
+        "のため"
       ],
       "leituras": {},
       "pt": "Este romance foi escrito com base em fatos.",

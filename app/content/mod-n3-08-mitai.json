@@ -227,9 +227,10 @@
       "furigana": "今日（きょう）は 春（はる）{0}あたたかいです。",
       "resposta": "みたい",
       "opcoes": [
+        "らしく",
         "みたい",
-        "そうに",
-        "らしく"
+        "まるで",
+        "そうに"
       ],
       "leituras": {},
       "pt": "Hoje está quente, parece primavera.",
@@ -244,9 +245,10 @@
       "furigana": "あの 人（ひと）は 日本人（にほんじん）{0}です。",
       "resposta": "みたい",
       "opcoes": [
-        "そうな",
+        "みたい",
         "ために",
-        "みたい"
+        "そうな",
+        "くも"
       ],
       "leituras": {},
       "pt": "Aquela pessoa parece japonesa.",
@@ -262,8 +264,9 @@
       "resposta": "みたい",
       "opcoes": [
         "らしく",
-        "みたい",
-        "という"
+        "くも",
+        "という",
+        "みたい"
       ],
       "leituras": {},
       "pt": "Parece que a criança está chorando.",

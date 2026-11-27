@@ -226,9 +226,10 @@
       "furigana": "その ことは せんもんか{0}わからない。",
       "resposta": "さえ",
       "opcoes": [
+        "きほん",
         "ほど",
-        "だけ",
-        "さえ"
+        "さえ",
+        "だけ"
       ],
       "leituras": {},
       "pt": "Nem os especialistas sabem disso.",
@@ -243,8 +244,9 @@
       "furigana": "あなた{0}いれば、ほかに なにも いりません。",
       "resposta": "さえ",
       "opcoes": [
-        "ほど",
         "だけ",
+        "ほど",
+        "きほん",
         "さえ"
       ],
       "leituras": {},
@@ -262,7 +264,8 @@
       "opcoes": [
         "まで",
         "さえ",
-        "だけ"
+        "だけ",
+        "きほん"
       ],
       "leituras": {},
       "pt": "Se ao menos tivesse tempo, teria feito melhor.",

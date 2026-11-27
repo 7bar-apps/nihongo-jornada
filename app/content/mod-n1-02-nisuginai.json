@@ -229,9 +229,10 @@
       "furigana": "これは はじまり{0}。まだ さきは ながい。",
       "resposta": "にすぎない",
       "opcoes": [
-        "かもしれない",
+        "だろう",
+        "いいわけ",
         "にすぎない",
-        "だろう"
+        "かもしれない"
       ],
       "leituras": {},
       "pt": "Isto não passa de um começo. O caminho ainda é longo.",
@@ -245,8 +246,9 @@
       "resposta": "にすぎない",
       "opcoes": [
         "にちがいない",
+        "にすぎない",
         "そうだ",
-        "にすぎない"
+        "わずか"
       ],
       "leituras": {},
       "pt": "O sucesso dele não passa de um acaso.",
@@ -259,9 +261,10 @@
       "furigana": "わたしは いけんを いった{0}。きめるのは あなたです。",
       "resposta": "にすぎない",
       "opcoes": [
-        "わけがない",
+        "ところだ",
+        "おおげさ",
         "にすぎない",
-        "ところだ"
+        "わけがない"
       ],
       "leituras": {},
       "pt": "Eu apenas dei uma opinião. Quem decide é você.",

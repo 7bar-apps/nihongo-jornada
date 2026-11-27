@@ -228,9 +228,10 @@
       "furigana": "さいきん、ちちは おこり{0}なった。",
       "resposta": "っぽく",
       "opcoes": [
-        "っぽく",
+        "っぽい",
+        "ために",
         "そうに",
-        "ために"
+        "っぽく"
       ],
       "leituras": {},
       "pt": "Ultimamente, meu pai ficou irritadiço.",
@@ -243,8 +244,9 @@
       "furigana": "この りょうりは あぶら{0}、すこし おもいです。",
       "resposta": "っぽくて",
       "opcoes": [
-        "っぽくて",
         "ので",
+        "みずっぽい",
+        "っぽくて",
         "ために"
       ],
       "leituras": {},
@@ -258,9 +260,10 @@
       "furigana": "かれは あき{0}せいかくで、なんでも すぐ やめる。",
       "resposta": "っぽい",
       "opcoes": [
+        "ような",
         "っぽい",
-        "そうな",
-        "ような"
+        "きぶん",
+        "そうな"
       ],
       "leituras": {},
       "pt": "Ele tem um jeito que enjoa rápido e larga tudo logo.",

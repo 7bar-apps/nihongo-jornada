@@ -225,9 +225,10 @@
       "furigana": "はつゆき{0}、こどもたちは おおよろこびだった。",
       "resposta": "とあって",
       "opcoes": [
-        "とあって",
         "のため",
-        "について"
+        "について",
+        "とあって",
+        "れんきゅう"
       ],
       "leituras": {},
       "pt": "Por ser a primeira neve, as crianças ficaram muito felizes.",
@@ -242,9 +243,10 @@
       "furigana": "ゆうめいてん{0}、あさから ぎょうれつが できた。",
       "resposta": "とあって",
       "opcoes": [
-        "という",
         "とあって",
-        "によって"
+        "によって",
+        "にんき",
+        "という"
       ],
       "leituras": {},
       "pt": "Por ser uma loja famosa, formou-se fila desde cedo.",
@@ -259,9 +261,10 @@
       "furigana": "さいごの しあい{0}、せんしゅたちは ひっしだった。",
       "resposta": "とあって",
       "opcoes": [
+        "のため",
         "とあって",
-        "について",
-        "のため"
+        "れんきゅう",
+        "について"
       ],
       "leituras": {},
       "pt": "Por ser a última partida, os jogadores se esforçaram ao máximo.",
