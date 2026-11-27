@@ -1,0 +1,36 @@
+id: n2-10-ueni
+titulo: Além de (うえに)
+tema: うえに — acréscimo
+cenario: costa
+prefixo: n210
+nivel: N2
+gramatica: Além de… (うえに) | 〜うえに acrescenta algo na mesma direção: この店（みせ）は安（やす）いうえに、おいしい ("esta loja é barata e, além disso, gostosa").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você soma qualidades (e defeitos) das coisas.
+
+## Além disso
+うえに|うえに|além de|➕
+しかも|しかも|e ainda|✨
+さらに|さらに|além disso|⏫
+それに|それに|e também|🔗
+montar: pt-jp | É barato e, além disso, gostoso. | やすい/うえに/おいしい/です | たかい/でした
+leitura: かれは あたまが いい うえに、せいかくも やさしいです。 | かれは あたまが いい うえに、せいかくも やさしいです。
+q: Como ele é? | inteligente e gentil | inteligente e gentil/burro e rude
+q: São duas qualidades? | sim | sim/não
+
+## Qualidades
+べんり|べんり|prático|👍
+きれい|きれい|bonito|🌸
+ひろい|ひろい|espaçoso|📐
+しずか|しずか|quieto|🤫
+
+## Acúmulo
+つかれる|つかれる|cansar|😩
+いそがしい|いそがしい|ocupado|📅
+さむい|さむい|frio|🥶
+くらい|くらい|escuro|🌑
+
+## frases
+この へやは せまい{0}、くらいです。|うえに|Este quarto é apertado e, além disso, escuro.|のに,ので
+かのじょは うたが じょうずな{0}、ダンスも できる。|うえに|Ela canta bem e, além disso, sabe dançar.|ために,けれど
+みちに まよった{0}、あめまで ふってきた。|うえに|Além de me perder, ainda começou a chover.|ので,から

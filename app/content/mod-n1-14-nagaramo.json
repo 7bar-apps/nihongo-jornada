@@ -1,0 +1,286 @@
+{
+  "id": "n1-14-nagaramo",
+  "licoes": [
+    {
+      "id": "n1-14-nagaramo-1",
+      "titulo": "Contraste",
+      "vocab": [
+        "n114-nagaramo",
+        "n114-soredemo",
+        "n114-zannen",
+        "n114-yahari"
+      ],
+      "frases": [
+        "n114-frase-1",
+        "n114-frase-2",
+        "n114-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-14-nagaramo-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Mesmo sabendo, ficou calado.",
+          "blocos": [
+            "しり",
+            "ながらも",
+            "だまっていた"
+          ],
+          "extras": [
+            "しらない",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-14-nagaramo-1-l1",
+          "nivel": "N1",
+          "texto": "かれは わかいながらも、とても おちついている。",
+          "furigana": "かれは わかいながらも、とても おちついている。",
+          "perguntas": [
+            {
+              "pergunta": "Mesmo sendo jovem, como ele é?",
+              "resposta": "muito calmo",
+              "opcoes": [
+                "muito calmo",
+                "muito nervoso"
+              ]
+            },
+            {
+              "pergunta": "A frase mostra contraste?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-14-nagaramo-2",
+      "titulo": "Admitir",
+      "vocab": [
+        "n114-wakai",
+        "n114-mazushii",
+        "n114-heta",
+        "n114-osoi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-14-nagaramo-3",
+      "titulo": "Apesar",
+      "vocab": [
+        "n114-kimochi",
+        "n114-doryoku",
+        "n114-shiawase",
+        "n114-manzoku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n114-nagaramo",
+      "kana": "ながらも",
+      "romaji": "nagaramo",
+      "pt": "mesmo / embora",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "n114-soredemo",
+      "kana": "それでも",
+      "romaji": "soredemo",
+      "pt": "mesmo assim",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n114-zannen",
+      "kana": "ざんねん",
+      "romaji": "zannen",
+      "pt": "que pena",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "😞"
+    },
+    {
+      "id": "n114-yahari",
+      "kana": "やはり",
+      "romaji": "yahari",
+      "pt": "ainda assim",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n114-wakai",
+      "kana": "わかい",
+      "romaji": "wakai",
+      "pt": "jovem",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "n114-mazushii",
+      "kana": "まずしい",
+      "romaji": "mazushii",
+      "pt": "pobre",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "n114-heta",
+      "kana": "へた",
+      "romaji": "heta",
+      "pt": "ruim (em algo)",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "n114-osoi",
+      "kana": "おそい",
+      "romaji": "osoi",
+      "pt": "lento / tarde",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "id": "n114-kimochi",
+      "kana": "きもち",
+      "romaji": "kimochi",
+      "pt": "sentimento",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "n114-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n114-shiawase",
+      "kana": "しあわせ",
+      "romaji": "shiawase",
+      "pt": "felicidade",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "n114-manzoku",
+      "kana": "まんぞく",
+      "romaji": "manzoku",
+      "pt": "satisfação",
+      "nivel": "N1",
+      "tags": [
+        "n1-14-nagaramo"
+      ],
+      "emoji": "😌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n114-frase-1",
+      "template": "からだは ちいさい{0}、ちからは つよい。",
+      "furigana": "からだは ちいさい{0}、ちからは つよい。",
+      "resposta": "ながらも",
+      "opcoes": [
+        "ながらも",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Embora o corpo seja pequeno, a força é grande.",
+      "nivel": "N1",
+      "usa": [
+        "n114-nagaramo"
+      ]
+    },
+    {
+      "id": "n114-frase-2",
+      "template": "わるい と しり{0}、うそを ついて しまった。",
+      "furigana": "わるい と しり{0}、うそを ついて しまった。",
+      "resposta": "ながらも",
+      "opcoes": [
+        "ので",
+        "ながらも",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Mesmo sabendo que era errado, acabei mentindo.",
+      "nivel": "N1",
+      "usa": [
+        "n114-nagaramo"
+      ]
+    },
+    {
+      "id": "n114-frase-3",
+      "template": "まずしい{0}、かぞくは とても しあわせだった。",
+      "furigana": "まずしい{0}、かぞくは とても しあわせだった。",
+      "resposta": "ながらも",
+      "opcoes": [
+        "ながらも",
+        "けれど",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Embora pobres, a família era muito feliz.",
+      "nivel": "N1",
+      "usa": [
+        "n114-nagaramo"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, as pessoas seguem firmes apesar dos contrastes.",
+  "gramatica": {
+    "titulo": "Embora / mesmo… (ながらも)",
+    "explicacao_pt": "〜ながらも admite um contraste: 知（し）っていながらも、何（なに）も言（い）わなかった (\"mesmo sabendo, não disse nada\").",
+    "exemplos": [
+      "n114-frase-1",
+      "n114-frase-2",
+      "n114-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

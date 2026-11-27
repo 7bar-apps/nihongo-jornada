@@ -1,0 +1,36 @@
+id: n1-15-zunihairarenai
+titulo: Não poder deixar de (ずにはいられない)
+tema: ずにはいられない — impulso
+cenario: kyoto
+prefixo: n115
+nivel: N1
+gramatica: Não poder deixar de… (ずにはいられない) | 〜ずにはいられない expressa um impulso incontrolável: この映画（えいが）を見（み）ると、泣（な）かずにはいられない ("quando vejo este filme, não consigo deixar de chorar").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, há coisas que mexem com você sem querer.
+
+## Impulso
+ずにはいられない|ずにはいられない|não poder deixar de|💓
+おもわず|おもわず|sem querer|😲
+がまん|がまん|aguentar|😤
+きもち|きもち|sentimento|💭
+montar: pt-jp | Não consigo deixar de rir. | わらわ/ずには/いられない | がまん/でした
+leitura: その ニュースを きいて、おどろかずには いられなかった。 | その ニュースを きいて、おどろかずには いられなかった。
+q: Como reagiu à notícia? | não deixou de se surpreender | não deixou de se surpreender/ficou indiferente
+q: Foi um impulso? | sim | sim/não
+
+## Emoção
+なく|なく|chorar|😢
+わらう|わらう|rir|😂
+おこる|おこる|zangar|😠
+かんどう|かんどう|comoção|🥹
+
+## Reações
+おどろく|おどろく|surpreender|😮
+しんぱい|しんぱい|preocupação|😟
+おうえん|おうえん|torcer|📣
+きになる|きになる|ficar preocupado|🤔
+
+## frases
+こまっている 人（ひと）を 見（み）ると、たすけ{0}。|ずにはいられない|Quando vejo alguém em apuros, não consigo deixar de ajudar.|ために,ので
+おいしそうな においに、たべ{0}。|ずにはいられない|Com um cheiro tão gostoso, não consigo deixar de comer.|ように,そうに
+かれの はなしを きくと、わらわ{0}。|ずにはいられない|Quando ouço as histórias dele, não consigo deixar de rir.|ために,けれど

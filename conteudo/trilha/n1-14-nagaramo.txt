@@ -1,0 +1,36 @@
+id: n1-14-nagaramo
+titulo: Mesmo / embora (ながらも)
+tema: ながらも — contraste
+cenario: kyoto
+prefixo: n114
+nivel: N1
+gramatica: Embora / mesmo… (ながらも) | 〜ながらも admite um contraste: 知（し）っていながらも、何（なに）も言（い）わなかった ("mesmo sabendo, não disse nada").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, as pessoas seguem firmes apesar dos contrastes.
+
+## Contraste
+ながらも|ながらも|mesmo / embora|🔀
+それでも|それでも|mesmo assim|💪
+ざんねん|ざんねん|que pena|😞
+やはり|やはり|ainda assim|🔁
+montar: pt-jp | Mesmo sabendo, ficou calado. | しり/ながらも/だまっていた | しらない/でした
+leitura: かれは わかいながらも、とても おちついている。 | かれは わかいながらも、とても おちついている。
+q: Mesmo sendo jovem, como ele é? | muito calmo | muito calmo/muito nervoso
+q: A frase mostra contraste? | sim | sim/não
+
+## Admitir
+わかい|わかい|jovem|🧒
+まずしい|まずしい|pobre|💸
+へた|へた|ruim (em algo)|📉
+おそい|おそい|lento / tarde|🐢
+
+## Apesar
+きもち|きもち|sentimento|💭
+どりょく|どりょく|esforço|🔥
+しあわせ|しあわせ|felicidade|😊
+まんぞく|まんぞく|satisfação|😌
+
+## frases
+からだは ちいさい{0}、ちからは つよい。|ながらも|Embora o corpo seja pequeno, a força é grande.|ために,ので
+わるい と しり{0}、うそを ついて しまった。|ながらも|Mesmo sabendo que era errado, acabei mentindo.|ので,から
+まずしい{0}、かぞくは とても しあわせだった。|ながらも|Embora pobres, a família era muito feliz.|ために,けれど

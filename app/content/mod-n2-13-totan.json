@@ -1,0 +1,286 @@
+{
+  "id": "n2-13-totan",
+  "licoes": [
+    {
+      "id": "n2-13-totan-1",
+      "titulo": "Instante",
+      "vocab": [
+        "n213-totan",
+        "n213-suguni",
+        "n213-kyuuni",
+        "n213-shunkan"
+      ],
+      "frases": [
+        "n213-frase-1",
+        "n213-frase-2",
+        "n213-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-13-totan-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Assim que sentou, dormiu.",
+          "blocos": [
+            "すわった",
+            "とたん",
+            "ねむった"
+          ],
+          "extras": [
+            "まえに",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-13-totan-1-l1",
+          "nivel": "N2",
+          "texto": "いえを でた とたん、あめが ふりはじめた。",
+          "furigana": "いえを でた とたん、あめが ふりはじめた。",
+          "perguntas": [
+            {
+              "pergunta": "O que aconteceu assim que saiu de casa?",
+              "resposta": "começou a chover",
+              "opcoes": [
+                "começou a chover",
+                "fez sol"
+              ]
+            },
+            {
+              "pergunta": "Foi algo repentino?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-13-totan-2",
+      "titulo": "Reações",
+      "vocab": [
+        "n213-odoroku",
+        "n213-korobu",
+        "n213-nakidasu",
+        "n213-waraidasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-13-totan-3",
+      "titulo": "Eventos",
+      "vocab": [
+        "n213-denki",
+        "n213-oto",
+        "n213-koe",
+        "n213-ame"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n213-totan",
+      "kana": "とたん",
+      "romaji": "totan",
+      "pt": "no instante",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "n213-suguni",
+      "kana": "すぐに",
+      "romaji": "suguni",
+      "pt": "logo",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "n213-kyuuni",
+      "kana": "きゅうに",
+      "romaji": "kyuuni",
+      "pt": "de repente",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "💨"
+    },
+    {
+      "id": "n213-shunkan",
+      "kana": "しゅんかん",
+      "romaji": "shunkan",
+      "pt": "momento",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "n213-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n213-korobu",
+      "kana": "ころぶ",
+      "romaji": "korobu",
+      "pt": "cair",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "🤕"
+    },
+    {
+      "id": "n213-nakidasu",
+      "kana": "なきだす",
+      "romaji": "nakidasu",
+      "pt": "cair no choro",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "😭"
+    },
+    {
+      "id": "n213-waraidasu",
+      "kana": "わらいだす",
+      "romaji": "waraidasu",
+      "pt": "cair na risada",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "😂"
+    },
+    {
+      "id": "n213-denki",
+      "kana": "でんき",
+      "romaji": "denki",
+      "pt": "luz",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n213-oto",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "n213-koe",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n213-ame",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N2",
+      "tags": [
+        "n2-13-totan"
+      ],
+      "emoji": "🌧️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n213-frase-1",
+      "template": "ベルが なった{0}、みんな たちあがった。",
+      "furigana": "ベルが なった{0}、みんな たちあがった。",
+      "resposta": "とたん",
+      "opcoes": [
+        "ために",
+        "とたん",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "No instante em que o sino tocou, todos se levantaram.",
+      "nivel": "N2",
+      "usa": [
+        "n213-totan"
+      ]
+    },
+    {
+      "id": "n213-frase-2",
+      "template": "かれの かおを 見た{0}、なみだが でた。",
+      "furigana": "かれの かおを 見（み）た{0}、なみだが でた。",
+      "resposta": "とたん",
+      "opcoes": [
+        "とたん",
+        "ので",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "No instante em que vi o rosto dele, as lágrimas vieram.",
+      "nivel": "N2",
+      "usa": [
+        "n213-totan"
+      ]
+    },
+    {
+      "id": "n213-frase-3",
+      "template": "すわった{0}、いすが こわれた。",
+      "furigana": "すわった{0}、いすが こわれた。",
+      "resposta": "とたん",
+      "opcoes": [
+        "けれど",
+        "ために",
+        "とたん"
+      ],
+      "leituras": {},
+      "pt": "No instante em que sentei, a cadeira quebrou.",
+      "nivel": "N2",
+      "usa": [
+        "n213-totan"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, as coisas acontecem num piscar de olhos.",
+  "gramatica": {
+    "titulo": "Assim que / no instante em que… (たとたん)",
+    "explicacao_pt": "〜たとたん marca algo que acontece logo em seguida, com surpresa: ドアを開（あ）けたとたん、猫（ねこ）が逃（に）げた (\"assim que abri a porta, o gato fugiu\").",
+    "exemplos": [
+      "n213-frase-1",
+      "n213-frase-2",
+      "n213-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

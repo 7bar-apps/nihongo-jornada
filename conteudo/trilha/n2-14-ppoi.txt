@@ -1,0 +1,36 @@
+id: n2-14-ppoi
+titulo: Parece / tende a (っぽい)
+tema: っぽい — impressão
+cenario: costa
+prefixo: n214
+nivel: N2
+gramatica: Parece / tende a… (っぽい) | 〜っぽい dá uma impressão ou tendência: 子（こ）どもっぽい ("infantil / parece criança"); 忘（わす）れっぽい ("esquecido / tende a esquecer").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você descreve as pessoas pelo jeitão delas.
+
+## Jeitão
+っぽい|っぽい|parece / tende a|🎭
+おとな|おとな|adulto|🧑
+こども|こども|criança|🧒
+きぶん|きぶん|humor|😌
+montar: pt-jp | Ele é meio infantil. | かれ/は/こども/っぽい/です | おとな/でした
+leitura: この シャツは しろっぽい いろで、なつに ぴったりです。 | この シャツは しろっぽい いろで、なつに ぴったりです。
+q: De que cor é a camisa? | esbranquiçada | esbranquiçada/preta
+q: Combina com qual estação? | verão | verão/inverno
+
+## Aparência
+あかっぽい|あかっぽい|avermelhado|🔴
+あぶらっぽい|あぶらっぽい|gorduroso|🍟
+やすっぽい|やすっぽい|de aparência barata|🏷️
+みずっぽい|みずっぽい|aguado|💧
+
+## Personalidade
+わすれっぽい|わすれっぽい|esquecido|🫥
+おこりっぽい|おこりっぽい|irritadiço|😠
+あきっぽい|あきっぽい|que enjoa rápido|😔
+しんぱい|しんぱい|preocupação|😟
+
+## frases
+さいきん、ちちは おこり{0}なった。|っぽく|Ultimamente, meu pai ficou irritadiço.|ために,そうに
+この りょうりは あぶら{0}、すこし おもいです。|っぽくて|Este prato é gorduroso e um pouco pesado.|ために,ので
+かれは あき{0}せいかくで、なんでも すぐ やめる。|っぽい|Ele tem um jeito que enjoa rápido e larga tudo logo.|ような,そうな

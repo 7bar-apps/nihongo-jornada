@@ -1,0 +1,286 @@
+{
+  "id": "n1-13-nisaishite",
+  "licoes": [
+    {
+      "id": "n1-13-nisaishite-1",
+      "titulo": "Ocasião",
+      "vocab": [
+        "n113-saishite",
+        "n113-sotsugyou",
+        "n113-kaishi",
+        "n113-kikai"
+      ],
+      "frases": [
+        "n113-frase-1",
+        "n113-frase-2",
+        "n113-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-13-nisaishite-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Por ocasião do início, uma palavra.",
+          "blocos": [
+            "かいし",
+            "にさいして",
+            "ひとこと"
+          ],
+          "extras": [
+            "あとで",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-13-nisaishite-1-l1",
+          "nivel": "N1",
+          "texto": "にゅうがくに さいして、こうちょうが スピーチを しました。",
+          "furigana": "にゅうがくに さいして、こうちょうが スピーチを しました。",
+          "perguntas": [
+            {
+              "pergunta": "Em que ocasião o diretor discursou?",
+              "resposta": "na admissão",
+              "opcoes": [
+                "na admissão",
+                "na formatura"
+              ]
+            },
+            {
+              "pergunta": "Quem discursou?",
+              "resposta": "o diretor",
+              "opcoes": [
+                "o diretor",
+                "o professor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-13-nisaishite-2",
+      "titulo": "Eventos formais",
+      "vocab": [
+        "n113-shiki",
+        "n113-aisatsu",
+        "n113-orei",
+        "n113-yakusoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-13-nisaishite-3",
+      "titulo": "Começos",
+      "vocab": [
+        "n113-arata",
+        "n113-ketsui",
+        "n113-inori",
+        "n113-mokuhyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n113-saishite",
+      "kana": "さいして",
+      "romaji": "saishite",
+      "pt": "por ocasião de",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "n113-sotsugyou",
+      "kana": "そつぎょう",
+      "romaji": "sotsugyou",
+      "pt": "formatura",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "n113-kaishi",
+      "kana": "かいし",
+      "romaji": "kaishi",
+      "pt": "início",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "n113-kikai",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "oportunidade",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🍀"
+    },
+    {
+      "id": "n113-shiki",
+      "kana": "しき",
+      "romaji": "shiki",
+      "pt": "cerimônia",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "n113-aisatsu",
+      "kana": "あいさつ",
+      "romaji": "aisatsu",
+      "pt": "discurso",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n113-orei",
+      "kana": "おれい",
+      "romaji": "orei",
+      "pt": "agradecimento",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "n113-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "compromisso",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n113-arata",
+      "kana": "あらた",
+      "romaji": "arata",
+      "pt": "novo",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n113-ketsui",
+      "kana": "けつい",
+      "romaji": "ketsui",
+      "pt": "determinação",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n113-inori",
+      "kana": "いのり",
+      "romaji": "inori",
+      "pt": "prece",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "n113-mokuhyou",
+      "kana": "もくひょう",
+      "romaji": "mokuhyou",
+      "pt": "meta",
+      "nivel": "N1",
+      "tags": [
+        "n1-13-nisaishite"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n113-frase-1",
+      "template": "けいやくに{0}、ちゅういてんを せつめいします。",
+      "furigana": "けいやくに{0}、ちゅういてんを せつめいします。",
+      "resposta": "さいして",
+      "opcoes": [
+        "さいして",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Por ocasião do contrato, explico os pontos de atenção.",
+      "nivel": "N1",
+      "usa": [
+        "n113-saishite"
+      ]
+    },
+    {
+      "id": "n113-frase-2",
+      "template": "しゅっぱつに{0}、みんなで しゃしんを とった。",
+      "furigana": "しゅっぱつに{0}、みんなで しゃしんを とった。",
+      "resposta": "さいして",
+      "opcoes": [
+        "ので",
+        "から",
+        "さいして"
+      ],
+      "leituras": {},
+      "pt": "Por ocasião da partida, todos tiramos uma foto.",
+      "nivel": "N1",
+      "usa": [
+        "n113-saishite"
+      ]
+    },
+    {
+      "id": "n113-frase-3",
+      "template": "あたらしい せいかつを はじめるに{0}、もくひょうを たてた。",
+      "furigana": "あたらしい せいかつを はじめるに{0}、もくひょうを たてた。",
+      "resposta": "さいして",
+      "opcoes": [
+        "さいして",
+        "ために",
+        "けれど"
+      ],
+      "leituras": {},
+      "pt": "Ao começar uma vida nova, estabeleci metas.",
+      "nivel": "N1",
+      "usa": [
+        "n113-saishite"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, momentos especiais pedem palavras especiais.",
+  "gramatica": {
+    "titulo": "Por ocasião de… (に際して)",
+    "explicacao_pt": "〜に際（さい）して marca uma ocasião especial e formal: 卒業（そつぎょう）に際（さい）して、一言（ひとこと）申（もう）し上（あ）げます (\"por ocasião da formatura, gostaria de dizer uma palavra\").",
+    "exemplos": [
+      "n113-frase-1",
+      "n113-frase-2",
+      "n113-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}
