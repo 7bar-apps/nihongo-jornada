@@ -225,9 +225,10 @@
       "furigana": "ベルが なった{0}、みんな たちあがった。",
       "resposta": "とたん",
       "opcoes": [
-        "ために",
         "とたん",
-        "ので"
+        "ので",
+        "すぐに",
+        "ために"
       ],
       "leituras": {},
       "pt": "No instante em que o sino tocou, todos se levantaram.",
@@ -242,9 +243,10 @@
       "furigana": "かれの かおを 見（み）た{0}、なみだが でた。",
       "resposta": "とたん",
       "opcoes": [
-        "とたん",
         "ので",
-        "から"
+        "すぐに",
+        "から",
+        "とたん"
       ],
       "leituras": {},
       "pt": "No instante em que vi o rosto dele, as lágrimas vieram.",
@@ -259,8 +261,9 @@
       "furigana": "すわった{0}、いすが こわれた。",
       "resposta": "とたん",
       "opcoes": [
-        "けれど",
         "ために",
+        "しゅんかん",
+        "けれど",
         "とたん"
       ],
       "leituras": {},

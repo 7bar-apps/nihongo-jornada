@@ -226,8 +226,9 @@
       "resposta": "わけ",
       "opcoes": [
         "そう",
-        "わけ",
-        "ため"
+        "ため",
+        "なるほど",
+        "わけ"
       ],
       "leituras": {},
       "pt": "Treinou todo dia. Faz sentido que tenha melhorado.",
@@ -242,9 +243,10 @@
       "furigana": "そんな かんたんに できる{0}が ない。",
       "resposta": "わけ",
       "opcoes": [
-        "はず",
         "ところ",
-        "わけ"
+        "はず",
+        "わけ",
+        "つまり"
       ],
       "leituras": {},
       "pt": "Não tem como ser tão fácil assim.",
@@ -260,8 +262,9 @@
       "resposta": "わけ",
       "opcoes": [
         "まま",
-        "わけ",
-        "ところ"
+        "ところ",
+        "だから",
+        "わけ"
       ],
       "leituras": {},
       "pt": "Não entendo o motivo de ele estar bravo.",

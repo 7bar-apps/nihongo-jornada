@@ -225,9 +225,10 @@
       "furigana": "しんじつを つたえる{0}、かれは こえを あげた。",
       "resposta": "べく",
       "opcoes": [
-        "ので",
         "から",
-        "べく"
+        "ので",
+        "べく",
+        "ゆめ"
       ],
       "leituras": {},
       "pt": "A fim de transmitir a verdade, ele ergueu a voz.",
@@ -242,9 +243,10 @@
       "furigana": "もくひょうを たっせいす{0}、けいかくを たてた。",
       "resposta": "べく",
       "opcoes": [
-        "べく",
+        "ので",
+        "もくてき",
         "から",
-        "ので"
+        "べく"
       ],
       "leituras": {},
       "pt": "A fim de atingir a meta, fez um plano.",
@@ -261,7 +263,8 @@
       "opcoes": [
         "から",
         "ので",
-        "べく"
+        "べく",
+        "もくてき"
       ],
       "leituras": {},
       "pt": "A fim de cumprir a promessa, voltou às pressas.",

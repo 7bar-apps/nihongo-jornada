@@ -228,9 +228,10 @@
       "furigana": "じしんの{0}は、まず つくえの したに かくれて ください。",
       "resposta": "さいに",
       "opcoes": [
-        "さいに",
         "ために",
-        "ので"
+        "さいに",
+        "ので",
+        "さい"
       ],
       "leituras": {},
       "pt": "Em caso de terremoto, primeiro esconda-se embaixo da mesa.",
@@ -245,7 +246,8 @@
       "opcoes": [
         "のため",
         "さいに",
-        "について"
+        "について",
+        "てつづき"
       ],
       "leituras": {},
       "pt": "Na hora da compra, você pode fazer um cartão de pontos.",
@@ -259,6 +261,7 @@
       "resposta": "さいに",
       "opcoes": [
         "さいに",
+        "さいん",
         "ので",
         "から"
       ],

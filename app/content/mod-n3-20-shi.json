@@ -226,9 +226,10 @@
       "furigana": "きょうは あめだ{0}、さむいから、家（いえ）に います。",
       "resposta": "し",
       "opcoes": [
-        "ため",
+        "べんり",
+        "し",
         "のに",
-        "し"
+        "ため"
       ],
       "leituras": {},
       "pt": "Hoje chove e ainda está frio, então fico em casa.",
@@ -243,6 +244,7 @@
       "furigana": "あの 先生（せんせい）は やさしい{0}、せつめいも 上手（じょうず）です。",
       "resposta": "し",
       "opcoes": [
+        "ちかい",
         "のに",
         "し",
         "から"
@@ -260,9 +262,10 @@
       "furigana": "お金（かね）も ない{0}、時間（じかん）も ないです。",
       "resposta": "し",
       "opcoes": [
-        "ので",
+        "べんり",
+        "ところ",
         "し",
-        "ところ"
+        "ので"
       ],
       "leituras": {},
       "pt": "Não tenho dinheiro nem tempo.",

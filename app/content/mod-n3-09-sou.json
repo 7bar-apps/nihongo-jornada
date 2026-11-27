@@ -230,7 +230,8 @@
       "opcoes": [
         "そう",
         "みたい",
-        "らしい"
+        "らしい",
+        "くもり"
       ],
       "leituras": {},
       "pt": "Este bolo parece muito gostoso.",
@@ -243,9 +244,10 @@
       "furigana": "かれは つかれて、今（いま）にも たおれ{0}です。",
       "resposta": "そう",
       "opcoes": [
-        "そう",
         "ため",
-        "らしい"
+        "からい",
+        "らしい",
+        "そう"
       ],
       "leituras": {},
       "pt": "Ele parece que vai desabar de cansaço.",
@@ -258,9 +260,10 @@
       "furigana": "子（こ）どもが うれし{0}に わらっています。",
       "resposta": "そう",
       "opcoes": [
-        "らしく",
+        "たおれる",
+        "みたい",
         "そう",
-        "みたい"
+        "らしく"
       ],
       "leituras": {},
       "pt": "A criança ri parecendo feliz.",

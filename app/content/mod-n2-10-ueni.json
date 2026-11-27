@@ -226,9 +226,10 @@
       "furigana": "この へやは せまい{0}、くらいです。",
       "resposta": "うえに",
       "opcoes": [
-        "のに",
+        "ので",
+        "それに",
         "うえに",
-        "ので"
+        "のに"
       ],
       "leituras": {},
       "pt": "Este quarto é apertado e, além disso, escuro.",
@@ -244,8 +245,9 @@
       "resposta": "うえに",
       "opcoes": [
         "けれど",
+        "ために",
         "うえに",
-        "ために"
+        "さらに"
       ],
       "leituras": {},
       "pt": "Ela canta bem e, além disso, sabe dançar.",
@@ -260,9 +262,10 @@
       "furigana": "みちに まよった{0}、あめまで ふってきた。",
       "resposta": "うえに",
       "opcoes": [
-        "から",
         "うえに",
-        "ので"
+        "ので",
+        "さらに",
+        "から"
       ],
       "leituras": {},
       "pt": "Além de me perder, ainda começou a chover.",

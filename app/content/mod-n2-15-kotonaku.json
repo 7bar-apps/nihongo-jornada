@@ -225,9 +225,10 @@
       "furigana": "かのじょは なにも 言（い）う{0}、へやを 出（で）て いった。",
       "resposta": "ことなく",
       "opcoes": [
-        "ので",
+        "いちども",
+        "ことなく",
         "ために",
-        "ことなく"
+        "ので"
       ],
       "leituras": {},
       "pt": "Ela saiu do quarto sem dizer nada.",
@@ -242,9 +243,10 @@
       "furigana": "いちども やすむ{0}、しごとを つづけた。",
       "resposta": "ことなく",
       "opcoes": [
+        "そうに",
         "ように",
-        "ことなく",
-        "そうに"
+        "いちども",
+        "ことなく"
       ],
       "leituras": {},
       "pt": "Trabalhou sem descansar nem uma vez.",
@@ -259,9 +261,10 @@
       "furigana": "かれらは あらそう{0}、なかよく くらしている。",
       "resposta": "ことなく",
       "opcoes": [
-        "けれど",
         "ために",
-        "ことなく"
+        "ことなく",
+        "つづける",
+        "けれど"
       ],
       "leituras": {},
       "pt": "Eles vivem em harmonia, sem brigar.",

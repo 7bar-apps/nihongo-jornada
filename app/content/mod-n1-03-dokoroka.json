@@ -225,8 +225,9 @@
       "furigana": "かれは あやまる{0}、おこりだした。",
       "resposta": "どころか",
       "opcoes": [
-        "から",
+        "はんたい",
         "ので",
+        "から",
         "どころか"
       ],
       "leituras": {},
@@ -242,9 +243,10 @@
       "furigana": "お金（かね）が たまる{0}、どんどん へって いく。",
       "resposta": "どころか",
       "opcoes": [
-        "のに",
+        "よそう",
         "どころか",
-        "ために"
+        "ために",
+        "のに"
       ],
       "leituras": {},
       "pt": "Longe de juntar dinheiro, ele vai diminuindo cada vez mais.",
@@ -260,6 +262,7 @@
       "resposta": "どころか",
       "opcoes": [
         "ので",
+        "はんたい",
         "どころか",
         "から"
       ],

@@ -229,7 +229,8 @@
       "opcoes": [
         "ても",
         "から",
-        "のに"
+        "のに",
+        "きっと"
       ],
       "leituras": {},
       "pt": "Por mais caro que seja, eu quero isto.",
@@ -244,9 +245,10 @@
       "furigana": "何度（なんど）しっぱいし{0}、あきらめません。",
       "resposta": "ても",
       "opcoes": [
-        "ても",
         "ため",
-        "のに"
+        "のに",
+        "きっと",
+        "ても"
       ],
       "leituras": {},
       "pt": "Não importa quantas vezes eu falhe, não desisto.",
@@ -261,9 +263,10 @@
       "furigana": "だれが 反対（はんたい）し{0}、わたしは やります。",
       "resposta": "ても",
       "opcoes": [
+        "ても",
         "ので",
         "のに",
-        "ても"
+        "つづける"
       ],
       "leituras": {},
       "pt": "Mesmo que alguém seja contra, eu faço.",

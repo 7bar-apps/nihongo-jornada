@@ -225,9 +225,10 @@
       "furigana": "もう 春（はる）な{0}、まだ とても さむいです。",
       "resposta": "のに",
       "opcoes": [
+        "びっくり",
         "のに",
-        "ので",
-        "から"
+        "から",
+        "ので"
       ],
       "leituras": {},
       "pt": "Apesar de já ser primavera, ainda faz muito frio.",
@@ -242,9 +243,10 @@
       "furigana": "約束（やくそく）した{0}、かれは 来（こ）なかった。",
       "resposta": "のに",
       "opcoes": [
+        "のに",
         "から",
-        "ため",
-        "のに"
+        "ざんねん",
+        "ため"
       ],
       "leituras": {},
       "pt": "Embora tenha prometido, ele não veio.",
@@ -259,9 +261,10 @@
       "furigana": "この 店（みせ）は 高（たか）い{0}、あまり おいしくない。",
       "resposta": "のに",
       "opcoes": [
+        "けれど",
+        "から",
         "のに",
-        "ので",
-        "から"
+        "ので"
       ],
       "leituras": {},
       "pt": "Apesar de caro, este lugar não é muito gostoso.",

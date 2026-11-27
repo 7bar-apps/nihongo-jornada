@@ -228,8 +228,9 @@
       "resposta": "をもって",
       "opcoes": [
         "について",
+        "をもって",
         "のため",
-        "をもって"
+        "ほんじつ"
       ],
       "leituras": {},
       "pt": "Vou me dedicar com todas as forças.",
@@ -242,9 +243,10 @@
       "furigana": "しけんの もうしこみは らいしゅう{0}、しめきります。",
       "resposta": "をもって",
       "opcoes": [
+        "という",
         "によって",
-        "をもって",
-        "という"
+        "はっぴょう",
+        "をもって"
       ],
       "leituras": {},
       "pt": "As inscrições da prova encerram a partir da semana que vem.",
@@ -257,9 +259,10 @@
       "furigana": "かれの どりょく{0}、チームは ゆうしょうした。",
       "resposta": "をもって",
       "opcoes": [
-        "について",
+        "をもって",
         "のため",
-        "をもって"
+        "どりょく",
+        "について"
       ],
       "leituras": {},
       "pt": "Por meio do esforço dele, o time foi campeão.",

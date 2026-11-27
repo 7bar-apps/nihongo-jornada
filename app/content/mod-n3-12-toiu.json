@@ -227,9 +227,10 @@
       "furigana": "田中（たなか）さんが やめる{0}うわさを ききました。",
       "resposta": "という",
       "opcoes": [
-        "について",
+        "のため",
+        "なまえ",
         "という",
-        "のため"
+        "について"
       ],
       "leituras": {},
       "pt": "Ouvi o boato de que o Tanaka vai sair.",
@@ -244,9 +245,10 @@
       "furigana": "これは 「さくら」{0}花（はな）です。",
       "resposta": "という",
       "opcoes": [
-        "という",
         "みたい",
-        "について"
+        "について",
+        "なまえ",
+        "という"
       ],
       "leituras": {},
       "pt": "Esta é uma flor chamada \"sakura\".",
@@ -261,9 +263,10 @@
       "furigana": "日本語（にほんご）が むずかしい{0}ことは ありません。",
       "resposta": "という",
       "opcoes": [
-        "ために",
         "らしい",
-        "という"
+        "ために",
+        "という",
+        "なまえ"
       ],
       "leituras": {},
       "pt": "Não é verdade que o japonês seja difícil.",

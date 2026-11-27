@@ -238,11 +238,14 @@
       "furigana": "道（みち）が 分（わ）からない{0}は、駅（えき）で 聞（き）いて ください。",
       "resposta": "ばあい",
       "opcoes": [
-        "ばあい",
         "つもり",
+        "ばあい",
+        "場",
         "ところ"
       ],
-      "leituras": {},
+      "leituras": {
+        "場": "じょう"
+      },
       "pt": "Se não souber o caminho, pergunte na estação.",
       "nivel": "N3",
       "usa": [
@@ -255,11 +258,14 @@
       "furigana": "お金（かね）が 足（た）りない{0}は、カードを 使（つか）います。",
       "resposta": "ばあい",
       "opcoes": [
-        "ところ",
+        "ばあい",
         "から",
-        "ばあい"
+        "ところ",
+        "場"
       ],
-      "leituras": {},
+      "leituras": {
+        "場": "じょう"
+      },
       "pt": "Caso falte dinheiro, uso o cartão.",
       "nivel": "N3",
       "usa": [
@@ -272,11 +278,14 @@
       "furigana": "雨（あめ）の{0}は、試合（しあい）は 中止（ちゅうし）です。",
       "resposta": "ばあい",
       "opcoes": [
-        "ばあい",
+        "のに",
         "ために",
-        "のに"
+        "場",
+        "ばあい"
       ],
-      "leituras": {},
+      "leituras": {
+        "場": "じょう"
+      },
       "pt": "Em caso de chuva, o jogo é cancelado.",
       "nivel": "N3",
       "usa": [

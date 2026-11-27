@@ -226,9 +226,10 @@
       "furigana": "おやの きたい{0}、むすこは おんがくの みちを えらんだ。",
       "resposta": "をよそに",
       "opcoes": [
+        "をよそに",
+        "しんぱい",
         "について",
-        "のため",
-        "をよそに"
+        "のため"
       ],
       "leituras": {},
       "pt": "Ignorando as expectativas dos pais, o filho escolheu a música.",
@@ -241,9 +242,10 @@
       "furigana": "しゅういの しんぱい{0}、かれは ひとりで たびに でた。",
       "resposta": "をよそに",
       "opcoes": [
+        "によって",
         "をよそに",
         "という",
-        "によって"
+        "たにん"
       ],
       "leituras": {},
       "pt": "Ignorando a preocupação de todos, ele viajou sozinho.",
@@ -256,9 +258,10 @@
       "furigana": "きけんを{0}、こどもたちは かわで あそんでいた。",
       "resposta": "よそに",
       "opcoes": [
+        "のため",
+        "しんぱい",
         "について",
-        "よそに",
-        "のため"
+        "よそに"
       ],
       "leituras": {},
       "pt": "Ignorando o perigo, as crianças brincavam no rio.",

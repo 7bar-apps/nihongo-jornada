@@ -229,6 +229,7 @@
       "opcoes": [
         "きらいがある",
         "ところだ",
+        "くせ",
         "そうだ"
       ],
       "leituras": {},
@@ -244,9 +245,10 @@
       "furigana": "かれは むずかしい ことを さける{0}。",
       "resposta": "きらいがある",
       "opcoes": [
-        "ばかりだ",
+        "ことだ",
         "きらいがある",
-        "ことだ"
+        "ばかりだ",
+        "くせ"
       ],
       "leituras": {},
       "pt": "Ele tem a tendência de evitar coisas difíceis.",
@@ -261,9 +263,10 @@
       "furigana": "いそがしいと、しょくじを ぬく{0}。",
       "resposta": "きらいがある",
       "opcoes": [
+        "ぶんせき",
+        "ところだ",
         "そうだ",
-        "きらいがある",
-        "ところだ"
+        "きらいがある"
       ],
       "leituras": {},
       "pt": "Quando está ocupado, ele tende a pular refeições.",

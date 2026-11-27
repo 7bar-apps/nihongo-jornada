@@ -228,8 +228,9 @@
       "resposta": "ものだ",
       "opcoes": [
         "ものだ",
-        "ことだ",
-        "ところだ"
+        "ところだ",
+        "とうぜん",
+        "ことだ"
       ],
       "leituras": {},
       "pt": "Quando se é jovem, é natural fazer loucuras.",
@@ -244,9 +245,10 @@
       "furigana": "がくせいの ころは、よく てつやした{0}。",
       "resposta": "ものだ",
       "opcoes": [
+        "とうぜん",
+        "そうだ",
         "ものだ",
-        "ところだ",
-        "そうだ"
+        "ところだ"
       ],
       "leituras": {},
       "pt": "Nos tempos de estudante, eu costumava virar a noite.",
@@ -261,8 +263,9 @@
       "furigana": "じかんは あっというまに すぎる{0}。",
       "resposta": "ものだ",
       "opcoes": [
-        "ことだ",
         "ものだ",
+        "ことだ",
+        "むかし",
         "ところだ"
       ],
       "leituras": {},

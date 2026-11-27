@@ -25,9 +25,9 @@ export function mountSimulados(container, _p, deps) {
   };
   container.innerHTML = `
     <header class="topo"><a class="voltar" href="#/">‹ Mapa</a><h1>📝 Simulados JLPT</h1></header>
-    <p class="sub">Provas no formato do JLPT montadas com o que você estuda aqui. Cada simulado é diferente.
-      Nota como no exame: Conhecimento + Leitura (0–120) e Escuta (0–60); passa com ${FORMATO.N5.corte} (N5) ou ${FORMATO.N4.corte} (N4) e os mínimos de cada parte.</p>
-    ${cartao('N5')}${cartao('N4')}`;
+    <p class="sub">Provas no formato do JLPT (N5 a N1) montadas com o que você estuda aqui. Cada simulado é diferente.
+      Nota como no exame: Conhecimento + Leitura (0–120) e Escuta (0–60); cada nível tem a sua nota de corte e os mínimos de cada parte.</p>
+    ${['N5', 'N4', 'N3', 'N2', 'N1'].map(cartao).join('')}`;
 }
 
 export function mountSimulado(container, { nivel }, deps) {
