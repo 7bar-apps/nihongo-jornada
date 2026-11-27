@@ -1,0 +1,287 @@
+{
+  "id": "n2-17-bakaridenaku",
+  "licoes": [
+    {
+      "id": "n2-17-bakaridenaku-1",
+      "titulo": "Não só",
+      "vocab": [
+        "n217-bakaridenaku",
+        "n217-dakedenaku",
+        "n217-sarani",
+        "n217-ryouhou"
+      ],
+      "frases": [
+        "n217-frase-1",
+        "n217-frase-2",
+        "n217-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-17-bakaridenaku-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Não só canta, como dança.",
+          "blocos": [
+            "うた",
+            "ばかりでなく",
+            "ダンスも",
+            "できる"
+          ],
+          "extras": [
+            "だけ",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-17-bakaridenaku-1-l1",
+          "nivel": "N2",
+          "texto": "かれは あたまが いい ばかりでなく、スポーツも とくいです。",
+          "furigana": "かれは あたまが いい ばかりでなく、スポーツも とくいです。",
+          "perguntas": [
+            {
+              "pergunta": "Além de inteligente, no que ele é bom?",
+              "resposta": "em esportes",
+              "opcoes": [
+                "em esportes",
+                "em música"
+              ]
+            },
+            {
+              "pergunta": "São duas qualidades?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-17-bakaridenaku-2",
+      "titulo": "Expansão",
+      "vocab": [
+        "n217-nouryoku",
+        "n217-seikaku",
+        "n217-chishiki",
+        "n217-keiken"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-17-bakaridenaku-3",
+      "titulo": "Pessoas e coisas",
+      "vocab": [
+        "n217-kazoku",
+        "n217-tomodachi",
+        "n217-shigoto",
+        "n217-shumi"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n217-bakaridenaku",
+      "kana": "ばかりでなく",
+      "romaji": "bakaridenaku",
+      "pt": "não só... mas também",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n217-dakedenaku",
+      "kana": "だけでなく",
+      "romaji": "dakedenaku",
+      "pt": "não apenas",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n217-sarani",
+      "kana": "さらに",
+      "romaji": "sarani",
+      "pt": "além disso",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "⏫"
+    },
+    {
+      "id": "n217-ryouhou",
+      "kana": "りょうほう",
+      "romaji": "ryouhou",
+      "pt": "ambos",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "✌️"
+    },
+    {
+      "id": "n217-nouryoku",
+      "kana": "のうりょく",
+      "romaji": "nouryoku",
+      "pt": "habilidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n217-seikaku",
+      "kana": "せいかく",
+      "romaji": "seikaku",
+      "pt": "personalidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "n217-chishiki",
+      "kana": "ちしき",
+      "romaji": "chishiki",
+      "pt": "conhecimento",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n217-keiken",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "pt": "experiência",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "id": "n217-kazoku",
+      "kana": "かぞく",
+      "romaji": "kazoku",
+      "pt": "família",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "n217-tomodachi",
+      "kana": "ともだち",
+      "romaji": "tomodachi",
+      "pt": "amigos",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n217-shigoto",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "n217-shumi",
+      "kana": "しゅみ",
+      "romaji": "shumi",
+      "pt": "hobby",
+      "nivel": "N2",
+      "tags": [
+        "n2-17-bakaridenaku"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n217-frase-1",
+      "template": "この みせは やすい{0}、サービスも いい。",
+      "furigana": "この みせは やすい{0}、サービスも いい。",
+      "resposta": "ばかりでなく",
+      "opcoes": [
+        "ばかりでなく",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Esta loja não só é barata, como tem bom atendimento.",
+      "nivel": "N2",
+      "usa": [
+        "n217-bakaridenaku"
+      ]
+    },
+    {
+      "id": "n217-frase-2",
+      "template": "かのじょは にほんご{0}、かんこくごも はなせる。",
+      "furigana": "かのじょは にほんご{0}、かんこくごも はなせる。",
+      "resposta": "ばかりでなく",
+      "opcoes": [
+        "だけ",
+        "ばかりでなく",
+        "しか"
+      ],
+      "leituras": {},
+      "pt": "Ela fala não só japonês, mas também coreano.",
+      "nivel": "N2",
+      "usa": [
+        "n217-bakaridenaku"
+      ]
+    },
+    {
+      "id": "n217-frase-3",
+      "template": "うんどうは からだ{0}、こころにも いい。",
+      "furigana": "うんどうは からだ{0}、こころにも いい。",
+      "resposta": "ばかりでなく",
+      "opcoes": [
+        "しか",
+        "ばかりでなく",
+        "だけで"
+      ],
+      "leituras": {},
+      "pt": "O exercício faz bem não só ao corpo, mas também à mente.",
+      "nivel": "N2",
+      "usa": [
+        "n217-bakaridenaku"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, as qualidades somam-se umas às outras.",
+  "gramatica": {
+    "titulo": "Não só... mas também… (ばかりでなく)",
+    "explicacao_pt": "〜ばかりでなく amplia além do esperado: 英語（えいご）ばかりでなく、中国語（ちゅうごくご）も話（はな）せる (\"fala não só inglês, mas também chinês\").",
+    "exemplos": [
+      "n217-frase-1",
+      "n217-frase-2",
+      "n217-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

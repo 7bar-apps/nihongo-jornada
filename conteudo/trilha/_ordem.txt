@@ -75,6 +75,11 @@ n2-12-kawarini
 n2-13-totan
 n2-14-ppoi
 n2-15-kotonaku
+n2-16-nioite
+n2-17-bakaridenaku
+n2-18-monoda
+n2-19-tsutsuaru
+n2-20-nikuwaete
 n1-01-zaruwoenai
 n1-02-nisuginai
 n1-03-dokoroka
@@ -90,3 +95,8 @@ n1-12-womotte
 n1-13-nisaishite
 n1-14-nagaramo
 n1-15-zunihairarenai
+n1-16-beku
+n1-17-yainaya
+n1-18-woyosoni
+n1-19-kiraigaaru
+n1-20-toatte

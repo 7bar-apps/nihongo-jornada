@@ -789,6 +789,56 @@
       "requer": "n2-14-ppoi"
     },
     {
+      "id": "n2-16-nioite",
+      "titulo": "Em / no âmbito de (において)",
+      "tema": "において — local / situação",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-16-nioite.json",
+      "cena": "Na costa, você fala de cada coisa no seu devido âmbito.",
+      "requer": "n2-15-kotonaku"
+    },
+    {
+      "id": "n2-17-bakaridenaku",
+      "titulo": "Não só... mas também (ばかりでなく)",
+      "tema": "ばかりでなく — ampliar",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-17-bakaridenaku.json",
+      "cena": "Na costa, as qualidades somam-se umas às outras.",
+      "requer": "n2-16-nioite"
+    },
+    {
+      "id": "n2-18-monoda",
+      "titulo": "É natural / costumava (ものだ)",
+      "tema": "ものだ — natureza / recordação",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-18-monoda.json",
+      "cena": "Na costa, você reflete sobre o que é natural e sobre o passado.",
+      "requer": "n2-17-bakaridenaku"
+    },
+    {
+      "id": "n2-19-tsutsuaru",
+      "titulo": "Estar gradualmente (つつある)",
+      "tema": "つつある — mudança em curso",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-19-tsutsuaru.json",
+      "cena": "Na costa, você percebe mudanças lentas no mundo à volta.",
+      "requer": "n2-18-monoda"
+    },
+    {
+      "id": "n2-20-nikuwaete",
+      "titulo": "Além de (に加えて)",
+      "tema": "に加えて — somar",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-20-nikuwaete.json",
+      "cena": "Na costa, os efeitos vão se somando.",
+      "requer": "n2-19-tsutsuaru"
+    },
+    {
       "id": "n1-01-zaruwoenai",
       "titulo": "Não há escolha (ざるを得ない)",
       "tema": "ざるを得ない — obrigação",
@@ -796,7 +846,7 @@
       "cenario": "kyoto",
       "arquivo": "mod-n1-01-zaruwoenai.json",
       "cena": "Em Kyoto, você aceita o que não dá para evitar.",
-      "requer": "n2-15-kotonaku"
+      "requer": "n2-20-nikuwaete"
     },
     {
       "id": "n1-02-nisuginai",
@@ -937,6 +987,56 @@
       "arquivo": "mod-n1-15-zunihairarenai.json",
       "cena": "Em Kyoto, há coisas que mexem com você sem querer.",
       "requer": "n1-14-nagaramo"
+    },
+    {
+      "id": "n1-16-beku",
+      "titulo": "A fim de (べく)",
+      "tema": "べく — propósito",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-16-beku.json",
+      "cena": "Em Kyoto, cada esforço tem um propósito.",
+      "requer": "n1-15-zunihairarenai"
+    },
+    {
+      "id": "n1-17-yainaya",
+      "titulo": "Assim que / mal (やいなや)",
+      "tema": "やいなや — imediato",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-17-yainaya.json",
+      "cena": "Em Kyoto, uma coisa leva à outra num instante.",
+      "requer": "n1-16-beku"
+    },
+    {
+      "id": "n1-18-woyosoni",
+      "titulo": "Ignorando (をよそに)",
+      "tema": "をよそに — indiferença",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-18-woyosoni.json",
+      "cena": "Em Kyoto, alguns seguem seu rumo apesar de tudo ao redor.",
+      "requer": "n1-17-yainaya"
+    },
+    {
+      "id": "n1-19-kiraigaaru",
+      "titulo": "Ter a tendência de (きらいがある)",
+      "tema": "きらいがある — tendência negativa",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-19-kiraigaaru.json",
+      "cena": "Em Kyoto, você nota as manias e tendências das pessoas.",
+      "requer": "n1-18-woyosoni"
+    },
+    {
+      "id": "n1-20-toatte",
+      "titulo": "Por ser / dado que (とあって)",
+      "tema": "とあって — razão especial",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-20-toatte.json",
+      "cena": "Em Kyoto, ocasiões especiais enchem as ruas.",
+      "requer": "n1-19-kiraigaaru"
     }
   ]
 }

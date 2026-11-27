@@ -1,0 +1,286 @@
+{
+  "id": "n1-17-yainaya",
+  "licoes": [
+    {
+      "id": "n1-17-yainaya-1",
+      "titulo": "Imediato",
+      "vocab": [
+        "n117-yainaya",
+        "n117-totan",
+        "n117-suguni",
+        "n117-douji"
+      ],
+      "frases": [
+        "n117-frase-1",
+        "n117-frase-2",
+        "n117-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-17-yainaya-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Mal chegou, saiu correndo.",
+          "blocos": [
+            "ついた",
+            "やいなや",
+            "はしりだした"
+          ],
+          "extras": [
+            "あとで",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-17-yainaya-1-l1",
+          "nivel": "N1",
+          "texto": "かれは せきに すわる やいなや、ねむって しまった。",
+          "furigana": "かれは せきに すわる やいなや、ねむって しまった。",
+          "perguntas": [
+            {
+              "pergunta": "O que ele fez assim que sentou?",
+              "resposta": "dormiu",
+              "opcoes": [
+                "dormiu",
+                "comeu"
+              ]
+            },
+            {
+              "pergunta": "Foi imediato?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-17-yainaya-2",
+      "titulo": "Ações rápidas",
+      "vocab": [
+        "n117-tachiagaru",
+        "n117-tobidasu",
+        "n117-sakebu",
+        "n117-kieru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-17-yainaya-3",
+      "titulo": "Eventos",
+      "vocab": [
+        "n117-denwa",
+        "n117-shirase",
+        "n117-oto",
+        "n117-aizu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n117-yainaya",
+      "kana": "やいなや",
+      "romaji": "yainaya",
+      "pt": "assim que",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "n117-totan",
+      "kana": "とたん",
+      "romaji": "totan",
+      "pt": "no instante",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "💥"
+    },
+    {
+      "id": "n117-suguni",
+      "kana": "すぐに",
+      "romaji": "suguni",
+      "pt": "logo",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "n117-douji",
+      "kana": "どうじ",
+      "romaji": "douji",
+      "pt": "ao mesmo tempo",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "n117-tachiagaru",
+      "kana": "たちあがる",
+      "romaji": "tachiagaru",
+      "pt": "levantar-se",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "n117-tobidasu",
+      "kana": "とびだす",
+      "romaji": "tobidasu",
+      "pt": "sair correndo",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "n117-sakebu",
+      "kana": "さけぶ",
+      "romaji": "sakebu",
+      "pt": "gritar",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n117-kieru",
+      "kana": "きえる",
+      "romaji": "kieru",
+      "pt": "sumir",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "💨"
+    },
+    {
+      "id": "n117-denwa",
+      "kana": "でんわ",
+      "romaji": "denwa",
+      "pt": "telefone",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "📞"
+    },
+    {
+      "id": "n117-shirase",
+      "kana": "しらせ",
+      "romaji": "shirase",
+      "pt": "notícia",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "📨"
+    },
+    {
+      "id": "n117-oto",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "n117-aizu",
+      "kana": "あいず",
+      "romaji": "aizu",
+      "pt": "sinal",
+      "nivel": "N1",
+      "tags": [
+        "n1-17-yainaya"
+      ],
+      "emoji": "🚦"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n117-frase-1",
+      "template": "ベルが なる{0}、せいとたちは きょうしつを でた。",
+      "furigana": "ベルが なる{0}、せいとたちは きょうしつを でた。",
+      "resposta": "やいなや",
+      "opcoes": [
+        "ので",
+        "から",
+        "やいなや"
+      ],
+      "leituras": {},
+      "pt": "Mal o sino tocou, os alunos saíram da sala.",
+      "nivel": "N1",
+      "usa": [
+        "n117-yainaya"
+      ]
+    },
+    {
+      "id": "n117-frase-2",
+      "template": "かのじょは わたしを 見る{0}、なきだした。",
+      "furigana": "かのじょは わたしを 見（み）る{0}、なきだした。",
+      "resposta": "やいなや",
+      "opcoes": [
+        "ので",
+        "やいなや",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Assim que me viu, ela caiu no choro.",
+      "nivel": "N1",
+      "usa": [
+        "n117-yainaya"
+      ]
+    },
+    {
+      "id": "n117-frase-3",
+      "template": "ドアを あける{0}、いぬが とびついて きた。",
+      "furigana": "ドアを あける{0}、いぬが とびついて きた。",
+      "resposta": "やいなや",
+      "opcoes": [
+        "から",
+        "やいなや",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Mal abri a porta, o cachorro pulou em mim.",
+      "nivel": "N1",
+      "usa": [
+        "n117-yainaya"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, uma coisa leva à outra num instante.",
+  "gramatica": {
+    "titulo": "Assim que / mal… (やいなや)",
+    "explicacao_pt": "〜やいなや marca algo imediato, literário: 家（いえ）に着（つ）くやいなや、電話（でんわ）が鳴（な）った (\"mal cheguei em casa, o telefone tocou\").",
+    "exemplos": [
+      "n117-frase-1",
+      "n117-frase-2",
+      "n117-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "id": "n1-16-beku",
+  "licoes": [
+    {
+      "id": "n1-16-beku-1",
+      "titulo": "Propósito",
+      "vocab": [
+        "n116-beku",
+        "n116-mokuteki",
+        "n116-yume",
+        "n116-tassei"
+      ],
+      "frases": [
+        "n116-frase-1",
+        "n116-frase-2",
+        "n116-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-16-beku-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Esforço-me a fim de vencer.",
+          "blocos": [
+            "かつ",
+            "べく",
+            "どりょくする"
+          ],
+          "extras": [
+            "ので",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-16-beku-1-l1",
+          "nivel": "N1",
+          "texto": "しけんに ごうかくすべく、まいにち べんきょうしている。",
+          "furigana": "しけんに ごうかくすべく、まいにち べんきょうしている。",
+          "perguntas": [
+            {
+              "pergunta": "Por que estuda todo dia?",
+              "resposta": "a fim de passar na prova",
+              "opcoes": [
+                "a fim de passar na prova",
+                "por diversão"
+              ]
+            },
+            {
+              "pergunta": "Com que frequência?",
+              "resposta": "todo dia",
+              "opcoes": [
+                "todo dia",
+                "às vezes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-16-beku-2",
+      "titulo": "Metas",
+      "vocab": [
+        "n116-seikou",
+        "n116-kaiketsu",
+        "n116-mamoru",
+        "n116-jitsugen"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-16-beku-3",
+      "titulo": "Esforço",
+      "vocab": [
+        "n116-doryoku",
+        "n116-kunren",
+        "n116-keikaku",
+        "n116-shuuchuu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n116-beku",
+      "kana": "べく",
+      "romaji": "beku",
+      "pt": "a fim de",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n116-mokuteki",
+      "kana": "もくてき",
+      "romaji": "mokuteki",
+      "pt": "objetivo",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n116-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "n116-tassei",
+      "kana": "たっせい",
+      "romaji": "tassei",
+      "pt": "realização",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "n116-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "n116-kaiketsu",
+      "kana": "かいけつ",
+      "romaji": "kaiketsu",
+      "pt": "solução",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "n116-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "proteger",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n116-jitsugen",
+      "kana": "じつげん",
+      "romaji": "jitsugen",
+      "pt": "concretizar",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n116-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n116-kunren",
+      "kana": "くんれん",
+      "romaji": "kunren",
+      "pt": "treinamento",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🏋️"
+    },
+    {
+      "id": "n116-keikaku",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "plano",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n116-shuuchuu",
+      "kana": "しゅうちゅう",
+      "romaji": "shuuchuu",
+      "pt": "concentração",
+      "nivel": "N1",
+      "tags": [
+        "n1-16-beku"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n116-frase-1",
+      "template": "しんじつを つたえる{0}、かれは こえを あげた。",
+      "furigana": "しんじつを つたえる{0}、かれは こえを あげた。",
+      "resposta": "べく",
+      "opcoes": [
+        "ので",
+        "から",
+        "べく"
+      ],
+      "leituras": {},
+      "pt": "A fim de transmitir a verdade, ele ergueu a voz.",
+      "nivel": "N1",
+      "usa": [
+        "n116-beku"
+      ]
+    },
+    {
+      "id": "n116-frase-2",
+      "template": "もくひょうを たっせいす{0}、けいかくを たてた。",
+      "furigana": "もくひょうを たっせいす{0}、けいかくを たてた。",
+      "resposta": "べく",
+      "opcoes": [
+        "べく",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "A fim de atingir a meta, fez um plano.",
+      "nivel": "N1",
+      "usa": [
+        "n116-beku"
+      ]
+    },
+    {
+      "id": "n116-frase-3",
+      "template": "やくそくを まもる{0}、いそいで もどった。",
+      "furigana": "やくそくを まもる{0}、いそいで もどった。",
+      "resposta": "べく",
+      "opcoes": [
+        "から",
+        "ので",
+        "べく"
+      ],
+      "leituras": {},
+      "pt": "A fim de cumprir a promessa, voltou às pressas.",
+      "nivel": "N1",
+      "usa": [
+        "n116-beku"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, cada esforço tem um propósito.",
+  "gramatica": {
+    "titulo": "A fim de / para… (べく)",
+    "explicacao_pt": "〜べく indica propósito, de modo formal e literário: 夢（ゆめ）をかなえるべく、毎日（まいにち）努力（どりょく）している (\"a fim de realizar o sonho, me esforço todo dia\").",
+    "exemplos": [
+      "n116-frase-1",
+      "n116-frase-2",
+      "n116-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

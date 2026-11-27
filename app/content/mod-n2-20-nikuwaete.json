@@ -1,0 +1,283 @@
+{
+  "id": "n2-20-nikuwaete",
+  "licoes": [
+    {
+      "id": "n2-20-nikuwaete-1",
+      "titulo": "Somar",
+      "vocab": [
+        "n220-kuwaete",
+        "n220-sarani",
+        "n220-sonoue",
+        "n220-zenbu"
+      ],
+      "frases": [
+        "n220-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-20-nikuwaete-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Além da chuva, ventou.",
+          "blocos": [
+            "あめ",
+            "にくわえて",
+            "かぜも",
+            "ふいた"
+          ],
+          "extras": [
+            "だけ",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-20-nikuwaete-1-l1",
+          "nivel": "N2",
+          "texto": "じゅぎょうりょうに くわえて、きょうかしょだいも かかります。",
+          "furigana": "じゅぎょうりょうに くわえて、きょうかしょだいも かかります。",
+          "perguntas": [
+            {
+              "pergunta": "Além da mensalidade, o que mais custa?",
+              "resposta": "o material",
+              "opcoes": [
+                "o material",
+                "o transporte"
+              ]
+            },
+            {
+              "pergunta": "São dois custos?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-20-nikuwaete-2",
+      "titulo": "Custos",
+      "vocab": [
+        "n220-ryoukin",
+        "n220-zeikin",
+        "n220-hiyou",
+        "n220-muryou"
+      ],
+      "frases": [
+        "n220-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-20-nikuwaete-3",
+      "titulo": "Extras",
+      "vocab": [
+        "n220-tokuten",
+        "n220-saabisu",
+        "n220-omake",
+        "n220-waribiki"
+      ],
+      "frases": [
+        "n220-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n220-kuwaete",
+      "kana": "くわえて",
+      "romaji": "kuwaete",
+      "pt": "além de",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n220-sarani",
+      "kana": "さらに",
+      "romaji": "sarani",
+      "pt": "além disso",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "⏫"
+    },
+    {
+      "id": "n220-sonoue",
+      "kana": "そのうえ",
+      "romaji": "sonoue",
+      "pt": "ainda por cima",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "n220-zenbu",
+      "kana": "ぜんぶ",
+      "romaji": "zenbu",
+      "pt": "tudo",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "n220-ryoukin",
+      "kana": "りょうきん",
+      "romaji": "ryoukin",
+      "pt": "tarifa",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "n220-zeikin",
+      "kana": "ぜいきん",
+      "romaji": "zeikin",
+      "pt": "imposto",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🧾"
+    },
+    {
+      "id": "n220-hiyou",
+      "kana": "ひよう",
+      "romaji": "hiyou",
+      "pt": "despesa",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "n220-muryou",
+      "kana": "むりょう",
+      "romaji": "muryou",
+      "pt": "grátis",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🆓"
+    },
+    {
+      "id": "n220-tokuten",
+      "kana": "とくてん",
+      "romaji": "tokuten",
+      "pt": "bônus",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "n220-saabisu",
+      "kana": "サービス",
+      "romaji": "saabisu",
+      "pt": "cortesia",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n220-omake",
+      "kana": "おまけ",
+      "romaji": "omake",
+      "pt": "brinde",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "n220-waribiki",
+      "kana": "わりびき",
+      "romaji": "waribiki",
+      "pt": "desconto",
+      "nivel": "N2",
+      "tags": [
+        "n2-20-nikuwaete"
+      ],
+      "emoji": "🏷️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n220-frase-1",
+      "template": "きゅうりょう{0}、ボーナスも もらえます。",
+      "furigana": "きゅうりょう{0}、ボーナスも もらえます。",
+      "resposta": "にくわえて",
+      "opcoes": [
+        "にくわえて",
+        "のため",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Além do salário, também recebo bônus.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n220-frase-2",
+      "template": "かれは かしゅ である こと{0}、はいゆうでも ある。",
+      "furigana": "かれは かしゅ である こと{0}、はいゆうでも ある。",
+      "resposta": "にくわえて",
+      "opcoes": [
+        "という",
+        "にくわえて",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Além de ser cantor, ele também é ator.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n220-frase-3",
+      "template": "ちしき{0}、けいけんも ひつようです。",
+      "furigana": "ちしき{0}、けいけんも ひつようです。",
+      "resposta": "にくわえて",
+      "opcoes": [
+        "にくわえて",
+        "について",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Além de conhecimento, também é preciso experiência.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, os efeitos vão se somando.",
+  "gramatica": {
+    "titulo": "Além de… (に加えて)",
+    "explicacao_pt": "〜に加（くわ）えて soma algo mais: 雨（あめ）に加（くわ）えて、風（かぜ）も強（つよ）くなった (\"além da chuva, o vento também ficou forte\").",
+    "exemplos": [
+      "n220-frase-1",
+      "n220-frase-2",
+      "n220-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

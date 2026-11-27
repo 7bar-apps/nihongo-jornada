@@ -1,0 +1,36 @@
+id: n1-17-yainaya
+titulo: Assim que / mal (やいなや)
+tema: やいなや — imediato
+cenario: kyoto
+prefixo: n117
+nivel: N1
+gramatica: Assim que / mal… (やいなや) | 〜やいなや marca algo imediato, literário: 家（いえ）に着（つ）くやいなや、電話（でんわ）が鳴（な）った ("mal cheguei em casa, o telefone tocou").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, uma coisa leva à outra num instante.
+
+## Imediato
+やいなや|やいなや|assim que|⚡
+とたん|とたん|no instante|💥
+すぐに|すぐに|logo|⏱️
+どうじ|どうじ|ao mesmo tempo|🔗
+montar: pt-jp | Mal chegou, saiu correndo. | ついた/やいなや/はしりだした | あとで/でした
+leitura: かれは せきに すわる やいなや、ねむって しまった。 | かれは せきに すわる やいなや、ねむって しまった。
+q: O que ele fez assim que sentou? | dormiu | dormiu/comeu
+q: Foi imediato? | sim | sim/não
+
+## Ações rápidas
+たちあがる|たちあがる|levantar-se|🧍
+とびだす|とびだす|sair correndo|🏃
+さけぶ|さけぶ|gritar|📣
+きえる|きえる|sumir|💨
+
+## Eventos
+でんわ|でんわ|telefone|📞
+しらせ|しらせ|notícia|📨
+おと|おと|som|🔊
+あいず|あいず|sinal|🚦
+
+## frases
+ベルが なる{0}、せいとたちは きょうしつを でた。|やいなや|Mal o sino tocou, os alunos saíram da sala.|ので,から
+かのじょは わたしを 見（み）る{0}、なきだした。|やいなや|Assim que me viu, ela caiu no choro.|ので,から
+ドアを あける{0}、いぬが とびついて きた。|やいなや|Mal abri a porta, o cachorro pulou em mim.|ので,から

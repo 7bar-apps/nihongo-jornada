@@ -1,0 +1,283 @@
+{
+  "id": "n1-18-woyosoni",
+  "licoes": [
+    {
+      "id": "n1-18-woyosoni-1",
+      "titulo": "Ignorar",
+      "vocab": [
+        "n118-yosoni",
+        "n118-mushi",
+        "n118-shinpai",
+        "n118-kinishinai"
+      ],
+      "frases": [
+        "n118-frase-1",
+        "n118-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-18-woyosoni-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ignorando os avisos, ele foi.",
+          "blocos": [
+            "ちゅうい",
+            "をよそに",
+            "いった"
+          ],
+          "extras": [
+            "ので",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-18-woyosoni-1-l1",
+          "nivel": "N1",
+          "texto": "まわりの はんたいを よそに、かれは ゆめを おいかけた。",
+          "furigana": "まわりの はんたいを よそに、かれは ゆめを おいかけた。",
+          "perguntas": [
+            {
+              "pergunta": "O que ele ignorou?",
+              "resposta": "a oposição dos outros",
+              "opcoes": [
+                "a oposição dos outros",
+                "o conselho do pai"
+              ]
+            },
+            {
+              "pergunta": "O que ele perseguiu?",
+              "resposta": "o sonho",
+              "opcoes": [
+                "o sonho",
+                "o dinheiro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-18-woyosoni-2",
+      "titulo": "Ao redor",
+      "vocab": [
+        "n118-mawari",
+        "n118-tanin",
+        "n118-iken",
+        "n118-uwasa"
+      ],
+      "frases": [
+        "n118-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-18-woyosoni-3",
+      "titulo": "Atitude",
+      "vocab": [
+        "n118-kitai",
+        "n118-hantai",
+        "n118-hihan",
+        "n118-jishin"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n118-yosoni",
+      "kana": "よそに",
+      "romaji": "yosoni",
+      "pt": "ignorando",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🙈"
+    },
+    {
+      "id": "n118-mushi",
+      "kana": "むし",
+      "romaji": "mushi",
+      "pt": "ignorar",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n118-shinpai",
+      "kana": "しんぱい",
+      "romaji": "shinpai",
+      "pt": "preocupação",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "😟"
+    },
+    {
+      "id": "n118-kinishinai",
+      "kana": "きにしない",
+      "romaji": "kinishinai",
+      "pt": "não ligar",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "😎"
+    },
+    {
+      "id": "n118-mawari",
+      "kana": "まわり",
+      "romaji": "mawari",
+      "pt": "arredores",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n118-tanin",
+      "kana": "たにん",
+      "romaji": "tanin",
+      "pt": "os outros",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n118-iken",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n118-uwasa",
+      "kana": "うわさ",
+      "romaji": "uwasa",
+      "pt": "boato",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n118-kitai",
+      "kana": "きたい",
+      "romaji": "kitai",
+      "pt": "expectativa",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n118-hantai",
+      "kana": "はんたい",
+      "romaji": "hantai",
+      "pt": "oposição",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "👎"
+    },
+    {
+      "id": "n118-hihan",
+      "kana": "ひはん",
+      "romaji": "hihan",
+      "pt": "crítica",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "🗯️"
+    },
+    {
+      "id": "n118-jishin",
+      "kana": "じしん",
+      "romaji": "jishin",
+      "pt": "autoconfiança",
+      "nivel": "N1",
+      "tags": [
+        "n1-18-woyosoni"
+      ],
+      "emoji": "💪"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n118-frase-1",
+      "template": "おやの きたい{0}、むすこは おんがくの みちを えらんだ。",
+      "furigana": "おやの きたい{0}、むすこは おんがくの みちを えらんだ。",
+      "resposta": "をよそに",
+      "opcoes": [
+        "について",
+        "のため",
+        "をよそに"
+      ],
+      "leituras": {},
+      "pt": "Ignorando as expectativas dos pais, o filho escolheu a música.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n118-frase-2",
+      "template": "しゅういの しんぱい{0}、かれは ひとりで たびに でた。",
+      "furigana": "しゅういの しんぱい{0}、かれは ひとりで たびに でた。",
+      "resposta": "をよそに",
+      "opcoes": [
+        "をよそに",
+        "という",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Ignorando a preocupação de todos, ele viajou sozinho.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n118-frase-3",
+      "template": "きけんを{0}、こどもたちは かわで あそんでいた。",
+      "furigana": "きけんを{0}、こどもたちは かわで あそんでいた。",
+      "resposta": "よそに",
+      "opcoes": [
+        "について",
+        "よそに",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Ignorando o perigo, as crianças brincavam no rio.",
+      "nivel": "N1",
+      "usa": [
+        "n118-yosoni"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, alguns seguem seu rumo apesar de tudo ao redor.",
+  "gramatica": {
+    "titulo": "Ignorando / sem se importar com… (をよそに)",
+    "explicacao_pt": "〜をよそに mostra indiferença a algo: 親（おや）の心配（しんぱい）をよそに、彼（かれ）は旅（たび）に出（で）た (\"ignorando a preocupação dos pais, ele saiu em viagem\").",
+    "exemplos": [
+      "n118-frase-1",
+      "n118-frase-2",
+      "n118-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "id": "n2-18-monoda",
+  "licoes": [
+    {
+      "id": "n2-18-monoda-1",
+      "titulo": "Natureza",
+      "vocab": [
+        "n218-monoda",
+        "n218-mukashi",
+        "n218-touzen",
+        "n218-daredemo"
+      ],
+      "frases": [
+        "n218-frase-1",
+        "n218-frase-2",
+        "n218-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-18-monoda-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "O tempo passa rápido.",
+          "blocos": [
+            "じかん",
+            "は",
+            "はやく",
+            "すぎる",
+            "ものだ"
+          ],
+          "extras": [
+            "でした",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-18-monoda-1-l1",
+          "nivel": "N2",
+          "texto": "としを とると、むかしの ことを おもいだす ものです。",
+          "furigana": "としを とると、むかしの ことを おもいだす ものです。",
+          "perguntas": [
+            {
+              "pergunta": "O que é natural ao envelhecer?",
+              "resposta": "lembrar do passado",
+              "opcoes": [
+                "lembrar do passado",
+                "esquecer tudo"
+              ]
+            },
+            {
+              "pergunta": "A frase fala de uma verdade geral?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-18-monoda-2",
+      "titulo": "Recordação",
+      "vocab": [
+        "n218-omoide",
+        "n218-kodomo",
+        "n218-asobu",
+        "n218-natsukashii"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-18-monoda-3",
+      "titulo": "Verdades",
+      "vocab": [
+        "n218-shippai",
+        "n218-tsukareru",
+        "n218-yorokobu",
+        "n218-kanashii"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n218-monoda",
+      "kana": "ものだ",
+      "romaji": "monoda",
+      "pt": "é natural / costumava",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🌀"
+    },
+    {
+      "id": "n218-mukashi",
+      "kana": "むかし",
+      "romaji": "mukashi",
+      "pt": "antigamente",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🕰️"
+    },
+    {
+      "id": "n218-touzen",
+      "kana": "とうぜん",
+      "romaji": "touzen",
+      "pt": "óbvio",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n218-daredemo",
+      "kana": "だれでも",
+      "romaji": "daredemo",
+      "pt": "qualquer um",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n218-omoide",
+      "kana": "おもいで",
+      "romaji": "omoide",
+      "pt": "lembrança",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "n218-kodomo",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "n218-asobu",
+      "kana": "あそぶ",
+      "romaji": "asobu",
+      "pt": "brincar",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🎲"
+    },
+    {
+      "id": "n218-natsukashii",
+      "kana": "なつかしい",
+      "romaji": "natsukashii",
+      "pt": "saudoso",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "🥹"
+    },
+    {
+      "id": "n218-shippai",
+      "kana": "しっぱい",
+      "romaji": "shippai",
+      "pt": "erro",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "💥"
+    },
+    {
+      "id": "n218-tsukareru",
+      "kana": "つかれる",
+      "romaji": "tsukareru",
+      "pt": "cansar",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "n218-yorokobu",
+      "kana": "よろこぶ",
+      "romaji": "yorokobu",
+      "pt": "alegrar-se",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "n218-kanashii",
+      "kana": "かなしい",
+      "romaji": "kanashii",
+      "pt": "triste",
+      "nivel": "N2",
+      "tags": [
+        "n2-18-monoda"
+      ],
+      "emoji": "😢"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n218-frase-1",
+      "template": "わかい ときは、むちゃを する{0}。",
+      "furigana": "わかい ときは、むちゃを する{0}。",
+      "resposta": "ものだ",
+      "opcoes": [
+        "ものだ",
+        "ことだ",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "Quando se é jovem, é natural fazer loucuras.",
+      "nivel": "N2",
+      "usa": [
+        "n218-monoda"
+      ]
+    },
+    {
+      "id": "n218-frase-2",
+      "template": "がくせいの ころは、よく てつやした{0}。",
+      "furigana": "がくせいの ころは、よく てつやした{0}。",
+      "resposta": "ものだ",
+      "opcoes": [
+        "ものだ",
+        "ところだ",
+        "そうだ"
+      ],
+      "leituras": {},
+      "pt": "Nos tempos de estudante, eu costumava virar a noite.",
+      "nivel": "N2",
+      "usa": [
+        "n218-monoda"
+      ]
+    },
+    {
+      "id": "n218-frase-3",
+      "template": "じかんは あっというまに すぎる{0}。",
+      "furigana": "じかんは あっというまに すぎる{0}。",
+      "resposta": "ものだ",
+      "opcoes": [
+        "ことだ",
+        "ものだ",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "O tempo passa num piscar de olhos, é natural.",
+      "nivel": "N2",
+      "usa": [
+        "n218-monoda"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você reflete sobre o que é natural e sobre o passado.",
+  "gramatica": {
+    "titulo": "É natural / costumava… (ものだ)",
+    "explicacao_pt": "〜ものだ expressa algo que é da natureza das coisas, ou uma recordação: 子（こ）どもはよく泣（な）くものだ (\"é natural que crianças chorem\"); 昔（むかし）はよく遊（あそ）んだものだ (\"eu costumava brincar bastante\").",
+    "exemplos": [
+      "n218-frase-1",
+      "n218-frase-2",
+      "n218-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}
