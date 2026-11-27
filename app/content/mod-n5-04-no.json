@@ -14,7 +14,8 @@
       "frases": [
         "p04-frase-1",
         "p04-frase-2",
-        "p04-frase-3"
+        "p04-frase-3",
+        "p04-frase-9"
       ],
       "kanji": [
         "名",
@@ -604,6 +605,25 @@
       "nivel": "N5",
       "usa": [
         "p04-kazoku"
+      ]
+    },
+    {
+      "id": "p04-frase-9",
+      "template": "わたし{0}くるま。",
+      "furigana": "わたし{0}くるま。",
+      "resposta": "の",
+      "opcoes": [
+        "の",
+        "は",
+        "を",
+        "と"
+      ],
+      "leituras": {},
+      "pt": "Meu carro.",
+      "nivel": "N5",
+      "usa": [
+        "p04-no",
+        "p04-kuruma"
       ]
     }
   ],

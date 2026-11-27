@@ -36,7 +36,8 @@
       ],
       "frases": [
         "p11-frase-3",
-        "p11-frase-4"
+        "p11-frase-4",
+        "p11-frase-9"
       ],
       "kanji": [
         "見",
@@ -76,7 +77,9 @@
         "p11-bangohan",
         "p11-shinbun"
       ],
-      "frases": [],
+      "frases": [
+        "p11-frase-10"
+      ],
       "kanji": [
         "話",
         "言"
@@ -595,6 +598,43 @@
       "nivel": "N5",
       "usa": [
         "p11-masen"
+      ]
+    },
+    {
+      "id": "p11-frase-9",
+      "template": "ほん{0}よみます。",
+      "furigana": "ほん{0}よみます。",
+      "resposta": "を",
+      "opcoes": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Leio um livro.",
+      "nivel": "N5",
+      "usa": [
+        "p11-wo",
+        "p11-yomimasu"
+      ]
+    },
+    {
+      "id": "p11-frase-10",
+      "template": "しちじに{0}。",
+      "furigana": "しちじに{0}。",
+      "resposta": "おきます",
+      "opcoes": [
+        "おきます",
+        "ねます",
+        "たべます",
+        "みます"
+      ],
+      "leituras": {},
+      "pt": "Acordo às 7 horas.",
+      "nivel": "N5",
+      "usa": [
+        "p11-okimasu"
       ]
     }
   ],

@@ -46,6 +46,28 @@ test('card sem link não mostra o botão do Tofugu', () => {
   assert.ok(!html.includes('gram-tofugu'));
 });
 
+test('frase só-kana com kanji na resposta: balão de leitura é romaji completo (sem kanji)', () => {
+  const fr = {
+    f2: {
+      id: 'f2',
+      template: 'いま、ごはんを{0}います。',
+      furigana: 'いま、ごはんを{0}います。',
+      resposta: '食べて',
+      leituras: { '食べて': 'たべて' },
+      pt: 'Agora estou comendo.',
+    },
+  };
+  const g = { titulo: 't', explicacao_pt: 'e', exemplos: ['f2'] };
+  const html = grammarCardHtml(g, (id) => fr[id]);
+  // A frase visível mantém o kanji.
+  assert.ok(html.includes('いま、ごはんを食べています。'));
+  // O balão de leitura (hover) é romaji e não pode conter kanji.
+  const m = html.match(/data-hint="([^"]*)"/);
+  assert.ok(m, 'tem data-hint');
+  assert.doesNotMatch(m[1], /[一-鿿々]/, 'romaji sem kanji: ' + m[1]);
+  assert.match(m[1], /tabete/);
+});
+
 test('explicação com furigana: kanji não ensinado vira leitura', () => {
   const g = { titulo: 'g', explicacao_pt: 'Ex.: 食（た）べる e 日（ひ）.', exemplos: [] };
   const html = grammarCardHtml(g, () => null, { permitidos: new Set(['日']) });

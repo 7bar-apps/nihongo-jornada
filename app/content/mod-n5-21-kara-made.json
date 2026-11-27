@@ -31,7 +31,8 @@
         "p21-natsuyasumi"
       ],
       "frases": [
-        "p21-frase-8"
+        "p21-frase-8",
+        "p21-frase-9"
       ],
       "kanji": []
     },
@@ -447,6 +448,25 @@
       "nivel": "N5",
       "usa": [
         "p21-natsuyasumi"
+      ]
+    },
+    {
+      "id": "p21-frase-9",
+      "template": "くじ{0}ごじまではたらきます。",
+      "furigana": "くじ{0}ごじまではたらきます。",
+      "resposta": "から",
+      "opcoes": [
+        "から",
+        "まで",
+        "に",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Trabalho das 9 às 5.",
+      "nivel": "N5",
+      "usa": [
+        "p21-kara",
+        "p13-hatarakimasu"
       ]
     }
   ],

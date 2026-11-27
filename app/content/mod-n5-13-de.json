@@ -15,7 +15,8 @@
       "frases": [
         "p13-frase-1",
         "p13-frase-2",
-        "p13-frase-4"
+        "p13-frase-4",
+        "p13-frase-9"
       ],
       "kanji": [
         "国",
@@ -598,6 +599,25 @@
       "nivel": "N5",
       "usa": [
         "p13-enpitsu"
+      ]
+    },
+    {
+      "id": "p13-frase-9",
+      "template": "うち{0}べんきょうします。",
+      "furigana": "うち{0}べんきょうします。",
+      "resposta": "で",
+      "opcoes": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "leituras": {},
+      "pt": "Estudo em casa.",
+      "nivel": "N5",
+      "usa": [
+        "p13-de",
+        "p11-benkyoushimasu"
       ]
     }
   ],

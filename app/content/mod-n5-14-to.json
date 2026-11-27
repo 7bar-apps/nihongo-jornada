@@ -15,7 +15,8 @@
       "frases": [
         "p14-frase-1",
         "p14-frase-2",
-        "p14-frase-5"
+        "p14-frase-5",
+        "p14-frase-9"
       ],
       "kanji": [
         "毎",
@@ -576,6 +577,24 @@
       "nivel": "N5",
       "usa": [
         "p14-aimasu"
+      ]
+    },
+    {
+      "id": "p14-frase-9",
+      "template": "ともだち{0}がっこうへいきます。",
+      "furigana": "ともだち{0}がっこうへいきます。",
+      "resposta": "と",
+      "opcoes": [
+        "と",
+        "に",
+        "を",
+        "も"
+      ],
+      "leituras": {},
+      "pt": "Vou à escola com amigos.",
+      "nivel": "N5",
+      "usa": [
+        "p14-to"
       ]
     }
   ],

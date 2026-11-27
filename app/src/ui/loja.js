@@ -12,8 +12,10 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
   if (!ctx.catalogo) ctx.catalogo = await carregarCatalogo();
   if (ctx.user && !ctx.inventario) ctx.inventario = await carregarInventario(ctx.user.id);
   let msg = '';
-  // Aba de tipo da loja (Especiais, Cabeça, Tronco…), em vez de uma lista enorme.
-  let tipo = ctx.catalogo.some((i) => i.moeda === 'brl') ? 'especiais' : SLOTS[0].id;
+  // Aba de tipo da loja (Cabeça, Tronco… e Especiais por último). Começa na
+  // primeira seção do corpo (cabeça), não nos especiais pagos, para não dar a
+  // impressão de que é preciso pagar por tudo.
+  let tipo = (porSlot(ctx.catalogo.filter((i) => i.moeda !== 'brl'))[0] || { slot: SLOTS[0].id }).slot;
 
   const saldoHtml = () => (ctx.carteira
     ? `<span class="saldo"><span class="moeda moeda-mon">文</span>${ctx.carteira.mon}<span class="moeda moeda-koban">金</span>${ctx.carteira.koban}</span>` : '');
@@ -37,7 +39,7 @@ export async function mountLoja(container, _params, deps, aba = 'loja') {
     };
     const especiais = ctx.catalogo.filter((i) => i.moeda === 'brl');
     const comuns = porSlot(ctx.catalogo.filter((i) => i.moeda !== 'brl'));
-    const abas = [...(especiais.length ? [{ id: 'especiais', nome: '✨ Especiais' }] : []), ...comuns.map((g) => ({ id: g.slot, nome: g.nome }))];
+    const abas = [...comuns.map((g) => ({ id: g.slot, nome: g.nome })), ...(especiais.length ? [{ id: 'especiais', nome: '✨ Especiais' }] : [])];
     const lista = tipo === 'especiais' ? especiais : (comuns.find((g) => g.slot === tipo) || comuns[0] || { itens: [] }).itens;
     return `<nav class="loja-tipos" role="tablist">${abas.map((a) => `<button role="tab" class="loja-tipo${a.id === tipo ? ' ativa' : ''}" aria-selected="${a.id === tipo}" data-tipo="${a.id}">${a.nome}</button>`).join('')}</nav>
       ${tipo === 'especiais' ? '<p class="sub">Companheiros míticos e peças lendárias. Pagamento seguro pelo Mercado Pago (Pix, cartão ou boleto); o item entra na sua sacola assim que o pagamento for confirmado.</p>' : ''}
