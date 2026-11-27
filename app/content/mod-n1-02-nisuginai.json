@@ -1,0 +1,284 @@
+{
+  "id": "n1-02-nisuginai",
+  "licoes": [
+    {
+      "id": "n1-02-nisuginai-1",
+      "titulo": "Minimizar",
+      "vocab": [
+        "n102-suginai",
+        "n102-tada",
+        "n102-iiwake",
+        "n102-uwasa"
+      ],
+      "frases": [
+        "n102-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-02-nisuginai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Isso é só uma desculpa.",
+          "blocos": [
+            "それ",
+            "は",
+            "いいわけ",
+            "に",
+            "すぎない"
+          ],
+          "extras": [
+            "ほんとう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-02-nisuginai-1-l1",
+          "nivel": "N1",
+          "texto": "かれは ただの がくせいに すぎないが、かんがえは するどい。",
+          "furigana": "かれは ただの がくせいに すぎないが、かんがえは するどい。",
+          "perguntas": [
+            {
+              "pergunta": "O que ele é?",
+              "resposta": "só um estudante",
+              "opcoes": [
+                "só um estudante",
+                "um professor"
+              ]
+            },
+            {
+              "pergunta": "Como é o pensamento dele?",
+              "resposta": "afiado",
+              "opcoes": [
+                "afiado",
+                "fraco"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-02-nisuginai-2",
+      "titulo": "Partes",
+      "vocab": [
+        "n102-ichibu",
+        "n102-wazuka",
+        "n102-tannaru",
+        "n102-kekka"
+      ],
+      "frases": [
+        "n102-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-02-nisuginai-3",
+      "titulo": "Verdade",
+      "vocab": [
+        "n102-jijitsu",
+        "n102-honshitsu",
+        "n102-mitomeru",
+        "n102-oogesa"
+      ],
+      "frases": [
+        "n102-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n102-suginai",
+      "kana": "すぎない",
+      "romaji": "suginai",
+      "pt": "não passa de",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🔽"
+    },
+    {
+      "id": "n102-tada",
+      "kana": "ただ",
+      "romaji": "tada",
+      "pt": "apenas",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "n102-iiwake",
+      "kana": "いいわけ",
+      "romaji": "iiwake",
+      "pt": "desculpa",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🙊"
+    },
+    {
+      "id": "n102-uwasa",
+      "kana": "うわさ",
+      "romaji": "uwasa",
+      "pt": "boato",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n102-ichibu",
+      "kana": "いちぶ",
+      "romaji": "ichibu",
+      "pt": "uma parte",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "n102-wazuka",
+      "kana": "わずか",
+      "romaji": "wazuka",
+      "pt": "pouquíssimo",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "n102-tannaru",
+      "kana": "たんなる",
+      "romaji": "tannaru",
+      "pt": "mero",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "⚪"
+    },
+    {
+      "id": "n102-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n102-jijitsu",
+      "kana": "じじつ",
+      "romaji": "jijitsu",
+      "pt": "fato",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "📌"
+    },
+    {
+      "id": "n102-honshitsu",
+      "kana": "ほんしつ",
+      "romaji": "honshitsu",
+      "pt": "essência",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n102-mitomeru",
+      "kana": "みとめる",
+      "romaji": "mitomeru",
+      "pt": "admitir",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n102-oogesa",
+      "kana": "おおげさ",
+      "romaji": "oogesa",
+      "pt": "exagerado",
+      "nivel": "N1",
+      "tags": [
+        "n1-02-nisuginai"
+      ],
+      "emoji": "📢"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n102-frase-1",
+      "template": "これは はじまり{0}。まだ さきは ながい。",
+      "furigana": "これは はじまり{0}。まだ さきは ながい。",
+      "resposta": "にすぎない",
+      "opcoes": [
+        "かもしれない",
+        "にすぎない",
+        "だろう"
+      ],
+      "leituras": {},
+      "pt": "Isto não passa de um começo. O caminho ainda é longo.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n102-frase-2",
+      "template": "かれの せいこうは ぐうぜん{0}。",
+      "furigana": "かれの せいこうは ぐうぜん{0}。",
+      "resposta": "にすぎない",
+      "opcoes": [
+        "にちがいない",
+        "そうだ",
+        "にすぎない"
+      ],
+      "leituras": {},
+      "pt": "O sucesso dele não passa de um acaso.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n102-frase-3",
+      "template": "わたしは いけんを いった{0}。きめるのは あなたです。",
+      "furigana": "わたしは いけんを いった{0}。きめるのは あなたです。",
+      "resposta": "にすぎない",
+      "opcoes": [
+        "わけがない",
+        "にすぎない",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "Eu apenas dei uma opinião. Quem decide é você.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você relativiza o tamanho das coisas.",
+  "gramatica": {
+    "titulo": "Não passa de… (に過ぎない)",
+    "explicacao_pt": "〜に過（す）ぎない diminui algo, dizendo que é \"só isso e nada mais\": それは言（い）い訳（わけ）に過（す）ぎない (\"isso não passa de uma desculpa\").",
+    "exemplos": [
+      "n102-frase-1",
+      "n102-frase-2",
+      "n102-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

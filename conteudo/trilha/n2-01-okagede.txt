@@ -1,0 +1,36 @@
+id: n2-01-okagede
+titulo: Graças a (おかげで)
+tema: おかげで・せいで — causa
+cenario: costa
+prefixo: n201
+nivel: N2
+gramatica: Graças a / por culpa de… (おかげで / せいで) | 〜おかげで dá o motivo de um resultado BOM: 先生（せんせい）のおかげで合格（ごうかく）した ("passei graças ao professor"). Para resultado RUIM, 〜せいで: 雨（あめ）のせいで中止（ちゅうし）になった.
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você agradece (e reclama) pelos resultados do dia.
+
+## Agradecer
+おかげ|おかげ|graças a|🙏
+ごうかく|ごうかく|aprovação|🎓
+たすかる|たすかる|ser ajudado|🤝
+せいこう|せいこう|sucesso|🏆
+montar: pt-jp | Graças a você, consegui. | あなた/の/おかげ/で/できました | せい/でした
+leitura: ともだちの おかげで、むずかしい しけんに ごうかくできました。 | ともだちの おかげで、むずかしい しけんに ごうかくできました。
+q: Graças a quem passou na prova? | aos amigos | aos amigos/ao professor
+q: Como foi a prova? | difícil | difícil/fácil
+
+## Reclamar
+せい|せい|culpa de|😣
+しっぱい|しっぱい|fracasso|💥
+おくれる|おくれる|atrasar|🐢
+こわれる|こわれる|quebrar|🔧
+
+## Resultados
+けっか|けっか|resultado|📈
+うまくいく|うまくいく|dar certo|✅
+だめ|だめ|não presta|🚫
+ふえる|ふえる|aumentar|📊
+
+## frases
+薬（くすり）の{0}、はやく よくなりました。|おかげで|Graças ao remédio, melhorei rápido.|せいで,ために
+台風（たいふう）の{0}、電車（でんしゃ）が とまった。|せいで|Por causa do tufão, o trem parou.|おかげで,について
+家族（かぞく）の{0}で、がんばれます。|おかげ|Graças à família, consigo me esforçar.|せい,ため
