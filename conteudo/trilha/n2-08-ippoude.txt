@@ -1,0 +1,36 @@
+id: n2-08-ippoude
+titulo: Por um lado (一方で)
+tema: 一方で — dois lados
+cenario: costa
+prefixo: n208
+nivel: N2
+gramatica: Por um lado… por outro… (一方で) | 〜一方（いっぽう）で mostra dois lados ao mesmo tempo: 便利（べんり）になる一方（いっぽう）で、問題（もんだい）も増（ふ）えた ("por um lado ficou prático, por outro os problemas aumentaram").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você pesa o lado bom e o ruim das coisas.
+
+## Dois lados
+いっぽう|いっぽう|por um lado|⚖️
+はんたい|はんたい|oposto|↔️
+りょうほう|りょうほう|ambos|✌️
+くらべる|くらべる|comparar|📏
+montar: pt-jp | Por um lado é bom, por outro é caro. | いい/いっぽう/で/たかい/です | やすい/でした
+leitura: スマホは べんりな いっぽうで、めが つかれやすく なります。 | スマホは べんりな いっぽうで、めが つかれやすく なります。
+q: Qual é o lado bom do celular? | é prático | é prático/é barato
+q: E o lado ruim? | cansa os olhos | cansa os olhos/é pesado
+
+## Mudanças
+ふえる|ふえる|aumentar|📈
+へる|へる|diminuir|📉
+かわる|かわる|mudar|🔄
+すすむ|すすむ|avançar|⏩
+
+## Sociedade
+べんり|べんり|prático|👍
+もんだい|もんだい|problema|⚠️
+せいかつ|せいかつ|vida|🏙️
+しぜん|しぜん|natureza|🌳
+
+## frases
+あには よく はたらく{0}、よく あそびます。|いっぽうで|Por um lado o irmão trabalha muito, por outro se diverte muito.|ために,ので
+きかいは しごとを はやくする{0}、しごとを うばう ことも ある。|いっぽうで|As máquinas aceleram o trabalho, mas por outro lado também tiram empregos.|ので,から
+ねだんが さがった{0}、ひんしつも さがった。|いっぽうで|Por um lado o preço caiu, por outro a qualidade também caiu.|ために,のに

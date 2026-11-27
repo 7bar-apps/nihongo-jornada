@@ -1,0 +1,36 @@
+id: n1-05-kanenai
+titulo: É capaz de (かねない)
+tema: かねない — risco negativo
+cenario: kyoto
+prefixo: n105
+nivel: N1
+gramatica: Pode acabar / é capaz de (algo ruim)… (かねない) | 〜かねない indica um risco negativo possível: そんな運転（うんてん）では事故（じこ）を起（お）こしかねない ("dirigindo assim, é capaz de causar um acidente").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você alerta para o que pode dar errado.
+
+## Risco
+かねない|かねない|é capaz de (ruim)|⚠️
+きけん|きけん|perigo|☢️
+じこ|じこ|acidente|🚗
+しっぱい|しっぱい|fracasso|💥
+montar: pt-jp | Ele é capaz de dizer isso. | かれ/は/そう/いい/かねない | しない/でした
+leitura: むりを すると、からだを こわしかねない。 | むりを すると、からだを こわしかねない。
+q: O que pode acontecer se forçar demais? | adoecer | adoecer/melhorar
+q: A frase fala de um risco? | sim | sim/não
+
+## Cuidado
+ちゅうい|ちゅうい|atenção|👀
+ふせぐ|ふせぐ|prevenir|🛡️
+あぶない|あぶない|perigoso|🚨
+こわす|こわす|estragar|🔧
+
+## Consequências
+けっか|けっか|resultado|📉
+えいきょう|えいきょう|influência|🌊
+そんがい|そんがい|prejuízo|💸
+まちがい|まちがい|erro|✖️
+
+## frases
+その はつげんは ごかいを まねき{0}。|かねない|Essa declaração é capaz de causar mal-entendidos.|そうだ,はずだ
+ねぶそくは びょうきの げんいんに なり{0}。|かねない|A falta de sono é capaz de causar doenças.|ようだ,ところだ
+いまの ままでは、しっぱいし{0}。|かねない|Do jeito que está, é capaz de dar errado.|にちがいない,ことだ

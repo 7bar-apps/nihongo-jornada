@@ -1,0 +1,287 @@
+{
+  "id": "n2-04-toori",
+  "licoes": [
+    {
+      "id": "n2-04-toori-1",
+      "titulo": "Conforme",
+      "vocab": [
+        "n204-toori",
+        "n204-yotei",
+        "n204-yarikata",
+        "n204-onaji"
+      ],
+      "frases": [
+        "n204-frase-1",
+        "n204-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-04-toori-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Fiz conforme o manual.",
+          "blocos": [
+            "せつめいしょ",
+            "の",
+            "とおり",
+            "に",
+            "やりました"
+          ],
+          "extras": [
+            "ちがう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-04-toori-1-l1",
+          "nivel": "N2",
+          "texto": "せんせいが せつめいした とおりに、きかいを うごかしました。",
+          "furigana": "せんせいが せつめいした とおりに、きかいを うごかしました。",
+          "perguntas": [
+            {
+              "pergunta": "Como a pessoa operou a máquina?",
+              "resposta": "conforme o professor explicou",
+              "opcoes": [
+                "conforme o professor explicou",
+                "do seu jeito"
+              ]
+            },
+            {
+              "pergunta": "O que foi operado?",
+              "resposta": "a máquina",
+              "opcoes": [
+                "a máquina",
+                "o computador"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-04-toori-2",
+      "titulo": "Modelos",
+      "vocab": [
+        "n204-mihon",
+        "n204-maneru",
+        "n204-shitagau",
+        "n204-zureru"
+      ],
+      "frases": [
+        "n204-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-04-toori-3",
+      "titulo": "Resultado",
+      "vocab": [
+        "n204-seikou",
+        "n204-yosou",
+        "n204-chanto",
+        "n204-kichinto"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n204-toori",
+      "kana": "とおり",
+      "romaji": "toori",
+      "pt": "conforme / do jeito",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "n204-yotei",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "plano",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n204-yarikata",
+      "kana": "やりかた",
+      "romaji": "yarikata",
+      "pt": "modo de fazer",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "n204-onaji",
+      "kana": "おなじ",
+      "romaji": "onaji",
+      "pt": "igual",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "🟰"
+    },
+    {
+      "id": "n204-mihon",
+      "kana": "みほん",
+      "romaji": "mihon",
+      "pt": "modelo / amostra",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "n204-maneru",
+      "kana": "まねる",
+      "romaji": "maneru",
+      "pt": "imitar",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "🎭"
+    },
+    {
+      "id": "n204-shitagau",
+      "kana": "したがう",
+      "romaji": "shitagau",
+      "pt": "seguir",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n204-zureru",
+      "kana": "ずれる",
+      "romaji": "zureru",
+      "pt": "desviar",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n204-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "n204-yosou",
+      "kana": "よそう",
+      "romaji": "yosou",
+      "pt": "previsão",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "n204-chanto",
+      "kana": "ちゃんと",
+      "romaji": "chanto",
+      "pt": "direitinho",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n204-kichinto",
+      "kana": "きちんと",
+      "romaji": "kichinto",
+      "pt": "caprichado",
+      "nivel": "N2",
+      "tags": [
+        "n2-04-toori"
+      ],
+      "emoji": "📏"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n204-frase-1",
+      "template": "わたしが 言った{0}に して ください。",
+      "furigana": "わたしが 言（い）った{0}に して ください。",
+      "resposta": "とおり",
+      "opcoes": [
+        "ために",
+        "とおり",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Faça exatamente como eu disse.",
+      "nivel": "N2",
+      "usa": [
+        "n204-toori"
+      ]
+    },
+    {
+      "id": "n204-frase-2",
+      "template": "ぜんぶ よてい{0}に すすんでいます。",
+      "furigana": "ぜんぶ よてい{0}に すすんでいます。",
+      "resposta": "どおり",
+      "opcoes": [
+        "について",
+        "のため",
+        "どおり"
+      ],
+      "leituras": {},
+      "pt": "Tudo está indo conforme o planejado.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n204-frase-3",
+      "template": "せつめいしょの{0}に くみたてれば、かんたんです。",
+      "furigana": "せつめいしょの{0}に くみたてれば、かんたんです。",
+      "resposta": "とおり",
+      "opcoes": [
+        "ため",
+        "という",
+        "とおり"
+      ],
+      "leituras": {},
+      "pt": "Se montar conforme o manual, fica fácil.",
+      "nivel": "N2",
+      "usa": [
+        "n204-toori"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você faz tudo conforme as instruções.",
+  "gramatica": {
+    "titulo": "Conforme / do jeito que… (とおり)",
+    "explicacao_pt": "〜とおり indica fazer algo exatamente como o modelo: 先生（せんせい）が言（い）ったとおりにやる (\"fazer conforme o professor disse\"). Com nome: 予定（よてい）どおり.",
+    "exemplos": [
+      "n204-frase-1",
+      "n204-frase-2",
+      "n204-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

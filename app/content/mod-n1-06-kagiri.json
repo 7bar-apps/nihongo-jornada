@@ -1,0 +1,286 @@
+{
+  "id": "n1-06-kagiri",
+  "licoes": [
+    {
+      "id": "n1-06-kagiri-1",
+      "titulo": "Limite",
+      "vocab": [
+        "n106-kagiri",
+        "n106-dekirudake",
+        "n106-jouken",
+        "n106-tsuzuku"
+      ],
+      "frases": [
+        "n106-frase-1",
+        "n106-frase-2",
+        "n106-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-06-kagiri-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Enquanto eu viver, eu luto.",
+          "blocos": [
+            "いきている",
+            "かぎり",
+            "たたかう"
+          ],
+          "extras": [
+            "しんだ",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-06-kagiri-1-l1",
+          "nivel": "N1",
+          "texto": "わたしが しっている かぎり、かれは しょうじきな 人です。",
+          "furigana": "わたしが しっている かぎり、かれは しょうじきな 人です。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa diz sobre ele?",
+              "resposta": "é honesto",
+              "opcoes": [
+                "é honesto",
+                "é mentiroso"
+              ]
+            },
+            {
+              "pergunta": "Até onde ela garante?",
+              "resposta": "até onde sabe",
+              "opcoes": [
+                "até onde sabe",
+                "com certeza total"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-06-kagiri-2",
+      "titulo": "Esforço",
+      "vocab": [
+        "n106-ganbaru",
+        "n106-zenryoku",
+        "n106-akiramenai",
+        "n106-mamoru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-06-kagiri-3",
+      "titulo": "Condições",
+      "vocab": [
+        "n106-moshi",
+        "n106-baai",
+        "n106-kisoku",
+        "n106-yurusu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n106-kagiri",
+      "kana": "かぎり",
+      "romaji": "kagiri",
+      "pt": "enquanto / limite",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "♾️"
+    },
+    {
+      "id": "n106-dekirudake",
+      "kana": "できるだけ",
+      "romaji": "dekirudake",
+      "pt": "o máximo possível",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "n106-jouken",
+      "kana": "じょうけん",
+      "romaji": "jouken",
+      "pt": "condição",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "n106-tsuzuku",
+      "kana": "つづく",
+      "romaji": "tsuzuku",
+      "pt": "durar",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n106-ganbaru",
+      "kana": "がんばる",
+      "romaji": "ganbaru",
+      "pt": "esforçar-se",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n106-zenryoku",
+      "kana": "ぜんりょく",
+      "romaji": "zenryoku",
+      "pt": "força total",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n106-akiramenai",
+      "kana": "あきらめない",
+      "romaji": "akiramenai",
+      "pt": "não desistir",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "n106-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "proteger",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n106-moshi",
+      "kana": "もし",
+      "romaji": "moshi",
+      "pt": "se",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "n106-baai",
+      "kana": "ばあい",
+      "romaji": "baai",
+      "pt": "caso",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "n106-kisoku",
+      "kana": "きそく",
+      "romaji": "kisoku",
+      "pt": "regra",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "n106-yurusu",
+      "kana": "ゆるす",
+      "romaji": "yurusu",
+      "pt": "permitir",
+      "nivel": "N1",
+      "tags": [
+        "n1-06-kagiri"
+      ],
+      "emoji": "✅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n106-frase-1",
+      "template": "たいりょくが つづく{0}、はしり つづけます。",
+      "furigana": "たいりょくが つづく{0}、はしり つづけます。",
+      "resposta": "かぎり",
+      "opcoes": [
+        "かぎり",
+        "ので",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Enquanto a energia durar, continuo correndo.",
+      "nivel": "N1",
+      "usa": [
+        "n106-kagiri"
+      ]
+    },
+    {
+      "id": "n106-frase-2",
+      "template": "あやまらない{0}、ゆるしません。",
+      "furigana": "あやまらない{0}、ゆるしません。",
+      "resposta": "かぎり",
+      "opcoes": [
+        "ために",
+        "けれど",
+        "かぎり"
+      ],
+      "leituras": {},
+      "pt": "Enquanto não pedir desculpa, não vou perdoar.",
+      "nivel": "N1",
+      "usa": [
+        "n106-kagiri"
+      ]
+    },
+    {
+      "id": "n106-frase-3",
+      "template": "できる{0}、てつだいたいと おもいます。",
+      "furigana": "できる{0}、てつだいたいと おもいます。",
+      "resposta": "かぎり",
+      "opcoes": [
+        "ところ",
+        "ので",
+        "かぎり"
+      ],
+      "leituras": {},
+      "pt": "Quero ajudar o máximo possível.",
+      "nivel": "N1",
+      "usa": [
+        "n106-kagiri"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você fala do que vale até certo limite.",
+  "gramatica": {
+    "titulo": "Enquanto / desde que… (限り)",
+    "explicacao_pt": "〜限（かぎ）り marca um limite ou condição: 生（い）きている限（かぎ）り、学（まな）び続（つづ）ける (\"enquanto eu viver, continuo aprendendo\"). できる限（かぎ）り = \"o máximo possível\".",
+    "exemplos": [
+      "n106-frase-1",
+      "n106-frase-2",
+      "n106-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}
