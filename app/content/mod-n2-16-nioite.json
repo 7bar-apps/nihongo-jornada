@@ -1,0 +1,282 @@
+{
+  "id": "n2-16-nioite",
+  "licoes": [
+    {
+      "id": "n2-16-nioite-1",
+      "titulo": "Âmbito",
+      "vocab": [
+        "n216-oite",
+        "n216-basho",
+        "n216-bunya",
+        "n216-shakai"
+      ],
+      "frases": [
+        "n216-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-16-nioite-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Na reunião, decidimos.",
+          "blocos": [
+            "かいぎ",
+            "において",
+            "きめました"
+          ],
+          "extras": [
+            "あとで",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-16-nioite-1-l1",
+          "nivel": "N2",
+          "texto": "スポーツの せかいに おいて、どりょくは とても たいせつです。",
+          "furigana": "スポーツの せかいに おいて、どりょくは とても たいせつです。",
+          "perguntas": [
+            {
+              "pergunta": "Em que mundo o esforço é importante?",
+              "resposta": "no esporte",
+              "opcoes": [
+                "no esporte",
+                "na música"
+              ]
+            },
+            {
+              "pergunta": "O que é importante?",
+              "resposta": "o esforço",
+              "opcoes": [
+                "o esforço",
+                "a sorte"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-16-nioite-2",
+      "titulo": "Campos",
+      "vocab": [
+        "n216-kenkyuu",
+        "n216-rekishi",
+        "n216-geijutsu",
+        "n216-kyouiku"
+      ],
+      "frases": [
+        "n216-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-16-nioite-3",
+      "titulo": "Eventos",
+      "vocab": [
+        "n216-taikai",
+        "n216-kaigi",
+        "n216-shiken",
+        "n216-shiki"
+      ],
+      "frases": [
+        "n216-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n216-oite",
+      "kana": "おいて",
+      "romaji": "oite",
+      "pt": "em / no âmbito",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🏛️"
+    },
+    {
+      "id": "n216-basho",
+      "kana": "ばしょ",
+      "romaji": "basho",
+      "pt": "lugar",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "n216-bunya",
+      "kana": "ぶんや",
+      "romaji": "bunya",
+      "pt": "área",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "n216-shakai",
+      "kana": "しゃかい",
+      "romaji": "shakai",
+      "pt": "sociedade",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🏙️"
+    },
+    {
+      "id": "n216-kenkyuu",
+      "kana": "けんきゅう",
+      "romaji": "kenkyuu",
+      "pt": "pesquisa",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "n216-rekishi",
+      "kana": "れきし",
+      "romaji": "rekishi",
+      "pt": "história",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "📜"
+    },
+    {
+      "id": "n216-geijutsu",
+      "kana": "げいじゅつ",
+      "romaji": "geijutsu",
+      "pt": "arte",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "n216-kyouiku",
+      "kana": "きょういく",
+      "romaji": "kyouiku",
+      "pt": "educação",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "n216-taikai",
+      "kana": "たいかい",
+      "romaji": "taikai",
+      "pt": "competição",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🏟️"
+    },
+    {
+      "id": "n216-kaigi",
+      "kana": "かいぎ",
+      "romaji": "kaigi",
+      "pt": "reunião",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n216-shiken",
+      "kana": "しけん",
+      "romaji": "shiken",
+      "pt": "exame",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "n216-shiki",
+      "kana": "しき",
+      "romaji": "shiki",
+      "pt": "cerimônia",
+      "nivel": "N2",
+      "tags": [
+        "n2-16-nioite"
+      ],
+      "emoji": "🎀"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n216-frase-1",
+      "template": "この ぶんや{0}、かれは せかい一です。",
+      "furigana": "この ぶんや{0}、かれは せかい一（いち）です。",
+      "resposta": "において",
+      "opcoes": [
+        "のため",
+        "において",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Nesta área, ele é o número um do mundo.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n216-frase-2",
+      "template": "げんだい しゃかい{0}、スマホは かかせない。",
+      "furigana": "げんだい しゃかい{0}、スマホは かかせない。",
+      "resposta": "において",
+      "opcoes": [
+        "によって",
+        "において",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "Na sociedade moderna, o celular é indispensável.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n216-frase-3",
+      "template": "その じだい{0}、おんなの ひとの しごとは すくなかった。",
+      "furigana": "その じだい{0}、おんなの ひとの しごとは すくなかった。",
+      "resposta": "において",
+      "opcoes": [
+        "のため",
+        "において",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Naquela época, havia poucos trabalhos para mulheres.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você fala de cada coisa no seu devido âmbito.",
+  "gramatica": {
+    "titulo": "Em / no âmbito de… (において)",
+    "explicacao_pt": "〜において marca o local ou a situação, de modo formal: 会議（かいぎ）において、重要（じゅうよう）な決定（けってい）がなされた (\"na reunião, foi tomada uma decisão importante\").",
+    "exemplos": [
+      "n216-frase-1",
+      "n216-frase-2",
+      "n216-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

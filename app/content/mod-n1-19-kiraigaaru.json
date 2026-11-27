@@ -1,0 +1,288 @@
+{
+  "id": "n1-19-kiraigaaru",
+  "licoes": [
+    {
+      "id": "n1-19-kiraigaaru-1",
+      "titulo": "Tendência",
+      "vocab": [
+        "n119-kiraigaaru",
+        "n119-keikou",
+        "n119-kuse",
+        "n119-bunseki"
+      ],
+      "frases": [
+        "n119-frase-1",
+        "n119-frase-2",
+        "n119-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-19-kiraigaaru-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele tende a exagerar.",
+          "blocos": [
+            "かれ",
+            "は",
+            "おおげさに",
+            "いう",
+            "きらいがある"
+          ],
+          "extras": [
+            "ない",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-19-kiraigaaru-1-l1",
+          "nivel": "N1",
+          "texto": "かれは なんでも ひとりで かかえこむ きらいが ある。",
+          "furigana": "かれは なんでも ひとりで かかえこむ きらいが ある。",
+          "perguntas": [
+            {
+              "pergunta": "Qual é a tendência dele?",
+              "resposta": "guardar tudo sozinho",
+              "opcoes": [
+                "guardar tudo sozinho",
+                "pedir ajuda logo"
+              ]
+            },
+            {
+              "pergunta": "É uma tendência positiva?",
+              "resposta": "não",
+              "opcoes": [
+                "não",
+                "sim"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-19-kiraigaaru-2",
+      "titulo": "Hábitos",
+      "vocab": [
+        "n119-oogesa",
+        "n119-namakeru",
+        "n119-saboru",
+        "n119-wasureru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-19-kiraigaaru-3",
+      "titulo": "Caráter",
+      "vocab": [
+        "n119-shoujiki",
+        "n119-ganko",
+        "n119-shinchou",
+        "n119-rakuten"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n119-kiraigaaru",
+      "kana": "きらいがある",
+      "romaji": "kiraigaaru",
+      "pt": "ter a tendência de",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "n119-keikou",
+      "kana": "けいこう",
+      "romaji": "keikou",
+      "pt": "tendência",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "n119-kuse",
+      "kana": "くせ",
+      "romaji": "kuse",
+      "pt": "mania",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n119-bunseki",
+      "kana": "ぶんせき",
+      "romaji": "bunseki",
+      "pt": "análise",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "n119-oogesa",
+      "kana": "おおげさ",
+      "romaji": "oogesa",
+      "pt": "exagerado",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "📢"
+    },
+    {
+      "id": "n119-namakeru",
+      "kana": "なまける",
+      "romaji": "namakeru",
+      "pt": "preguiçar",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "n119-saboru",
+      "kana": "さぼる",
+      "romaji": "saboru",
+      "pt": "matar (dever)",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🙈"
+    },
+    {
+      "id": "n119-wasureru",
+      "kana": "わすれる",
+      "romaji": "wasureru",
+      "pt": "esquecer",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "n119-shoujiki",
+      "kana": "しょうじき",
+      "romaji": "shoujiki",
+      "pt": "honesto",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n119-ganko",
+      "kana": "がんこ",
+      "romaji": "ganko",
+      "pt": "teimoso",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🗿"
+    },
+    {
+      "id": "n119-shinchou",
+      "kana": "しんちょう",
+      "romaji": "shinchou",
+      "pt": "cauteloso",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "🧐"
+    },
+    {
+      "id": "n119-rakuten",
+      "kana": "らくてん",
+      "romaji": "rakuten",
+      "pt": "otimista",
+      "nivel": "N1",
+      "tags": [
+        "n1-19-kiraigaaru"
+      ],
+      "emoji": "😄"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n119-frase-1",
+      "template": "さいきんの わかものは、ほんを よまない{0}。",
+      "furigana": "さいきんの わかものは、ほんを よまない{0}。",
+      "resposta": "きらいがある",
+      "opcoes": [
+        "きらいがある",
+        "ところだ",
+        "そうだ"
+      ],
+      "leituras": {},
+      "pt": "Os jovens de hoje têm a tendência de não ler livros.",
+      "nivel": "N1",
+      "usa": [
+        "n119-kiraigaaru"
+      ]
+    },
+    {
+      "id": "n119-frase-2",
+      "template": "かれは むずかしい ことを さける{0}。",
+      "furigana": "かれは むずかしい ことを さける{0}。",
+      "resposta": "きらいがある",
+      "opcoes": [
+        "ばかりだ",
+        "きらいがある",
+        "ことだ"
+      ],
+      "leituras": {},
+      "pt": "Ele tem a tendência de evitar coisas difíceis.",
+      "nivel": "N1",
+      "usa": [
+        "n119-kiraigaaru"
+      ]
+    },
+    {
+      "id": "n119-frase-3",
+      "template": "いそがしいと、しょくじを ぬく{0}。",
+      "furigana": "いそがしいと、しょくじを ぬく{0}。",
+      "resposta": "きらいがある",
+      "opcoes": [
+        "そうだ",
+        "きらいがある",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "Quando está ocupado, ele tende a pular refeições.",
+      "nivel": "N1",
+      "usa": [
+        "n119-kiraigaaru"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você nota as manias e tendências das pessoas.",
+  "gramatica": {
+    "titulo": "Ter a (má) tendência de… (きらいがある)",
+    "explicacao_pt": "〜きらいがある aponta uma tendência negativa: 彼（かれ）は物事（ものごと）を悪（わる）く考（かんが）えるきらいがある (\"ele tem a tendência de pensar as coisas pelo lado ruim\").",
+    "exemplos": [
+      "n119-frase-1",
+      "n119-frase-2",
+      "n119-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

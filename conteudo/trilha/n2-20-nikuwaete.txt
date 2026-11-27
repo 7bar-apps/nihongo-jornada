@@ -1,0 +1,36 @@
+id: n2-20-nikuwaete
+titulo: Além de (に加えて)
+tema: に加えて — somar
+cenario: costa
+prefixo: n220
+nivel: N2
+gramatica: Além de… (に加えて) | 〜に加（くわ）えて soma algo mais: 雨（あめ）に加（くわ）えて、風（かぜ）も強（つよ）くなった ("além da chuva, o vento também ficou forte").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, os efeitos vão se somando.
+
+## Somar
+くわえて|くわえて|além de|➕
+さらに|さらに|além disso|⏫
+そのうえ|そのうえ|ainda por cima|⬆️
+ぜんぶ|ぜんぶ|tudo|💯
+montar: pt-jp | Além da chuva, ventou. | あめ/にくわえて/かぜも/ふいた | だけ/でした
+leitura: じゅぎょうりょうに くわえて、きょうかしょだいも かかります。 | じゅぎょうりょうに くわえて、きょうかしょだいも かかります。
+q: Além da mensalidade, o que mais custa? | o material | o material/o transporte
+q: São dois custos? | sim | sim/não
+
+## Custos
+りょうきん|りょうきん|tarifa|💴
+ぜいきん|ぜいきん|imposto|🧾
+ひよう|ひよう|despesa|💸
+むりょう|むりょう|grátis|🆓
+
+## Extras
+とくてん|とくてん|bônus|🎁
+サービス|サービス|cortesia|🤝
+おまけ|おまけ|brinde|🎀
+わりびき|わりびき|desconto|🏷️
+
+## frases
+きゅうりょう{0}、ボーナスも もらえます。|にくわえて|Além do salário, também recebo bônus.|について,のため
+かれは かしゅ である こと{0}、はいゆうでも ある。|にくわえて|Além de ser cantor, ele também é ator.|によって,という
+ちしき{0}、けいけんも ひつようです。|にくわえて|Além de conhecimento, também é preciso experiência.|について,のため

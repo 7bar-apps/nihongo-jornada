@@ -1,0 +1,36 @@
+id: n1-19-kiraigaaru
+titulo: Ter a tendência de (きらいがある)
+tema: きらいがある — tendência negativa
+cenario: kyoto
+prefixo: n119
+nivel: N1
+gramatica: Ter a (má) tendência de… (きらいがある) | 〜きらいがある aponta uma tendência negativa: 彼（かれ）は物事（ものごと）を悪（わる）く考（かんが）えるきらいがある ("ele tem a tendência de pensar as coisas pelo lado ruim").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você nota as manias e tendências das pessoas.
+
+## Tendência
+きらいがある|きらいがある|ter a tendência de|📉
+けいこう|けいこう|tendência|📊
+くせ|くせ|mania|🔁
+ぶんせき|ぶんせき|análise|🔬
+montar: pt-jp | Ele tende a exagerar. | かれ/は/おおげさに/いう/きらいがある | ない/でした
+leitura: かれは なんでも ひとりで かかえこむ きらいが ある。 | かれは なんでも ひとりで かかえこむ きらいが ある。
+q: Qual é a tendência dele? | guardar tudo sozinho | guardar tudo sozinho/pedir ajuda logo
+q: É uma tendência positiva? | não | não/sim
+
+## Hábitos
+おおげさ|おおげさ|exagerado|📢
+なまける|なまける|preguiçar|😴
+さぼる|さぼる|matar (dever)|🙈
+わすれる|わすれる|esquecer|🫥
+
+## Caráter
+しょうじき|しょうじき|honesto|✔️
+がんこ|がんこ|teimoso|🗿
+しんちょう|しんちょう|cauteloso|🧐
+らくてん|らくてん|otimista|😄
+
+## frases
+さいきんの わかものは、ほんを よまない{0}。|きらいがある|Os jovens de hoje têm a tendência de não ler livros.|ところだ,そうだ
+かれは むずかしい ことを さける{0}。|きらいがある|Ele tem a tendência de evitar coisas difíceis.|ばかりだ,ことだ
+いそがしいと、しょくじを ぬく{0}。|きらいがある|Quando está ocupado, ele tende a pular refeições.|ところだ,そうだ

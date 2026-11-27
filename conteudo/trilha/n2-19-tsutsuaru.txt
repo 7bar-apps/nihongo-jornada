@@ -1,0 +1,36 @@
+id: n2-19-tsutsuaru
+titulo: Estar gradualmente (つつある)
+tema: つつある — mudança em curso
+cenario: costa
+prefixo: n219
+nivel: N2
+gramatica: Estar gradualmente… (つつある) | 〜つつある indica uma mudança em andamento, de modo formal: 景気（けいき）は回復（かいふく）しつつある ("a economia está se recuperando aos poucos").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você percebe mudanças lentas no mundo à volta.
+
+## Em andamento
+つつある|つつある|estar gradualmente|📈
+だんだん|だんだん|aos poucos|🔼
+へんか|へんか|mudança|🔁
+すすむ|すすむ|avançar|⏩
+montar: pt-jp | A situação está melhorando. | じょうきょう/は/よくなり/つつある | でした/です
+leitura: ちきゅうの きおんは、すこしずつ あがりつつ あります。 | ちきゅうの きおんは、すこしずつ あがりつつ あります。
+q: O que está acontecendo com a temperatura? | subindo aos poucos | subindo aos poucos/caindo rápido
+q: É uma mudança gradual? | sim | sim/não
+
+## Mudança
+ふえる|ふえる|aumentar|📈
+へる|へる|diminuir|📉
+かわる|かわる|mudar|🔄
+なくなる|なくなる|desaparecer|💨
+
+## Sociedade
+ぎじゅつ|ぎじゅつ|tecnologia|⚙️
+しぜん|しぜん|natureza|🌳
+じんこう|じんこう|população|👥
+せかい|せかい|mundo|🌍
+
+## frases
+むかしの ぶんかが、しだいに きえ{0}。|つつある|A cultura antiga está desaparecendo aos poucos.|ところだ,そうだ
+あたらしい ぎじゅつが、せいかつを かえ{0}。|つつある|As novas tecnologias estão mudando a vida aos poucos.|ばかりだ,ことだ
+もんだいは かいけつに むかい{0}。|つつある|O problema está caminhando para a solução.|ところだ,そうだ
