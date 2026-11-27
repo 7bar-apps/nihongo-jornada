@@ -103,6 +103,26 @@ export function paresChallenge(items, rng = Math.random) {
   };
 }
 
+// Ligar KANJI ↔ leitura (hiragana): esquerda = forma com kanji, direita = a
+// leitura em kana. Sem dica no hover (a leitura É a resposta). 3 a 5 pares.
+export function paresKanjiChallenge(items, rng = Math.random) {
+  const vistos = new Set();
+  const pares = [];
+  for (const it of shuffle(items, rng)) {
+    const kanji = it.kanji, kana = it.kana;
+    if (!kanji || !kana || kanji === kana || vistos.has(kanji) || vistos.has(kana)) continue;
+    vistos.add(kanji); vistos.add(kana);
+    pares.push({ id: it.id, esq: kanji, dir: kana });
+    if (pares.length === 5) break;
+  }
+  if (pares.length < 3) return null;
+  return {
+    kind: 'pares', itemId: pares[0].id, pares, enunciado: 'Ligue o kanji à leitura', dica: false,
+    esquerda: shuffle(pares.map((p) => p.id), rng),
+    direita: shuffle(pares.map((p) => p.id), rng),
+  };
+}
+
 function fillChallenge(f, rng) {
   if (!Array.isArray(f.opcoes) || !f.opcoes.includes(f.resposta)) return null;
   return {
@@ -277,7 +297,10 @@ export function buildStopSession({ novos, revisao, frases, palavras = [], montar
   // Em sessões de bom tamanho, um exercício de ligar pares com as palavras já
   // escolhidas (as mais prioritárias), no lugar de uma pergunta.
   const par = length >= 6 ? paresChallenge(base.filter((it) => !ehKana(it)).slice(0, 5), rng) : null;
-  const escolhidos = par ? base.slice(0, -1) : base;
+  // Ligar kanji ↔ leitura, quando há palavras com kanji na sessão.
+  const parKanji = length >= 8 ? paresKanjiChallenge(base.filter((it) => it.kanji && it.kana && it.kanji !== it.kana), rng) : null;
+  const corta = (par ? 1 : 0) + (parKanji ? 1 : 0);
+  const escolhidos = corta ? base.slice(0, Math.max(0, base.length - corta)) : base;
 
   const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp)).filter(Boolean);
   // Reforço: garante ESCRITA dentro da lição quando o nível permite (2+) e há
@@ -288,6 +311,6 @@ export function buildStopSession({ novos, revisao, frases, palavras = [], montar
       if (esc) { if (desafios.length) desafios[0] = esc; else desafios.push(esc); break; }
     }
   }
-  const principal = shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : [])], rng);
+  const principal = shuffle([...desafios, ...fills.slice(0, nFill), ...(par ? [par] : []), ...(parKanji ? [parKanji] : [])], rng);
   return integrarMontarLeitura(principal, montarItens, leituraItens, rng);
 }

@@ -5,9 +5,9 @@
       "id": "n5-01-saudacoes-1",
       "titulo": "Olá!",
       "vocab": [
-        "p01-konnichiha",
+        "p01-konnichiwa",
         "p01-ohayou",
-        "p01-konbanha",
+        "p01-konbanwa",
         "p01-sayounara",
         "p01-matane"
       ],
@@ -121,9 +121,9 @@
   ],
   "vocab": [
     {
-      "id": "p01-konnichiha",
+      "id": "p01-konnichiwa",
       "kana": "こんにちは",
-      "romaji": "konnichiha",
+      "romaji": "konnichiwa",
       "pt": "olá / boa tarde",
       "nivel": "N5",
       "tags": [
@@ -143,9 +143,9 @@
       "emoji": "🌅"
     },
     {
-      "id": "p01-konbanha",
+      "id": "p01-konbanwa",
       "kana": "こんばんは",
-      "romaji": "konbanha",
+      "romaji": "konbanwa",
       "pt": "boa noite (ao chegar)",
       "nivel": "N5",
       "tags": [
