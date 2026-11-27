@@ -1,0 +1,286 @@
+{
+  "id": "n2-03-nichigainai",
+  "licoes": [
+    {
+      "id": "n2-03-nichigainai-1",
+      "titulo": "Convicção",
+      "vocab": [
+        "n203-chigainai",
+        "n203-kitto",
+        "n203-hannin",
+        "n203-shouko"
+      ],
+      "frases": [
+        "n203-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-03-nichigainai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele deve estar em casa.",
+          "blocos": [
+            "かれ",
+            "は",
+            "いえ",
+            "に",
+            "いる",
+            "に",
+            "ちがいない"
+          ],
+          "extras": [
+            "でしょう",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-03-nichigainai-1-l1",
+          "nivel": "N2",
+          "texto": "でんきが ついている。だれか いえに いるに ちがいない。",
+          "furigana": "でんきが ついている。だれか いえに いるに ちがいない。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa conclui?",
+              "resposta": "tem alguém em casa",
+              "opcoes": [
+                "tem alguém em casa",
+                "a casa está vazia"
+              ]
+            },
+            {
+              "pergunta": "Qual é a pista?",
+              "resposta": "a luz acesa",
+              "opcoes": [
+                "a luz acesa",
+                "a porta aberta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-03-nichigainai-2",
+      "titulo": "Deduzir",
+      "vocab": [
+        "n203-tashika",
+        "n203-osoraku",
+        "n203-kangaeru",
+        "n203-kizuku"
+      ],
+      "frases": [
+        "n203-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-03-nichigainai-3",
+      "titulo": "Mistério",
+      "vocab": [
+        "n203-fushigi",
+        "n203-uso",
+        "n203-hontou",
+        "n203-nazo"
+      ],
+      "frases": [
+        "n203-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n203-chigainai",
+      "kana": "ちがいない",
+      "romaji": "chigainai",
+      "pt": "sem dúvida",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "n203-kitto",
+      "kana": "きっと",
+      "romaji": "kitto",
+      "pt": "certamente",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n203-hannin",
+      "kana": "はんにん",
+      "romaji": "hannin",
+      "pt": "culpado",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🕵️"
+    },
+    {
+      "id": "n203-shouko",
+      "kana": "しょうこ",
+      "romaji": "shouko",
+      "pt": "prova / evidência",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "n203-tashika",
+      "kana": "たしか",
+      "romaji": "tashika",
+      "pt": "certo",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n203-osoraku",
+      "kana": "おそらく",
+      "romaji": "osoraku",
+      "pt": "provavelmente",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "n203-kangaeru",
+      "kana": "かんがえる",
+      "romaji": "kangaeru",
+      "pt": "pensar",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n203-kizuku",
+      "kana": "きづく",
+      "romaji": "kizuku",
+      "pt": "perceber",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "n203-fushigi",
+      "kana": "ふしぎ",
+      "romaji": "fushigi",
+      "pt": "misterioso",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🌀"
+    },
+    {
+      "id": "n203-uso",
+      "kana": "うそ",
+      "romaji": "uso",
+      "pt": "mentira",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "🤥"
+    },
+    {
+      "id": "n203-hontou",
+      "kana": "ほんとう",
+      "romaji": "hontou",
+      "pt": "verdade",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n203-nazo",
+      "kana": "なぞ",
+      "romaji": "nazo",
+      "pt": "enigma",
+      "nivel": "N2",
+      "tags": [
+        "n2-03-nichigainai"
+      ],
+      "emoji": "❓"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n203-frase-1",
+      "template": "この 字は 田中さんが 書いた{0}。",
+      "furigana": "この 字（じ）は 田中（たなか）さんが 書（か）いた{0}。",
+      "resposta": "にちがいない",
+      "opcoes": [
+        "かもしれない",
+        "そうだ",
+        "にちがいない"
+      ],
+      "leituras": {},
+      "pt": "Esta letra deve ter sido escrita pelo Tanaka, sem dúvida.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n203-frase-2",
+      "template": "あんなに 練習したのだ。合格する{0}。",
+      "furigana": "あんなに 練習（れんしゅう）したのだ。合格（ごうかく）する{0}。",
+      "resposta": "にちがいない",
+      "opcoes": [
+        "ところ",
+        "にちがいない",
+        "わけがない"
+      ],
+      "leituras": {},
+      "pt": "Treinou tanto. Com certeza vai passar.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n203-frase-3",
+      "template": "かのじょは とても つかれている{0}。",
+      "furigana": "かのじょは とても つかれている{0}。",
+      "resposta": "にちがいない",
+      "opcoes": [
+        "にちがいない",
+        "ことになる",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Ela deve estar muito cansada, com certeza.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você deduz com convicção o que aconteceu.",
+  "gramatica": {
+    "titulo": "Com certeza / deve ser… (に違いない)",
+    "explicacao_pt": "〜に違（ちが）いない mostra forte convicção: 犯人（はんにん）は彼（かれ）に違（ちが）いない (\"o culpado deve ser ele, com certeza\"). É mais forte que 〜はず.",
+    "exemplos": [
+      "n203-frase-1",
+      "n203-frase-2",
+      "n203-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

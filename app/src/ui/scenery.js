@@ -104,8 +104,18 @@ const flor = (cls) => () => `
 const capim = () => `<path d="M-5 2 l-3 -9 M-1 2 v-11 M3 2 l3 -9 M7 2 l5 -6" class="d-broto"/>`;
 const pedra = () => `<ellipse cx="0" cy="-3" rx="8" ry="5" class="d-pedra"/><ellipse cx="7" cy="-1" rx="5" ry="3" class="d-pedra-escura"/>`;
 
+// Monte Fuji (N3): silhueta azulada com neve no topo.
+const fuji = () => `
+  <path d="M-34 0 Q-20 -6 -11 -30 Q-5 -44 0 -47 Q5 -44 11 -30 Q20 -6 34 0 Z" class="d-fuji"/>
+  <path d="M-12 -30 Q-7 -25 -3 -29 Q0 -26 3 -29 Q7 -25 11 -30 Q6 -39 0 -47 Q-6 -39 -12 -30 Z" class="d-fuji-neve"/>`;
+// Barco de pesca (N2 — costa).
+const barco = () => `
+  <path d="M-16 -2 Q0 4 16 -2 L13 -11 L-13 -11 Z" class="d-barco"/>
+  <rect x="-1.4" y="-30" width="2.8" height="19" class="d-mastro"/>
+  <path d="M2 -28 L13 -13 L2 -13 Z" class="d-vela"/>`;
+
 const PECAS = {
-  minka, pagode, torii, lanterna, sakura, pinheiro, bambu, arroz, predio, loja, poste, estacao,
+  minka, pagode, torii, lanterna, sakura, pinheiro, bambu, arroz, predio, loja, poste, estacao, fuji, barco,
   'flor-rosa': flor('d-flor-rosa'), 'flor-amarela': flor('d-flor-amarela'), 'flor-branca': flor('d-flor-branca'),
   capim, pedra,
 };
@@ -116,12 +126,13 @@ const GRANDES = {
   mercado: ['minka', 'lanterna', 'minka', 'sakura', 'pagode', 'bambu'],
   estrada: ['pinheiro', 'sakura', 'lanterna', 'bambu', 'pinheiro', 'torii'],
   dojo: ['torii', 'pagode', 'pinheiro', 'lanterna', 'sakura', 'bambu'],
-  // Jornada por nível (ver engine/cenarios.js): interior → cidade grande → …
+  // Jornada por nível (ver engine/cenarios.js): interior → cidade → montanha
+  // (Fuji, N3) → costa (mar, N2) → Kyoto (capital antiga, N1).
   interior: ['arroz', 'minka', 'torii', 'bambu', 'arroz', 'pinheiro', 'minka', 'sakura'],
   cidade: ['predio', 'loja', 'poste', 'sakura', 'estacao', 'predio', 'poste', 'loja'],
-  tokyo: ['predio', 'predio', 'poste', 'estacao', 'predio', 'loja'],
-  osaka: ['loja', 'predio', 'pagode', 'poste', 'loja', 'predio'],
-  'interior-n1': ['minka', 'pagode', 'arroz', 'torii', 'pinheiro', 'bambu'],
+  montanha: ['fuji', 'pinheiro', 'torii', 'pedra', 'fuji', 'sakura', 'pinheiro', 'lanterna'],
+  costa: ['torii', 'barco', 'pinheiro', 'pedra', 'barco', 'lanterna', 'pinheiro', 'torii'],
+  kyoto: ['pagode', 'torii', 'minka', 'lanterna', 'sakura', 'pagode', 'bambu', 'minka'],
 };
 const PEQUENAS = ['flor-rosa', 'capim', 'flor-amarela', 'pedra', 'flor-branca', 'capim'];
 

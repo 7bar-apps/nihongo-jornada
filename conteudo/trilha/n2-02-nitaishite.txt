@@ -1,0 +1,36 @@
+id: n2-02-nitaishite
+titulo: Em relação a (に対して)
+tema: に対して — alvo / contraste
+cenario: costa
+prefixo: n202
+nivel: N2
+gramatica: Em relação a / para com… (に対して) | 〜に対（たい）して marca o alvo de uma atitude: 先生（せんせい）に対（たい）して失礼（しつれい）だ ("é falta de respeito para com o professor"). Também mostra contraste entre dois lados.
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você observa como as pessoas tratam umas às outras.
+
+## Atitudes
+たいど|たいど|atitude|😐
+しつれい|しつれい|falta de educação|🙅
+ていねい|ていねい|educado|🙇
+こたえる|こたえる|responder|💬
+montar: pt-jp | Ele é gentil com todos. | かれ/は/みんな/にたいして/やさしい | から/でした
+leitura: せんせいは がくせいに たいして いつも ていねいに こたえます。 | せんせいは がくせいに たいして いつも ていねいに こたえます。
+q: Como o professor trata os alunos? | com educação | com educação/com grosseria
+q: Quando? | sempre | sempre/às vezes
+
+## Pessoas
+あいて|あいて|interlocutor|🧑
+きゃく|きゃく|cliente|🛍️
+めうえ|めうえ|superior|⬆️
+なかま|なかま|companheiro|🤝
+
+## Contraste
+はんたい|はんたい|oposto|↔️
+いっぽう|いっぽう|por outro lado|🔀
+くらべる|くらべる|comparar|⚖️
+ちがい|ちがい|diferença|📏
+
+## frases
+お客（きゃく）さん{0}、ていねいな ことばを 使（つか）います。|にたいして|Com os clientes, usamos palavras educadas.|について,のため
+その しつもん{0}、かれは 正直（しょうじき）に こたえた。|にたいして|Em relação àquela pergunta, ele respondeu com sinceridade.|のため,という
+兄（あに）は スポーツが すきな{0}、弟（おとうと）は 本（ほん）が すきだ。|のにたいして|O irmão gosta de esporte, enquanto o irmão mais novo gosta de livros.|ので,から

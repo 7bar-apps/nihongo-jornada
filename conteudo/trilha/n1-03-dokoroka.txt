@@ -1,0 +1,36 @@
+id: n1-03-dokoroka
+titulo: Longe de (どころか)
+tema: どころか — pelo contrário
+cenario: kyoto
+prefixo: n103
+nivel: N1
+gramatica: Longe de… / muito pelo contrário… (どころか) | 〜どころか nega o esperado e afirma o oposto, com força: 休（やす）むどころか、もっと忙（いそが）しくなった ("longe de descansar, fiquei ainda mais ocupado").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, as coisas saem o oposto do que você esperava.
+
+## Contrário
+どころか|どころか|longe de|🔄
+むしろ|むしろ|pelo contrário|↩️
+はんたい|はんたい|oposto|⬅️
+よそう|よそう|previsão|🔮
+montar: pt-jp | Longe de melhorar, piorou. | よくなる/どころか/わるくなった | ので/でした
+leitura: やすむ どころか、しごとが もっと ふえて しまった。 | やすむ どころか、しごとが もっと ふえて しまった。
+q: O que aconteceu em vez de descansar? | o trabalho aumentou | o trabalho aumentou/tirou férias
+q: O resultado foi o esperado? | não, o oposto | não, o oposto/sim
+
+## Surpresa
+おどろく|おどろく|surpreender|😮
+がっかり|がっかり|decepção|💧
+まさか|まさか|imagina|😲
+いがい|いがい|inesperado|❗
+
+## Graus
+ぜんぜん|ぜんぜん|de jeito nenhum|🚫
+かえって|かえって|ao contrário|🔁
+ますます|ますます|cada vez mais|📈
+へる|へる|diminuir|📉
+
+## frases
+かれは あやまる{0}、おこりだした。|どころか|Longe de pedir desculpa, ele começou a se irritar.|ので,から
+お金（かね）が たまる{0}、どんどん へって いく。|どころか|Longe de juntar dinheiro, ele vai diminuindo cada vez mais.|ために,のに
+かんたんな{0}、とても むずかしい しけんだった。|どころか|Longe de fácil, foi uma prova muito difícil.|ので,から
