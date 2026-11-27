@@ -1,0 +1,36 @@
+id: n1-06-kagiri
+titulo: Enquanto (限り)
+tema: 限り — limite / condição
+cenario: kyoto
+prefixo: n106
+nivel: N1
+gramatica: Enquanto / desde que… (限り) | 〜限（かぎ）り marca um limite ou condição: 生（い）きている限（かぎ）り、学（まな）び続（つづ）ける ("enquanto eu viver, continuo aprendendo"). できる限（かぎ）り = "o máximo possível".
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você fala do que vale até certo limite.
+
+## Limite
+かぎり|かぎり|enquanto / limite|♾️
+できるだけ|できるだけ|o máximo possível|💯
+じょうけん|じょうけん|condição|📋
+つづく|つづく|durar|➡️
+montar: pt-jp | Enquanto eu viver, eu luto. | いきている/かぎり/たたかう | しんだ/でした
+leitura: わたしが しっている かぎり、かれは しょうじきな 人です。 | わたしが しっている かぎり、かれは しょうじきな 人です。
+q: O que a pessoa diz sobre ele? | é honesto | é honesto/é mentiroso
+q: Até onde ela garante? | até onde sabe | até onde sabe/com certeza total
+
+## Esforço
+がんばる|がんばる|esforçar-se|🔥
+ぜんりょく|ぜんりょく|força total|💪
+あきらめない|あきらめない|não desistir|🚩
+まもる|まもる|proteger|🛡️
+
+## Condições
+もし|もし|se|❓
+ばあい|ばあい|caso|📂
+きそく|きそく|regra|📏
+ゆるす|ゆるす|permitir|✅
+
+## frases
+たいりょくが つづく{0}、はしり つづけます。|かぎり|Enquanto a energia durar, continuo correndo.|ので,から
+あやまらない{0}、ゆるしません。|かぎり|Enquanto não pedir desculpa, não vou perdoar.|ために,けれど
+できる{0}、てつだいたいと おもいます。|かぎり|Quero ajudar o máximo possível.|ので,ところ

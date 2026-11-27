@@ -1,0 +1,284 @@
+{
+  "id": "n2-08-ippoude",
+  "licoes": [
+    {
+      "id": "n2-08-ippoude-1",
+      "titulo": "Dois lados",
+      "vocab": [
+        "n208-ippou",
+        "n208-hantai",
+        "n208-ryouhou",
+        "n208-kuraberu"
+      ],
+      "frases": [
+        "n208-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-08-ippoude-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Por um lado é bom, por outro é caro.",
+          "blocos": [
+            "いい",
+            "いっぽう",
+            "で",
+            "たかい",
+            "です"
+          ],
+          "extras": [
+            "やすい",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-08-ippoude-1-l1",
+          "nivel": "N2",
+          "texto": "スマホは べんりな いっぽうで、めが つかれやすく なります。",
+          "furigana": "スマホは べんりな いっぽうで、めが つかれやすく なります。",
+          "perguntas": [
+            {
+              "pergunta": "Qual é o lado bom do celular?",
+              "resposta": "é prático",
+              "opcoes": [
+                "é prático",
+                "é barato"
+              ]
+            },
+            {
+              "pergunta": "E o lado ruim?",
+              "resposta": "cansa os olhos",
+              "opcoes": [
+                "cansa os olhos",
+                "é pesado"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-08-ippoude-2",
+      "titulo": "Mudanças",
+      "vocab": [
+        "n208-fueru",
+        "n208-heru",
+        "n208-kawaru",
+        "n208-susumu"
+      ],
+      "frases": [
+        "n208-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-08-ippoude-3",
+      "titulo": "Sociedade",
+      "vocab": [
+        "n208-benri",
+        "n208-mondai",
+        "n208-seikatsu",
+        "n208-shizen"
+      ],
+      "frases": [
+        "n208-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n208-ippou",
+      "kana": "いっぽう",
+      "romaji": "ippou",
+      "pt": "por um lado",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "n208-hantai",
+      "kana": "はんたい",
+      "romaji": "hantai",
+      "pt": "oposto",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n208-ryouhou",
+      "kana": "りょうほう",
+      "romaji": "ryouhou",
+      "pt": "ambos",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "✌️"
+    },
+    {
+      "id": "n208-kuraberu",
+      "kana": "くらべる",
+      "romaji": "kuraberu",
+      "pt": "comparar",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "n208-fueru",
+      "kana": "ふえる",
+      "romaji": "fueru",
+      "pt": "aumentar",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n208-heru",
+      "kana": "へる",
+      "romaji": "heru",
+      "pt": "diminuir",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "n208-kawaru",
+      "kana": "かわる",
+      "romaji": "kawaru",
+      "pt": "mudar",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n208-susumu",
+      "kana": "すすむ",
+      "romaji": "susumu",
+      "pt": "avançar",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "⏩"
+    },
+    {
+      "id": "n208-benri",
+      "kana": "べんり",
+      "romaji": "benri",
+      "pt": "prático",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n208-mondai",
+      "kana": "もんだい",
+      "romaji": "mondai",
+      "pt": "problema",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n208-seikatsu",
+      "kana": "せいかつ",
+      "romaji": "seikatsu",
+      "pt": "vida",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "🏙️"
+    },
+    {
+      "id": "n208-shizen",
+      "kana": "しぜん",
+      "romaji": "shizen",
+      "pt": "natureza",
+      "nivel": "N2",
+      "tags": [
+        "n2-08-ippoude"
+      ],
+      "emoji": "🌳"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n208-frase-1",
+      "template": "あには よく はたらく{0}、よく あそびます。",
+      "furigana": "あには よく はたらく{0}、よく あそびます。",
+      "resposta": "いっぽうで",
+      "opcoes": [
+        "ために",
+        "いっぽうで",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Por um lado o irmão trabalha muito, por outro se diverte muito.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n208-frase-2",
+      "template": "きかいは しごとを はやくする{0}、しごとを うばう ことも ある。",
+      "furigana": "きかいは しごとを はやくする{0}、しごとを うばう ことも ある。",
+      "resposta": "いっぽうで",
+      "opcoes": [
+        "ので",
+        "から",
+        "いっぽうで"
+      ],
+      "leituras": {},
+      "pt": "As máquinas aceleram o trabalho, mas por outro lado também tiram empregos.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n208-frase-3",
+      "template": "ねだんが さがった{0}、ひんしつも さがった。",
+      "furigana": "ねだんが さがった{0}、ひんしつも さがった。",
+      "resposta": "いっぽうで",
+      "opcoes": [
+        "のに",
+        "ために",
+        "いっぽうで"
+      ],
+      "leituras": {},
+      "pt": "Por um lado o preço caiu, por outro a qualidade também caiu.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você pesa o lado bom e o ruim das coisas.",
+  "gramatica": {
+    "titulo": "Por um lado… por outro… (一方で)",
+    "explicacao_pt": "〜一方（いっぽう）で mostra dois lados ao mesmo tempo: 便利（べんり）になる一方（いっぽう）で、問題（もんだい）も増（ふ）えた (\"por um lado ficou prático, por outro os problemas aumentaram\").",
+    "exemplos": [
+      "n208-frase-1",
+      "n208-frase-2",
+      "n208-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

@@ -1,0 +1,36 @@
+id: n1-09-tohaie
+titulo: Ainda que (とはいえ)
+tema: とはいえ — ressalva
+cenario: kyoto
+prefixo: n109
+nivel: N1
+gramatica: Embora se diga / ainda que… (とはいえ) | 〜とはいえ admite algo mas contrapõe: 春（はる）とはいえ、まだ寒（さむ）い ("ainda que seja primavera, ainda está frio").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você reconhece um fato, mas faz uma ressalva.
+
+## Ressalva
+とはいえ|とはいえ|ainda que se diga|🔀
+しかし|しかし|porém|↩️
+じっさい|じっさい|na verdade|📍
+やはり|やはり|ainda assim|🔁
+montar: pt-jp | Ainda que barato, é bom. | やすい/とはいえ/いい/です | たかい/でした
+leitura: プロとはいえ、ミスを する ことも あります。 | プロとはいえ、ミスを する ことも あります。
+q: Mesmo sendo profissional, o que pode acontecer? | cometer erros | cometer erros/nunca errar
+q: A frase admite e contrapõe? | sim | sim/não
+
+## Realidade
+げんじつ|げんじつ|realidade|🌍
+りそう|りそう|ideal|✨
+むずかしい|むずかしい|difícil|😣
+かんたん|かんたん|fácil|✅
+
+## Nuance
+たしかに|たしかに|de fato|✔️
+ただし|ただし|porém (condição)|⚠️
+いちおう|いちおう|em princípio|☝️
+けっきょく|けっきょく|no fim|🏁
+
+## frases
+やすみ{0}、やる ことが たくさん ある。|とはいえ|Ainda que sejam férias, há muita coisa para fazer.|ので,から
+べんりだ{0}、つかいすぎは よくない。|とはいえ|Ainda que seja prático, usar demais não é bom.|ために,のに
+おとな{0}、ときどき あまえたく なる。|とはいえ|Ainda que seja adulto, às vezes dá vontade de ser mimado.|ので,から

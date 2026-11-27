@@ -1,0 +1,36 @@
+id: n2-04-toori
+titulo: Conforme (とおり)
+tema: とおり — do jeito que
+cenario: costa
+prefixo: n204
+nivel: N2
+gramatica: Conforme / do jeito que… (とおり) | 〜とおり indica fazer algo exatamente como o modelo: 先生（せんせい）が言（い）ったとおりにやる ("fazer conforme o professor disse"). Com nome: 予定（よてい）どおり.
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você faz tudo conforme as instruções.
+
+## Conforme
+とおり|とおり|conforme / do jeito|📐
+よてい|よてい|plano|📅
+やりかた|やりかた|modo de fazer|🔧
+おなじ|おなじ|igual|🟰
+montar: pt-jp | Fiz conforme o manual. | せつめいしょ/の/とおり/に/やりました | ちがう/でした
+leitura: せんせいが せつめいした とおりに、きかいを うごかしました。 | せんせいが せつめいした とおりに、きかいを うごかしました。
+q: Como a pessoa operou a máquina? | conforme o professor explicou | conforme o professor explicou/do seu jeito
+q: O que foi operado? | a máquina | a máquina/o computador
+
+## Modelos
+みほん|みほん|modelo / amostra|📋
+まねる|まねる|imitar|🎭
+したがう|したがう|seguir|➡️
+ずれる|ずれる|desviar|↔️
+
+## Resultado
+せいこう|せいこう|sucesso|🏆
+よそう|よそう|previsão|🔮
+ちゃんと|ちゃんと|direitinho|✅
+きちんと|きちんと|caprichado|📏
+
+## frases
+わたしが 言（い）った{0}に して ください。|とおり|Faça exatamente como eu disse.|ために,ので
+ぜんぶ よてい{0}に すすんでいます。|どおり|Tudo está indo conforme o planejado.|のため,について
+せつめいしょの{0}に くみたてれば、かんたんです。|とおり|Se montar conforme o manual, fica fácil.|ため,という

@@ -1,0 +1,36 @@
+id: n1-08-womegutte
+titulo: Em torno de (をめぐって)
+tema: をめぐって — tema debatido
+cenario: kyoto
+prefixo: n108
+nivel: N1
+gramatica: Em torno de / a respeito de (disputa)… (をめぐって) | 〜をめぐって mostra um tema debatido: その問題（もんだい）をめぐって議論（ぎろん）した ("discutimos em torno daquele problema").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você acompanha debates acalorados da cidade.
+
+## Debate
+めぐって|めぐって|em torno de|💬
+ぎろん|ぎろん|discussão|🗣️
+いけん|いけん|opinião|🧠
+たいりつ|たいりつ|conflito|⚔️
+montar: pt-jp | Discutiram sobre o dinheiro. | おかね/を/めぐって/あらそった | いっしょ/でした
+leitura: あたらしい ルールを めぐって、はげしい ぎろんが つづいた。 | あたらしい ルールを めぐって、はげしい ぎろんが つづいた。
+q: Sobre o que foi a discussão? | sobre a nova regra | sobre a nova regra/sobre o dinheiro
+q: Como foi o debate? | acalorado | acalorado/calmo
+
+## Posições
+さんせい|さんせい|a favor|👍
+はんたい|はんたい|contra|👎
+なかま|なかま|aliado|🤝
+あらそう|あらそう|disputar|⚔️
+
+## Temas
+もんだい|もんだい|questão|⚠️
+けいかく|けいかく|projeto|📐
+よさん|よさん|orçamento|💴
+けんり|けんり|direito|📜
+
+## frases
+その じけん{0}、たくさんの うわさが ながれた。|をめぐって|Em torno daquele incidente, correram muitos boatos.|について,のため
+いさんを{0}、かぞくが あらそっている。|めぐって|A família disputa em torno da herança.|によって,という
+その けいかく{0}、しみんの いけんが わかれた。|をめぐって|Em torno daquele projeto, a opinião dos cidadãos se dividiu.|について,のため

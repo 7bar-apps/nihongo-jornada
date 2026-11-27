@@ -1,0 +1,36 @@
+id: n1-07-nimotozuite
+titulo: Com base em (に基づいて)
+tema: に基づいて — fundamento
+cenario: kyoto
+prefixo: n107
+nivel: N1
+gramatica: Com base em… (に基づいて) | 〜に基（もと）づいて indica o fundamento de uma ação: 事実（じじつ）に基（もと）づいて判断（はんだん）する ("julgar com base nos fatos").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você age com base em fatos e regras.
+
+## Fundamento
+もとづく|もとづく|basear-se|📊
+じじつ|じじつ|fato|📌
+データ|データ|dados|💾
+しょうこ|しょうこ|evidência|🔍
+montar: pt-jp | Decidimos com base nas regras. | きそく/に/もとづいて/きめました | むし/でした
+leitura: けいかくは アンケートの けっかに もとづいて つくられました。 | けいかくは アンケートの けっかに もとづいて つくられました。
+q: Com base em que o plano foi feito? | nos resultados da pesquisa | nos resultados da pesquisa/na opinião do chefe
+q: O que foi feito? | o plano | o plano/o relatório
+
+## Análise
+けんきゅう|けんきゅう|pesquisa|🔬
+ほうこく|ほうこく|relatório|📄
+けっか|けっか|resultado|📈
+りゆう|りゆう|motivo|🔎
+
+## Decisão
+はんだん|はんだん|julgamento|⚖️
+きめる|きめる|decidir|✔️
+けいかく|けいかく|plano|📅
+きそく|きそく|regra|📋
+
+## frases
+けいけん{0}、アドバイスを します。|にもとづいて|Dou conselhos com base na experiência.|について,のため
+ほうりつ{0}、こうへいに さばきます。|にもとづいて|Julgamos com justiça com base na lei.|によって,という
+この しょうせつは じじつ{0}かかれた。|にもとづいて|Este romance foi escrito com base em fatos.|について,のため

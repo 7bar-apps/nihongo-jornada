@@ -669,6 +669,66 @@
       "requer": "n2-02-nitaishite"
     },
     {
+      "id": "n2-04-toori",
+      "titulo": "Conforme (とおり)",
+      "tema": "とおり — do jeito que",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-04-toori.json",
+      "cena": "Na costa, você faz tudo conforme as instruções.",
+      "requer": "n2-03-nichigainai"
+    },
+    {
+      "id": "n2-05-karaniwa",
+      "titulo": "Já que (からには)",
+      "tema": "からには — compromisso",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-05-karaniwa.json",
+      "cena": "Na costa, você se compromete com o que decidiu.",
+      "requer": "n2-04-toori"
+    },
+    {
+      "id": "n2-06-wakeniha",
+      "titulo": "Não dá para (わけにはいかない)",
+      "tema": "わけにはいかない — impossibilidade",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-06-wakeniha.json",
+      "cena": "Na costa, há coisas que você simplesmente não pode fazer.",
+      "requer": "n2-05-karaniwa"
+    },
+    {
+      "id": "n2-07-nitotte",
+      "titulo": "Para / do ponto de vista (にとって)",
+      "tema": "にとって — perspectiva",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-07-nitotte.json",
+      "cena": "Na costa, cada um valoriza coisas diferentes.",
+      "requer": "n2-06-wakeniha"
+    },
+    {
+      "id": "n2-08-ippoude",
+      "titulo": "Por um lado (一方で)",
+      "tema": "一方で — dois lados",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-08-ippoude.json",
+      "cena": "Na costa, você pesa o lado bom e o ruim das coisas.",
+      "requer": "n2-07-nitotte"
+    },
+    {
+      "id": "n2-09-sae",
+      "titulo": "Até mesmo (さえ)",
+      "tema": "さえ — exemplo extremo",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-09-sae.json",
+      "cena": "Na costa, você destaca o essencial com exemplos fortes.",
+      "requer": "n2-08-ippoude"
+    },
+    {
       "id": "n1-01-zaruwoenai",
       "titulo": "Não há escolha (ざるを得ない)",
       "tema": "ざるを得ない — obrigação",
@@ -676,7 +736,7 @@
       "cenario": "kyoto",
       "arquivo": "mod-n1-01-zaruwoenai.json",
       "cena": "Em Kyoto, você aceita o que não dá para evitar.",
-      "requer": "n2-03-nichigainai"
+      "requer": "n2-09-sae"
     },
     {
       "id": "n1-02-nisuginai",
@@ -697,6 +757,66 @@
       "arquivo": "mod-n1-03-dokoroka.json",
       "cena": "Em Kyoto, as coisas saem o oposto do que você esperava.",
       "requer": "n1-02-nisuginai"
+    },
+    {
+      "id": "n1-04-wohajime",
+      "titulo": "A começar por (をはじめ)",
+      "tema": "をはじめ — exemplo principal",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-04-wohajime.json",
+      "cena": "Em Kyoto, você apresenta grupos pelo seu representante.",
+      "requer": "n1-03-dokoroka"
+    },
+    {
+      "id": "n1-05-kanenai",
+      "titulo": "É capaz de (かねない)",
+      "tema": "かねない — risco negativo",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-05-kanenai.json",
+      "cena": "Em Kyoto, você alerta para o que pode dar errado.",
+      "requer": "n1-04-wohajime"
+    },
+    {
+      "id": "n1-06-kagiri",
+      "titulo": "Enquanto (限り)",
+      "tema": "限り — limite / condição",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-06-kagiri.json",
+      "cena": "Em Kyoto, você fala do que vale até certo limite.",
+      "requer": "n1-05-kanenai"
+    },
+    {
+      "id": "n1-07-nimotozuite",
+      "titulo": "Com base em (に基づいて)",
+      "tema": "に基づいて — fundamento",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-07-nimotozuite.json",
+      "cena": "Em Kyoto, você age com base em fatos e regras.",
+      "requer": "n1-06-kagiri"
+    },
+    {
+      "id": "n1-08-womegutte",
+      "titulo": "Em torno de (をめぐって)",
+      "tema": "をめぐって — tema debatido",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-08-womegutte.json",
+      "cena": "Em Kyoto, você acompanha debates acalorados da cidade.",
+      "requer": "n1-07-nimotozuite"
+    },
+    {
+      "id": "n1-09-tohaie",
+      "titulo": "Ainda que (とはいえ)",
+      "tema": "とはいえ — ressalva",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-09-tohaie.json",
+      "cena": "Em Kyoto, você reconhece um fato, mas faz uma ressalva.",
+      "requer": "n1-08-womegutte"
     }
   ]
 }

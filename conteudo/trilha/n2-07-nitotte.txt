@@ -1,0 +1,36 @@
+id: n2-07-nitotte
+titulo: Para / do ponto de vista (にとって)
+tema: にとって — perspectiva
+cenario: costa
+prefixo: n207
+nivel: N2
+gramatica: Para / do ponto de vista de… (にとって) | 〜にとって mostra de quem é a perspectiva: 子（こ）どもにとって遊（あそ）びは大切（たいせつ）だ ("para as crianças, brincar é importante").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, cada um valoriza coisas diferentes.
+
+## Perspectiva
+にとって|にとって|para (o ponto de vista)|👁️
+たいせつ|たいせつ|importante|💎
+いみ|いみ|significado|📖
+ひつよう|ひつよう|necessário|✅
+montar: pt-jp | Para mim, a família é tudo. | わたし/にとって/かぞく/が/すべて/です | から/でした
+leitura: がくせいに とって、じかんを まもる ことは とても たいせつです。 | がくせいに とって、じかんを まもる ことは とても たいせつです。
+q: Para quem é importante? | para os estudantes | para os estudantes/para os professores
+q: O que é importante? | cumprir o horário | cumprir o horário/estudar muito
+
+## Valores
+しあわせ|しあわせ|felicidade|😊
+たからもの|たからもの|tesouro|💰
+おもいで|おもいで|lembrança|📸
+きぼう|きぼう|esperança|🌅
+
+## Pessoas
+かぞく|かぞく|família|👨‍👩‍👧
+なかま|なかま|companheiros|🤝
+こども|こども|criança|🧒
+しみん|しみん|cidadão|🏙️
+
+## frases
+わたし{0}、あなたは たいせつな ともだちです。|にとって|Para mim, você é um amigo importante.|について,のため
+この きずは かれ{0}、わすれられない おもいでだ。|にとって|Para ele, esta cicatriz é uma lembrança inesquecível.|によって,という
+外国人（がいこくじん）{0}、かんじは むずかしいです。|にとって|Para estrangeiros, os kanji são difíceis.|について,のため

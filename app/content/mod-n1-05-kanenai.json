@@ -1,0 +1,288 @@
+{
+  "id": "n1-05-kanenai",
+  "licoes": [
+    {
+      "id": "n1-05-kanenai-1",
+      "titulo": "Risco",
+      "vocab": [
+        "n105-kanenai",
+        "n105-kiken",
+        "n105-jiko",
+        "n105-shippai"
+      ],
+      "frases": [
+        "n105-frase-1",
+        "n105-frase-2",
+        "n105-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-05-kanenai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ele é capaz de dizer isso.",
+          "blocos": [
+            "かれ",
+            "は",
+            "そう",
+            "いい",
+            "かねない"
+          ],
+          "extras": [
+            "しない",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-05-kanenai-1-l1",
+          "nivel": "N1",
+          "texto": "むりを すると、からだを こわしかねない。",
+          "furigana": "むりを すると、からだを こわしかねない。",
+          "perguntas": [
+            {
+              "pergunta": "O que pode acontecer se forçar demais?",
+              "resposta": "adoecer",
+              "opcoes": [
+                "adoecer",
+                "melhorar"
+              ]
+            },
+            {
+              "pergunta": "A frase fala de um risco?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-05-kanenai-2",
+      "titulo": "Cuidado",
+      "vocab": [
+        "n105-chuui",
+        "n105-fusegu",
+        "n105-abunai",
+        "n105-kowasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-05-kanenai-3",
+      "titulo": "Consequências",
+      "vocab": [
+        "n105-kekka",
+        "n105-eikyou",
+        "n105-songai",
+        "n105-machigai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n105-kanenai",
+      "kana": "かねない",
+      "romaji": "kanenai",
+      "pt": "é capaz de (ruim)",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n105-kiken",
+      "kana": "きけん",
+      "romaji": "kiken",
+      "pt": "perigo",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "☢️"
+    },
+    {
+      "id": "n105-jiko",
+      "kana": "じこ",
+      "romaji": "jiko",
+      "pt": "acidente",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "n105-shippai",
+      "kana": "しっぱい",
+      "romaji": "shippai",
+      "pt": "fracasso",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "💥"
+    },
+    {
+      "id": "n105-chuui",
+      "kana": "ちゅうい",
+      "romaji": "chuui",
+      "pt": "atenção",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "n105-fusegu",
+      "kana": "ふせぐ",
+      "romaji": "fusegu",
+      "pt": "prevenir",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n105-abunai",
+      "kana": "あぶない",
+      "romaji": "abunai",
+      "pt": "perigoso",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "🚨"
+    },
+    {
+      "id": "n105-kowasu",
+      "kana": "こわす",
+      "romaji": "kowasu",
+      "pt": "estragar",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "n105-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "n105-eikyou",
+      "kana": "えいきょう",
+      "romaji": "eikyou",
+      "pt": "influência",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "n105-songai",
+      "kana": "そんがい",
+      "romaji": "songai",
+      "pt": "prejuízo",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "n105-machigai",
+      "kana": "まちがい",
+      "romaji": "machigai",
+      "pt": "erro",
+      "nivel": "N1",
+      "tags": [
+        "n1-05-kanenai"
+      ],
+      "emoji": "✖️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n105-frase-1",
+      "template": "その はつげんは ごかいを まねき{0}。",
+      "furigana": "その はつげんは ごかいを まねき{0}。",
+      "resposta": "かねない",
+      "opcoes": [
+        "そうだ",
+        "かねない",
+        "はずだ"
+      ],
+      "leituras": {},
+      "pt": "Essa declaração é capaz de causar mal-entendidos.",
+      "nivel": "N1",
+      "usa": [
+        "n105-kanenai"
+      ]
+    },
+    {
+      "id": "n105-frase-2",
+      "template": "ねぶそくは びょうきの げんいんに なり{0}。",
+      "furigana": "ねぶそくは びょうきの げんいんに なり{0}。",
+      "resposta": "かねない",
+      "opcoes": [
+        "ようだ",
+        "ところだ",
+        "かねない"
+      ],
+      "leituras": {},
+      "pt": "A falta de sono é capaz de causar doenças.",
+      "nivel": "N1",
+      "usa": [
+        "n105-kanenai"
+      ]
+    },
+    {
+      "id": "n105-frase-3",
+      "template": "いまの ままでは、しっぱいし{0}。",
+      "furigana": "いまの ままでは、しっぱいし{0}。",
+      "resposta": "かねない",
+      "opcoes": [
+        "ことだ",
+        "にちがいない",
+        "かねない"
+      ],
+      "leituras": {},
+      "pt": "Do jeito que está, é capaz de dar errado.",
+      "nivel": "N1",
+      "usa": [
+        "n105-kanenai"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você alerta para o que pode dar errado.",
+  "gramatica": {
+    "titulo": "Pode acabar / é capaz de (algo ruim)… (かねない)",
+    "explicacao_pt": "〜かねない indica um risco negativo possível: そんな運転（うんてん）では事故（じこ）を起（お）こしかねない (\"dirigindo assim, é capaz de causar um acidente\").",
+    "exemplos": [
+      "n105-frase-1",
+      "n105-frase-2",
+      "n105-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

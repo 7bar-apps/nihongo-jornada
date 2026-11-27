@@ -1,0 +1,36 @@
+id: n2-06-wakeniha
+titulo: Não dá para (わけにはいかない)
+tema: わけにはいかない — impossibilidade
+cenario: costa
+prefixo: n206
+nivel: N2
+gramatica: Não dá para / não posso… (わけにはいかない) | 〜わけにはいかない indica impossibilidade por dever ou circunstância: 明日（あした）は試験（しけん）だから、休（やす）むわけにはいかない ("amanhã tem prova, então não dá para faltar").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, há coisas que você simplesmente não pode fazer.
+
+## Não pode
+だめ|だめ|não pode|🚫
+むり|むり|impossível|⛔
+やすむ|やすむ|descansar / faltar|😴
+にげる|にげる|fugir|🏃
+montar: pt-jp | Não dá para desistir agora. | いま/あきらめる/わけには/いかない | できる/でした
+leitura: たいせつな かいぎだから、おくれる わけには いきません。 | たいせつな かいぎだから、おくれる わけには いきません。
+q: Por que não pode se atrasar? | é uma reunião importante | é uma reunião importante/não tem motivo
+q: O que não dá para fazer? | atrasar | atrasar/sair cedo
+
+## Deveres
+やくそく|やくそく|promessa|🤝
+せきにん|せきにん|responsabilidade|🎖️
+しごと|しごと|trabalho|💼
+きまり|きまり|regra|📋
+
+## Firmeza
+がまん|がまん|aguentar|😤
+つづける|つづける|continuar|➡️
+まもる|まもる|cumprir|🛡️
+のがす|のがす|perder (a chance)|💨
+
+## frases
+みんなが まっている。ここで やめる{0}。|わけにはいかない|Todos estão esperando. Não dá para desistir aqui.|つもりだ,ところだ
+これは ひみつだから、話（はな）す{0}。|わけにはいかない|Isto é segredo, então não posso contar.|ことにする,ために
+たいせつな 約束（やくそく）だ。わすれる{0}。|わけにはいかない|É uma promessa importante. Não dá para esquecer.|ことがある,ところだ

@@ -1,0 +1,287 @@
+{
+  "id": "n2-09-sae",
+  "licoes": [
+    {
+      "id": "n2-09-sae-1",
+      "titulo": "Até mesmo",
+      "vocab": [
+        "n209-sae",
+        "n209-dake",
+        "n209-hodo",
+        "n209-kihon"
+      ],
+      "frases": [
+        "n209-frase-1",
+        "n209-frase-2",
+        "n209-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-09-sae-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Até uma criança sabe isso.",
+          "blocos": [
+            "こども",
+            "さえ",
+            "しって",
+            "います"
+          ],
+          "extras": [
+            "おとな",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-09-sae-1-l1",
+          "nivel": "N2",
+          "texto": "いそがしくて、ごはんを たべる じかんさえ ありません。",
+          "furigana": "いそがしくて、ごはんを たべる じかんさえ ありません。",
+          "perguntas": [
+            {
+              "pergunta": "O que a pessoa nem tem tempo de fazer?",
+              "resposta": "comer",
+              "opcoes": [
+                "comer",
+                "dormir"
+              ]
+            },
+            {
+              "pergunta": "Por quê?",
+              "resposta": "está ocupada",
+              "opcoes": [
+                "está ocupada",
+                "está doente"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-09-sae-2",
+      "titulo": "Condição",
+      "vocab": [
+        "n209-areba",
+        "n209-dekiru",
+        "n209-tariru",
+        "n209-moshi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-09-sae-3",
+      "titulo": "Surpresa",
+      "vocab": [
+        "n209-odoroku",
+        "n209-shiranai",
+        "n209-wasureru",
+        "n209-muzukashii"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n209-sae",
+      "kana": "さえ",
+      "romaji": "sae",
+      "pt": "até mesmo",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "❗"
+    },
+    {
+      "id": "n209-dake",
+      "kana": "だけ",
+      "romaji": "dake",
+      "pt": "só",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "n209-hodo",
+      "kana": "ほど",
+      "romaji": "hodo",
+      "pt": "a ponto de",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "n209-kihon",
+      "kana": "きほん",
+      "romaji": "kihon",
+      "pt": "básico",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "🔤"
+    },
+    {
+      "id": "n209-areba",
+      "kana": "あれば",
+      "romaji": "areba",
+      "pt": "se tiver",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "n209-dekiru",
+      "kana": "できる",
+      "romaji": "dekiru",
+      "pt": "conseguir",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n209-tariru",
+      "kana": "たりる",
+      "romaji": "tariru",
+      "pt": "ser suficiente",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "n209-moshi",
+      "kana": "もし",
+      "romaji": "moshi",
+      "pt": "se",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "n209-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n209-shiranai",
+      "kana": "しらない",
+      "romaji": "shiranai",
+      "pt": "não saber",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "n209-wasureru",
+      "kana": "わすれる",
+      "romaji": "wasureru",
+      "pt": "esquecer",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "n209-muzukashii",
+      "kana": "むずかしい",
+      "romaji": "muzukashii",
+      "pt": "difícil",
+      "nivel": "N2",
+      "tags": [
+        "n2-09-sae"
+      ],
+      "emoji": "😣"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n209-frase-1",
+      "template": "その ことは せんもんか{0}わからない。",
+      "furigana": "その ことは せんもんか{0}わからない。",
+      "resposta": "さえ",
+      "opcoes": [
+        "ほど",
+        "だけ",
+        "さえ"
+      ],
+      "leituras": {},
+      "pt": "Nem os especialistas sabem disso.",
+      "nivel": "N2",
+      "usa": [
+        "n209-sae"
+      ]
+    },
+    {
+      "id": "n209-frase-2",
+      "template": "あなた{0}いれば、ほかに なにも いりません。",
+      "furigana": "あなた{0}いれば、ほかに なにも いりません。",
+      "resposta": "さえ",
+      "opcoes": [
+        "ほど",
+        "だけ",
+        "さえ"
+      ],
+      "leituras": {},
+      "pt": "Se ao menos você estiver aqui, não preciso de mais nada.",
+      "nivel": "N2",
+      "usa": [
+        "n209-sae"
+      ]
+    },
+    {
+      "id": "n209-frase-3",
+      "template": "じかん{0}あれば、もっと うまく できたのに。",
+      "furigana": "じかん{0}あれば、もっと うまく できたのに。",
+      "resposta": "さえ",
+      "opcoes": [
+        "まで",
+        "さえ",
+        "だけ"
+      ],
+      "leituras": {},
+      "pt": "Se ao menos tivesse tempo, teria feito melhor.",
+      "nivel": "N2",
+      "usa": [
+        "n209-sae"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você destaca o essencial com exemplos fortes.",
+  "gramatica": {
+    "titulo": "Até / mesmo… (さえ)",
+    "explicacao_pt": "〜さえ dá um exemplo extremo: 子（こ）どもさえ知（し）っている (\"até uma criança sabe\"). Com 〜さえ〜ば = \"se ao menos\": お金（かね）さえあれば (\"se ao menos tivesse dinheiro\").",
+    "exemplos": [
+      "n209-frase-1",
+      "n209-frase-2",
+      "n209-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

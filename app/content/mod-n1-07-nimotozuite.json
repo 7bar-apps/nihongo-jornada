@@ -1,0 +1,283 @@
+{
+  "id": "n1-07-nimotozuite",
+  "licoes": [
+    {
+      "id": "n1-07-nimotozuite-1",
+      "titulo": "Fundamento",
+      "vocab": [
+        "n107-motozuku",
+        "n107-jijitsu",
+        "n107-deeta",
+        "n107-shouko"
+      ],
+      "frases": [
+        "n107-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-07-nimotozuite-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Decidimos com base nas regras.",
+          "blocos": [
+            "きそく",
+            "に",
+            "もとづいて",
+            "きめました"
+          ],
+          "extras": [
+            "むし",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-07-nimotozuite-1-l1",
+          "nivel": "N1",
+          "texto": "けいかくは アンケートの けっかに もとづいて つくられました。",
+          "furigana": "けいかくは アンケートの けっかに もとづいて つくられました。",
+          "perguntas": [
+            {
+              "pergunta": "Com base em que o plano foi feito?",
+              "resposta": "nos resultados da pesquisa",
+              "opcoes": [
+                "nos resultados da pesquisa",
+                "na opinião do chefe"
+              ]
+            },
+            {
+              "pergunta": "O que foi feito?",
+              "resposta": "o plano",
+              "opcoes": [
+                "o plano",
+                "o relatório"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-07-nimotozuite-2",
+      "titulo": "Análise",
+      "vocab": [
+        "n107-kenkyuu",
+        "n107-houkoku",
+        "n107-kekka",
+        "n107-riyuu"
+      ],
+      "frases": [
+        "n107-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-07-nimotozuite-3",
+      "titulo": "Decisão",
+      "vocab": [
+        "n107-handan",
+        "n107-kimeru",
+        "n107-keikaku",
+        "n107-kisoku"
+      ],
+      "frases": [
+        "n107-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n107-motozuku",
+      "kana": "もとづく",
+      "romaji": "motozuku",
+      "pt": "basear-se",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "n107-jijitsu",
+      "kana": "じじつ",
+      "romaji": "jijitsu",
+      "pt": "fato",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📌"
+    },
+    {
+      "id": "n107-deeta",
+      "kana": "データ",
+      "romaji": "deeta",
+      "pt": "dados",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "💾"
+    },
+    {
+      "id": "n107-shouko",
+      "kana": "しょうこ",
+      "romaji": "shouko",
+      "pt": "evidência",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "n107-kenkyuu",
+      "kana": "けんきゅう",
+      "romaji": "kenkyuu",
+      "pt": "pesquisa",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "n107-houkoku",
+      "kana": "ほうこく",
+      "romaji": "houkoku",
+      "pt": "relatório",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "n107-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n107-riyuu",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "n107-handan",
+      "kana": "はんだん",
+      "romaji": "handan",
+      "pt": "julgamento",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "n107-kimeru",
+      "kana": "きめる",
+      "romaji": "kimeru",
+      "pt": "decidir",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n107-keikaku",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "plano",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n107-kisoku",
+      "kana": "きそく",
+      "romaji": "kisoku",
+      "pt": "regra",
+      "nivel": "N1",
+      "tags": [
+        "n1-07-nimotozuite"
+      ],
+      "emoji": "📋"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n107-frase-1",
+      "template": "けいけん{0}、アドバイスを します。",
+      "furigana": "けいけん{0}、アドバイスを します。",
+      "resposta": "にもとづいて",
+      "opcoes": [
+        "にもとづいて",
+        "のため",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Dou conselhos com base na experiência.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n107-frase-2",
+      "template": "ほうりつ{0}、こうへいに さばきます。",
+      "furigana": "ほうりつ{0}、こうへいに さばきます。",
+      "resposta": "にもとづいて",
+      "opcoes": [
+        "という",
+        "によって",
+        "にもとづいて"
+      ],
+      "leituras": {},
+      "pt": "Julgamos com justiça com base na lei.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n107-frase-3",
+      "template": "この しょうせつは じじつ{0}かかれた。",
+      "furigana": "この しょうせつは じじつ{0}かかれた。",
+      "resposta": "にもとづいて",
+      "opcoes": [
+        "について",
+        "のため",
+        "にもとづいて"
+      ],
+      "leituras": {},
+      "pt": "Este romance foi escrito com base em fatos.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você age com base em fatos e regras.",
+  "gramatica": {
+    "titulo": "Com base em… (に基づいて)",
+    "explicacao_pt": "〜に基（もと）づいて indica o fundamento de uma ação: 事実（じじつ）に基（もと）づいて判断（はんだん）する (\"julgar com base nos fatos\").",
+    "exemplos": [
+      "n107-frase-1",
+      "n107-frase-2",
+      "n107-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}
