@@ -228,9 +228,10 @@
       "furigana": "家族（かぞく）の{0}に、いっしょうけんめい はたらきます。",
       "resposta": "ため",
       "opcoes": [
-        "から",
         "ので",
-        "ため"
+        "から",
+        "ため",
+        "しょうらい"
       ],
       "leituras": {},
       "pt": "Trabalho com todas as forças pela família.",
@@ -245,9 +246,10 @@
       "furigana": "事故（じこ）の{0}、電車（でんしゃ）が おくれました。",
       "resposta": "ために",
       "opcoes": [
-        "けれど",
         "ために",
-        "のに"
+        "けれど",
+        "のに",
+        "おくれる"
       ],
       "leituras": {},
       "pt": "Por causa do acidente, o trem atrasou.",
@@ -260,9 +262,10 @@
       "furigana": "試験（しけん）に ごうかくする{0}に、毎日（まいにち）べんきょうします。",
       "resposta": "ため",
       "opcoes": [
-        "ため",
         "から",
-        "ところ"
+        "しょうらい",
+        "ところ",
+        "ため"
       ],
       "leituras": {},
       "pt": "Estudo todo dia para passar na prova.",

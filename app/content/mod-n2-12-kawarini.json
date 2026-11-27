@@ -228,8 +228,9 @@
       "resposta": "かわりに",
       "opcoes": [
         "ために",
+        "かわりに",
         "ので",
-        "かわりに"
+        "こうかん"
       ],
       "leituras": {},
       "pt": "Em vez de carne, pode usar peixe.",
@@ -244,9 +245,10 @@
       "furigana": "てつだって くれた{0}、ごはんを おごります。",
       "resposta": "かわりに",
       "opcoes": [
-        "から",
+        "かわりに",
         "ので",
-        "かわりに"
+        "から",
+        "だいり"
       ],
       "leituras": {},
       "pt": "Em troca de me ajudar, eu pago a comida.",
@@ -261,9 +263,10 @@
       "furigana": "でんわする{0}、メールを おくりました。",
       "resposta": "かわりに",
       "opcoes": [
-        "かわりに",
+        "だいり",
         "ために",
-        "けれど"
+        "けれど",
+        "かわりに"
       ],
       "leituras": {},
       "pt": "Em vez de ligar, mandei um e-mail.",

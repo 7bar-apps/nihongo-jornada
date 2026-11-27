@@ -225,9 +225,10 @@
       "furigana": "こまっている 人（ひと）を 見（み）ると、たすけ{0}。",
       "resposta": "ずにはいられない",
       "opcoes": [
-        "ずにはいられない",
         "ために",
-        "ので"
+        "ので",
+        "ずにはいられない",
+        "がまん"
       ],
       "leituras": {},
       "pt": "Quando vejo alguém em apuros, não consigo deixar de ajudar.",
@@ -242,9 +243,10 @@
       "furigana": "おいしそうな においに、たべ{0}。",
       "resposta": "ずにはいられない",
       "opcoes": [
-        "ように",
+        "おもわず",
         "そうに",
-        "ずにはいられない"
+        "ずにはいられない",
+        "ように"
       ],
       "leituras": {},
       "pt": "Com um cheiro tão gostoso, não consigo deixar de comer.",
@@ -259,8 +261,9 @@
       "furigana": "かれの はなしを きくと、わらわ{0}。",
       "resposta": "ずにはいられない",
       "opcoes": [
-        "けれど",
         "ずにはいられない",
+        "けれど",
+        "がまん",
         "ために"
       ],
       "leituras": {},

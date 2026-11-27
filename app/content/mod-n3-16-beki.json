@@ -228,6 +228,7 @@
       "opcoes": [
         "べき",
         "はず",
+        "たいせつ",
         "ため"
       ],
       "leituras": {},
@@ -243,9 +244,10 @@
       "furigana": "学生（がくせい）は もっと 本（ほん）を 読（よ）む{0}だ。",
       "resposta": "べき",
       "opcoes": [
-        "べき",
         "みたい",
-        "そう"
+        "そう",
+        "ルール",
+        "べき"
       ],
       "leituras": {},
       "pt": "Os estudantes deveriam ler mais.",
@@ -260,9 +262,10 @@
       "furigana": "間違（まちが）えたら、すぐ あやまる{0}です。",
       "resposta": "べき",
       "opcoes": [
+        "ルール",
+        "べき",
         "ところ",
-        "らしい",
-        "べき"
+        "らしい"
       ],
       "leituras": {},
       "pt": "Se errou, deve pedir desculpa logo.",

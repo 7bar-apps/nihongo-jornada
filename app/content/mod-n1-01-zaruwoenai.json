@@ -228,8 +228,9 @@
       "resposta": "ざるをえない",
       "opcoes": [
         "ざるをえない",
-        "はずだ",
-        "かもしれない"
+        "かもしれない",
+        "しかたない",
+        "はずだ"
       ],
       "leituras": {},
       "pt": "Já que há provas, não há escolha senão admitir.",
@@ -242,9 +243,10 @@
       "furigana": "みんなが きめた ことだから、したがわ{0}。",
       "resposta": "ざるをえない",
       "opcoes": [
+        "せきにん",
+        "ことだ",
         "ざるをえない",
-        "たがる",
-        "ことだ"
+        "たがる"
       ],
       "leituras": {},
       "pt": "Como foi decidido por todos, não há senão obedecer.",
@@ -257,9 +259,10 @@
       "furigana": "けがを したので、しあいを やめ{0}。",
       "resposta": "ざるをえなかった",
       "opcoes": [
-        "ところだ",
+        "たかった",
+        "けっしん",
         "ざるをえなかった",
-        "たかった"
+        "ところだ"
       ],
       "leituras": {},
       "pt": "Como me machuquei, não tive escolha senão deixar o jogo.",

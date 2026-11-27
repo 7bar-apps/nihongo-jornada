@@ -225,8 +225,9 @@
       "furigana": "けいやくに{0}、ちゅういてんを せつめいします。",
       "resposta": "さいして",
       "opcoes": [
-        "さいして",
         "ために",
+        "そつぎょう",
+        "さいして",
         "ので"
       ],
       "leituras": {},
@@ -243,8 +244,9 @@
       "resposta": "さいして",
       "opcoes": [
         "ので",
+        "さいして",
         "から",
-        "さいして"
+        "そつぎょう"
       ],
       "leituras": {},
       "pt": "Por ocasião da partida, todos tiramos uma foto.",
@@ -260,8 +262,9 @@
       "resposta": "さいして",
       "opcoes": [
         "さいして",
-        "ために",
-        "けれど"
+        "けれど",
+        "きかい",
+        "ために"
       ],
       "leituras": {},
       "pt": "Ao começar uma vida nova, estabeleci metas.",

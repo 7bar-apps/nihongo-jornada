@@ -227,9 +227,10 @@
       "furigana": "この 町（まち）に ひっこして きた{0}です。",
       "resposta": "ばかり",
       "opcoes": [
+        "いつも",
+        "ばかり",
         "まま",
-        "ところ",
-        "ばかり"
+        "ところ"
       ],
       "leituras": {},
       "pt": "Acabei de me mudar para esta cidade.",
@@ -244,9 +245,10 @@
       "furigana": "あまい もの{0}食（た）べると、からだに わるいです。",
       "resposta": "ばかり",
       "opcoes": [
-        "だけで",
+        "ばかり",
         "しか",
-        "ばかり"
+        "だけで",
+        "いつも"
       ],
       "leituras": {},
       "pt": "Se você só come doce, faz mal à saúde.",
@@ -261,9 +263,10 @@
       "furigana": "さっき ごはんを 食（た）べた{0}なのに、もう おなかが すいた。",
       "resposta": "ばかり",
       "opcoes": [
-        "ばかり",
+        "ところ",
         "ため",
-        "ところ"
+        "いつも",
+        "ばかり"
       ],
       "leituras": {},
       "pt": "Acabei de comer, mas já estou com fome.",

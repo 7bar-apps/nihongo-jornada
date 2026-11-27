@@ -228,9 +228,10 @@
       "furigana": "きゅうりょう{0}、ボーナスも もらえます。",
       "resposta": "にくわえて",
       "opcoes": [
-        "にくわえて",
+        "について",
+        "くわえて",
         "のため",
-        "について"
+        "にくわえて"
       ],
       "leituras": {},
       "pt": "Além do salário, também recebo bônus.",
@@ -243,9 +244,10 @@
       "furigana": "かれは かしゅ である こと{0}、はいゆうでも ある。",
       "resposta": "にくわえて",
       "opcoes": [
-        "という",
         "にくわえて",
-        "によって"
+        "という",
+        "によって",
+        "りょうきん"
       ],
       "leituras": {},
       "pt": "Além de ser cantor, ele também é ator.",
@@ -259,8 +261,9 @@
       "resposta": "にくわえて",
       "opcoes": [
         "にくわえて",
-        "について",
-        "のため"
+        "とくてん",
+        "のため",
+        "について"
       ],
       "leituras": {},
       "pt": "Além de conhecimento, também é preciso experiência.",

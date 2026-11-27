@@ -237,6 +237,7 @@
       "furigana": "毎日（まいにち）走（はし）って、速（はや）く 走（はし）れる{0}なりました。",
       "resposta": "ように",
       "opcoes": [
+        "つづける",
         "ことに",
         "ために",
         "ように"
@@ -252,9 +253,10 @@
       "furigana": "やさいを 食（た）べる{0}なりました。",
       "resposta": "ように",
       "opcoes": [
+        "やめる",
         "ように",
-        "ところ",
-        "ことに"
+        "ことに",
+        "ところ"
       ],
       "leituras": {},
       "pt": "Passei a comer verduras.",
@@ -267,9 +269,10 @@
       "furigana": "日本語（にほんご）で 話（はな）せる{0}なりたいです。",
       "resposta": "ように",
       "opcoes": [
-        "ために",
         "ように",
-        "ことに"
+        "ことに",
+        "へんか",
+        "ために"
       ],
       "leituras": {},
       "pt": "Quero passar a conseguir falar em japonês.",

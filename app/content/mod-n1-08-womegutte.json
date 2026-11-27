@@ -228,8 +228,9 @@
       "resposta": "をめぐって",
       "opcoes": [
         "をめぐって",
-        "のため",
-        "について"
+        "について",
+        "たいりつ",
+        "のため"
       ],
       "leituras": {},
       "pt": "Em torno daquele incidente, correram muitos boatos.",
@@ -242,9 +243,10 @@
       "furigana": "いさんを{0}、かぞくが あらそっている。",
       "resposta": "めぐって",
       "opcoes": [
-        "めぐって",
         "によって",
-        "という"
+        "という",
+        "たいりつ",
+        "めぐって"
       ],
       "leituras": {},
       "pt": "A família disputa em torno da herança.",
@@ -259,9 +261,10 @@
       "furigana": "その けいかく{0}、しみんの いけんが わかれた。",
       "resposta": "をめぐって",
       "opcoes": [
-        "のため",
+        "よさん",
+        "について",
         "をめぐって",
-        "について"
+        "のため"
       ],
       "leituras": {},
       "pt": "Em torno daquele projeto, a opinião dos cidadãos se dividiu.",

@@ -225,9 +225,10 @@
       "furigana": "ベルが なる{0}、せいとたちは きょうしつを でた。",
       "resposta": "やいなや",
       "opcoes": [
+        "やいなや",
         "ので",
-        "から",
-        "やいなや"
+        "どうじ",
+        "から"
       ],
       "leituras": {},
       "pt": "Mal o sino tocou, os alunos saíram da sala.",
@@ -242,9 +243,10 @@
       "furigana": "かのじょは わたしを 見（み）る{0}、なきだした。",
       "resposta": "やいなや",
       "opcoes": [
-        "ので",
         "やいなや",
-        "から"
+        "から",
+        "ので",
+        "どうじ"
       ],
       "leituras": {},
       "pt": "Assim que me viu, ela caiu no choro.",
@@ -260,8 +262,9 @@
       "resposta": "やいなや",
       "opcoes": [
         "から",
-        "やいなや",
-        "ので"
+        "どうじ",
+        "ので",
+        "やいなや"
       ],
       "leituras": {},
       "pt": "Mal abri a porta, o cachorro pulou em mim.",

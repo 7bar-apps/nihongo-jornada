@@ -226,9 +226,10 @@
       "furigana": "やすみ{0}、やる ことが たくさん ある。",
       "resposta": "とはいえ",
       "opcoes": [
-        "とはいえ",
+        "ので",
         "から",
-        "ので"
+        "とはいえ",
+        "じっさい"
       ],
       "leituras": {},
       "pt": "Ainda que sejam férias, há muita coisa para fazer.",
@@ -243,9 +244,10 @@
       "furigana": "べんりだ{0}、つかいすぎは よくない。",
       "resposta": "とはいえ",
       "opcoes": [
+        "しかし",
         "とはいえ",
-        "ために",
-        "のに"
+        "のに",
+        "ために"
       ],
       "leituras": {},
       "pt": "Ainda que seja prático, usar demais não é bom.",
@@ -261,8 +263,9 @@
       "resposta": "とはいえ",
       "opcoes": [
         "とはいえ",
+        "ので",
         "から",
-        "ので"
+        "やはり"
       ],
       "leituras": {},
       "pt": "Ainda que seja adulto, às vezes dá vontade de ser mimado.",

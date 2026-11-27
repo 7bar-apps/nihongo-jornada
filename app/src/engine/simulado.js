@@ -6,7 +6,12 @@ import { escritaPalavra, aplicarEscrita } from './kanji-gate.js';
 export const FORMATO = {
   N5: { minutos: 40, corte: 80, secoes: { vocabulario: 12, gramatica: 8, leitura: 6, escuta: 6 } },
   N4: { minutos: 50, corte: 90, secoes: { vocabulario: 14, gramatica: 10, leitura: 6, escuta: 6 } },
+  N3: { minutos: 70, corte: 95, secoes: { vocabulario: 16, gramatica: 12, leitura: 8, escuta: 6 } },
+  N2: { minutos: 105, corte: 90, secoes: { vocabulario: 18, gramatica: 12, leitura: 8, escuta: 6 } },
+  N1: { minutos: 110, corte: 100, secoes: { vocabulario: 18, gramatica: 14, leitura: 8, escuta: 6 } },
 };
+// Ordem dos níveis, para liberar os kanji ensinados até o nível do simulado.
+export const ORDEM_NIVEIS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 export const NOMES_SECAO = {
   vocabulario: '文字・語彙 · Vocabulário', gramatica: '文法 · Gramática', leitura: '読解 · Leitura', escuta: '聴解 · Escuta',
 };
@@ -43,7 +48,7 @@ export function opcoesLeitura(tipo, opcoes, leituras) {
 export function montarSimulado(content, nivel, rng = Math.random) {
   const fmt = FORMATO[nivel];
   const niveis = [nivel];
-  const ateNivel = nivel === 'N5' ? ['N5'] : ['N5', 'N4'];
+  const ateNivel = ORDEM_NIVEIS.slice(0, ORDEM_NIVEIS.indexOf(nivel) + 1);
   const todos = content.curriculo.modulos.map((m) => content.modulos[m.id]).filter(Boolean);
   const mods = todos.filter((m) => niveis.includes(m.nivel));
   const permitidos = new Set(todos.filter((m) => ateNivel.includes(m.nivel)).flatMap((m) => (m.licoes || []).flatMap((l) => l.kanji || [])));

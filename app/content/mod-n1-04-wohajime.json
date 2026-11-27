@@ -229,9 +229,10 @@
       "furigana": "校長（こうちょう）せんせい{0}、せんせいたちが あいさつした。",
       "resposta": "をはじめ",
       "opcoes": [
-        "について",
         "のため",
-        "をはじめ"
+        "をはじめ",
+        "について",
+        "ふくむ"
       ],
       "leituras": {},
       "pt": "A começar pelo diretor, os professores cumprimentaram.",
@@ -244,9 +245,10 @@
       "furigana": "この みせは すし{0}、いろいろな りょうりが あります。",
       "resposta": "をはじめ",
       "opcoes": [
-        "という",
+        "によって",
         "をはじめ",
-        "によって"
+        "という",
+        "くにぐに"
       ],
       "leituras": {},
       "pt": "Neste restaurante, a começar pelo sushi, há vários pratos.",
@@ -261,7 +263,8 @@
       "opcoes": [
         "をはじめ",
         "のため",
-        "にとって"
+        "にとって",
+        "しき"
       ],
       "leituras": {},
       "pt": "A começar pelos pais, toda a família me apoiou.",

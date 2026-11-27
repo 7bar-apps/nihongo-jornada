@@ -229,8 +229,9 @@
       "resposta": "にとって",
       "opcoes": [
         "にとって",
-        "のため",
-        "について"
+        "ひつよう",
+        "について",
+        "のため"
       ],
       "leituras": {},
       "pt": "Para mim, você é um amigo importante.",
@@ -245,9 +246,10 @@
       "furigana": "この きずは かれ{0}、わすれられない おもいでだ。",
       "resposta": "にとって",
       "opcoes": [
-        "という",
         "にとって",
-        "によって"
+        "によって",
+        "という",
+        "ひつよう"
       ],
       "leituras": {},
       "pt": "Para ele, esta cicatriz é uma lembrança inesquecível.",
@@ -262,9 +264,10 @@
       "furigana": "外国人（がいこくじん）{0}、かんじは むずかしいです。",
       "resposta": "にとって",
       "opcoes": [
-        "にとって",
+        "のため",
+        "ひつよう",
         "について",
-        "のため"
+        "にとって"
       ],
       "leituras": {},
       "pt": "Para estrangeiros, os kanji são difíceis.",

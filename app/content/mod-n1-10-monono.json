@@ -225,9 +225,10 @@
       "furigana": "うんどうを はじめた{0}、なかなか つづかない。",
       "resposta": "ものの",
       "opcoes": [
-        "ものの",
         "ために",
-        "ので"
+        "ものの",
+        "ので",
+        "しかし"
       ],
       "leituras": {},
       "pt": "Embora tenha começado a me exercitar, não consigo manter.",
@@ -242,9 +243,10 @@
       "furigana": "へんじは した{0}、やる きは なさそうだ。",
       "resposta": "ものの",
       "opcoes": [
-        "ものの",
         "から",
-        "ので"
+        "しかし",
+        "ので",
+        "ものの"
       ],
       "leituras": {},
       "pt": "Embora tenha respondido, não parece ter vontade de fazer.",
@@ -259,9 +261,10 @@
       "furigana": "よやくは した{0}、いく かどうか まよっている。",
       "resposta": "ものの",
       "opcoes": [
-        "ために",
         "けれど",
-        "ものの"
+        "ものの",
+        "ために",
+        "けっきょく"
       ],
       "leituras": {},
       "pt": "Embora tenha reservado, estou na dúvida se vou.",

@@ -226,8 +226,9 @@
       "furigana": "えきに ついた{0}で、電話（でんわ）が なりました。",
       "resposta": "ところ",
       "opcoes": [
-        "ところ",
         "はず",
+        "さっき",
+        "ところ",
         "ため"
       ],
       "leituras": {},
@@ -243,9 +244,10 @@
       "furigana": "今（いま）、しゅくだいを やっている{0}です。",
       "resposta": "ところ",
       "opcoes": [
-        "そう",
         "ところ",
-        "まま"
+        "まま",
+        "さっき",
+        "そう"
       ],
       "leituras": {},
       "pt": "Estou fazendo a lição agora mesmo.",
@@ -262,7 +264,8 @@
       "opcoes": [
         "ところ",
         "はず",
-        "まま"
+        "まま",
+        "ちょうど"
       ],
       "leituras": {},
       "pt": "Eu ia sair agora, mas começou a chover.",

@@ -225,9 +225,10 @@
       "furigana": "からだは ちいさい{0}、ちからは つよい。",
       "resposta": "ながらも",
       "opcoes": [
-        "ながらも",
         "ために",
-        "ので"
+        "ので",
+        "ながらも",
+        "それでも"
       ],
       "leituras": {},
       "pt": "Embora o corpo seja pequeno, a força é grande.",
@@ -242,9 +243,10 @@
       "furigana": "わるい と しり{0}、うそを ついて しまった。",
       "resposta": "ながらも",
       "opcoes": [
-        "ので",
+        "やはり",
         "ながらも",
-        "から"
+        "から",
+        "ので"
       ],
       "leituras": {},
       "pt": "Mesmo sabendo que era errado, acabei mentindo.",
@@ -259,9 +261,10 @@
       "furigana": "まずしい{0}、かぞくは とても しあわせだった。",
       "resposta": "ながらも",
       "opcoes": [
-        "ながらも",
+        "ために",
         "けれど",
-        "ために"
+        "やはり",
+        "ながらも"
       ],
       "leituras": {},
       "pt": "Embora pobres, a família era muito feliz.",

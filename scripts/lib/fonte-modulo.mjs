@@ -128,10 +128,20 @@ export function montarModulo(texto) {
   const frasesJson = frases.map(([furi, resposta, pt, erradas], k) => {
     const alvo = porForma[resposta];
     const lic = alvo ? alvo.licao : k % licoesJson.length;
-    let outros = erradas ? erradas.split(/[,、]/).map((s) => s.trim()) : vocab
+    const vocabLic = () => vocab
       .filter((v) => licoesJson[lic].vocab.includes(v.id) && (v.kanji || v.kana) !== resposta)
       .map((v) => v.kanji || v.kana);
-    for (let i = outros.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [outros[i], outros[j]] = [outros[j], outros[i]]; }
+    const baralhar = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    let outros;
+    if (erradas) {
+      outros = erradas.split(/[,、]/).map((s) => s.trim()).filter(Boolean);
+      // Menos de 3 distratores do autor → completa com vocabulário da lição, para
+      // sempre fechar 4 opções (necessário nos simulados). Os do autor vêm antes.
+      if (outros.length < 3) outros = [...outros, ...baralhar(vocabLic().filter((x) => x && !outros.includes(x)))];
+      else baralhar(outros);
+    } else {
+      outros = baralhar(vocabLic());
+    }
     const opcoes = [resposta, ...outros.slice(0, 3)];
     for (let i = opcoes.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]]; }
     const id = `${meta.prefixo}-frase-${k + 1}`;
