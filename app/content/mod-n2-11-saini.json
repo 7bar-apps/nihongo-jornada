@@ -1,0 +1,283 @@
+{
+  "id": "n2-11-saini",
+  "licoes": [
+    {
+      "id": "n2-11-saini-1",
+      "titulo": "Ocasião",
+      "vocab": [
+        "n211-sai",
+        "n211-toki",
+        "n211-baai",
+        "n211-junbi"
+      ],
+      "frases": [
+        "n211-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-11-saini-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Confira na hora de sair.",
+          "blocos": [
+            "でかける",
+            "さいに",
+            "かくにんして",
+            "ください"
+          ],
+          "extras": [
+            "あとで",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-11-saini-1-l1",
+          "nivel": "N2",
+          "texto": "ホテルに チェックインする さいに、みぶんしょうを みせて ください。",
+          "furigana": "ホテルに チェックインする さいに、みぶんしょうを みせて ください。",
+          "perguntas": [
+            {
+              "pergunta": "O que mostrar no check-in?",
+              "resposta": "o documento",
+              "opcoes": [
+                "o documento",
+                "o dinheiro"
+              ]
+            },
+            {
+              "pergunta": "Quando?",
+              "resposta": "na hora do check-in",
+              "opcoes": [
+                "na hora do check-in",
+                "na saída"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-11-saini-2",
+      "titulo": "Ações",
+      "vocab": [
+        "n211-tetsuzuki",
+        "n211-kakunin",
+        "n211-chuui",
+        "n211-moushikomi"
+      ],
+      "frases": [
+        "n211-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-11-saini-3",
+      "titulo": "Documentos",
+      "vocab": [
+        "n211-mibunshou",
+        "n211-shorui",
+        "n211-sain",
+        "n211-yoyaku"
+      ],
+      "frases": [
+        "n211-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n211-sai",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "ocasião",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "n211-toki",
+      "kana": "とき",
+      "romaji": "toki",
+      "pt": "quando",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "n211-baai",
+      "kana": "ばあい",
+      "romaji": "baai",
+      "pt": "caso",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "n211-junbi",
+      "kana": "じゅんび",
+      "romaji": "junbi",
+      "pt": "preparação",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "🧰"
+    },
+    {
+      "id": "n211-tetsuzuki",
+      "kana": "てつづき",
+      "romaji": "tetsuzuki",
+      "pt": "trâmite",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "n211-kakunin",
+      "kana": "かくにん",
+      "romaji": "kakunin",
+      "pt": "confirmação",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n211-chuui",
+      "kana": "ちゅうい",
+      "romaji": "chuui",
+      "pt": "cuidado",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "n211-moushikomi",
+      "kana": "もうしこみ",
+      "romaji": "moushikomi",
+      "pt": "inscrição",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "🖊️"
+    },
+    {
+      "id": "n211-mibunshou",
+      "kana": "みぶんしょう",
+      "romaji": "mibunshou",
+      "pt": "identidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "📇"
+    },
+    {
+      "id": "n211-shorui",
+      "kana": "しょるい",
+      "romaji": "shorui",
+      "pt": "papelada",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "n211-sain",
+      "kana": "さいん",
+      "romaji": "sain",
+      "pt": "assinatura",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "n211-yoyaku",
+      "kana": "よやく",
+      "romaji": "yoyaku",
+      "pt": "reserva",
+      "nivel": "N2",
+      "tags": [
+        "n2-11-saini"
+      ],
+      "emoji": "📅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n211-frase-1",
+      "template": "じしんの{0}は、まず つくえの したに かくれて ください。",
+      "furigana": "じしんの{0}は、まず つくえの したに かくれて ください。",
+      "resposta": "さいに",
+      "opcoes": [
+        "さいに",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Em caso de terremoto, primeiro esconda-se embaixo da mesa.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n211-frase-2",
+      "template": "おかいものの{0}、ポイントカードを つくれます。",
+      "furigana": "おかいものの{0}、ポイントカードを つくれます。",
+      "resposta": "さいに",
+      "opcoes": [
+        "のため",
+        "さいに",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Na hora da compra, você pode fazer um cartão de pontos.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n211-frase-3",
+      "template": "もうしこむ{0}、サインが ひつようです。",
+      "furigana": "もうしこむ{0}、サインが ひつようです。",
+      "resposta": "さいに",
+      "opcoes": [
+        "さいに",
+        "ので",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Na hora de se inscrever, é preciso assinar.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você aprende o que fazer em cada ocasião.",
+  "gramatica": {
+    "titulo": "Na ocasião de / quando… (際に)",
+    "explicacao_pt": "〜際（さい）に marca um momento, de modo formal: 出発（しゅっぱつ）の際（さい）に、パスポートを確認（かくにん）する (\"na hora da partida, conferir o passaporte\").",
+    "exemplos": [
+      "n211-frase-1",
+      "n211-frase-2",
+      "n211-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

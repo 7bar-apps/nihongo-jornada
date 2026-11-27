@@ -1,0 +1,286 @@
+{
+  "id": "n1-10-monono",
+  "licoes": [
+    {
+      "id": "n1-10-monono-1",
+      "titulo": "Embora",
+      "vocab": [
+        "n110-monono",
+        "n110-shikashi",
+        "n110-kekkyoku",
+        "n110-jissai"
+      ],
+      "frases": [
+        "n110-frase-1",
+        "n110-frase-2",
+        "n110-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-10-monono-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Comprei, mas não uso.",
+          "blocos": [
+            "かった",
+            "ものの",
+            "つかわない"
+          ],
+          "extras": [
+            "ので",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-10-monono-1-l1",
+          "nivel": "N1",
+          "texto": "にほんごを ならった ものの、ほとんど わすれて しまった。",
+          "furigana": "にほんごを ならった ものの、ほとんど わすれて しまった。",
+          "perguntas": [
+            {
+              "pergunta": "O que aconteceu com o japonês aprendido?",
+              "resposta": "quase esqueceu",
+              "opcoes": [
+                "quase esqueceu",
+                "lembra bem"
+              ]
+            },
+            {
+              "pergunta": "A pessoa estudou japonês?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-10-monono-2",
+      "titulo": "Expectativa",
+      "vocab": [
+        "n110-yosou",
+        "n110-kitai",
+        "n110-kekka",
+        "n110-muri"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-10-monono-3",
+      "titulo": "Ações",
+      "vocab": [
+        "n110-yakusoku",
+        "n110-hajimeru",
+        "n110-akirameru",
+        "n110-tsuzuku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n110-monono",
+      "kana": "ものの",
+      "romaji": "monono",
+      "pt": "embora",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "n110-shikashi",
+      "kana": "しかし",
+      "romaji": "shikashi",
+      "pt": "porém",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "n110-kekkyoku",
+      "kana": "けっきょく",
+      "romaji": "kekkyoku",
+      "pt": "no fim",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "n110-jissai",
+      "kana": "じっさい",
+      "romaji": "jissai",
+      "pt": "na verdade",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "n110-yosou",
+      "kana": "よそう",
+      "romaji": "yosou",
+      "pt": "previsão",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "n110-kitai",
+      "kana": "きたい",
+      "romaji": "kitai",
+      "pt": "expectativa",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n110-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n110-muri",
+      "kana": "むり",
+      "romaji": "muri",
+      "pt": "impossível",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "⛔"
+    },
+    {
+      "id": "n110-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n110-hajimeru",
+      "kana": "はじめる",
+      "romaji": "hajimeru",
+      "pt": "começar",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "n110-akirameru",
+      "kana": "あきらめる",
+      "romaji": "akirameru",
+      "pt": "desistir",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "🏳️"
+    },
+    {
+      "id": "n110-tsuzuku",
+      "kana": "つづく",
+      "romaji": "tsuzuku",
+      "pt": "durar",
+      "nivel": "N1",
+      "tags": [
+        "n1-10-monono"
+      ],
+      "emoji": "➡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n110-frase-1",
+      "template": "うんどうを はじめた{0}、なかなか つづかない。",
+      "furigana": "うんどうを はじめた{0}、なかなか つづかない。",
+      "resposta": "ものの",
+      "opcoes": [
+        "ものの",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Embora tenha começado a me exercitar, não consigo manter.",
+      "nivel": "N1",
+      "usa": [
+        "n110-monono"
+      ]
+    },
+    {
+      "id": "n110-frase-2",
+      "template": "へんじは した{0}、やる きは なさそうだ。",
+      "furigana": "へんじは した{0}、やる きは なさそうだ。",
+      "resposta": "ものの",
+      "opcoes": [
+        "ものの",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Embora tenha respondido, não parece ter vontade de fazer.",
+      "nivel": "N1",
+      "usa": [
+        "n110-monono"
+      ]
+    },
+    {
+      "id": "n110-frase-3",
+      "template": "よやくは した{0}、いく かどうか まよっている。",
+      "furigana": "よやくは した{0}、いく かどうか まよっている。",
+      "resposta": "ものの",
+      "opcoes": [
+        "ために",
+        "けれど",
+        "ものの"
+      ],
+      "leituras": {},
+      "pt": "Embora tenha reservado, estou na dúvida se vou.",
+      "nivel": "N1",
+      "usa": [
+        "n110-monono"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, o que você começa nem sempre termina como esperava.",
+  "gramatica": {
+    "titulo": "Embora / ainda que… (ものの)",
+    "explicacao_pt": "〜ものの admite um fato, mas o resultado não corresponde: 買（か）ったものの、一度（いちど）も使（つか）っていない (\"comprei, mas não usei nem uma vez\").",
+    "exemplos": [
+      "n110-frase-1",
+      "n110-frase-2",
+      "n110-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

@@ -729,6 +729,66 @@
       "requer": "n2-08-ippoude"
     },
     {
+      "id": "n2-10-ueni",
+      "titulo": "Além de (うえに)",
+      "tema": "うえに — acréscimo",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-10-ueni.json",
+      "cena": "Na costa, você soma qualidades (e defeitos) das coisas.",
+      "requer": "n2-09-sae"
+    },
+    {
+      "id": "n2-11-saini",
+      "titulo": "Na ocasião de (際に)",
+      "tema": "際に — momento formal",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-11-saini.json",
+      "cena": "Na costa, você aprende o que fazer em cada ocasião.",
+      "requer": "n2-10-ueni"
+    },
+    {
+      "id": "n2-12-kawarini",
+      "titulo": "Em vez de (かわりに)",
+      "tema": "かわりに — substituição",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-12-kawarini.json",
+      "cena": "Na costa, um ajuda no lugar do outro.",
+      "requer": "n2-11-saini"
+    },
+    {
+      "id": "n2-13-totan",
+      "titulo": "Assim que (たとたん)",
+      "tema": "たとたん — logo em seguida",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-13-totan.json",
+      "cena": "Na costa, as coisas acontecem num piscar de olhos.",
+      "requer": "n2-12-kawarini"
+    },
+    {
+      "id": "n2-14-ppoi",
+      "titulo": "Parece / tende a (っぽい)",
+      "tema": "っぽい — impressão",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-14-ppoi.json",
+      "cena": "Na costa, você descreve as pessoas pelo jeitão delas.",
+      "requer": "n2-13-totan"
+    },
+    {
+      "id": "n2-15-kotonaku",
+      "titulo": "Sem (ことなく)",
+      "tema": "ことなく — sem a outra ação",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n2-15-kotonaku.json",
+      "cena": "Na costa, você admira quem segue firme sem parar.",
+      "requer": "n2-14-ppoi"
+    },
+    {
       "id": "n1-01-zaruwoenai",
       "titulo": "Não há escolha (ざるを得ない)",
       "tema": "ざるを得ない — obrigação",
@@ -736,7 +796,7 @@
       "cenario": "kyoto",
       "arquivo": "mod-n1-01-zaruwoenai.json",
       "cena": "Em Kyoto, você aceita o que não dá para evitar.",
-      "requer": "n2-09-sae"
+      "requer": "n2-15-kotonaku"
     },
     {
       "id": "n1-02-nisuginai",
@@ -817,6 +877,66 @@
       "arquivo": "mod-n1-09-tohaie.json",
       "cena": "Em Kyoto, você reconhece um fato, mas faz uma ressalva.",
       "requer": "n1-08-womegutte"
+    },
+    {
+      "id": "n1-10-monono",
+      "titulo": "Embora (ものの)",
+      "tema": "ものの — contraste",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-10-monono.json",
+      "cena": "Em Kyoto, o que você começa nem sempre termina como esperava.",
+      "requer": "n1-09-tohaie"
+    },
+    {
+      "id": "n1-11-shidai",
+      "titulo": "Assim que (次第)",
+      "tema": "次第 — logo que / depender",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-11-shidai.json",
+      "cena": "Em Kyoto, cada passo depende do anterior.",
+      "requer": "n1-10-monono"
+    },
+    {
+      "id": "n1-12-womotte",
+      "titulo": "A partir de / por meio de (をもって)",
+      "tema": "をもって — meio / marco",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-12-womotte.json",
+      "cena": "Em Kyoto, anúncios formais marcam o começo e o fim.",
+      "requer": "n1-11-shidai"
+    },
+    {
+      "id": "n1-13-nisaishite",
+      "titulo": "Por ocasião de (に際して)",
+      "tema": "に際して — ocasião formal",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-13-nisaishite.json",
+      "cena": "Em Kyoto, momentos especiais pedem palavras especiais.",
+      "requer": "n1-12-womotte"
+    },
+    {
+      "id": "n1-14-nagaramo",
+      "titulo": "Mesmo / embora (ながらも)",
+      "tema": "ながらも — contraste",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-14-nagaramo.json",
+      "cena": "Em Kyoto, as pessoas seguem firmes apesar dos contrastes.",
+      "requer": "n1-13-nisaishite"
+    },
+    {
+      "id": "n1-15-zunihairarenai",
+      "titulo": "Não poder deixar de (ずにはいられない)",
+      "tema": "ずにはいられない — impulso",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n1-15-zunihairarenai.json",
+      "cena": "Em Kyoto, há coisas que mexem com você sem querer.",
+      "requer": "n1-14-nagaramo"
     }
   ]
 }

@@ -1,0 +1,36 @@
+id: n1-13-nisaishite
+titulo: Por ocasião de (に際して)
+tema: に際して — ocasião formal
+cenario: kyoto
+prefixo: n113
+nivel: N1
+gramatica: Por ocasião de… (に際して) | 〜に際（さい）して marca uma ocasião especial e formal: 卒業（そつぎょう）に際（さい）して、一言（ひとこと）申（もう）し上（あ）げます ("por ocasião da formatura, gostaria de dizer uma palavra").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, momentos especiais pedem palavras especiais.
+
+## Ocasião
+さいして|さいして|por ocasião de|🎀
+そつぎょう|そつぎょう|formatura|🎓
+かいし|かいし|início|🚩
+きかい|きかい|oportunidade|🍀
+montar: pt-jp | Por ocasião do início, uma palavra. | かいし/にさいして/ひとこと | あとで/でした
+leitura: にゅうがくに さいして、こうちょうが スピーチを しました。 | にゅうがくに さいして、こうちょうが スピーチを しました。
+q: Em que ocasião o diretor discursou? | na admissão | na admissão/na formatura
+q: Quem discursou? | o diretor | o diretor/o professor
+
+## Eventos formais
+しき|しき|cerimônia|🎀
+あいさつ|あいさつ|discurso|🗣️
+おれい|おれい|agradecimento|🙏
+やくそく|やくそく|compromisso|🤝
+
+## Começos
+あらた|あらた|novo|✨
+けつい|けつい|determinação|💪
+いのり|いのり|prece|🙏
+もくひょう|もくひょう|meta|🎯
+
+## frases
+けいやくに{0}、ちゅういてんを せつめいします。|さいして|Por ocasião do contrato, explico os pontos de atenção.|ために,ので
+しゅっぱつに{0}、みんなで しゃしんを とった。|さいして|Por ocasião da partida, todos tiramos uma foto.|ので,から
+あたらしい せいかつを はじめるに{0}、もくひょうを たてた。|さいして|Ao começar uma vida nova, estabeleci metas.|ために,けれど

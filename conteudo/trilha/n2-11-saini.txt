@@ -1,0 +1,36 @@
+id: n2-11-saini
+titulo: Na ocasião de (際に)
+tema: 際に — momento formal
+cenario: costa
+prefixo: n211
+nivel: N2
+gramatica: Na ocasião de / quando… (際に) | 〜際（さい）に marca um momento, de modo formal: 出発（しゅっぱつ）の際（さい）に、パスポートを確認（かくにん）する ("na hora da partida, conferir o passaporte").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você aprende o que fazer em cada ocasião.
+
+## Ocasião
+さい|さい|ocasião|🗓️
+とき|とき|quando|⏰
+ばあい|ばあい|caso|📂
+じゅんび|じゅんび|preparação|🧰
+montar: pt-jp | Confira na hora de sair. | でかける/さいに/かくにんして/ください | あとで/でした
+leitura: ホテルに チェックインする さいに、みぶんしょうを みせて ください。 | ホテルに チェックインする さいに、みぶんしょうを みせて ください。
+q: O que mostrar no check-in? | o documento | o documento/o dinheiro
+q: Quando? | na hora do check-in | na hora do check-in/na saída
+
+## Ações
+てつづき|てつづき|trâmite|📝
+かくにん|かくにん|confirmação|✅
+ちゅうい|ちゅうい|cuidado|👀
+もうしこみ|もうしこみ|inscrição|🖊️
+
+## Documentos
+みぶんしょう|みぶんしょう|identidade|📇
+しょるい|しょるい|papelada|📄
+さいん|さいん|assinatura|✍️
+よやく|よやく|reserva|📅
+
+## frases
+じしんの{0}は、まず つくえの したに かくれて ください。|さいに|Em caso de terremoto, primeiro esconda-se embaixo da mesa.|ために,ので
+おかいものの{0}、ポイントカードを つくれます。|さいに|Na hora da compra, você pode fazer um cartão de pontos.|のため,について
+もうしこむ{0}、サインが ひつようです。|さいに|Na hora de se inscrever, é preciso assinar.|ので,から

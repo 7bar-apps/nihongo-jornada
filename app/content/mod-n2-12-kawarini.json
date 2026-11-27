@@ -1,0 +1,288 @@
+{
+  "id": "n2-12-kawarini",
+  "licoes": [
+    {
+      "id": "n2-12-kawarini-1",
+      "titulo": "Substituir",
+      "vocab": [
+        "n212-kawarini",
+        "n212-dairi",
+        "n212-koukan",
+        "n212-tetsudau"
+      ],
+      "frases": [
+        "n212-frase-1",
+        "n212-frase-2",
+        "n212-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-12-kawarini-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Eu vou em vez dele.",
+          "blocos": [
+            "かれ",
+            "の",
+            "かわりに",
+            "わたしが",
+            "いきます"
+          ],
+          "extras": [
+            "いっしょ",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-12-kawarini-1-l1",
+          "nivel": "N2",
+          "texto": "きょうは せんせいの かわりに、わたしが せつめいします。",
+          "furigana": "きょうは せんせいの かわりに、わたしが せつめいします。",
+          "perguntas": [
+            {
+              "pergunta": "Quem vai explicar hoje?",
+              "resposta": "eu, no lugar do professor",
+              "opcoes": [
+                "eu, no lugar do professor",
+                "o professor"
+              ]
+            },
+            {
+              "pergunta": "Por quê?",
+              "resposta": "no lugar do professor",
+              "opcoes": [
+                "no lugar do professor",
+                "porque quero"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-12-kawarini-2",
+      "titulo": "Compensação",
+      "vocab": [
+        "n212-orei",
+        "n212-tetsudai",
+        "n212-yakusoku",
+        "n212-mendou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-12-kawarini-3",
+      "titulo": "Opções",
+      "vocab": [
+        "n212-erabu",
+        "n212-yameru",
+        "n212-tsukau",
+        "n212-hoka"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n212-kawarini",
+      "kana": "かわりに",
+      "romaji": "kawarini",
+      "pt": "em vez de",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n212-dairi",
+      "kana": "だいり",
+      "romaji": "dairi",
+      "pt": "substituto",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n212-koukan",
+      "kana": "こうかん",
+      "romaji": "koukan",
+      "pt": "troca",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "n212-tetsudau",
+      "kana": "てつだう",
+      "romaji": "tetsudau",
+      "pt": "ajudar",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n212-orei",
+      "kana": "おれい",
+      "romaji": "orei",
+      "pt": "agradecimento",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "n212-tetsudai",
+      "kana": "てつだい",
+      "romaji": "tetsudai",
+      "pt": "ajuda",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🛠️"
+    },
+    {
+      "id": "n212-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n212-mendou",
+      "kana": "めんどう",
+      "romaji": "mendou",
+      "pt": "trabalho / cuidado",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "😓"
+    },
+    {
+      "id": "n212-erabu",
+      "kana": "えらぶ",
+      "romaji": "erabu",
+      "pt": "escolher",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🖐️"
+    },
+    {
+      "id": "n212-yameru",
+      "kana": "やめる",
+      "romaji": "yameru",
+      "pt": "parar",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🛑"
+    },
+    {
+      "id": "n212-tsukau",
+      "kana": "つかう",
+      "romaji": "tsukau",
+      "pt": "usar",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "n212-hoka",
+      "kana": "ほか",
+      "romaji": "hoka",
+      "pt": "outro",
+      "nivel": "N2",
+      "tags": [
+        "n2-12-kawarini"
+      ],
+      "emoji": "➡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n212-frase-1",
+      "template": "にくの{0}、さかなを つかっても いいです。",
+      "furigana": "にくの{0}、さかなを つかっても いいです。",
+      "resposta": "かわりに",
+      "opcoes": [
+        "ために",
+        "ので",
+        "かわりに"
+      ],
+      "leituras": {},
+      "pt": "Em vez de carne, pode usar peixe.",
+      "nivel": "N2",
+      "usa": [
+        "n212-kawarini"
+      ]
+    },
+    {
+      "id": "n212-frase-2",
+      "template": "てつだって くれた{0}、ごはんを おごります。",
+      "furigana": "てつだって くれた{0}、ごはんを おごります。",
+      "resposta": "かわりに",
+      "opcoes": [
+        "から",
+        "ので",
+        "かわりに"
+      ],
+      "leituras": {},
+      "pt": "Em troca de me ajudar, eu pago a comida.",
+      "nivel": "N2",
+      "usa": [
+        "n212-kawarini"
+      ]
+    },
+    {
+      "id": "n212-frase-3",
+      "template": "でんわする{0}、メールを おくりました。",
+      "furigana": "でんわする{0}、メールを おくりました。",
+      "resposta": "かわりに",
+      "opcoes": [
+        "かわりに",
+        "ために",
+        "けれど"
+      ],
+      "leituras": {},
+      "pt": "Em vez de ligar, mandei um e-mail.",
+      "nivel": "N2",
+      "usa": [
+        "n212-kawarini"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, um ajuda no lugar do outro.",
+  "gramatica": {
+    "titulo": "Em vez de / em troca de… (かわりに)",
+    "explicacao_pt": "〜かわりに mostra substituição ou compensação: 父（ちち）のかわりに私（わたし）が行（い）く (\"vou eu em vez do meu pai\").",
+    "exemplos": [
+      "n212-frase-1",
+      "n212-frase-2",
+      "n212-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

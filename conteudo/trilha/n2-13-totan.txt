@@ -1,0 +1,36 @@
+id: n2-13-totan
+titulo: Assim que (たとたん)
+tema: たとたん — logo em seguida
+cenario: costa
+prefixo: n213
+nivel: N2
+gramatica: Assim que / no instante em que… (たとたん) | 〜たとたん marca algo que acontece logo em seguida, com surpresa: ドアを開（あ）けたとたん、猫（ねこ）が逃（に）げた ("assim que abri a porta, o gato fugiu").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, as coisas acontecem num piscar de olhos.
+
+## Instante
+とたん|とたん|no instante|⚡
+すぐに|すぐに|logo|⏱️
+きゅうに|きゅうに|de repente|💨
+しゅんかん|しゅんかん|momento|📸
+montar: pt-jp | Assim que sentou, dormiu. | すわった/とたん/ねむった | まえに/でした
+leitura: いえを でた とたん、あめが ふりはじめた。 | いえを でた とたん、あめが ふりはじめた。
+q: O que aconteceu assim que saiu de casa? | começou a chover | começou a chover/fez sol
+q: Foi algo repentino? | sim | sim/não
+
+## Reações
+おどろく|おどろく|surpreender|😮
+ころぶ|ころぶ|cair|🤕
+なきだす|なきだす|cair no choro|😭
+わらいだす|わらいだす|cair na risada|😂
+
+## Eventos
+でんき|でんき|luz|💡
+おと|おと|som|🔊
+こえ|こえ|voz|🗣️
+あめ|あめ|chuva|🌧️
+
+## frases
+ベルが なった{0}、みんな たちあがった。|とたん|No instante em que o sino tocou, todos se levantaram.|ために,ので
+かれの かおを 見（み）た{0}、なみだが でた。|とたん|No instante em que vi o rosto dele, as lágrimas vieram.|ので,から
+すわった{0}、いすが こわれた。|とたん|No instante em que sentei, a cadeira quebrou.|ために,けれど

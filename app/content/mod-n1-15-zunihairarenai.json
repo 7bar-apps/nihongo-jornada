@@ -1,0 +1,286 @@
+{
+  "id": "n1-15-zunihairarenai",
+  "licoes": [
+    {
+      "id": "n1-15-zunihairarenai-1",
+      "titulo": "Impulso",
+      "vocab": [
+        "n115-zunihairarenai",
+        "n115-omowazu",
+        "n115-gaman",
+        "n115-kimochi"
+      ],
+      "frases": [
+        "n115-frase-1",
+        "n115-frase-2",
+        "n115-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-15-zunihairarenai-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Não consigo deixar de rir.",
+          "blocos": [
+            "わらわ",
+            "ずには",
+            "いられない"
+          ],
+          "extras": [
+            "がまん",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-15-zunihairarenai-1-l1",
+          "nivel": "N1",
+          "texto": "その ニュースを きいて、おどろかずには いられなかった。",
+          "furigana": "その ニュースを きいて、おどろかずには いられなかった。",
+          "perguntas": [
+            {
+              "pergunta": "Como reagiu à notícia?",
+              "resposta": "não deixou de se surpreender",
+              "opcoes": [
+                "não deixou de se surpreender",
+                "ficou indiferente"
+              ]
+            },
+            {
+              "pergunta": "Foi um impulso?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-15-zunihairarenai-2",
+      "titulo": "Emoção",
+      "vocab": [
+        "n115-naku",
+        "n115-warau",
+        "n115-okoru",
+        "n115-kandou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-15-zunihairarenai-3",
+      "titulo": "Reações",
+      "vocab": [
+        "n115-odoroku",
+        "n115-shinpai",
+        "n115-ouen",
+        "n115-kininaru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n115-zunihairarenai",
+      "kana": "ずにはいられない",
+      "romaji": "zunihairarenai",
+      "pt": "não poder deixar de",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "💓"
+    },
+    {
+      "id": "n115-omowazu",
+      "kana": "おもわず",
+      "romaji": "omowazu",
+      "pt": "sem querer",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😲"
+    },
+    {
+      "id": "n115-gaman",
+      "kana": "がまん",
+      "romaji": "gaman",
+      "pt": "aguentar",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "n115-kimochi",
+      "kana": "きもち",
+      "romaji": "kimochi",
+      "pt": "sentimento",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "n115-naku",
+      "kana": "なく",
+      "romaji": "naku",
+      "pt": "chorar",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "n115-warau",
+      "kana": "わらう",
+      "romaji": "warau",
+      "pt": "rir",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😂"
+    },
+    {
+      "id": "n115-okoru",
+      "kana": "おこる",
+      "romaji": "okoru",
+      "pt": "zangar",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "n115-kandou",
+      "kana": "かんどう",
+      "romaji": "kandou",
+      "pt": "comoção",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "🥹"
+    },
+    {
+      "id": "n115-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n115-shinpai",
+      "kana": "しんぱい",
+      "romaji": "shinpai",
+      "pt": "preocupação",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "😟"
+    },
+    {
+      "id": "n115-ouen",
+      "kana": "おうえん",
+      "romaji": "ouen",
+      "pt": "torcer",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "n115-kininaru",
+      "kana": "きになる",
+      "romaji": "kininaru",
+      "pt": "ficar preocupado",
+      "nivel": "N1",
+      "tags": [
+        "n1-15-zunihairarenai"
+      ],
+      "emoji": "🤔"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n115-frase-1",
+      "template": "こまっている 人を 見ると、たすけ{0}。",
+      "furigana": "こまっている 人（ひと）を 見（み）ると、たすけ{0}。",
+      "resposta": "ずにはいられない",
+      "opcoes": [
+        "ずにはいられない",
+        "ために",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Quando vejo alguém em apuros, não consigo deixar de ajudar.",
+      "nivel": "N1",
+      "usa": [
+        "n115-zunihairarenai"
+      ]
+    },
+    {
+      "id": "n115-frase-2",
+      "template": "おいしそうな においに、たべ{0}。",
+      "furigana": "おいしそうな においに、たべ{0}。",
+      "resposta": "ずにはいられない",
+      "opcoes": [
+        "ように",
+        "そうに",
+        "ずにはいられない"
+      ],
+      "leituras": {},
+      "pt": "Com um cheiro tão gostoso, não consigo deixar de comer.",
+      "nivel": "N1",
+      "usa": [
+        "n115-zunihairarenai"
+      ]
+    },
+    {
+      "id": "n115-frase-3",
+      "template": "かれの はなしを きくと、わらわ{0}。",
+      "furigana": "かれの はなしを きくと、わらわ{0}。",
+      "resposta": "ずにはいられない",
+      "opcoes": [
+        "けれど",
+        "ずにはいられない",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Quando ouço as histórias dele, não consigo deixar de rir.",
+      "nivel": "N1",
+      "usa": [
+        "n115-zunihairarenai"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, há coisas que mexem com você sem querer.",
+  "gramatica": {
+    "titulo": "Não poder deixar de… (ずにはいられない)",
+    "explicacao_pt": "〜ずにはいられない expressa um impulso incontrolável: この映画（えいが）を見（み）ると、泣（な）かずにはいられない (\"quando vejo este filme, não consigo deixar de chorar\").",
+    "exemplos": [
+      "n115-frase-1",
+      "n115-frase-2",
+      "n115-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}
