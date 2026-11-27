@@ -1,0 +1,286 @@
+{
+  "id": "n1-03-dokoroka",
+  "licoes": [
+    {
+      "id": "n1-03-dokoroka-1",
+      "titulo": "Contrário",
+      "vocab": [
+        "n103-dokoroka",
+        "n103-mushiro",
+        "n103-hantai",
+        "n103-yosou"
+      ],
+      "frases": [
+        "n103-frase-1",
+        "n103-frase-2",
+        "n103-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-03-dokoroka-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Longe de melhorar, piorou.",
+          "blocos": [
+            "よくなる",
+            "どころか",
+            "わるくなった"
+          ],
+          "extras": [
+            "ので",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-03-dokoroka-1-l1",
+          "nivel": "N1",
+          "texto": "やすむ どころか、しごとが もっと ふえて しまった。",
+          "furigana": "やすむ どころか、しごとが もっと ふえて しまった。",
+          "perguntas": [
+            {
+              "pergunta": "O que aconteceu em vez de descansar?",
+              "resposta": "o trabalho aumentou",
+              "opcoes": [
+                "o trabalho aumentou",
+                "tirou férias"
+              ]
+            },
+            {
+              "pergunta": "O resultado foi o esperado?",
+              "resposta": "não, o oposto",
+              "opcoes": [
+                "não, o oposto",
+                "sim"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-03-dokoroka-2",
+      "titulo": "Surpresa",
+      "vocab": [
+        "n103-odoroku",
+        "n103-gakkari",
+        "n103-masaka",
+        "n103-igai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-03-dokoroka-3",
+      "titulo": "Graus",
+      "vocab": [
+        "n103-zenzen",
+        "n103-kaette",
+        "n103-masumasu",
+        "n103-heru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n103-dokoroka",
+      "kana": "どころか",
+      "romaji": "dokoroka",
+      "pt": "longe de",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n103-mushiro",
+      "kana": "むしろ",
+      "romaji": "mushiro",
+      "pt": "pelo contrário",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "n103-hantai",
+      "kana": "はんたい",
+      "romaji": "hantai",
+      "pt": "oposto",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "⬅️"
+    },
+    {
+      "id": "n103-yosou",
+      "kana": "よそう",
+      "romaji": "yosou",
+      "pt": "previsão",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "n103-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "surpreender",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "n103-gakkari",
+      "kana": "がっかり",
+      "romaji": "gakkari",
+      "pt": "decepção",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "n103-masaka",
+      "kana": "まさか",
+      "romaji": "masaka",
+      "pt": "imagina",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "😲"
+    },
+    {
+      "id": "n103-igai",
+      "kana": "いがい",
+      "romaji": "igai",
+      "pt": "inesperado",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "❗"
+    },
+    {
+      "id": "n103-zenzen",
+      "kana": "ぜんぜん",
+      "romaji": "zenzen",
+      "pt": "de jeito nenhum",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n103-kaette",
+      "kana": "かえって",
+      "romaji": "kaette",
+      "pt": "ao contrário",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n103-masumasu",
+      "kana": "ますます",
+      "romaji": "masumasu",
+      "pt": "cada vez mais",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n103-heru",
+      "kana": "へる",
+      "romaji": "heru",
+      "pt": "diminuir",
+      "nivel": "N1",
+      "tags": [
+        "n1-03-dokoroka"
+      ],
+      "emoji": "📉"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n103-frase-1",
+      "template": "かれは あやまる{0}、おこりだした。",
+      "furigana": "かれは あやまる{0}、おこりだした。",
+      "resposta": "どころか",
+      "opcoes": [
+        "から",
+        "ので",
+        "どころか"
+      ],
+      "leituras": {},
+      "pt": "Longe de pedir desculpa, ele começou a se irritar.",
+      "nivel": "N1",
+      "usa": [
+        "n103-dokoroka"
+      ]
+    },
+    {
+      "id": "n103-frase-2",
+      "template": "お金が たまる{0}、どんどん へって いく。",
+      "furigana": "お金（かね）が たまる{0}、どんどん へって いく。",
+      "resposta": "どころか",
+      "opcoes": [
+        "のに",
+        "どころか",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Longe de juntar dinheiro, ele vai diminuindo cada vez mais.",
+      "nivel": "N1",
+      "usa": [
+        "n103-dokoroka"
+      ]
+    },
+    {
+      "id": "n103-frase-3",
+      "template": "かんたんな{0}、とても むずかしい しけんだった。",
+      "furigana": "かんたんな{0}、とても むずかしい しけんだった。",
+      "resposta": "どころか",
+      "opcoes": [
+        "ので",
+        "どころか",
+        "から"
+      ],
+      "leituras": {},
+      "pt": "Longe de fácil, foi uma prova muito difícil.",
+      "nivel": "N1",
+      "usa": [
+        "n103-dokoroka"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, as coisas saem o oposto do que você esperava.",
+  "gramatica": {
+    "titulo": "Longe de… / muito pelo contrário… (どころか)",
+    "explicacao_pt": "〜どころか nega o esperado e afirma o oposto, com força: 休（やす）むどころか、もっと忙（いそが）しくなった (\"longe de descansar, fiquei ainda mais ocupado\").",
+    "exemplos": [
+      "n103-frase-1",
+      "n103-frase-2",
+      "n103-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

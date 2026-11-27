@@ -1,0 +1,285 @@
+{
+  "id": "n2-01-okagede",
+  "licoes": [
+    {
+      "id": "n2-01-okagede-1",
+      "titulo": "Agradecer",
+      "vocab": [
+        "n201-okage",
+        "n201-goukaku",
+        "n201-tasukaru",
+        "n201-seikou"
+      ],
+      "frases": [
+        "n201-frase-1",
+        "n201-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-01-okagede-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Graças a você, consegui.",
+          "blocos": [
+            "あなた",
+            "の",
+            "おかげ",
+            "で",
+            "できました"
+          ],
+          "extras": [
+            "せい",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-01-okagede-1-l1",
+          "nivel": "N2",
+          "texto": "ともだちの おかげで、むずかしい しけんに ごうかくできました。",
+          "furigana": "ともだちの おかげで、むずかしい しけんに ごうかくできました。",
+          "perguntas": [
+            {
+              "pergunta": "Graças a quem passou na prova?",
+              "resposta": "aos amigos",
+              "opcoes": [
+                "aos amigos",
+                "ao professor"
+              ]
+            },
+            {
+              "pergunta": "Como foi a prova?",
+              "resposta": "difícil",
+              "opcoes": [
+                "difícil",
+                "fácil"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-01-okagede-2",
+      "titulo": "Reclamar",
+      "vocab": [
+        "n201-sei",
+        "n201-shippai",
+        "n201-okureru",
+        "n201-kowareru"
+      ],
+      "frases": [
+        "n201-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-01-okagede-3",
+      "titulo": "Resultados",
+      "vocab": [
+        "n201-kekka",
+        "n201-umakuiku",
+        "n201-dame",
+        "n201-fueru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n201-okage",
+      "kana": "おかげ",
+      "romaji": "okage",
+      "pt": "graças a",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "n201-goukaku",
+      "kana": "ごうかく",
+      "romaji": "goukaku",
+      "pt": "aprovação",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "n201-tasukaru",
+      "kana": "たすかる",
+      "romaji": "tasukaru",
+      "pt": "ser ajudado",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n201-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "n201-sei",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "culpa de",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "n201-shippai",
+      "kana": "しっぱい",
+      "romaji": "shippai",
+      "pt": "fracasso",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "💥"
+    },
+    {
+      "id": "n201-okureru",
+      "kana": "おくれる",
+      "romaji": "okureru",
+      "pt": "atrasar",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "id": "n201-kowareru",
+      "kana": "こわれる",
+      "romaji": "kowareru",
+      "pt": "quebrar",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "n201-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n201-umakuiku",
+      "kana": "うまくいく",
+      "romaji": "umakuiku",
+      "pt": "dar certo",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n201-dame",
+      "kana": "だめ",
+      "romaji": "dame",
+      "pt": "não presta",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n201-fueru",
+      "kana": "ふえる",
+      "romaji": "fueru",
+      "pt": "aumentar",
+      "nivel": "N2",
+      "tags": [
+        "n2-01-okagede"
+      ],
+      "emoji": "📊"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n201-frase-1",
+      "template": "薬の{0}、はやく よくなりました。",
+      "furigana": "薬（くすり）の{0}、はやく よくなりました。",
+      "resposta": "おかげで",
+      "opcoes": [
+        "おかげで",
+        "ために",
+        "せいで"
+      ],
+      "leituras": {},
+      "pt": "Graças ao remédio, melhorei rápido.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n201-frase-2",
+      "template": "台風の{0}、電車が とまった。",
+      "furigana": "台風（たいふう）の{0}、電車（でんしゃ）が とまった。",
+      "resposta": "せいで",
+      "opcoes": [
+        "せいで",
+        "おかげで",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Por causa do tufão, o trem parou.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n201-frase-3",
+      "template": "家族の{0}で、がんばれます。",
+      "furigana": "家族（かぞく）の{0}で、がんばれます。",
+      "resposta": "おかげ",
+      "opcoes": [
+        "せい",
+        "おかげ",
+        "ため"
+      ],
+      "leituras": {},
+      "pt": "Graças à família, consigo me esforçar.",
+      "nivel": "N2",
+      "usa": [
+        "n201-okage"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
+  "gramatica": {
+    "titulo": "Graças a / por culpa de… (おかげで / せいで)",
+    "explicacao_pt": "〜おかげで dá o motivo de um resultado BOM: 先生（せんせい）のおかげで合格（ごうかく）した (\"passei graças ao professor\"). Para resultado RUIM, 〜せいで: 雨（あめ）のせいで中止（ちゅうし）になった.",
+    "exemplos": [
+      "n201-frase-1",
+      "n201-frase-2",
+      "n201-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

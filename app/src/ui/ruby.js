@@ -55,6 +55,12 @@ const EH_KANA = (ch) => /[ぁ-ゖァ-ヺーヽヾゝゞ]/.test(ch);
 
 // Converte uma sequência de hiragana/katakana em romaji (Hepburn simples).
 // Trata yoon (きょ), sokuon (っ) e vogal longa (ー). Não-kana passa inalterado.
+// Partículas gramaticais: は→wa, へ→e, を→o quando fecham um token (seguidas de
+// espaço, pontuação ou fim) e não são o 1º caractere. Evita falsos positivos
+// como はな (ha), へや (he), mantendo これは→kore wa, がっこうへ→gakkou e.
+const PARTICULA = { は: 'wa', へ: 'e', を: 'o' };
+const FIM_TOKEN = /[\s、。，．・！？「」『』（）〜…_＿]/;
+
 export function kanaToRomaji(texto) {
   const chars = [...String(texto)].map((ch) => (ch === 'ー' ? 'ー' : paraHiragana(ch)));
   let out = '';
@@ -63,6 +69,10 @@ export function kanaToRomaji(texto) {
     const ch = chars[i];
     if (ch === 'っ') { sokuon = true; continue; }
     if (ch === 'ー') { const v = (out.match(/[aeiou]$/) || [''])[0]; out += v; continue; }
+    if (PARTICULA[ch] && i > 0) {
+      const prox = chars[i + 1];
+      if (prox === undefined || FIM_TOKEN.test(prox)) { out += PARTICULA[ch]; continue; }
+    }
     let r = KANA_BASE[ch];
     if (r === undefined) { out += ch; continue; }
     const prox = chars[i + 1];

@@ -274,12 +274,13 @@ export function mountSession(container, { stopId }, deps) {
       const jp = /[぀-ヿ一-鿿]/.test(txt);
       // Kanji: a leitura aparece só ao passar o mouse.
       const it = byId(id);
-      const rotulo = lado === 'esq' && /[一-鿿]/.test(txt) && it && it.kana ? leituraHint(txt, { kana: it.kana }) : escapeHtml(txt);
+      const comDica = d.dica !== false && lado === 'esq' && /[一-鿿]/.test(txt) && it && it.kana;
+      const rotulo = comDica ? leituraHint(txt, { kana: it.kana }) : escapeHtml(txt);
       return `<button class="par-item${jp ? ' par-jp' : ''}" data-id="${id}" data-lado="${lado}">${rotulo}</button>`;
     };
     container.innerHTML = `
       ${cabecalho()}
-      <div class="enunciado"><div class="pergunta">Ligue os pares</div></div>
+      <div class="enunciado"><div class="pergunta">${escapeHtml(d.enunciado || 'Ligue os pares')}</div></div>
       <div class="pares">${d.esquerda.map((id, i) => botao(id, 'esq') + botao(d.direita[i], 'dir')).join('')}</div>`;
     const erros = {};
     let sel = null;
@@ -349,11 +350,19 @@ export function mountSession(container, { stopId }, deps) {
   }
 
   // Frase com lacuna: ao passar o mouse, a leitura (se houver kanji) e o romaji da frase inteira.
-  function dicaFrase(d) {
-    const texto = renderPrompt(d.template);
+  // Dica da frase (hover): kana + romaji. Aceita um valor preenchido (depois de
+  // responder) e CONTINUA mostrando a leitura. O romaji é montado em pedaços
+  // (antes / lacuna / depois) para a partícula は antes da lacuna virar "wa".
+  function dicaFrase(d, valor) {
+    const texto = renderPrompt(d.template, valor);
     if (!d.furigana) return leituraHint(texto, {});
-    const kanaFrase = renderPrompt(d.furigana).replace(/([一-鿿々]+)（([^）]*)）/g, '$2');
-    return leituraHint(texto, { kana: `${kanaFrase} · ${kanaToRomaji(kanaFrase)}` });
+    const semFuri = (s) => String(s || '').replace(/([一-鿿々]+)（([^）]*)）/g, '$2');
+    const valKana = valor != null ? ((d.leituras && d.leituras[valor]) || valor) : '';
+    const kanaFrase = semFuri(renderPrompt(d.furigana, valKana || '____'));
+    const [antes, depois] = d.furigana.split('{0}');
+    const romaji = [kanaToRomaji(semFuri(antes)), valKana ? kanaToRomaji(valKana) : '…', kanaToRomaji(semFuri(depois))]
+      .join(' ').replace(/\s+/g, ' ').trim();
+    return leituraHint(texto, { kana: `${kanaFrase} · ${romaji}` });
   }
 
   function promptHtmlDe(d) {
@@ -434,7 +443,7 @@ export function mountSession(container, { stopId }, deps) {
         verificar.disabled = false;
         if (d.kind === 'fill') {
           const fr = container.querySelector('#frase');
-          if (fr) fr.textContent = renderPrompt(d.template, b.dataset.valor);
+          if (fr) fr.innerHTML = dicaFrase(d, b.dataset.valor);
         }
       });
       grade.appendChild(b);
@@ -457,7 +466,7 @@ export function mountSession(container, { stopId }, deps) {
       }
       if (d.kind === 'fill') {
         const fr = container.querySelector('#frase');
-        if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
+        if (fr) fr.innerHTML = dicaFrase(d, d.resposta);
       }
       mostrarFeedback(correct, d);
     });
