@@ -1,6 +1,6 @@
-// Teste de nivelamento (Premium): questionário curto que estima a posição do
-// aluno e marca unidades como concluídas (+ semeia SRS), liberando o avanço.
-import { ehPremium } from '../engine/premium.js';
+// Teste de nivelamento (livre): questionário curto que estima a posição do
+// aluno e marca TODAS as unidades anteriores ao ponto estimado como concluídas
+// (+ semeia SRS), para quem já sabe não refazer as lições simples.
 import { montarNivelamento, estimarPosicao } from '../engine/nivelamento.js';
 import { marcarConcluidas, semearCards } from '../progress.js';
 import { escapeHtml } from '../ui/ruby.js';
@@ -9,7 +9,6 @@ const NIVEIS = ['N4', 'N3', 'N2', 'N1'];
 
 export function mountNivelamento(container, _p, deps) {
   const { ctx } = deps;
-  if (!ehPremium(ctx.premium)) { deps.go('/premium'); return; }
 
   container.innerHTML = `
     <header class="topo"><a class="voltar" href="#/">‹ Mapa</a><h1>Teste de nivelamento</h1></header>
