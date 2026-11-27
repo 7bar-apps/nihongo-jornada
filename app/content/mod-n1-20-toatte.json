@@ -1,0 +1,286 @@
+{
+  "id": "n1-20-toatte",
+  "licoes": [
+    {
+      "id": "n1-20-toatte-1",
+      "titulo": "Por ser",
+      "vocab": [
+        "n120-toatte",
+        "n120-renkyuu",
+        "n120-ninki",
+        "n120-yuumei"
+      ],
+      "frases": [
+        "n120-frase-1",
+        "n120-frase-2",
+        "n120-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-20-toatte-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Por ser feriado, está lotado.",
+          "blocos": [
+            "きゅうじつ",
+            "とあって",
+            "こんでいる"
+          ],
+          "extras": [
+            "ので",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-20-toatte-1-l1",
+          "nivel": "N1",
+          "texto": "ゆうめいな かしゅの コンサート とあって、かいじょうは まんいんだった。",
+          "furigana": "ゆうめいな かしゅの コンサート とあって、かいじょうは まんいんだった。",
+          "perguntas": [
+            {
+              "pergunta": "Por que o local estava cheio?",
+              "resposta": "por ser show de cantor famoso",
+              "opcoes": [
+                "por ser show de cantor famoso",
+                "por ser de graça"
+              ]
+            },
+            {
+              "pergunta": "Como estava o local?",
+              "resposta": "lotado",
+              "opcoes": [
+                "lotado",
+                "vazio"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-20-toatte-2",
+      "titulo": "Eventos",
+      "vocab": [
+        "n120-matsuri",
+        "n120-shiai",
+        "n120-hatsubai",
+        "n120-kikan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-20-toatte-3",
+      "titulo": "Multidão",
+      "vocab": [
+        "n120-manin",
+        "n120-gyouretsu",
+        "n120-komu",
+        "n120-nigiwau"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n120-toatte",
+      "kana": "とあって",
+      "romaji": "toatte",
+      "pt": "por ser / dado que",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🎌"
+    },
+    {
+      "id": "n120-renkyuu",
+      "kana": "れんきゅう",
+      "romaji": "renkyuu",
+      "pt": "feriadão",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "n120-ninki",
+      "kana": "にんき",
+      "romaji": "ninki",
+      "pt": "popularidade",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "n120-yuumei",
+      "kana": "ゆうめい",
+      "romaji": "yuumei",
+      "pt": "famoso",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n120-matsuri",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🎏"
+    },
+    {
+      "id": "n120-shiai",
+      "kana": "しあい",
+      "romaji": "shiai",
+      "pt": "partida",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "⚽"
+    },
+    {
+      "id": "n120-hatsubai",
+      "kana": "はつばい",
+      "romaji": "hatsubai",
+      "pt": "lançamento",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🆕"
+    },
+    {
+      "id": "n120-kikan",
+      "kana": "きかん",
+      "romaji": "kikan",
+      "pt": "período",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "n120-manin",
+      "kana": "まんいん",
+      "romaji": "manin",
+      "pt": "lotado",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "n120-gyouretsu",
+      "kana": "ぎょうれつ",
+      "romaji": "gyouretsu",
+      "pt": "fila",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "n120-komu",
+      "kana": "こむ",
+      "romaji": "komu",
+      "pt": "lotar",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🔴"
+    },
+    {
+      "id": "n120-nigiwau",
+      "kana": "にぎわう",
+      "romaji": "nigiwau",
+      "pt": "animar-se",
+      "nivel": "N1",
+      "tags": [
+        "n1-20-toatte"
+      ],
+      "emoji": "🎉"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n120-frase-1",
+      "template": "はつゆき{0}、こどもたちは おおよろこびだった。",
+      "furigana": "はつゆき{0}、こどもたちは おおよろこびだった。",
+      "resposta": "とあって",
+      "opcoes": [
+        "とあって",
+        "のため",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Por ser a primeira neve, as crianças ficaram muito felizes.",
+      "nivel": "N1",
+      "usa": [
+        "n120-toatte"
+      ]
+    },
+    {
+      "id": "n120-frase-2",
+      "template": "ゆうめいてん{0}、あさから ぎょうれつが できた。",
+      "furigana": "ゆうめいてん{0}、あさから ぎょうれつが できた。",
+      "resposta": "とあって",
+      "opcoes": [
+        "という",
+        "とあって",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Por ser uma loja famosa, formou-se fila desde cedo.",
+      "nivel": "N1",
+      "usa": [
+        "n120-toatte"
+      ]
+    },
+    {
+      "id": "n120-frase-3",
+      "template": "さいごの しあい{0}、せんしゅたちは ひっしだった。",
+      "furigana": "さいごの しあい{0}、せんしゅたちは ひっしだった。",
+      "resposta": "とあって",
+      "opcoes": [
+        "とあって",
+        "について",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Por ser a última partida, os jogadores se esforçaram ao máximo.",
+      "nivel": "N1",
+      "usa": [
+        "n120-toatte"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, ocasiões especiais enchem as ruas.",
+  "gramatica": {
+    "titulo": "Por ser / dado que… (とあって)",
+    "explicacao_pt": "〜とあって dá uma razão especial com consequência natural: 連休（れんきゅう）とあって、どこも人（ひと）でいっぱいだ (\"por ser feriadão, está tudo lotado de gente\").",
+    "exemplos": [
+      "n120-frase-1",
+      "n120-frase-2",
+      "n120-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

@@ -1,0 +1,36 @@
+id: n1-20-toatte
+titulo: Por ser / dado que (とあって)
+tema: とあって — razão especial
+cenario: kyoto
+prefixo: n120
+nivel: N1
+gramatica: Por ser / dado que… (とあって) | 〜とあって dá uma razão especial com consequência natural: 連休（れんきゅう）とあって、どこも人（ひと）でいっぱいだ ("por ser feriadão, está tudo lotado de gente").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, ocasiões especiais enchem as ruas.
+
+## Por ser
+とあって|とあって|por ser / dado que|🎌
+れんきゅう|れんきゅう|feriadão|🏖️
+にんき|にんき|popularidade|⭐
+ゆうめい|ゆうめい|famoso|🌟
+montar: pt-jp | Por ser feriado, está lotado. | きゅうじつ/とあって/こんでいる | ので/でした
+leitura: ゆうめいな かしゅの コンサート とあって、かいじょうは まんいんだった。 | ゆうめいな かしゅの コンサート とあって、かいじょうは まんいんだった。
+q: Por que o local estava cheio? | por ser show de cantor famoso | por ser show de cantor famoso/por ser de graça
+q: Como estava o local? | lotado | lotado/vazio
+
+## Eventos
+まつり|まつり|festival|🎏
+しあい|しあい|partida|⚽
+はつばい|はつばい|lançamento|🆕
+きかん|きかん|período|📅
+
+## Multidão
+まんいん|まんいん|lotado|👥
+ぎょうれつ|ぎょうれつ|fila|🚶
+こむ|こむ|lotar|🔴
+にぎわう|にぎわう|animar-se|🎉
+
+## frases
+はつゆき{0}、こどもたちは おおよろこびだった。|とあって|Por ser a primeira neve, as crianças ficaram muito felizes.|について,のため
+ゆうめいてん{0}、あさから ぎょうれつが できた。|とあって|Por ser uma loja famosa, formou-se fila desde cedo.|によって,という
+さいごの しあい{0}、せんしゅたちは ひっしだった。|とあって|Por ser a última partida, os jogadores se esforçaram ao máximo.|について,のため

@@ -1,0 +1,287 @@
+{
+  "id": "n2-19-tsutsuaru",
+  "licoes": [
+    {
+      "id": "n2-19-tsutsuaru-1",
+      "titulo": "Em andamento",
+      "vocab": [
+        "n219-tsutsuaru",
+        "n219-dandan",
+        "n219-henka",
+        "n219-susumu"
+      ],
+      "frases": [
+        "n219-frase-1",
+        "n219-frase-2",
+        "n219-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-19-tsutsuaru-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "A situação está melhorando.",
+          "blocos": [
+            "じょうきょう",
+            "は",
+            "よくなり",
+            "つつある"
+          ],
+          "extras": [
+            "でした",
+            "です"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-19-tsutsuaru-1-l1",
+          "nivel": "N2",
+          "texto": "ちきゅうの きおんは、すこしずつ あがりつつ あります。",
+          "furigana": "ちきゅうの きおんは、すこしずつ あがりつつ あります。",
+          "perguntas": [
+            {
+              "pergunta": "O que está acontecendo com a temperatura?",
+              "resposta": "subindo aos poucos",
+              "opcoes": [
+                "subindo aos poucos",
+                "caindo rápido"
+              ]
+            },
+            {
+              "pergunta": "É uma mudança gradual?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-19-tsutsuaru-2",
+      "titulo": "Mudança",
+      "vocab": [
+        "n219-fueru",
+        "n219-heru",
+        "n219-kawaru",
+        "n219-nakunaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-19-tsutsuaru-3",
+      "titulo": "Sociedade",
+      "vocab": [
+        "n219-gijutsu",
+        "n219-shizen",
+        "n219-jinkou",
+        "n219-sekai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n219-tsutsuaru",
+      "kana": "つつある",
+      "romaji": "tsutsuaru",
+      "pt": "estar gradualmente",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n219-dandan",
+      "kana": "だんだん",
+      "romaji": "dandan",
+      "pt": "aos poucos",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "🔼"
+    },
+    {
+      "id": "n219-henka",
+      "kana": "へんか",
+      "romaji": "henka",
+      "pt": "mudança",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n219-susumu",
+      "kana": "すすむ",
+      "romaji": "susumu",
+      "pt": "avançar",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "⏩"
+    },
+    {
+      "id": "n219-fueru",
+      "kana": "ふえる",
+      "romaji": "fueru",
+      "pt": "aumentar",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "n219-heru",
+      "kana": "へる",
+      "romaji": "heru",
+      "pt": "diminuir",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "n219-kawaru",
+      "kana": "かわる",
+      "romaji": "kawaru",
+      "pt": "mudar",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "n219-nakunaru",
+      "kana": "なくなる",
+      "romaji": "nakunaru",
+      "pt": "desaparecer",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "💨"
+    },
+    {
+      "id": "n219-gijutsu",
+      "kana": "ぎじゅつ",
+      "romaji": "gijutsu",
+      "pt": "tecnologia",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "⚙️"
+    },
+    {
+      "id": "n219-shizen",
+      "kana": "しぜん",
+      "romaji": "shizen",
+      "pt": "natureza",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "n219-jinkou",
+      "kana": "じんこう",
+      "romaji": "jinkou",
+      "pt": "população",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "n219-sekai",
+      "kana": "せかい",
+      "romaji": "sekai",
+      "pt": "mundo",
+      "nivel": "N2",
+      "tags": [
+        "n2-19-tsutsuaru"
+      ],
+      "emoji": "🌍"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n219-frase-1",
+      "template": "むかしの ぶんかが、しだいに きえ{0}。",
+      "furigana": "むかしの ぶんかが、しだいに きえ{0}。",
+      "resposta": "つつある",
+      "opcoes": [
+        "そうだ",
+        "つつある",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "A cultura antiga está desaparecendo aos poucos.",
+      "nivel": "N2",
+      "usa": [
+        "n219-tsutsuaru"
+      ]
+    },
+    {
+      "id": "n219-frase-2",
+      "template": "あたらしい ぎじゅつが、せいかつを かえ{0}。",
+      "furigana": "あたらしい ぎじゅつが、せいかつを かえ{0}。",
+      "resposta": "つつある",
+      "opcoes": [
+        "ことだ",
+        "ばかりだ",
+        "つつある"
+      ],
+      "leituras": {},
+      "pt": "As novas tecnologias estão mudando a vida aos poucos.",
+      "nivel": "N2",
+      "usa": [
+        "n219-tsutsuaru"
+      ]
+    },
+    {
+      "id": "n219-frase-3",
+      "template": "もんだいは かいけつに むかい{0}。",
+      "furigana": "もんだいは かいけつに むかい{0}。",
+      "resposta": "つつある",
+      "opcoes": [
+        "そうだ",
+        "つつある",
+        "ところだ"
+      ],
+      "leituras": {},
+      "pt": "O problema está caminhando para a solução.",
+      "nivel": "N2",
+      "usa": [
+        "n219-tsutsuaru"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você percebe mudanças lentas no mundo à volta.",
+  "gramatica": {
+    "titulo": "Estar gradualmente… (つつある)",
+    "explicacao_pt": "〜つつある indica uma mudança em andamento, de modo formal: 景気（けいき）は回復（かいふく）しつつある (\"a economia está se recuperando aos poucos\").",
+    "exemplos": [
+      "n219-frase-1",
+      "n219-frase-2",
+      "n219-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

@@ -1,0 +1,36 @@
+id: n1-16-beku
+titulo: A fim de (べく)
+tema: べく — propósito
+cenario: kyoto
+prefixo: n116
+nivel: N1
+gramatica: A fim de / para… (べく) | 〜べく indica propósito, de modo formal e literário: 夢（ゆめ）をかなえるべく、毎日（まいにち）努力（どりょく）している ("a fim de realizar o sonho, me esforço todo dia").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, cada esforço tem um propósito.
+
+## Propósito
+べく|べく|a fim de|🎯
+もくてき|もくてき|objetivo|🎯
+ゆめ|ゆめ|sonho|⭐
+たっせい|たっせい|realização|🏆
+montar: pt-jp | Esforço-me a fim de vencer. | かつ/べく/どりょくする | ので/でした
+leitura: しけんに ごうかくすべく、まいにち べんきょうしている。 | しけんに ごうかくすべく、まいにち べんきょうしている。
+q: Por que estuda todo dia? | a fim de passar na prova | a fim de passar na prova/por diversão
+q: Com que frequência? | todo dia | todo dia/às vezes
+
+## Metas
+せいこう|せいこう|sucesso|🏅
+かいけつ|かいけつ|solução|🔑
+まもる|まもる|proteger|🛡️
+じつげん|じつげん|concretizar|✨
+
+## Esforço
+どりょく|どりょく|esforço|🔥
+くんれん|くんれん|treinamento|🏋️
+けいかく|けいかく|plano|📅
+しゅうちゅう|しゅうちゅう|concentração|🎯
+
+## frases
+しんじつを つたえる{0}、かれは こえを あげた。|べく|A fim de transmitir a verdade, ele ergueu a voz.|ので,から
+もくひょうを たっせいす{0}、けいかくを たてた。|べく|A fim de atingir a meta, fez um plano.|ので,から
+やくそくを まもる{0}、いそいで もどった。|べく|A fim de cumprir a promessa, voltou às pressas.|ので,から

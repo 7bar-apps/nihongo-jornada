@@ -1,0 +1,36 @@
+id: n2-17-bakaridenaku
+titulo: Não só... mas também (ばかりでなく)
+tema: ばかりでなく — ampliar
+cenario: costa
+prefixo: n217
+nivel: N2
+gramatica: Não só... mas também… (ばかりでなく) | 〜ばかりでなく amplia além do esperado: 英語（えいご）ばかりでなく、中国語（ちゅうごくご）も話（はな）せる ("fala não só inglês, mas também chinês").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, as qualidades somam-se umas às outras.
+
+## Não só
+ばかりでなく|ばかりでなく|não só... mas também|➕
+だけでなく|だけでなく|não apenas|➕
+さらに|さらに|além disso|⏫
+りょうほう|りょうほう|ambos|✌️
+montar: pt-jp | Não só canta, como dança. | うた/ばかりでなく/ダンスも/できる | だけ/でした
+leitura: かれは あたまが いい ばかりでなく、スポーツも とくいです。 | かれは あたまが いい ばかりでなく、スポーツも とくいです。
+q: Além de inteligente, no que ele é bom? | em esportes | em esportes/em música
+q: São duas qualidades? | sim | sim/não
+
+## Expansão
+のうりょく|のうりょく|habilidade|💪
+せいかく|せいかく|personalidade|🧩
+ちしき|ちしき|conhecimento|🧠
+けいけん|けいけん|experiência|🎒
+
+## Pessoas e coisas
+かぞく|かぞく|família|👨‍👩‍👧
+ともだち|ともだち|amigos|🤝
+しごと|しごと|trabalho|💼
+しゅみ|しゅみ|hobby|🎯
+
+## frases
+この みせは やすい{0}、サービスも いい。|ばかりでなく|Esta loja não só é barata, como tem bom atendimento.|ために,ので
+かのじょは にほんご{0}、かんこくごも はなせる。|ばかりでなく|Ela fala não só japonês, mas também coreano.|だけ,しか
+うんどうは からだ{0}、こころにも いい。|ばかりでなく|O exercício faz bem não só ao corpo, mas também à mente.|だけで,しか

@@ -1,0 +1,36 @@
+id: n2-16-nioite
+titulo: Em / no âmbito de (において)
+tema: において — local / situação
+cenario: costa
+prefixo: n216
+nivel: N2
+gramatica: Em / no âmbito de… (において) | 〜において marca o local ou a situação, de modo formal: 会議（かいぎ）において、重要（じゅうよう）な決定（けってい）がなされた ("na reunião, foi tomada uma decisão importante").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você fala de cada coisa no seu devido âmbito.
+
+## Âmbito
+おいて|おいて|em / no âmbito|🏛️
+ばしょ|ばしょ|lugar|📍
+ぶんや|ぶんや|área|📚
+しゃかい|しゃかい|sociedade|🏙️
+montar: pt-jp | Na reunião, decidimos. | かいぎ/において/きめました | あとで/でした
+leitura: スポーツの せかいに おいて、どりょくは とても たいせつです。 | スポーツの せかいに おいて、どりょくは とても たいせつです。
+q: Em que mundo o esforço é importante? | no esporte | no esporte/na música
+q: O que é importante? | o esforço | o esforço/a sorte
+
+## Campos
+けんきゅう|けんきゅう|pesquisa|🔬
+れきし|れきし|história|📜
+げいじゅつ|げいじゅつ|arte|🎨
+きょういく|きょういく|educação|🏫
+
+## Eventos
+たいかい|たいかい|competição|🏟️
+かいぎ|かいぎ|reunião|🗣️
+しけん|しけん|exame|📝
+しき|しき|cerimônia|🎀
+
+## frases
+この ぶんや{0}、かれは せかい一（いち）です。|において|Nesta área, ele é o número um do mundo.|について,のため
+げんだい しゃかい{0}、スマホは かかせない。|において|Na sociedade moderna, o celular é indispensável.|によって,という
+その じだい{0}、おんなの ひとの しごとは すくなかった。|において|Naquela época, havia poucos trabalhos para mulheres.|について,のため

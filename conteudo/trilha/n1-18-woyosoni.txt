@@ -1,0 +1,36 @@
+id: n1-18-woyosoni
+titulo: Ignorando (をよそに)
+tema: をよそに — indiferença
+cenario: kyoto
+prefixo: n118
+nivel: N1
+gramatica: Ignorando / sem se importar com… (をよそに) | 〜をよそに mostra indiferença a algo: 親（おや）の心配（しんぱい）をよそに、彼（かれ）は旅（たび）に出（で）た ("ignorando a preocupação dos pais, ele saiu em viagem").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, alguns seguem seu rumo apesar de tudo ao redor.
+
+## Ignorar
+よそに|よそに|ignorando|🙈
+むし|むし|ignorar|🚫
+しんぱい|しんぱい|preocupação|😟
+きにしない|きにしない|não ligar|😎
+montar: pt-jp | Ignorando os avisos, ele foi. | ちゅうい/をよそに/いった | ので/でした
+leitura: まわりの はんたいを よそに、かれは ゆめを おいかけた。 | まわりの はんたいを よそに、かれは ゆめを おいかけた。
+q: O que ele ignorou? | a oposição dos outros | a oposição dos outros/o conselho do pai
+q: O que ele perseguiu? | o sonho | o sonho/o dinheiro
+
+## Ao redor
+まわり|まわり|arredores|🔄
+たにん|たにん|os outros|🧑
+いけん|いけん|opinião|🧠
+うわさ|うわさ|boato|🗣️
+
+## Atitude
+きたい|きたい|expectativa|🌟
+はんたい|はんたい|oposição|👎
+ひはん|ひはん|crítica|🗯️
+じしん|じしん|autoconfiança|💪
+
+## frases
+おやの きたい{0}、むすこは おんがくの みちを えらんだ。|をよそに|Ignorando as expectativas dos pais, o filho escolheu a música.|について,のため
+しゅういの しんぱい{0}、かれは ひとりで たびに でた。|をよそに|Ignorando a preocupação de todos, ele viajou sozinho.|によって,という
+きけんを{0}、こどもたちは かわで あそんでいた。|よそに|Ignorando o perigo, as crianças brincavam no rio.|について,のため

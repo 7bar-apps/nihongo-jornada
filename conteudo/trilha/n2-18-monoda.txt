@@ -1,0 +1,36 @@
+id: n2-18-monoda
+titulo: É natural / costumava (ものだ)
+tema: ものだ — natureza / recordação
+cenario: costa
+prefixo: n218
+nivel: N2
+gramatica: É natural / costumava… (ものだ) | 〜ものだ expressa algo que é da natureza das coisas, ou uma recordação: 子（こ）どもはよく泣（な）くものだ ("é natural que crianças chorem"); 昔（むかし）はよく遊（あそ）んだものだ ("eu costumava brincar bastante").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você reflete sobre o que é natural e sobre o passado.
+
+## Natureza
+ものだ|ものだ|é natural / costumava|🌀
+むかし|むかし|antigamente|🕰️
+とうぜん|とうぜん|óbvio|✅
+だれでも|だれでも|qualquer um|🧑
+montar: pt-jp | O tempo passa rápido. | じかん/は/はやく/すぎる/ものだ | でした/です
+leitura: としを とると、むかしの ことを おもいだす ものです。 | としを とると、むかしの ことを おもいだす ものです。
+q: O que é natural ao envelhecer? | lembrar do passado | lembrar do passado/esquecer tudo
+q: A frase fala de uma verdade geral? | sim | sim/não
+
+## Recordação
+おもいで|おもいで|lembrança|📸
+こども|こども|criança|🧒
+あそぶ|あそぶ|brincar|🎲
+なつかしい|なつかしい|saudoso|🥹
+
+## Verdades
+しっぱい|しっぱい|erro|💥
+つかれる|つかれる|cansar|😩
+よろこぶ|よろこぶ|alegrar-se|😊
+かなしい|かなしい|triste|😢
+
+## frases
+わかい ときは、むちゃを する{0}。|ものだ|Quando se é jovem, é natural fazer loucuras.|ところだ,ことだ
+がくせいの ころは、よく てつやした{0}。|ものだ|Nos tempos de estudante, eu costumava virar a noite.|ところだ,そうだ
+じかんは あっというまに すぎる{0}。|ものだ|O tempo passa num piscar de olhos, é natural.|ことだ,ところだ
