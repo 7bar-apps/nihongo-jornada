@@ -1,0 +1,36 @@
+id: n1-04-wohajime
+titulo: A começar por (をはじめ)
+tema: をはじめ — exemplo principal
+cenario: kyoto
+prefixo: n104
+nivel: N1
+gramatica: A começar por… (をはじめ) | 〜をはじめ apresenta o exemplo principal de um grupo: 日本（にほん）をはじめ、アジアの国々（くにぐに）… ("a começar pelo Japão, os países da Ásia…").
+tofugu: https://jlptsensei.com/jlpt-n1-grammar-list/
+cena: Em Kyoto, você apresenta grupos pelo seu representante.
+
+## Representar
+はじめ|はじめ|a começar por|🥇
+だいひょう|だいひょう|representante|🎖️
+ふくむ|ふくむ|incluir|➕
+おもな|おもな|principal|⭐
+montar: pt-jp | A começar pelo chefe, todos vieram. | しゃちょう/を/はじめ/みんな/きました | ひとり/でした
+leitura: とうきょうを はじめ、おおくの まちで まつりが ひらかれます。 | とうきょうを はじめ、おおくの まちで まつりが ひらかれます。
+q: Onde há festivais? | em muitas cidades | em muitas cidades/só em Tóquio
+q: Qual é o exemplo principal? | Tóquio | Tóquio/Osaka
+
+## Grupos
+くにぐに|くにぐに|vários países|🌏
+かぞく|かぞく|família|👨‍👩‍👧
+しみん|しみん|cidadãos|🧑
+しょくいん|しょくいん|funcionários|👔
+
+## Eventos
+まつり|まつり|festival|🎏
+たいかい|たいかい|competição|🏟️
+しき|しき|cerimônia|🎀
+しゅうかい|しゅうかい|assembleia|📣
+
+## frases
+校長（こうちょう）せんせい{0}、せんせいたちが あいさつした。|をはじめ|A começar pelo diretor, os professores cumprimentaram.|について,のため
+この みせは すし{0}、いろいろな りょうりが あります。|をはじめ|Neste restaurante, a começar pelo sushi, há vários pratos.|によって,という
+りょうしん{0}、かぞく みんなが おうえんして くれた。|をはじめ|A começar pelos pais, toda a família me apoiou.|にとって,のため

@@ -1,0 +1,287 @@
+{
+  "id": "n1-09-tohaie",
+  "licoes": [
+    {
+      "id": "n1-09-tohaie-1",
+      "titulo": "Ressalva",
+      "vocab": [
+        "n109-tohaie",
+        "n109-shikashi",
+        "n109-jissai",
+        "n109-yahari"
+      ],
+      "frases": [
+        "n109-frase-1",
+        "n109-frase-2",
+        "n109-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-09-tohaie-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Ainda que barato, é bom.",
+          "blocos": [
+            "やすい",
+            "とはいえ",
+            "いい",
+            "です"
+          ],
+          "extras": [
+            "たかい",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-09-tohaie-1-l1",
+          "nivel": "N1",
+          "texto": "プロとはいえ、ミスを する ことも あります。",
+          "furigana": "プロとはいえ、ミスを する ことも あります。",
+          "perguntas": [
+            {
+              "pergunta": "Mesmo sendo profissional, o que pode acontecer?",
+              "resposta": "cometer erros",
+              "opcoes": [
+                "cometer erros",
+                "nunca errar"
+              ]
+            },
+            {
+              "pergunta": "A frase admite e contrapõe?",
+              "resposta": "sim",
+              "opcoes": [
+                "sim",
+                "não"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-09-tohaie-2",
+      "titulo": "Realidade",
+      "vocab": [
+        "n109-genjitsu",
+        "n109-risou",
+        "n109-muzukashii",
+        "n109-kantan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-09-tohaie-3",
+      "titulo": "Nuance",
+      "vocab": [
+        "n109-tashikani",
+        "n109-tadashi",
+        "n109-ichiou",
+        "n109-kekkyoku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n109-tohaie",
+      "kana": "とはいえ",
+      "romaji": "tohaie",
+      "pt": "ainda que se diga",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "n109-shikashi",
+      "kana": "しかし",
+      "romaji": "shikashi",
+      "pt": "porém",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "n109-jissai",
+      "kana": "じっさい",
+      "romaji": "jissai",
+      "pt": "na verdade",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "n109-yahari",
+      "kana": "やはり",
+      "romaji": "yahari",
+      "pt": "ainda assim",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "n109-genjitsu",
+      "kana": "げんじつ",
+      "romaji": "genjitsu",
+      "pt": "realidade",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": "n109-risou",
+      "kana": "りそう",
+      "romaji": "risou",
+      "pt": "ideal",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "n109-muzukashii",
+      "kana": "むずかしい",
+      "romaji": "muzukashii",
+      "pt": "difícil",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "n109-kantan",
+      "kana": "かんたん",
+      "romaji": "kantan",
+      "pt": "fácil",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n109-tashikani",
+      "kana": "たしかに",
+      "romaji": "tashikani",
+      "pt": "de fato",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "n109-tadashi",
+      "kana": "ただし",
+      "romaji": "tadashi",
+      "pt": "porém (condição)",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n109-ichiou",
+      "kana": "いちおう",
+      "romaji": "ichiou",
+      "pt": "em princípio",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "n109-kekkyoku",
+      "kana": "けっきょく",
+      "romaji": "kekkyoku",
+      "pt": "no fim",
+      "nivel": "N1",
+      "tags": [
+        "n1-09-tohaie"
+      ],
+      "emoji": "🏁"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n109-frase-1",
+      "template": "やすみ{0}、やる ことが たくさん ある。",
+      "furigana": "やすみ{0}、やる ことが たくさん ある。",
+      "resposta": "とはいえ",
+      "opcoes": [
+        "とはいえ",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Ainda que sejam férias, há muita coisa para fazer.",
+      "nivel": "N1",
+      "usa": [
+        "n109-tohaie"
+      ]
+    },
+    {
+      "id": "n109-frase-2",
+      "template": "べんりだ{0}、つかいすぎは よくない。",
+      "furigana": "べんりだ{0}、つかいすぎは よくない。",
+      "resposta": "とはいえ",
+      "opcoes": [
+        "とはいえ",
+        "ために",
+        "のに"
+      ],
+      "leituras": {},
+      "pt": "Ainda que seja prático, usar demais não é bom.",
+      "nivel": "N1",
+      "usa": [
+        "n109-tohaie"
+      ]
+    },
+    {
+      "id": "n109-frase-3",
+      "template": "おとな{0}、ときどき あまえたく なる。",
+      "furigana": "おとな{0}、ときどき あまえたく なる。",
+      "resposta": "とはいえ",
+      "opcoes": [
+        "とはいえ",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Ainda que seja adulto, às vezes dá vontade de ser mimado.",
+      "nivel": "N1",
+      "usa": [
+        "n109-tohaie"
+      ]
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você reconhece um fato, mas faz uma ressalva.",
+  "gramatica": {
+    "titulo": "Embora se diga / ainda que… (とはいえ)",
+    "explicacao_pt": "〜とはいえ admite algo mas contrapõe: 春（はる）とはいえ、まだ寒（さむ）い (\"ainda que seja primavera, ainda está frio\").",
+    "exemplos": [
+      "n109-frase-1",
+      "n109-frase-2",
+      "n109-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

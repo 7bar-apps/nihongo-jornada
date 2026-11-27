@@ -1,0 +1,289 @@
+{
+  "id": "n2-07-nitotte",
+  "licoes": [
+    {
+      "id": "n2-07-nitotte-1",
+      "titulo": "Perspectiva",
+      "vocab": [
+        "n207-nitotte",
+        "n207-taisetsu",
+        "n207-imi",
+        "n207-hitsuyou"
+      ],
+      "frases": [
+        "n207-frase-1",
+        "n207-frase-2",
+        "n207-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-07-nitotte-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Para mim, a família é tudo.",
+          "blocos": [
+            "わたし",
+            "にとって",
+            "かぞく",
+            "が",
+            "すべて",
+            "です"
+          ],
+          "extras": [
+            "から",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-07-nitotte-1-l1",
+          "nivel": "N2",
+          "texto": "がくせいに とって、じかんを まもる ことは とても たいせつです。",
+          "furigana": "がくせいに とって、じかんを まもる ことは とても たいせつです。",
+          "perguntas": [
+            {
+              "pergunta": "Para quem é importante?",
+              "resposta": "para os estudantes",
+              "opcoes": [
+                "para os estudantes",
+                "para os professores"
+              ]
+            },
+            {
+              "pergunta": "O que é importante?",
+              "resposta": "cumprir o horário",
+              "opcoes": [
+                "cumprir o horário",
+                "estudar muito"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-07-nitotte-2",
+      "titulo": "Valores",
+      "vocab": [
+        "n207-shiawase",
+        "n207-takaramono",
+        "n207-omoide",
+        "n207-kibou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-07-nitotte-3",
+      "titulo": "Pessoas",
+      "vocab": [
+        "n207-kazoku",
+        "n207-nakama",
+        "n207-kodomo",
+        "n207-shimin"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n207-nitotte",
+      "kana": "にとって",
+      "romaji": "nitotte",
+      "pt": "para (o ponto de vista)",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "👁️"
+    },
+    {
+      "id": "n207-taisetsu",
+      "kana": "たいせつ",
+      "romaji": "taisetsu",
+      "pt": "importante",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "n207-imi",
+      "kana": "いみ",
+      "romaji": "imi",
+      "pt": "significado",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "n207-hitsuyou",
+      "kana": "ひつよう",
+      "romaji": "hitsuyou",
+      "pt": "necessário",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "n207-shiawase",
+      "kana": "しあわせ",
+      "romaji": "shiawase",
+      "pt": "felicidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "n207-takaramono",
+      "kana": "たからもの",
+      "romaji": "takaramono",
+      "pt": "tesouro",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "n207-omoide",
+      "kana": "おもいで",
+      "romaji": "omoide",
+      "pt": "lembrança",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "n207-kibou",
+      "kana": "きぼう",
+      "romaji": "kibou",
+      "pt": "esperança",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "id": "n207-kazoku",
+      "kana": "かぞく",
+      "romaji": "kazoku",
+      "pt": "família",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "n207-nakama",
+      "kana": "なかま",
+      "romaji": "nakama",
+      "pt": "companheiros",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n207-kodomo",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "n207-shimin",
+      "kana": "しみん",
+      "romaji": "shimin",
+      "pt": "cidadão",
+      "nivel": "N2",
+      "tags": [
+        "n2-07-nitotte"
+      ],
+      "emoji": "🏙️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n207-frase-1",
+      "template": "わたし{0}、あなたは たいせつな ともだちです。",
+      "furigana": "わたし{0}、あなたは たいせつな ともだちです。",
+      "resposta": "にとって",
+      "opcoes": [
+        "にとって",
+        "のため",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Para mim, você é um amigo importante.",
+      "nivel": "N2",
+      "usa": [
+        "n207-nitotte"
+      ]
+    },
+    {
+      "id": "n207-frase-2",
+      "template": "この きずは かれ{0}、わすれられない おもいでだ。",
+      "furigana": "この きずは かれ{0}、わすれられない おもいでだ。",
+      "resposta": "にとって",
+      "opcoes": [
+        "という",
+        "にとって",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Para ele, esta cicatriz é uma lembrança inesquecível.",
+      "nivel": "N2",
+      "usa": [
+        "n207-nitotte"
+      ]
+    },
+    {
+      "id": "n207-frase-3",
+      "template": "外国人{0}、かんじは むずかしいです。",
+      "furigana": "外国人（がいこくじん）{0}、かんじは むずかしいです。",
+      "resposta": "にとって",
+      "opcoes": [
+        "にとって",
+        "について",
+        "のため"
+      ],
+      "leituras": {},
+      "pt": "Para estrangeiros, os kanji são difíceis.",
+      "nivel": "N2",
+      "usa": [
+        "n207-nitotte"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, cada um valoriza coisas diferentes.",
+  "gramatica": {
+    "titulo": "Para / do ponto de vista de… (にとって)",
+    "explicacao_pt": "〜にとって mostra de quem é a perspectiva: 子（こ）どもにとって遊（あそ）びは大切（たいせつ）だ (\"para as crianças, brincar é importante\").",
+    "exemplos": [
+      "n207-frase-1",
+      "n207-frase-2",
+      "n207-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

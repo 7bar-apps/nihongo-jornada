@@ -1,0 +1,284 @@
+{
+  "id": "n1-08-womegutte",
+  "licoes": [
+    {
+      "id": "n1-08-womegutte-1",
+      "titulo": "Debate",
+      "vocab": [
+        "n108-megutte",
+        "n108-giron",
+        "n108-iken",
+        "n108-tairitsu"
+      ],
+      "frases": [
+        "n108-frase-1",
+        "n108-frase-2"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-08-womegutte-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Discutiram sobre o dinheiro.",
+          "blocos": [
+            "おかね",
+            "を",
+            "めぐって",
+            "あらそった"
+          ],
+          "extras": [
+            "いっしょ",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-08-womegutte-1-l1",
+          "nivel": "N1",
+          "texto": "あたらしい ルールを めぐって、はげしい ぎろんが つづいた。",
+          "furigana": "あたらしい ルールを めぐって、はげしい ぎろんが つづいた。",
+          "perguntas": [
+            {
+              "pergunta": "Sobre o que foi a discussão?",
+              "resposta": "sobre a nova regra",
+              "opcoes": [
+                "sobre a nova regra",
+                "sobre o dinheiro"
+              ]
+            },
+            {
+              "pergunta": "Como foi o debate?",
+              "resposta": "acalorado",
+              "opcoes": [
+                "acalorado",
+                "calmo"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-08-womegutte-2",
+      "titulo": "Posições",
+      "vocab": [
+        "n108-sansei",
+        "n108-hantai",
+        "n108-nakama",
+        "n108-arasou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n1-08-womegutte-3",
+      "titulo": "Temas",
+      "vocab": [
+        "n108-mondai",
+        "n108-keikaku",
+        "n108-yosan",
+        "n108-kenri"
+      ],
+      "frases": [
+        "n108-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n108-megutte",
+      "kana": "めぐって",
+      "romaji": "megutte",
+      "pt": "em torno de",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "n108-giron",
+      "kana": "ぎろん",
+      "romaji": "giron",
+      "pt": "discussão",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "n108-iken",
+      "kana": "いけん",
+      "romaji": "iken",
+      "pt": "opinião",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "n108-tairitsu",
+      "kana": "たいりつ",
+      "romaji": "tairitsu",
+      "pt": "conflito",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "⚔️"
+    },
+    {
+      "id": "n108-sansei",
+      "kana": "さんせい",
+      "romaji": "sansei",
+      "pt": "a favor",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "n108-hantai",
+      "kana": "はんたい",
+      "romaji": "hantai",
+      "pt": "contra",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "👎"
+    },
+    {
+      "id": "n108-nakama",
+      "kana": "なかま",
+      "romaji": "nakama",
+      "pt": "aliado",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n108-arasou",
+      "kana": "あらそう",
+      "romaji": "arasou",
+      "pt": "disputar",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "⚔️"
+    },
+    {
+      "id": "n108-mondai",
+      "kana": "もんだい",
+      "romaji": "mondai",
+      "pt": "questão",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "n108-keikaku",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "projeto",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "n108-yosan",
+      "kana": "よさん",
+      "romaji": "yosan",
+      "pt": "orçamento",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "n108-kenri",
+      "kana": "けんり",
+      "romaji": "kenri",
+      "pt": "direito",
+      "nivel": "N1",
+      "tags": [
+        "n1-08-womegutte"
+      ],
+      "emoji": "📜"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n108-frase-1",
+      "template": "その じけん{0}、たくさんの うわさが ながれた。",
+      "furigana": "その じけん{0}、たくさんの うわさが ながれた。",
+      "resposta": "をめぐって",
+      "opcoes": [
+        "をめぐって",
+        "のため",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Em torno daquele incidente, correram muitos boatos.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n108-frase-2",
+      "template": "いさんを{0}、かぞくが あらそっている。",
+      "furigana": "いさんを{0}、かぞくが あらそっている。",
+      "resposta": "めぐって",
+      "opcoes": [
+        "めぐって",
+        "によって",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "A família disputa em torno da herança.",
+      "nivel": "N1",
+      "usa": [
+        "n108-megutte"
+      ]
+    },
+    {
+      "id": "n108-frase-3",
+      "template": "その けいかく{0}、しみんの いけんが わかれた。",
+      "furigana": "その けいかく{0}、しみんの いけんが わかれた。",
+      "resposta": "をめぐって",
+      "opcoes": [
+        "のため",
+        "をめぐって",
+        "について"
+      ],
+      "leituras": {},
+      "pt": "Em torno daquele projeto, a opinião dos cidadãos se dividiu.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você acompanha debates acalorados da cidade.",
+  "gramatica": {
+    "titulo": "Em torno de / a respeito de (disputa)… (をめぐって)",
+    "explicacao_pt": "〜をめぐって mostra um tema debatido: その問題（もんだい）をめぐって議論（ぎろん）した (\"discutimos em torno daquele problema\").",
+    "exemplos": [
+      "n108-frase-1",
+      "n108-frase-2",
+      "n108-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

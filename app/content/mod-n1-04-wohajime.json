@@ -1,0 +1,284 @@
+{
+  "id": "n1-04-wohajime",
+  "licoes": [
+    {
+      "id": "n1-04-wohajime-1",
+      "titulo": "Representar",
+      "vocab": [
+        "n104-hajime",
+        "n104-daihyou",
+        "n104-fukumu",
+        "n104-omona"
+      ],
+      "frases": [
+        "n104-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n1-04-wohajime-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "A começar pelo chefe, todos vieram.",
+          "blocos": [
+            "しゃちょう",
+            "を",
+            "はじめ",
+            "みんな",
+            "きました"
+          ],
+          "extras": [
+            "ひとり",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n1-04-wohajime-1-l1",
+          "nivel": "N1",
+          "texto": "とうきょうを はじめ、おおくの まちで まつりが ひらかれます。",
+          "furigana": "とうきょうを はじめ、おおくの まちで まつりが ひらかれます。",
+          "perguntas": [
+            {
+              "pergunta": "Onde há festivais?",
+              "resposta": "em muitas cidades",
+              "opcoes": [
+                "em muitas cidades",
+                "só em Tóquio"
+              ]
+            },
+            {
+              "pergunta": "Qual é o exemplo principal?",
+              "resposta": "Tóquio",
+              "opcoes": [
+                "Tóquio",
+                "Osaka"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1-04-wohajime-2",
+      "titulo": "Grupos",
+      "vocab": [
+        "n104-kuniguni",
+        "n104-kazoku",
+        "n104-shimin",
+        "n104-shokuin"
+      ],
+      "frases": [
+        "n104-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n1-04-wohajime-3",
+      "titulo": "Eventos",
+      "vocab": [
+        "n104-matsuri",
+        "n104-taikai",
+        "n104-shiki",
+        "n104-shuukai"
+      ],
+      "frases": [
+        "n104-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n104-hajime",
+      "kana": "はじめ",
+      "romaji": "hajime",
+      "pt": "a começar por",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🥇"
+    },
+    {
+      "id": "n104-daihyou",
+      "kana": "だいひょう",
+      "romaji": "daihyou",
+      "pt": "representante",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "n104-fukumu",
+      "kana": "ふくむ",
+      "romaji": "fukumu",
+      "pt": "incluir",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "n104-omona",
+      "kana": "おもな",
+      "romaji": "omona",
+      "pt": "principal",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "n104-kuniguni",
+      "kana": "くにぐに",
+      "romaji": "kuniguni",
+      "pt": "vários países",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🌏"
+    },
+    {
+      "id": "n104-kazoku",
+      "kana": "かぞく",
+      "romaji": "kazoku",
+      "pt": "família",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "n104-shimin",
+      "kana": "しみん",
+      "romaji": "shimin",
+      "pt": "cidadãos",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "n104-shokuin",
+      "kana": "しょくいん",
+      "romaji": "shokuin",
+      "pt": "funcionários",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "👔"
+    },
+    {
+      "id": "n104-matsuri",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🎏"
+    },
+    {
+      "id": "n104-taikai",
+      "kana": "たいかい",
+      "romaji": "taikai",
+      "pt": "competição",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🏟️"
+    },
+    {
+      "id": "n104-shiki",
+      "kana": "しき",
+      "romaji": "shiki",
+      "pt": "cerimônia",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "n104-shuukai",
+      "kana": "しゅうかい",
+      "romaji": "shuukai",
+      "pt": "assembleia",
+      "nivel": "N1",
+      "tags": [
+        "n1-04-wohajime"
+      ],
+      "emoji": "📣"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n104-frase-1",
+      "template": "校長せんせい{0}、せんせいたちが あいさつした。",
+      "furigana": "校長（こうちょう）せんせい{0}、せんせいたちが あいさつした。",
+      "resposta": "をはじめ",
+      "opcoes": [
+        "について",
+        "のため",
+        "をはじめ"
+      ],
+      "leituras": {},
+      "pt": "A começar pelo diretor, os professores cumprimentaram.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n104-frase-2",
+      "template": "この みせは すし{0}、いろいろな りょうりが あります。",
+      "furigana": "この みせは すし{0}、いろいろな りょうりが あります。",
+      "resposta": "をはじめ",
+      "opcoes": [
+        "という",
+        "をはじめ",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Neste restaurante, a começar pelo sushi, há vários pratos.",
+      "nivel": "N1",
+      "usa": []
+    },
+    {
+      "id": "n104-frase-3",
+      "template": "りょうしん{0}、かぞく みんなが おうえんして くれた。",
+      "furigana": "りょうしん{0}、かぞく みんなが おうえんして くれた。",
+      "resposta": "をはじめ",
+      "opcoes": [
+        "をはじめ",
+        "のため",
+        "にとって"
+      ],
+      "leituras": {},
+      "pt": "A começar pelos pais, toda a família me apoiou.",
+      "nivel": "N1",
+      "usa": []
+    }
+  ],
+  "nivel": "N1",
+  "cena": "Em Kyoto, você apresenta grupos pelo seu representante.",
+  "gramatica": {
+    "titulo": "A começar por… (をはじめ)",
+    "explicacao_pt": "〜をはじめ apresenta o exemplo principal de um grupo: 日本（にほん）をはじめ、アジアの国々（くにぐに）… (\"a começar pelo Japão, os países da Ásia…\").",
+    "exemplos": [
+      "n104-frase-1",
+      "n104-frase-2",
+      "n104-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n1-grammar-list/"
+  }
+}

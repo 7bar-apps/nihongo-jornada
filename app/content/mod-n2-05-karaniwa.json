@@ -1,0 +1,286 @@
+{
+  "id": "n2-05-karaniwa",
+  "licoes": [
+    {
+      "id": "n2-05-karaniwa-1",
+      "titulo": "Compromisso",
+      "vocab": [
+        "n205-karaniwa",
+        "n205-yakusoku",
+        "n205-saigo",
+        "n205-kanarazu"
+      ],
+      "frases": [
+        "n205-frase-1",
+        "n205-frase-2",
+        "n205-frase-3"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-05-karaniwa-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Já que prometi, eu cumpro.",
+          "blocos": [
+            "やくそくした",
+            "からには",
+            "まもります"
+          ],
+          "extras": [
+            "やめる",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-05-karaniwa-1-l1",
+          "nivel": "N2",
+          "texto": "にほんに きた からには、にほんごを ぜったい おぼえたいです。",
+          "furigana": "にほんに きた からには、にほんごを ぜったい おぼえたいです。",
+          "perguntas": [
+            {
+              "pergunta": "Já que veio ao Japão, o que quer fazer?",
+              "resposta": "aprender japonês",
+              "opcoes": [
+                "aprender japonês",
+                "voltar logo"
+              ]
+            },
+            {
+              "pergunta": "Com que intensidade?",
+              "resposta": "com certeza",
+              "opcoes": [
+                "com certeza",
+                "talvez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-05-karaniwa-2",
+      "titulo": "Determinação",
+      "vocab": [
+        "n205-kesshin",
+        "n205-sekinin",
+        "n205-ganbaru",
+        "n205-yaritogeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n2-05-karaniwa-3",
+      "titulo": "Metas",
+      "vocab": [
+        "n205-mokuhyou",
+        "n205-yume",
+        "n205-kitai",
+        "n205-hokori"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n205-karaniwa",
+      "kana": "からには",
+      "romaji": "karaniwa",
+      "pt": "já que",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n205-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "n205-saigo",
+      "kana": "さいご",
+      "romaji": "saigo",
+      "pt": "até o fim",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "n205-kanarazu",
+      "kana": "かならず",
+      "romaji": "kanarazu",
+      "pt": "sem falta",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "n205-kesshin",
+      "kana": "けっしん",
+      "romaji": "kesshin",
+      "pt": "determinação",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "n205-sekinin",
+      "kana": "せきにん",
+      "romaji": "sekinin",
+      "pt": "responsabilidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "n205-ganbaru",
+      "kana": "がんばる",
+      "romaji": "ganbaru",
+      "pt": "esforçar-se",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "n205-yaritogeru",
+      "kana": "やりとげる",
+      "romaji": "yaritogeru",
+      "pt": "levar até o fim",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "n205-mokuhyou",
+      "kana": "もくひょう",
+      "romaji": "mokuhyou",
+      "pt": "meta",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "n205-yume",
+      "kana": "ゆめ",
+      "romaji": "yume",
+      "pt": "sonho",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "n205-kitai",
+      "kana": "きたい",
+      "romaji": "kitai",
+      "pt": "expectativa",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "n205-hokori",
+      "kana": "ほこり",
+      "romaji": "hokori",
+      "pt": "orgulho",
+      "nivel": "N2",
+      "tags": [
+        "n2-05-karaniwa"
+      ],
+      "emoji": "🏅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n205-frase-1",
+      "template": "ひきうけた{0}、さいごまで せきにんを もちます。",
+      "furigana": "ひきうけた{0}、さいごまで せきにんを もちます。",
+      "resposta": "からには",
+      "opcoes": [
+        "ので",
+        "のに",
+        "からには"
+      ],
+      "leituras": {},
+      "pt": "Já que aceitei, assumo a responsabilidade até o fim.",
+      "nivel": "N2",
+      "usa": [
+        "n205-karaniwa"
+      ]
+    },
+    {
+      "id": "n205-frase-2",
+      "template": "しあいに でる{0}、かつために がんばる。",
+      "furigana": "しあいに でる{0}、かつために がんばる。",
+      "resposta": "からには",
+      "opcoes": [
+        "けれど",
+        "からには",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Já que vou entrar no jogo, me esforço para vencer.",
+      "nivel": "N2",
+      "usa": [
+        "n205-karaniwa"
+      ]
+    },
+    {
+      "id": "n205-frase-3",
+      "template": "やくそくした{0}、かならず まもるべきだ。",
+      "furigana": "やくそくした{0}、かならず まもるべきだ。",
+      "resposta": "からには",
+      "opcoes": [
+        "からには",
+        "から",
+        "ので"
+      ],
+      "leituras": {},
+      "pt": "Já que prometeu, deve cumprir sem falta.",
+      "nivel": "N2",
+      "usa": [
+        "n205-karaniwa"
+      ]
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, você se compromete com o que decidiu.",
+  "gramatica": {
+    "titulo": "Já que / uma vez que… (からには)",
+    "explicacao_pt": "〜からには assume um compromisso firme: やるからには最後（さいご）までやる (\"já que vou fazer, faço até o fim\").",
+    "exemplos": [
+      "n205-frase-1",
+      "n205-frase-2",
+      "n205-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

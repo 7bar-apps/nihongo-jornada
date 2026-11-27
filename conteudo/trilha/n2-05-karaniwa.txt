@@ -1,0 +1,36 @@
+id: n2-05-karaniwa
+titulo: Já que (からには)
+tema: からには — compromisso
+cenario: costa
+prefixo: n205
+nivel: N2
+gramatica: Já que / uma vez que… (からには) | 〜からには assume um compromisso firme: やるからには最後（さいご）までやる ("já que vou fazer, faço até o fim").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você se compromete com o que decidiu.
+
+## Compromisso
+からには|からには|já que|🤝
+やくそく|やくそく|promessa|📝
+さいご|さいご|até o fim|🏁
+かならず|かならず|sem falta|💯
+montar: pt-jp | Já que prometi, eu cumpro. | やくそくした/からには/まもります | やめる/でした
+leitura: にほんに きた からには、にほんごを ぜったい おぼえたいです。 | にほんに きた からには、にほんごを ぜったい おぼえたいです。
+q: Já que veio ao Japão, o que quer fazer? | aprender japonês | aprender japonês/voltar logo
+q: Com que intensidade? | com certeza | com certeza/talvez
+
+## Determinação
+けっしん|けっしん|determinação|💪
+せきにん|せきにん|responsabilidade|🎖️
+がんばる|がんばる|esforçar-se|🔥
+やりとげる|やりとげる|levar até o fim|🏆
+
+## Metas
+もくひょう|もくひょう|meta|🎯
+ゆめ|ゆめ|sonho|⭐
+きたい|きたい|expectativa|🌟
+ほこり|ほこり|orgulho|🏅
+
+## frases
+ひきうけた{0}、さいごまで せきにんを もちます。|からには|Já que aceitei, assumo a responsabilidade até o fim.|のに,ので
+しあいに でる{0}、かつために がんばる。|からには|Já que vou entrar no jogo, me esforço para vencer.|ために,けれど
+やくそくした{0}、かならず まもるべきだ。|からには|Já que prometeu, deve cumprir sem falta.|ので,から

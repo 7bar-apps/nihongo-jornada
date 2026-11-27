@@ -1,0 +1,283 @@
+{
+  "id": "n2-06-wakeniha",
+  "licoes": [
+    {
+      "id": "n2-06-wakeniha-1",
+      "titulo": "Não pode",
+      "vocab": [
+        "n206-dame",
+        "n206-muri",
+        "n206-yasumu",
+        "n206-nigeru"
+      ],
+      "frases": [
+        "n206-frase-1"
+      ],
+      "kanji": [],
+      "montar": [
+        {
+          "id": "n2-06-wakeniha-1-m1",
+          "direcao": "pt-jp",
+          "prompt": "Não dá para desistir agora.",
+          "blocos": [
+            "いま",
+            "あきらめる",
+            "わけには",
+            "いかない"
+          ],
+          "extras": [
+            "できる",
+            "でした"
+          ]
+        }
+      ],
+      "leitura": [
+        {
+          "id": "n2-06-wakeniha-1-l1",
+          "nivel": "N2",
+          "texto": "たいせつな かいぎだから、おくれる わけには いきません。",
+          "furigana": "たいせつな かいぎだから、おくれる わけには いきません。",
+          "perguntas": [
+            {
+              "pergunta": "Por que não pode se atrasar?",
+              "resposta": "é uma reunião importante",
+              "opcoes": [
+                "é uma reunião importante",
+                "não tem motivo"
+              ]
+            },
+            {
+              "pergunta": "O que não dá para fazer?",
+              "resposta": "atrasar",
+              "opcoes": [
+                "atrasar",
+                "sair cedo"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2-06-wakeniha-2",
+      "titulo": "Deveres",
+      "vocab": [
+        "n206-yakusoku",
+        "n206-sekinin",
+        "n206-shigoto",
+        "n206-kimari"
+      ],
+      "frases": [
+        "n206-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n2-06-wakeniha-3",
+      "titulo": "Firmeza",
+      "vocab": [
+        "n206-gaman",
+        "n206-tsuzukeru",
+        "n206-mamoru",
+        "n206-nogasu"
+      ],
+      "frases": [
+        "n206-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "n206-dame",
+      "kana": "だめ",
+      "romaji": "dame",
+      "pt": "não pode",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "n206-muri",
+      "kana": "むり",
+      "romaji": "muri",
+      "pt": "impossível",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "⛔"
+    },
+    {
+      "id": "n206-yasumu",
+      "kana": "やすむ",
+      "romaji": "yasumu",
+      "pt": "descansar / faltar",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "n206-nigeru",
+      "kana": "にげる",
+      "romaji": "nigeru",
+      "pt": "fugir",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "n206-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "promessa",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "n206-sekinin",
+      "kana": "せきにん",
+      "romaji": "sekinin",
+      "pt": "responsabilidade",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "n206-shigoto",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "n206-kimari",
+      "kana": "きまり",
+      "romaji": "kimari",
+      "pt": "regra",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "n206-gaman",
+      "kana": "がまん",
+      "romaji": "gaman",
+      "pt": "aguentar",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "n206-tsuzukeru",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "n206-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "cumprir",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "n206-nogasu",
+      "kana": "のがす",
+      "romaji": "nogasu",
+      "pt": "perder (a chance)",
+      "nivel": "N2",
+      "tags": [
+        "n2-06-wakeniha"
+      ],
+      "emoji": "💨"
+    }
+  ],
+  "frases": [
+    {
+      "id": "n206-frase-1",
+      "template": "みんなが まっている。ここで やめる{0}。",
+      "furigana": "みんなが まっている。ここで やめる{0}。",
+      "resposta": "わけにはいかない",
+      "opcoes": [
+        "ところだ",
+        "わけにはいかない",
+        "つもりだ"
+      ],
+      "leituras": {},
+      "pt": "Todos estão esperando. Não dá para desistir aqui.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n206-frase-2",
+      "template": "これは ひみつだから、話す{0}。",
+      "furigana": "これは ひみつだから、話（はな）す{0}。",
+      "resposta": "わけにはいかない",
+      "opcoes": [
+        "わけにはいかない",
+        "ことにする",
+        "ために"
+      ],
+      "leituras": {},
+      "pt": "Isto é segredo, então não posso contar.",
+      "nivel": "N2",
+      "usa": []
+    },
+    {
+      "id": "n206-frase-3",
+      "template": "たいせつな 約束だ。わすれる{0}。",
+      "furigana": "たいせつな 約束（やくそく）だ。わすれる{0}。",
+      "resposta": "わけにはいかない",
+      "opcoes": [
+        "わけにはいかない",
+        "ところだ",
+        "ことがある"
+      ],
+      "leituras": {},
+      "pt": "É uma promessa importante. Não dá para esquecer.",
+      "nivel": "N2",
+      "usa": []
+    }
+  ],
+  "nivel": "N2",
+  "cena": "Na costa, há coisas que você simplesmente não pode fazer.",
+  "gramatica": {
+    "titulo": "Não dá para / não posso… (わけにはいかない)",
+    "explicacao_pt": "〜わけにはいかない indica impossibilidade por dever ou circunstância: 明日（あした）は試験（しけん）だから、休（やす）むわけにはいかない (\"amanhã tem prova, então não dá para faltar\").",
+    "exemplos": [
+      "n206-frase-1",
+      "n206-frase-2",
+      "n206-frase-3"
+    ],
+    "link": "https://jlptsensei.com/jlpt-n2-grammar-list/"
+  }
+}

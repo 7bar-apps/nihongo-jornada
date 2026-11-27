@@ -1,0 +1,36 @@
+id: n2-09-sae
+titulo: Até mesmo (さえ)
+tema: さえ — exemplo extremo
+cenario: costa
+prefixo: n209
+nivel: N2
+gramatica: Até / mesmo… (さえ) | 〜さえ dá um exemplo extremo: 子（こ）どもさえ知（し）っている ("até uma criança sabe"). Com 〜さえ〜ば = "se ao menos": お金（かね）さえあれば ("se ao menos tivesse dinheiro").
+tofugu: https://jlptsensei.com/jlpt-n2-grammar-list/
+cena: Na costa, você destaca o essencial com exemplos fortes.
+
+## Até mesmo
+さえ|さえ|até mesmo|❗
+だけ|だけ|só|☝️
+ほど|ほど|a ponto de|📊
+きほん|きほん|básico|🔤
+montar: pt-jp | Até uma criança sabe isso. | こども/さえ/しって/います | おとな/でした
+leitura: いそがしくて、ごはんを たべる じかんさえ ありません。 | いそがしくて、ごはんを たべる じかんさえ ありません。
+q: O que a pessoa nem tem tempo de fazer? | comer | comer/dormir
+q: Por quê? | está ocupada | está ocupada/está doente
+
+## Condição
+あれば|あれば|se tiver|🔑
+できる|できる|conseguir|💪
+たりる|たりる|ser suficiente|⚖️
+もし|もし|se|❓
+
+## Surpresa
+おどろく|おどろく|surpreender|😮
+しらない|しらない|não saber|🤷
+わすれる|わすれる|esquecer|🫥
+むずかしい|むずかしい|difícil|😣
+
+## frases
+その ことは せんもんか{0}わからない。|さえ|Nem os especialistas sabem disso.|だけ,ほど
+あなた{0}いれば、ほかに なにも いりません。|さえ|Se ao menos você estiver aqui, não preciso de mais nada.|だけ,ほど
+じかん{0}あれば、もっと うまく できたのに。|さえ|Se ao menos tivesse tempo, teria feito melhor.|だけ,まで
