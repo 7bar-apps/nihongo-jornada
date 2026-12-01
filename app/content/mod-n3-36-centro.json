@@ -1,0 +1,226 @@
+{
+  "id": "n3-36-centro",
+  "licoes": [
+    {
+      "id": "n3-36-centro-1",
+      "titulo": "Abrangência",
+      "vocab": [
+        "g36-chuushin",
+        "g36-hani",
+        "g36-kibo"
+      ],
+      "frases": [
+        "g36-frase-1",
+        "g36-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-36-centro-2",
+      "titulo": "Sentimento",
+      "vocab": [
+        "g36-kokoro",
+        "g36-aijou",
+        "g36-kanshin"
+      ],
+      "frases": [
+        "g36-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-36-centro-3",
+      "titulo": "Dispensa",
+      "vocab": [
+        "g36-joudan",
+        "g36-shouryaku",
+        "g36-yobun"
+      ],
+      "frases": [
+        "g36-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g36-chuushin",
+      "kana": "ちゅうしん",
+      "romaji": "chuushin",
+      "pt": "centro",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "g36-hani",
+      "kana": "はんい",
+      "romaji": "hani",
+      "pt": "âmbito / alcance",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "g36-kibo",
+      "kana": "きぼ",
+      "romaji": "kibo",
+      "pt": "escala",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "g36-kokoro",
+      "kana": "こころ",
+      "romaji": "kokoro",
+      "pt": "coração / sentimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "🫀"
+    },
+    {
+      "id": "g36-aijou",
+      "kana": "あいじょう",
+      "romaji": "aijou",
+      "pt": "afeto",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "💞"
+    },
+    {
+      "id": "g36-kanshin",
+      "kana": "かんしん",
+      "romaji": "kanshin",
+      "pt": "interesse / admiração",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "g36-joudan",
+      "kana": "じょうだん",
+      "romaji": "joudan",
+      "pt": "brincadeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "g36-shouryaku",
+      "kana": "しょうりゃく",
+      "romaji": "shouryaku",
+      "pt": "omissão",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "✂️"
+    },
+    {
+      "id": "g36-yobun",
+      "kana": "よぶん",
+      "romaji": "yobun",
+      "pt": "excesso",
+      "nivel": "N3",
+      "tags": [
+        "n3-36-centro"
+      ],
+      "emoji": "➕"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g36-frase-1",
+      "template": "わかものを{0}に、ブームが ひろがった。",
+      "furigana": "わかものを{0}に、ブームが ひろがった。",
+      "resposta": "ちゅうしん",
+      "opcoes": [
+        "にかけて",
+        "をこめて",
+        "ちゅうしん",
+        "ぬきで"
+      ],
+      "leituras": {},
+      "pt": "A moda se espalhou centrada nos jovens.",
+      "nivel": "N3",
+      "usa": [
+        "g36-chuushin"
+      ]
+    },
+    {
+      "id": "g36-frase-2",
+      "template": "あきから ふゆ{0}、きおんが さがる。",
+      "furigana": "あきから ふゆ{0}、きおんが さがる。",
+      "resposta": "にかけて",
+      "opcoes": [
+        "にかけて",
+        "ぬきで",
+        "をこめて",
+        "をちゅうしんに"
+      ],
+      "leituras": {},
+      "pt": "Do outono ao inverno, a temperatura cai.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g36-frase-3",
+      "template": "かんしゃの きもちを{0}、てがみを かいた。",
+      "furigana": "かんしゃの きもちを{0}、てがみを かいた。",
+      "resposta": "こめて",
+      "opcoes": [
+        "をちゅうしんに",
+        "にかけて",
+        "こめて",
+        "ぬきで"
+      ],
+      "leituras": {},
+      "pt": "Escrevi a carta pondo nela minha gratidão.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g36-frase-4",
+      "template": "じょうだん{0}で、まじめに はなそう。",
+      "furigana": "じょうだん{0}で、まじめに はなそう。",
+      "resposta": "ぬき",
+      "opcoes": [
+        "をちゅうしんに",
+        "ぬき",
+        "をこめて",
+        "にかけて"
+      ],
+      "leituras": {},
+      "pt": "Sem brincadeira, vamos falar sério.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala de foco, abrangência, sentimento e dispensa.",
+  "gramatica": {
+    "titulo": "Centrado em e sem",
+    "explicacao_pt": "〜をちゅうしんに = centrado em: とうきょうを ちゅうしんに ひろがる. 〜にかけて = ao longo de (período/área): はるから なつに かけて. 〜をこめて = pondo (sentimento): こころを こめて つくる. 〜ぬきで = sem / dispensando: じょうだん ぬきで はなそう.",
+    "exemplos": [
+      "g36-frase-1",
+      "g36-frase-2",
+      "g36-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

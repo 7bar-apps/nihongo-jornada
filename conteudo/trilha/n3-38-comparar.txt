@@ -1,0 +1,30 @@
+id: n3-38-comparar
+titulo: Comparar e contrastar
+tema: 〜というより・にくらべて・はんめん・どちらかというと
+cenario: cidade
+prefixo: g38
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você compara coisas e aponta os dois lados.
+gramatica: Comparar e contrastar | 〜というより = mais do que dizer: あかというより ピンクだ. 〜にくらべて = comparado a: きょねんに くらべて あつい. 〜はんめん = por outro lado: べんりな はんめん, たかい. 〜どちらかというと = mais para: どちらかと いうと いぬが すきだ.
+
+## Qualidades
+とくちょう|とくちょう|característica|🔖
+けってん|けってん|defeito|⚠️
+りてん|りてん|vantagem|➕
+
+## Pontos
+ながしょ|ながしょ|ponto forte|💪
+たにん|たにん|outra pessoa|🧑
+へいきん|へいきん|média|📊
+
+## Medida
+さ|さ|diferença|↔️
+わりあい|わりあい|proporção|📐
+すうじ|すうじ|número / cifra|🔢
+
+## frases
+これは あお{0}、みどりに ちかい。|というより|Isto, mais do que azul, é quase verde.|にくらべて,はんめん,どちらかというと
+ことし は きょねん{0}、あめが おおい。|にくらべて|Comparado ao ano passado, este ano chove mais.|というより,はんめん,どちらかというと
+この しごとは きゅうりょうが いい{0}、いそがしい。|はんめん|Este trabalho paga bem; por outro lado, é corrido.|というより,にくらべて,どちらかというと
+{0}、インドアが すきです。|どちらかというと|Sou mais do tipo que gosta de atividades internas.|というより,にくらべて,はんめん
