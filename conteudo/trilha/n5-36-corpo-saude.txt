@@ -1,0 +1,47 @@
+id: n5-36-corpo-saude
+titulo: Corpo e saúde
+tema: vocabulário — corpo, sintomas
+cenario: vila
+prefixo: p36
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você não está se sentindo bem e vai à clínica da vila.
+gramatica: Dizer o que dói | Para dizer que uma parte do corpo dói, use 〜がいたいです: あたまがいたいです (dói a cabeça). Para um sintoma, use 〜があります: ねつがあります (estou com febre). Para pedir cuidado, おだいじに (melhoras!).
+
+## O corpo
+め|め|olho|👁️
+のど|のど|garganta|🗣️
+ゆび|ゆび|dedo|☝️
+うで|うで|braço|💪
+かみ|かみ|cabelo|💇
+せなか|せなか|costas|🔙
+
+## Sintomas
+ねつ|ねつ|febre|🌡️
+くすり|くすり|remédio|💊
+けが|けが|ferimento|🩹
+せき|せき|tosse|😷
+ちゅうしゃ|ちゅうしゃ|injeção|💉
+たいちょう|たいちょう|estado de saúde|📋
+
+## Está doendo
+いたい|いたい|dói / doloroso|😣
+だるい|だるい|mole / sem energia|😩
+めまい|めまい|tontura|😵
+はきけ|はきけ|enjoo|🤢
+つらい|つらい|sofrido / difícil|😖
+かゆい|かゆい|coceira
+
+## Cuidar-se
+なおります|なおります|sarar|🙂
+にゅういん|にゅういん|internação|🛏️
+たいいん|たいいん|alta (hospital)|🏥
+むり|むり|exagero / não dá|🚫
+だいじに|だいじに|cuide-se bem|🙏
+やすみましょう|やすみましょう|vamos descansar|😌
+
+## frases
+あたまが{0}です。|いたい|Estou com dor de cabeça.|だるい,かゆい,つらい
+{0}が あります。くすりを のみます。|ねつ|Tenho febre. Vou tomar remédio.|せき,けが,めまい
+びょういんで{0}を しました。|ちゅうしゃ|Tomei uma injeção no hospital.|くすり,けが,ねつ
+むりを しないで、{0}に してください。|だいじ|Não force, se cuide.|めまい,はきけ,だるい
