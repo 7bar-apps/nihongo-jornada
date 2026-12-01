@@ -1,0 +1,420 @@
+{
+  "id": "n5-39-cidade",
+  "licoes": [
+    {
+      "id": "n5-39-cidade-1",
+      "titulo": "Lugares",
+      "vocab": [
+        "p39-eigakan",
+        "p39-bijutsukan",
+        "p39-doubutsuen",
+        "p39-daigaku",
+        "p39-konbini",
+        "p39-yakkyoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-39-cidade-2",
+      "titulo": "Na rua",
+      "vocab": [
+        "p39-kado",
+        "p39-shingou",
+        "p39-kousaten",
+        "p39-basutei",
+        "p39-chuushajou",
+        "p39-minato"
+      ],
+      "frases": [
+        "p39-frase-1",
+        "p39-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-39-cidade-3",
+      "titulo": "Direções",
+      "vocab": [
+        "p39-kita",
+        "p39-minami",
+        "p39-higashi",
+        "p39-nishi",
+        "p39-massugu",
+        "p39-mukai"
+      ],
+      "frases": [
+        "p39-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-39-cidade-4",
+      "titulo": "Perto e longe",
+      "vocab": [
+        "p39-chikaku",
+        "p39-mawari",
+        "p39-basho",
+        "p39-chizu",
+        "p39-iriguchi",
+        "p39-deguchi"
+      ],
+      "frases": [
+        "p39-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p39-eigakan",
+      "kana": "えいがかん",
+      "romaji": "eigakan",
+      "pt": "cinema",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🎬"
+    },
+    {
+      "id": "p39-bijutsukan",
+      "kana": "びじゅつかん",
+      "romaji": "bijutsukan",
+      "pt": "museu",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "p39-doubutsuen",
+      "kana": "どうぶつえん",
+      "romaji": "doubutsuen",
+      "pt": "zoológico",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🦁"
+    },
+    {
+      "id": "p39-daigaku",
+      "kana": "だいがく",
+      "romaji": "daigaku",
+      "pt": "universidade",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "p39-konbini",
+      "kana": "コンビニ",
+      "romaji": "konbini",
+      "pt": "loja de conveniência",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🏪"
+    },
+    {
+      "id": "p39-yakkyoku",
+      "kana": "やっきょく",
+      "romaji": "yakkyoku",
+      "pt": "farmácia",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "💊"
+    },
+    {
+      "id": "p39-kado",
+      "kana": "かど",
+      "romaji": "kado",
+      "pt": "esquina",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "p39-shingou",
+      "kana": "しんごう",
+      "romaji": "shingou",
+      "pt": "semáforo",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🚦"
+    },
+    {
+      "id": "p39-kousaten",
+      "kana": "こうさてん",
+      "romaji": "kousaten",
+      "pt": "cruzamento",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🚥"
+    },
+    {
+      "id": "p39-basutei",
+      "kana": "バスてい",
+      "romaji": "basutei",
+      "pt": "ponto de ônibus",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🚏"
+    },
+    {
+      "id": "p39-chuushajou",
+      "kana": "ちゅうしゃじょう",
+      "romaji": "chuushajou",
+      "pt": "estacionamento",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🅿️"
+    },
+    {
+      "id": "p39-minato",
+      "kana": "みなと",
+      "romaji": "minato",
+      "pt": "porto",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "⚓"
+    },
+    {
+      "id": "p39-kita",
+      "kana": "きた",
+      "romaji": "kita",
+      "pt": "norte",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "p39-minami",
+      "kana": "みなみ",
+      "romaji": "minami",
+      "pt": "sul",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "⬇️"
+    },
+    {
+      "id": "p39-higashi",
+      "kana": "ひがし",
+      "romaji": "higashi",
+      "pt": "leste",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p39-nishi",
+      "kana": "にし",
+      "romaji": "nishi",
+      "pt": "oeste",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "⬅️"
+    },
+    {
+      "id": "p39-massugu",
+      "kana": "まっすぐ",
+      "romaji": "massugu",
+      "pt": "reto / em frente",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "⏫"
+    },
+    {
+      "id": "p39-mukai",
+      "kana": "むかい",
+      "romaji": "mukai",
+      "pt": "em frente (de)",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p39-chikaku",
+      "kana": "ちかく",
+      "romaji": "chikaku",
+      "pt": "perto",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p39-mawari",
+      "kana": "まわり",
+      "romaji": "mawari",
+      "pt": "arredores",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "p39-basho",
+      "kana": "ばしょ",
+      "romaji": "basho",
+      "pt": "lugar",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "📌"
+    },
+    {
+      "id": "p39-chizu",
+      "kana": "ちず",
+      "romaji": "chizu",
+      "pt": "mapa",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "p39-iriguchi",
+      "kana": "いりぐち",
+      "romaji": "iriguchi",
+      "pt": "entrada",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p39-deguchi",
+      "kana": "でぐち",
+      "romaji": "deguchi",
+      "pt": "saída",
+      "nivel": "N5",
+      "tags": [
+        "n5-39-cidade"
+      ],
+      "emoji": "🚪"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p39-frase-1",
+      "template": "この{0}を みぎに まがってください。",
+      "furigana": "この{0}を みぎに まがってください。",
+      "resposta": "かど",
+      "opcoes": [
+        "みなと",
+        "かど",
+        "しんごう",
+        "ちず"
+      ],
+      "leituras": {},
+      "pt": "Vire à direita nesta esquina.",
+      "nivel": "N5",
+      "usa": [
+        "p39-kado"
+      ]
+    },
+    {
+      "id": "p39-frase-2",
+      "template": "{0}が あかです。とまってください。",
+      "furigana": "{0}が あかです。とまってください。",
+      "resposta": "しんごう",
+      "opcoes": [
+        "しんごう",
+        "かど",
+        "みなと",
+        "でぐち"
+      ],
+      "leituras": {},
+      "pt": "O semáforo está vermelho. Pare.",
+      "nivel": "N5",
+      "usa": [
+        "p39-shingou"
+      ]
+    },
+    {
+      "id": "p39-frase-3",
+      "template": "えきの{0}に ぎんこうが あります。",
+      "furigana": "えきの{0}に ぎんこうが あります。",
+      "resposta": "ちかく",
+      "opcoes": [
+        "むかい",
+        "きた",
+        "みなみ",
+        "ちかく"
+      ],
+      "leituras": {},
+      "pt": "Perto da estação tem um banco.",
+      "nivel": "N5",
+      "usa": [
+        "p39-chikaku"
+      ]
+    },
+    {
+      "id": "p39-frase-4",
+      "template": "この みちを{0}いってください。",
+      "furigana": "この みちを{0}いってください。",
+      "resposta": "まっすぐ",
+      "opcoes": [
+        "むかい",
+        "ちかく",
+        "きた",
+        "まっすぐ"
+      ],
+      "leituras": {},
+      "pt": "Siga reto por esta rua.",
+      "nivel": "N5",
+      "usa": [
+        "p39-massugu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você explora a cidade e aprende a pedir e seguir direções.",
+  "gramatica": {
+    "titulo": "Pedir direção",
+    "explicacao_pt": "Para perguntar onde fica, use 〜はどこですか: えきはどこですか. に marca o destino; で o lugar da ação. まっすぐ (reto), みぎにまがる (virar à direita).",
+    "exemplos": [
+      "p39-frase-1",
+      "p39-frase-2",
+      "p39-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "id": "n5-40-natureza",
+  "licoes": [
+    {
+      "id": "n5-40-natureza-1",
+      "titulo": "No céu",
+      "vocab": [
+        "p40-sora",
+        "p40-kumo",
+        "p40-hoshi",
+        "p40-tsuki",
+        "p40-taiyou",
+        "p40-niji"
+      ],
+      "frases": [
+        "p40-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-40-natureza-2",
+      "titulo": "Paisagem",
+      "vocab": [
+        "p40-yama",
+        "p40-kawa",
+        "p40-mori",
+        "p40-ki",
+        "p40-kusa",
+        "p40-ike"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-40-natureza-3",
+      "titulo": "Clima",
+      "vocab": [
+        "p40-suzushii",
+        "p40-atatakai",
+        "p40-tsumetai",
+        "p40-kaminari",
+        "p40-taifuu",
+        "p40-kisetsu"
+      ],
+      "frases": [
+        "p40-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-40-natureza-4",
+      "titulo": "Estações",
+      "vocab": [
+        "p40-haru",
+        "p40-natsu",
+        "p40-aki",
+        "p40-fuyu",
+        "p40-koori",
+        "p40-ame"
+      ],
+      "frases": [
+        "p40-frase-2",
+        "p40-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p40-sora",
+      "kana": "そら",
+      "romaji": "sora",
+      "pt": "céu",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌤️"
+    },
+    {
+      "id": "p40-kumo",
+      "kana": "くも",
+      "romaji": "kumo",
+      "pt": "nuvem",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "p40-hoshi",
+      "kana": "ほし",
+      "romaji": "hoshi",
+      "pt": "estrela",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "p40-tsuki",
+      "kana": "つき",
+      "romaji": "tsuki",
+      "pt": "lua",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "p40-taiyou",
+      "kana": "たいよう",
+      "romaji": "taiyou",
+      "pt": "sol",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "p40-niji",
+      "kana": "にじ",
+      "romaji": "niji",
+      "pt": "arco-íris",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌈"
+    },
+    {
+      "id": "p40-yama",
+      "kana": "やま",
+      "romaji": "yama",
+      "pt": "montanha",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "⛰️"
+    },
+    {
+      "id": "p40-kawa",
+      "kana": "かわ",
+      "romaji": "kawa",
+      "pt": "rio",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "p40-mori",
+      "kana": "もり",
+      "romaji": "mori",
+      "pt": "floresta",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌲"
+    },
+    {
+      "id": "p40-ki",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "árvore",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p40-kusa",
+      "kana": "くさ",
+      "romaji": "kusa",
+      "pt": "grama",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌿"
+    },
+    {
+      "id": "p40-ike",
+      "kana": "いけ",
+      "romaji": "ike",
+      "pt": "lago",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🦆"
+    },
+    {
+      "id": "p40-suzushii",
+      "kana": "すずしい",
+      "romaji": "suzushii",
+      "pt": "fresco",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🍃"
+    },
+    {
+      "id": "p40-atatakai",
+      "kana": "あたたかい",
+      "romaji": "atatakai",
+      "pt": "morno",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌡️"
+    },
+    {
+      "id": "p40-tsumetai",
+      "kana": "つめたい",
+      "romaji": "tsumetai",
+      "pt": "frio (ao toque)",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "p40-kaminari",
+      "kana": "かみなり",
+      "romaji": "kaminari",
+      "pt": "trovão",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "p40-taifuu",
+      "kana": "たいふう",
+      "romaji": "taifuu",
+      "pt": "tufão",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌀"
+    },
+    {
+      "id": "p40-kisetsu",
+      "kana": "きせつ",
+      "romaji": "kisetsu",
+      "pt": "estação do ano",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "p40-haru",
+      "kana": "はる",
+      "romaji": "haru",
+      "pt": "primavera",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "p40-natsu",
+      "kana": "なつ",
+      "romaji": "natsu",
+      "pt": "verão",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "p40-aki",
+      "kana": "あき",
+      "romaji": "aki",
+      "pt": "outono",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🍁"
+    },
+    {
+      "id": "p40-fuyu",
+      "kana": "ふゆ",
+      "romaji": "fuyu",
+      "pt": "inverno",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "⛄"
+    },
+    {
+      "id": "p40-koori",
+      "kana": "こおり",
+      "romaji": "koori",
+      "pt": "gelo",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "p40-ame",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N5",
+      "tags": [
+        "n5-40-natureza"
+      ],
+      "emoji": "🌧️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p40-frase-1",
+      "template": "よるの{0}が きれいです。",
+      "furigana": "よるの{0}が きれいです。",
+      "resposta": "ほし",
+      "opcoes": [
+        "くも",
+        "ほし",
+        "そら",
+        "たいよう"
+      ],
+      "leituras": {},
+      "pt": "As estrelas da noite são bonitas.",
+      "nivel": "N5",
+      "usa": [
+        "p40-hoshi"
+      ]
+    },
+    {
+      "id": "p40-frase-2",
+      "template": "{0}に さくらが さきます。",
+      "furigana": "{0}に さくらが さきます。",
+      "resposta": "はる",
+      "opcoes": [
+        "なつ",
+        "あき",
+        "ふゆ",
+        "はる"
+      ],
+      "leituras": {},
+      "pt": "Na primavera florescem as cerejeiras.",
+      "nivel": "N5",
+      "usa": [
+        "p40-haru"
+      ]
+    },
+    {
+      "id": "p40-frase-3",
+      "template": "{0}が きて、あめが つよく なりました。",
+      "furigana": "{0}が きて、あめが つよく なりました。",
+      "resposta": "たいふう",
+      "opcoes": [
+        "こおり",
+        "にじ",
+        "くさ",
+        "たいふう"
+      ],
+      "leituras": {},
+      "pt": "Veio um tufão e a chuva ficou forte.",
+      "nivel": "N5",
+      "usa": [
+        "p40-taifuu"
+      ]
+    },
+    {
+      "id": "p40-frase-4",
+      "template": "なつは あついですが、{0}は さむいです。",
+      "furigana": "なつは あついですが、{0}は さむいです。",
+      "resposta": "ふゆ",
+      "opcoes": [
+        "あき",
+        "ふゆ",
+        "きせつ",
+        "はる"
+      ],
+      "leituras": {},
+      "pt": "No verão é quente, mas no inverno é frio.",
+      "nivel": "N5",
+      "usa": [
+        "p40-fuyu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você viaja pelo campo e observa a paisagem em cada estação.",
+  "gramatica": {
+    "titulo": "Falar do tempo",
+    "explicacao_pt": "です com o clima: あめです (está chovendo). 〜くなる / 〜になる para mudança: さむくなる (esfriar). As estações: はる, なつ, あき, ふゆ.",
+    "exemplos": [
+      "p40-frase-1",
+      "p40-frase-2",
+      "p40-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

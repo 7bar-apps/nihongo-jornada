@@ -1,0 +1,47 @@
+id: n5-41-verbos-dia
+titulo: Ações do dia
+tema: vocabulário — verbos comuns
+cenario: vila
+prefixo: p41
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Um dia cheio: você abre, fecha, empresta e devolve muitas coisas.
+gramatica: Verbos do dia a dia | A forma ます é educada e を marca o objeto: ドアをあけます (abro a porta). Muitos vêm em pares opostos: あけます / しめます (abrir / fechar), つけます / けします (ligar / desligar).
+
+## Abrir e fechar
+あけます|あけます|abrir|🔓
+しめます|しめます|fechar|🔒
+つけます|つけます|ligar / acender|💡
+のります|のります|embarcar / subir|🚃
+おります|おります|descer|🚶
+つきます|つきます|chegar|📍
+
+## Movimento
+でます|でます|sair|🚪
+とまります|とまります|parar|🛑
+まがります|まがります|virar / dobrar|↩️
+わたります|わたります|atravessar|🚸
+はしります|はしります|correr|🏃
+あるきます|あるきます|andar|👟
+
+## Dar e receber
+みせます|みせます|mostrar|👀
+かします|かします|emprestar|🤲
+かります|かります|pegar emprestado|🙏
+かえします|かえします|devolver|🔙
+おくります|おくります|enviar / levar|📮
+もらいます|もらいます|receber|🎁
+
+## Estudar
+つかいます|つかいます|usar|✍️
+てつだいます|てつだいます|ajudar|🤝
+こたえます|こたえます|responder|🙋
+ならべます|ならべます|enfileirar|📶
+おぼえます|おぼえます|memorizar|🧠
+わすれます|わすれます|esquecer|💭
+
+## frases
+さむいので、まどを{0}。|しめます|Como está frio, fecho a janela.|あけます,つけます,のります
+えきで でんしゃに{0}。|のります|Embarco no trem na estação.|おります,つきます,でます
+ともだちに ほんを{0}。|かします|Empresto um livro ao amigo.|かります,もらいます,みせます
+あたらしい ことばを{0}。|おぼえます|Memorizo palavras novas.|わすれます,つかいます,こたえます
