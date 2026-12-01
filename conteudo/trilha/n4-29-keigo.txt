@@ -1,0 +1,33 @@
+id: n4-29-keigo
+titulo: Linguagem formal
+tema: keigo — respeitoso, humilde, でございます
+cenario: cidade
+prefixo: q29
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: No trabalho, você aprende a falar com clientes e superiores.
+gramatica: Linguagem formal (keigo) | Respeitoso (sonkei), elevando o outro: お〜になる / 〜(ら)れる: 先生（せんせい）がお帰（かえ）りになる (o professor vai para casa). Humilde (kenjou), rebaixando a si: お〜する / いたす: 私（わたし）がご案内（あんない）いたします. 〜でございます = forma muito polida de です. 〜なさい = ordem suave: 早（はや）く寝（ね）なさい (vá dormir cedo).
+
+## Atendimento
+うけつけ|うけつけ|recepção / balcão|🛎️
+きゃくさま|きゃくさま|cliente (respeito)|🙇
+しゃいん|しゃいん|funcionário|💼
+めうえ|めうえ|superior (pessoa)|⬆️
+
+## Cortesia
+けいご|けいご|linguagem polida|🎎
+ていねい|ていねい|educado / cuidadoso|🙏
+しつれい|しつれい|licença / desculpe|🙇
+おれい|おれい|agradecimento|🎁
+
+## Verbos polidos
+いたします|いたします|fazer (humilde)|🙇
+めしあがる|めしあがる|comer (respeito)|🍽️
+ごらん|ごらん|ver (respeito)|👀
+うかがう|うかがう|perguntar / visitar (humilde)|🚶
+
+## frases
+せんせいが きょうしつに{0}。|おはいりになりました|O professor entrou na sala.|はいりました,はいっています,はいりなさい
+わたしが みちを{0}。|ごあんないいたします|Eu guio o caminho (humilde).|あんないする,あんないになる,あんないなさい
+こちらは うけつけ{0}。|でございます|Aqui é a recepção.|です,になる,なさい
+はやく{0}。|ねなさい|Vá dormir cedo.|ねる,ねよう,ねましょう

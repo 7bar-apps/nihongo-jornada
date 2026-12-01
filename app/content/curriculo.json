@@ -769,6 +769,56 @@
       "requer": "n4-27-decidir-planejar"
     },
     {
+      "id": "n4-29-keigo",
+      "titulo": "Linguagem formal",
+      "tema": "keigo — respeitoso, humilde, でございます",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-29-keigo.json",
+      "cena": "No trabalho, você aprende a falar com clientes e superiores.",
+      "requer": "n4-28-comecar-continuar"
+    },
+    {
+      "id": "n4-30-citar-ouvir",
+      "titulo": "Citar e relatar",
+      "tema": "〜という・って・によると・かどうか",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-30-citar-ouvir.json",
+      "cena": "Você repassa notícias e boatos que ouviu pela cidade.",
+      "requer": "n4-29-keigo"
+    },
+    {
+      "id": "n4-31-nominalizar",
+      "titulo": "Virar substantivo",
+      "tema": "〜の/こと・〜さ・〜方・自他動詞",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-31-nominalizar.json",
+      "cena": "Você aprende a falar de ações e qualidades como coisas.",
+      "requer": "n4-30-citar-ouvir"
+    },
+    {
+      "id": "n4-32-sem-fazer",
+      "titulo": "Sem fazer, querer, obrigado",
+      "tema": "〜ずに/ないで・てほしい・たがる・させられる",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-32-sem-fazer.json",
+      "cena": "Um dia atribulado: o que você faz sem querer, quer e é obrigado a fazer.",
+      "requer": "n4-31-nominalizar"
+    },
+    {
+      "id": "n4-33-desejo-caso",
+      "titulo": "Desejos e casos",
+      "tema": "〜ばよかった・といい・場合・のに",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-33-desejo-caso.json",
+      "cena": "Você reflete sobre arrependimentos, desejos e o que fazer em cada caso.",
+      "requer": "n4-32-sem-fazer"
+    },
+    {
       "id": "n3-01-noticias",
       "titulo": "Notícias",
       "tema": "notícias e opiniões",
@@ -776,7 +826,7 @@
       "cenario": "cidade",
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
-      "requer": "n4-28-comecar-continuar"
+      "requer": "n4-33-desejo-caso"
     },
     {
       "id": "n3-02-hazu",
