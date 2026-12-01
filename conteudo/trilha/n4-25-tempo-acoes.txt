@@ -1,0 +1,33 @@
+id: n4-25-tempo-acoes
+titulo: Durante e no estado
+tema: 〜あいだに・うちに・まま・ところ
+cenario: cidade
+prefixo: q25
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você aprende a falar de ações no tempo certo.
+gramatica: Durante e no estado | 〜あいだに = durante um intervalo: 留守（るす）のあいだに手紙（てがみ）が来（き）た (chegou carta enquanto eu estava fora). 〜うちに = enquanto ainda, antes que mude: 熱（あつ）いうちに食（た）べて (coma enquanto está quente). 〜まま = no estado de, sem mudar: 電気（でんき）をつけたまま寝（ね）た (dormi com a luz acesa). 〜ところ = momento exato: 今（いま）出（で）かけるところだ (estou prestes a sair).
+
+## Momentos do dia
+とちゅう|とちゅう|no meio do caminho|🛣️
+きゅうに|きゅうに|de repente|⚡
+さいしょ|さいしょ|início|🥇
+さいご|さいご|fim / último|🔚
+
+## Rotina
+ようじ|ようじ|afazer / compromisso|📝
+じゅんばん|じゅんばん|ordem / vez|🔢
+そろそろ|そろそろ|já quase na hora|🕐
+ちょうど|ちょうど|exatamente|🎯
+
+## Estado
+そのまま|そのまま|assim mesmo|➡️
+るすばん|るすばん|ficar de guarda (casa)|🏠
+ひるね|ひるね|soneca|😴
+いまにも|いまにも|a qualquer momento|⏰
+
+## frases
+るすの{0}、てがみが きました。|あいだに|Enquanto eu estava fora, chegou uma carta.|うちに,まま,ところ
+あつい{0}たべてください。|うちに|Coma enquanto está quente.|あいだに,まま,ところ
+でんきを つけた{0}ねました。|まま|Dormi com a luz acesa.|うちに,あいだに,ところ
+いま でかける{0}です。|ところ|Estou prestes a sair agora.|あいだに,うちに,まま

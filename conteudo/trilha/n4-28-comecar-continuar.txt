@@ -1,0 +1,33 @@
+id: n4-28-comecar-continuar
+titulo: Começar, seguir e sentir
+tema: 〜はじめる・つづける・そうにない・がする
+cenario: cidade
+prefixo: q28
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você percebe cheiros, sons e sensações enquanto faz as coisas.
+gramatica: Começar, continuar e sentir | Base do verbo + はじめる / つづける / おわる: 本（ほん）を読（よ）みはじめる (começar a ler), 読（よ）みつづける (seguir lendo). 〜そうにない = não parece que vai: 終（お）わりそうにない (não parece que vai acabar). 〜がする = sentir cheiro, som ou gosto: いいにおいがする (sinto um cheiro bom).
+
+## Começar e terminar
+かいし|かいし|início|▶️
+しゅうりょう|しゅうりょう|encerramento|⏹️
+じゅんちょう|じゅんちょう|bom andamento|👍
+ぐあい|ぐあい|estado / condição|🩺
+
+## Sentidos
+におい|におい|cheiro|👃
+おと|おと|som|🔊
+こえ|こえ|voz|🗣️
+けはい|けはい|indício / presença|👻
+
+## Sensações
+ずつう|ずつう|dor de cabeça|🤕
+さむけ|さむけ|calafrio|🥶
+いたみ|いたみ|dor|😣
+ねつっぽい|ねつっぽい|meio febril|🌡️
+
+## frases
+ほんを よみ{0}。|はじめました|Comecei a ler o livro.|つづけました,おわりそうにない,がします
+しごとが おおくて、きょうじゅうに おわり{0}。|そうにない|Tem tanto trabalho que não parece que acaba hoje.|はじめる,つづける,がする
+だいどころから いい におい{0}。|がする|Vem um cheiro bom da cozinha.|そうにない,はじめる,つづける
+かれは にほんごを べんきょうし{0}。|つづけています|Ele continua estudando japonês.|はじめそうにない,がする,ようです

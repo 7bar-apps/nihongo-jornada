@@ -69,6 +69,10 @@ n4-21-favores
 n4-22-parece
 n4-23-proposito
 n4-24-dever-conselho
+n4-25-tempo-acoes
+n4-26-listar-condicao
+n4-27-decidir-planejar
+n4-28-comecar-continuar
 n3-01-noticias
 n3-02-hazu
 n3-03-rashii

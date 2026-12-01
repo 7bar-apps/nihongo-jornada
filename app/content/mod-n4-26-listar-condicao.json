@@ -1,0 +1,260 @@
+{
+  "id": "n4-26-listar-condicao",
+  "licoes": [
+    {
+      "id": "n4-26-listar-condicao-1",
+      "titulo": "Fim de semana",
+      "vocab": [
+        "q26-renkyuu",
+        "q26-katsudou",
+        "q26-taikutsu",
+        "q26-nonbiri"
+      ],
+      "frases": [
+        "q26-frase-1",
+        "q26-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-26-listar-condicao-2",
+      "titulo": "Como funciona",
+      "vocab": [
+        "q26-botan",
+        "q26-kikai",
+        "q26-sousa",
+        "q26-koshou"
+      ],
+      "frases": [
+        "q26-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-26-listar-condicao-3",
+      "titulo": "Mais e mais",
+      "vocab": [
+        "q26-shinpo",
+        "q26-kurikaeshi",
+        "q26-nare",
+        "q26-kotsu"
+      ],
+      "frases": [
+        "q26-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q26-renkyuu",
+      "kana": "れんきゅう",
+      "romaji": "renkyuu",
+      "pt": "feriadão",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🎌"
+    },
+    {
+      "id": "q26-katsudou",
+      "kana": "かつどう",
+      "romaji": "katsudou",
+      "pt": "atividade",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🎪"
+    },
+    {
+      "id": "q26-taikutsu",
+      "kana": "たいくつ",
+      "romaji": "taikutsu",
+      "pt": "tédio",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "😑"
+    },
+    {
+      "id": "q26-nonbiri",
+      "kana": "のんびり",
+      "romaji": "nonbiri",
+      "pt": "relaxado",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "q26-botan",
+      "kana": "ボタン",
+      "romaji": "botan",
+      "pt": "botão",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🔘"
+    },
+    {
+      "id": "q26-kikai",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "máquina",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "⚙️"
+    },
+    {
+      "id": "q26-sousa",
+      "kana": "そうさ",
+      "romaji": "sousa",
+      "pt": "operação / manuseio",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🎛️"
+    },
+    {
+      "id": "q26-koshou",
+      "kana": "こしょう",
+      "romaji": "koshou",
+      "pt": "defeito / pane",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "q26-shinpo",
+      "kana": "しんぽ",
+      "romaji": "shinpo",
+      "pt": "avanço",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "q26-kurikaeshi",
+      "kana": "くりかえし",
+      "romaji": "kurikaeshi",
+      "pt": "repetição",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "q26-nare",
+      "kana": "なれ",
+      "romaji": "nare",
+      "pt": "costume / prática",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "q26-kotsu",
+      "kana": "こつ",
+      "romaji": "kotsu",
+      "pt": "macete / jeito",
+      "nivel": "N4",
+      "tags": [
+        "n4-26-listar-condicao"
+      ],
+      "emoji": "💡"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q26-frase-1",
+      "template": "やすみは ほんを よんだり えいがを み{0}します。",
+      "furigana": "やすみは ほんを よんだり えいがを み{0}します。",
+      "resposta": "たり",
+      "opcoes": [
+        "まま",
+        "たり",
+        "ほど",
+        "ても"
+      ],
+      "leituras": {},
+      "pt": "Nas folgas leio livros, vejo filmes etc.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q26-frase-2",
+      "template": "あめが ふっ{0}、いきます。",
+      "furigana": "あめが ふっ{0}、いきます。",
+      "resposta": "ても",
+      "opcoes": [
+        "ほど",
+        "ても",
+        "たり",
+        "うちに"
+      ],
+      "leituras": {},
+      "pt": "Vou mesmo que chova.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q26-frase-3",
+      "template": "この ボタンを おす{0}、ドアが あきます。",
+      "furigana": "この ボタンを おす{0}、ドアが あきます。",
+      "resposta": "と",
+      "opcoes": [
+        "たり",
+        "ほど",
+        "と",
+        "ても"
+      ],
+      "leituras": {},
+      "pt": "Se apertar este botão, a porta abre.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q26-frase-4",
+      "template": "れんしゅうすれば する{0}、じょうずに なります。",
+      "furigana": "れんしゅうすれば する{0}、じょうずに なります。",
+      "resposta": "ほど",
+      "opcoes": [
+        "まま",
+        "たり",
+        "ても",
+        "ほど"
+      ],
+      "leituras": {},
+      "pt": "Quanto mais pratica, melhor fica.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você conta o que faz nas folgas e como as coisas funcionam.",
+  "gramatica": {
+    "titulo": "Listar e condições",
+    "explicacao_pt": "〜たり〜たり = fazer coisas como (exemplos): 本（ほん）を読（よ）んだり映画（えいが）を見（み）たりする. 〜ても = mesmo que: 雨（あめ）が降（ふ）っても行（い）く (vou mesmo se chover). 〜と = condicional natural (sempre que): ボタンを押（お）すと開（あ）く (aperta o botão e abre). 〜ば〜ほど = quanto mais..., mais: 練習（れんしゅう）すればするほど上手（じょうず）になる.",
+    "exemplos": [
+      "q26-frase-1",
+      "q26-frase-2",
+      "q26-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

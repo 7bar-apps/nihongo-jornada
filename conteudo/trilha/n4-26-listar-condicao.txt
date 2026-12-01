@@ -1,0 +1,33 @@
+id: n4-26-listar-condicao
+titulo: Listar e condições
+tema: 〜たり・ても・と・ば〜ほど
+cenario: cidade
+prefixo: q26
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você conta o que faz nas folgas e como as coisas funcionam.
+gramatica: Listar e condições | 〜たり〜たり = fazer coisas como (exemplos): 本（ほん）を読（よ）んだり映画（えいが）を見（み）たりする. 〜ても = mesmo que: 雨（あめ）が降（ふ）っても行（い）く (vou mesmo se chover). 〜と = condicional natural (sempre que): ボタンを押（お）すと開（あ）く (aperta o botão e abre). 〜ば〜ほど = quanto mais..., mais: 練習（れんしゅう）すればするほど上手（じょうず）になる.
+
+## Fim de semana
+れんきゅう|れんきゅう|feriadão|🎌
+かつどう|かつどう|atividade|🎪
+たいくつ|たいくつ|tédio|😑
+のんびり|のんびり|relaxado|😌
+
+## Como funciona
+ボタン|ボタン|botão|🔘
+きかい|きかい|máquina|⚙️
+そうさ|そうさ|operação / manuseio|🎛️
+こしょう|こしょう|defeito / pane|🔧
+
+## Mais e mais
+しんぽ|しんぽ|avanço|📈
+くりかえし|くりかえし|repetição|🔁
+なれ|なれ|costume / prática|💪
+こつ|こつ|macete / jeito|💡
+
+## frases
+やすみは ほんを よんだり えいがを み{0}します。|たり|Nas folgas leio livros, vejo filmes etc.|ても,ほど,まま
+あめが ふっ{0}、いきます。|ても|Vou mesmo que chova.|たり,ほど,うちに
+この ボタンを おす{0}、ドアが あきます。|と|Se apertar este botão, a porta abre.|ても,たり,ほど
+れんしゅうすれば する{0}、じょうずに なります。|ほど|Quanto mais pratica, melhor fica.|ても,たり,まま
