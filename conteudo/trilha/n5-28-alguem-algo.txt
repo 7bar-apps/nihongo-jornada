@@ -1,0 +1,35 @@
+id: n5-28-alguem-algo
+titulo: Alguém, algo, ninguém
+tema: 疑問詞・〜か・〜も〜ない
+cenario: vila
+prefixo: p28
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você perde uma coisa na estação e precisa perguntar a todo mundo.
+gramatica: Perguntar e responder vagamente | As palavras de pergunta: 何（なに）(o quê), 誰（だれ）(quem), いつ (quando), どこ (onde), いくら (quanto custa), どう (como). Com か viram "algum": 何（なに）か (alguma coisa), 誰（だれ）か (alguém), どこか (algum lugar). Com も e verbo negativo viram "nenhum": 何（なに）も食（た）べません (não como nada); 誰（だれ）もいません (não há ninguém). Para escolher, use どれ (qual deles), どの + substantivo, どちら (qual dos dois).
+
+## Perguntas
+なに|なに|o quê|❓
+だれ|だれ|quem|🧑
+いつ|いつ|quando|📅
+どこ|どこ|onde|📍
+いくら|いくら|quanto (custa)|🏷️
+
+## Algum / algo
+なにか|なにか|alguma coisa|🎁
+だれか|だれか|alguém|👤
+どこか|どこか|algum lugar|🗺️
+どれ|どれ|qual (deles)|🔢
+
+## Nenhum
+なにも|なにも|nada|🚯
+だれも|だれも|ninguém|🙅
+どちら|どちら|qual dos dois|↔️
+みつかりません|みつかりません|não se encontra|🔎
+
+## frases
+つくえの うえに{0}ありますか。|なにか|Tem alguma coisa na mesa?|なにも,だれか,どこか
+きょうしつに{0}いません。|だれも|Não há ninguém na sala.|だれか,なにも,どこか
+あさごはんを{0}たべませんでした。|なにも|Não comi nada de manhã.|なにか,だれも,どこか
+これと それ、{0}が すきですか。|どちら|Qual dos dois você prefere?|どれ,どこ,いつ
+あのみせで{0}かいましたか。|なにか|Comprou alguma coisa naquela loja?|なにも,だれか,どちら

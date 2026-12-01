@@ -269,6 +269,46 @@
       "requer": "n5-24-antes-depois"
     },
     {
+      "id": "n5-26-quando-vamos",
+      "titulo": "Vamos juntos?",
+      "tema": "〜ましょう・ませんか・〜に行きます",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-26-quando-vamos.json",
+      "cena": "Você quer combinar um passeio com os amigos da vila.",
+      "requer": "n5-25-comparar"
+    },
+    {
+      "id": "n5-27-querer-conseguir",
+      "titulo": "Querer e conseguir",
+      "tema": "〜がほしい・ことができる・わかります",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-27-querer-conseguir.json",
+      "cena": "Na escola da vila, você fala do que quer e do que já consegue fazer.",
+      "requer": "n5-26-quando-vamos"
+    },
+    {
+      "id": "n5-28-alguem-algo",
+      "titulo": "Alguém, algo, ninguém",
+      "tema": "疑問詞・〜か・〜も〜ない",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-28-alguem-algo.json",
+      "cena": "Você perde uma coisa na estação e precisa perguntar a todo mundo.",
+      "requer": "n5-27-querer-conseguir"
+    },
+    {
+      "id": "n5-29-explicar-supor",
+      "titulo": "Explicar e supor",
+      "tema": "〜んです・でしょう・から・が",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-29-explicar-supor.json",
+      "cena": "Você não está se sentindo bem e precisa explicar o que houve.",
+      "requer": "n5-28-alguem-algo"
+    },
+    {
       "id": "n4-01-nai",
       "titulo": "Não faço",
       "tema": "forma ない",
@@ -276,7 +316,7 @@
       "cenario": "vila",
       "arquivo": "mod-n4-01-nai.json",
       "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
-      "requer": "n5-25-comparar"
+      "requer": "n5-29-explicar-supor"
     },
     {
       "id": "n4-02-ta",

@@ -1,0 +1,297 @@
+{
+  "id": "n5-29-explicar-supor",
+  "licoes": [
+    {
+      "id": "n5-29-explicar-supor-1",
+      "titulo": "Situações",
+      "vocab": [
+        "p29-atama",
+        "p29-onaka",
+        "p29-kaze",
+        "p29-byouki",
+        "p29-tsukareta"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-29-explicar-supor-2",
+      "titulo": "Explicar e supor",
+      "vocab": [
+        "p29-ndesu",
+        "p29-deshou",
+        "p29-kara",
+        "p29-ga"
+      ],
+      "frases": [
+        "p29-frase-1",
+        "p29-frase-2",
+        "p29-frase-3",
+        "p29-frase-4",
+        "p29-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-29-explicar-supor-3",
+      "titulo": "Reações",
+      "vocab": [
+        "p29-samui",
+        "p29-atsui",
+        "p29-isogashii",
+        "p29-daijoubu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p29-atama",
+      "kana": "あたま",
+      "romaji": "atama",
+      "pt": "cabeça",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🤕"
+    },
+    {
+      "id": "p29-onaka",
+      "kana": "おなか",
+      "romaji": "onaka",
+      "pt": "barriga",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p29-kaze",
+      "kana": "かぜ",
+      "romaji": "kaze",
+      "pt": "resfriado",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🤧"
+    },
+    {
+      "id": "p29-byouki",
+      "kana": "びょうき",
+      "romaji": "byouki",
+      "pt": "doença",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🤒"
+    },
+    {
+      "id": "p29-tsukareta",
+      "kana": "つかれた",
+      "romaji": "tsukareta",
+      "pt": "cansado",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "p29-ndesu",
+      "kana": "んです",
+      "romaji": "ndesu",
+      "pt": "é que... (explicação)",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "p29-deshou",
+      "kana": "でしょう",
+      "romaji": "deshou",
+      "pt": "deve ser / não é?",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "p29-kara",
+      "kana": "から",
+      "romaji": "kara",
+      "pt": "porque (razão)",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p29-ga",
+      "kana": "が",
+      "romaji": "ga",
+      "pt": "mas (contraste)",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p29-samui",
+      "kana": "さむい",
+      "romaji": "samui",
+      "pt": "frio",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "p29-atsui",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "pt": "quente",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🥵"
+    },
+    {
+      "id": "p29-isogashii",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "pt": "ocupado",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "p29-daijoubu",
+      "kana": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "pt": "tudo bem",
+      "nivel": "N5",
+      "tags": [
+        "n5-29-explicar-supor"
+      ],
+      "emoji": "👌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p29-frase-1",
+      "template": "あたまが いたい{0}。",
+      "furigana": "あたまが いたい{0}。",
+      "resposta": "んです",
+      "opcoes": [
+        "ですか",
+        "ましょう",
+        "んです",
+        "でしょう"
+      ],
+      "leituras": {},
+      "pt": "É que estou com dor de cabeça.",
+      "nivel": "N5",
+      "usa": [
+        "p29-ndesu"
+      ]
+    },
+    {
+      "id": "p29-frase-2",
+      "template": "あしたは あめ{0}。",
+      "furigana": "あしたは あめ{0}。",
+      "resposta": "でしょう",
+      "opcoes": [
+        "んです",
+        "でしょう",
+        "ですが",
+        "ません"
+      ],
+      "leituras": {},
+      "pt": "Amanhã deve chover.",
+      "nivel": "N5",
+      "usa": [
+        "p29-deshou"
+      ]
+    },
+    {
+      "id": "p29-frase-3",
+      "template": "さむい{0}、まどを しめます。",
+      "furigana": "さむい{0}、まどを しめます。",
+      "resposta": "から",
+      "opcoes": [
+        "んです",
+        "でしょう",
+        "から",
+        "ですが"
+      ],
+      "leituras": {},
+      "pt": "Fecho a janela porque está frio.",
+      "nivel": "N5",
+      "usa": [
+        "p29-kara"
+      ]
+    },
+    {
+      "id": "p29-frase-4",
+      "template": "この すしは たかいです{0}、おいしいです。",
+      "furigana": "この すしは たかいです{0}、おいしいです。",
+      "resposta": "が",
+      "opcoes": [
+        "んです",
+        "から",
+        "が",
+        "でしょう"
+      ],
+      "leituras": {},
+      "pt": "Este sushi é caro, mas é gostoso.",
+      "nivel": "N5",
+      "usa": [
+        "p29-ga"
+      ]
+    },
+    {
+      "id": "p29-frase-5",
+      "template": "つかれた{0}、はやく ねます。",
+      "furigana": "つかれた{0}、はやく ねます。",
+      "resposta": "から",
+      "opcoes": [
+        "んです",
+        "から",
+        "でしょう",
+        "ですが"
+      ],
+      "leituras": {},
+      "pt": "Como estou cansado, vou dormir cedo.",
+      "nivel": "N5",
+      "usa": [
+        "p29-kara"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você não está se sentindo bem e precisa explicar o que houve.",
+  "gramatica": {
+    "titulo": "Explicar, supor e contrastar",
+    "explicacao_pt": "Para explicar ou dar contexto, acrescente んです ao fim: 頭（あたま）が痛（いた）いんです (é que estou com dor de cabeça). Para supor \"deve ser / não é?\", use でしょう: 明日（あした）は雨（あめ）でしょう (amanhã deve chover). Para a razão, use から (porque): 寒（さむ）いから、窓（まど）を閉（し）めます (fecho a janela porque está frio). Para contrastar \"mas\", use が no meio: 高（たか）いですが、おいしいです (é caro, mas é gostoso).",
+    "exemplos": [
+      "p29-frase-1",
+      "p29-frase-2",
+      "p29-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

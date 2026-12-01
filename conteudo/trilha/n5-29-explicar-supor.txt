@@ -1,0 +1,35 @@
+id: n5-29-explicar-supor
+titulo: Explicar e supor
+tema: 〜んです・でしょう・から・が
+cenario: arrozal
+prefixo: p29
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você não está se sentindo bem e precisa explicar o que houve.
+gramatica: Explicar, supor e contrastar | Para explicar ou dar contexto, acrescente んです ao fim: 頭（あたま）が痛（いた）いんです (é que estou com dor de cabeça). Para supor "deve ser / não é?", use でしょう: 明日（あした）は雨（あめ）でしょう (amanhã deve chover). Para a razão, use から (porque): 寒（さむ）いから、窓（まど）を閉（し）めます (fecho a janela porque está frio). Para contrastar "mas", use が no meio: 高（たか）いですが、おいしいです (é caro, mas é gostoso).
+
+## Situações
+あたま|あたま|cabeça|🤕
+おなか|おなか|barriga|🍽️
+かぜ|かぜ|resfriado|🤧
+びょうき|びょうき|doença|🤒
+つかれた|つかれた|cansado|😮
+
+## Explicar e supor
+んです|んです|é que... (explicação)|💬
+でしょう|でしょう|deve ser / não é?|🤔
+から|から|porque (razão)|➡️
+が|が|mas (contraste)|↔️
+
+## Reações
+さむい|さむい|frio|🥶
+あつい|あつい|quente|🥵
+いそがしい|いそがしい|ocupado|🏃
+だいじょうぶ|だいじょうぶ|tudo bem|👌
+
+## frases
+あたまが いたい{0}。|んです|É que estou com dor de cabeça.|でしょう,ましょう,ですか
+あしたは あめ{0}。|でしょう|Amanhã deve chover.|んです,ですが,ません
+さむい{0}、まどを しめます。|から|Fecho a janela porque está frio.|でしょう,んです,ですが
+この すしは たかいです{0}、おいしいです。|が|Este sushi é caro, mas é gostoso.|から,でしょう,んです
+つかれた{0}、はやく ねます。|から|Como estou cansado, vou dormir cedo.|でしょう,んです,ですが

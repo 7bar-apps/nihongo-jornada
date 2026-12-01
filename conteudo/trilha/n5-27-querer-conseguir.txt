@@ -1,0 +1,35 @@
+id: n5-27-querer-conseguir
+titulo: Querer e conseguir
+tema: 〜がほしい・ことができる・わかります
+cenario: arrozal
+prefixo: p27
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Na escola da vila, você fala do que quer e do que já consegue fazer.
+gramatica: Querer e conseguir | Para "quero (um objeto)", use が + ほしい: 新（あたら）しい車（くるま）がほしいです (quero um carro novo). Para "conseguir fazer", use o dicionário + ことができます: 日本語（にほんご）を話（はな）すことができます (consigo falar japonês). Os verbos できます (poder) e わかります (entender) pedem が: ピアノができます (sei tocar piano); この漢字（かんじ）がわかります (entendo este kanji).
+
+## Desejos
+おかね|おかね|dinheiro|💰
+じかん|じかん|tempo|⏳
+くるま|くるま|carro|🚗
+じてんしゃ|じてんしゃ|bicicleta|🚲
+ほしい|ほしい|querer (ter)|✨
+
+## Conseguir
+ことができる|ことができる|conseguir fazer|💪
+できます|できます|poder / conseguir|⭕
+わかります|わかります|entender|💡
+およげます|およげます|conseguir nadar|🏊
+
+## Habilidades
+ピアノ|ピアノ|piano|🎹
+うんてん|うんてん|dirigir|🚘
+りょうり|りょうり|culinária|🍳
+ことば|ことば|palavra / língua|💬
+
+## frases
+あたらしい じてんしゃが{0}です。|ほしい|Quero uma bicicleta nova.|すき,じょうず,だめ
+にほんごを はなす{0}。|ことができます|Consigo falar japonês.|ことがすき,ましょう,ています
+わたしは ピアノが{0}。|できます|Eu sei tocar piano.|ほしい,ませんか,でしょう
+この かんじが{0}。|わかります|Entendo este kanji.|できません,ほしい,たべます
+おかねと じかんが{0}です。|ほしい|Quero dinheiro e tempo.|すき,だめ,じょうず

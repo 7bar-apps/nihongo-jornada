@@ -1,0 +1,35 @@
+id: n5-26-quando-vamos
+titulo: Vamos juntos?
+tema: 〜ましょう・ませんか・〜に行きます
+cenario: vila
+prefixo: p26
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você quer combinar um passeio com os amigos da vila.
+gramatica: Convites e propósito | Para sugerir "vamos fazer", troque ます por ましょう: 行（い）きましょう (vamos). Para convidar com delicadeza, use ませんか: 一緒（いっしょ）に食（た）べませんか (não quer comer comigo?). Para dizer o propósito de ir, use a base do verbo + に + 行（い）きます: 映画（えいが）を見（み）に行（い）きます (vou ao cinema ver um filme).
+
+## Planos
+えいが|えいが|filme|🎬
+こうえん|こうえん|parque|🌳
+うみ|うみ|mar / praia|🌊
+まつり|まつり|festival|🎆
+いっしょに|いっしょに|juntos|🤝
+
+## Vamos!
+いきましょう|いきましょう|vamos (ir)|🚶
+たべましょう|たべましょう|vamos comer|🍽️
+みましょう|みましょう|vamos ver|👀
+やすみましょう|やすみましょう|vamos descansar|😌
+
+## Convites
+いきませんか|いきませんか|não quer ir?|❓
+のみませんか|のみませんか|não quer beber?|🍶
+あそびませんか|あそびませんか|não quer sair/brincar?|🎲
+みに|みに|para ver (propósito)|🎯
+
+## frases
+あした こうえんへ{0}。|いきましょう|Vamos ao parque amanhã.|いきませんか,いきたい,いきます
+いっしょに ひるごはんを{0}。|たべませんか|Não quer almoçar comigo?|たべましょう,たべます,たべたい
+えいがを{0}いきます。|みに|Vou ao cinema ver um filme.|みて,みる,みた
+うみで{0}。|およぎましょう|Vamos nadar no mar.|およぎませんか,およぎます,およぎたい
+まつりを{0}いきませんか。|みに|Não quer ir ver o festival?|みて,みる,みた
