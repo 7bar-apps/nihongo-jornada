@@ -1,0 +1,260 @@
+{
+  "id": "n4-29-keigo",
+  "licoes": [
+    {
+      "id": "n4-29-keigo-1",
+      "titulo": "Atendimento",
+      "vocab": [
+        "q29-uketsuke",
+        "q29-kyakusama",
+        "q29-shain",
+        "q29-meue"
+      ],
+      "frases": [
+        "q29-frase-1",
+        "q29-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-29-keigo-2",
+      "titulo": "Cortesia",
+      "vocab": [
+        "q29-keigo",
+        "q29-teinei",
+        "q29-shitsurei",
+        "q29-orei"
+      ],
+      "frases": [
+        "q29-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-29-keigo-3",
+      "titulo": "Verbos polidos",
+      "vocab": [
+        "q29-itashimasu",
+        "q29-meshiagaru",
+        "q29-goran",
+        "q29-ukagau"
+      ],
+      "frases": [
+        "q29-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q29-uketsuke",
+      "kana": "うけつけ",
+      "romaji": "uketsuke",
+      "pt": "recepção / balcão",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🛎️"
+    },
+    {
+      "id": "q29-kyakusama",
+      "kana": "きゃくさま",
+      "romaji": "kyakusama",
+      "pt": "cliente (respeito)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "q29-shain",
+      "kana": "しゃいん",
+      "romaji": "shain",
+      "pt": "funcionário",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "q29-meue",
+      "kana": "めうえ",
+      "romaji": "meue",
+      "pt": "superior (pessoa)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "q29-keigo",
+      "kana": "けいご",
+      "romaji": "keigo",
+      "pt": "linguagem polida",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🎎"
+    },
+    {
+      "id": "q29-teinei",
+      "kana": "ていねい",
+      "romaji": "teinei",
+      "pt": "educado / cuidadoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "q29-shitsurei",
+      "kana": "しつれい",
+      "romaji": "shitsurei",
+      "pt": "licença / desculpe",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "q29-orei",
+      "kana": "おれい",
+      "romaji": "orei",
+      "pt": "agradecimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "q29-itashimasu",
+      "kana": "いたします",
+      "romaji": "itashimasu",
+      "pt": "fazer (humilde)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "q29-meshiagaru",
+      "kana": "めしあがる",
+      "romaji": "meshiagaru",
+      "pt": "comer (respeito)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "q29-goran",
+      "kana": "ごらん",
+      "romaji": "goran",
+      "pt": "ver (respeito)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "q29-ukagau",
+      "kana": "うかがう",
+      "romaji": "ukagau",
+      "pt": "perguntar / visitar (humilde)",
+      "nivel": "N4",
+      "tags": [
+        "n4-29-keigo"
+      ],
+      "emoji": "🚶"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q29-frase-1",
+      "template": "せんせいが きょうしつに{0}。",
+      "furigana": "せんせいが きょうしつに{0}。",
+      "resposta": "おはいりになりました",
+      "opcoes": [
+        "はいりました",
+        "はいっています",
+        "おはいりになりました",
+        "はいりなさい"
+      ],
+      "leituras": {},
+      "pt": "O professor entrou na sala.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q29-frase-2",
+      "template": "わたしが みちを{0}。",
+      "furigana": "わたしが みちを{0}。",
+      "resposta": "ごあんないいたします",
+      "opcoes": [
+        "あんないになる",
+        "あんないなさい",
+        "ごあんないいたします",
+        "あんないする"
+      ],
+      "leituras": {},
+      "pt": "Eu guio o caminho (humilde).",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q29-frase-3",
+      "template": "こちらは うけつけ{0}。",
+      "furigana": "こちらは うけつけ{0}。",
+      "resposta": "でございます",
+      "opcoes": [
+        "です",
+        "になる",
+        "でございます",
+        "なさい"
+      ],
+      "leituras": {},
+      "pt": "Aqui é a recepção.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q29-frase-4",
+      "template": "はやく{0}。",
+      "furigana": "はやく{0}。",
+      "resposta": "ねなさい",
+      "opcoes": [
+        "ねよう",
+        "ねましょう",
+        "ねる",
+        "ねなさい"
+      ],
+      "leituras": {},
+      "pt": "Vá dormir cedo.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No trabalho, você aprende a falar com clientes e superiores.",
+  "gramatica": {
+    "titulo": "Linguagem formal (keigo)",
+    "explicacao_pt": "Respeitoso (sonkei), elevando o outro: お〜になる / 〜(ら)れる: 先生（せんせい）がお帰（かえ）りになる (o professor vai para casa). Humilde (kenjou), rebaixando a si: お〜する / いたす: 私（わたし）がご案内（あんない）いたします. 〜でございます = forma muito polida de です. 〜なさい = ordem suave: 早（はや）く寝（ね）なさい (vá dormir cedo).",
+    "exemplos": [
+      "q29-frase-1",
+      "q29-frase-2",
+      "q29-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

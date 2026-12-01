@@ -1,0 +1,260 @@
+{
+  "id": "n4-30-citar-ouvir",
+  "licoes": [
+    {
+      "id": "n4-30-citar-ouvir-1",
+      "titulo": "Informação",
+      "vocab": [
+        "q30-jouhou",
+        "q30-kiji",
+        "q30-naiyou",
+        "q30-daimei"
+      ],
+      "frases": [
+        "q30-frase-1",
+        "q30-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-30-citar-ouvir-2",
+      "titulo": "Fontes",
+      "vocab": [
+        "q30-housou",
+        "q30-bangumi",
+        "q30-koukoku",
+        "q30-chousa"
+      ],
+      "frases": [
+        "q30-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-30-citar-ouvir-3",
+      "titulo": "Dúvidas",
+      "vocab": [
+        "q30-gimon",
+        "q30-kakunin",
+        "q30-henji",
+        "q30-kekka"
+      ],
+      "frases": [
+        "q30-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q30-jouhou",
+      "kana": "じょうほう",
+      "romaji": "jouhou",
+      "pt": "informação",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "q30-kiji",
+      "kana": "きじ",
+      "romaji": "kiji",
+      "pt": "artigo (notícia)",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "q30-naiyou",
+      "kana": "ないよう",
+      "romaji": "naiyou",
+      "pt": "conteúdo",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "q30-daimei",
+      "kana": "だいめい",
+      "romaji": "daimei",
+      "pt": "título",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "q30-housou",
+      "kana": "ほうそう",
+      "romaji": "housou",
+      "pt": "transmissão",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📡"
+    },
+    {
+      "id": "q30-bangumi",
+      "kana": "ばんぐみ",
+      "romaji": "bangumi",
+      "pt": "programa (TV)",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📺"
+    },
+    {
+      "id": "q30-koukoku",
+      "kana": "こうこく",
+      "romaji": "koukoku",
+      "pt": "anúncio",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "q30-chousa",
+      "kana": "ちょうさ",
+      "romaji": "chousa",
+      "pt": "pesquisa / levantamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "q30-gimon",
+      "kana": "ぎもん",
+      "romaji": "gimon",
+      "pt": "dúvida",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "q30-kakunin",
+      "kana": "かくにん",
+      "romaji": "kakunin",
+      "pt": "confirmação",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "q30-henji",
+      "kana": "へんじ",
+      "romaji": "henji",
+      "pt": "resposta / réplica",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "q30-kekka",
+      "kana": "けっか",
+      "romaji": "kekka",
+      "pt": "resultado",
+      "nivel": "N4",
+      "tags": [
+        "n4-30-citar-ouvir"
+      ],
+      "emoji": "📊"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q30-frase-1",
+      "template": "たなか{0}ひとを しっていますか。",
+      "furigana": "たなか{0}ひとを しっていますか。",
+      "resposta": "という",
+      "opcoes": [
+        "によると",
+        "って",
+        "かどうか",
+        "という"
+      ],
+      "leituras": {},
+      "pt": "Conhece uma pessoa chamada Tanaka?",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q30-frase-2",
+      "template": "かれは あした くる{0}いっていました。",
+      "furigana": "かれは あした くる{0}いっていました。",
+      "resposta": "って",
+      "opcoes": [
+        "によると",
+        "かどうか",
+        "という",
+        "って"
+      ],
+      "leituras": {},
+      "pt": "Ele disse que vem amanhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q30-frase-3",
+      "template": "てんきよほう{0}、あしたは あめです。",
+      "furigana": "てんきよほう{0}、あしたは あめです。",
+      "resposta": "によると",
+      "opcoes": [
+        "という",
+        "かどうか",
+        "って",
+        "によると"
+      ],
+      "leituras": {},
+      "pt": "Segundo a previsão, amanhã chove.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q30-frase-4",
+      "template": "かれが くる{0}わかりません。",
+      "furigana": "かれが くる{0}わかりません。",
+      "resposta": "かどうか",
+      "opcoes": [
+        "かどうか",
+        "によると",
+        "という",
+        "って"
+      ],
+      "leituras": {},
+      "pt": "Não sei se ele vem.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você repassa notícias e boatos que ouviu pela cidade.",
+  "gramatica": {
+    "titulo": "Citar e relatar",
+    "explicacao_pt": "〜という = chamado / que diz: 田中（たなか）という人（ひと）(uma pessoa chamada Tanaka); 日本（にほん）は安全（あんぜん）だという. 〜って = versão casual de という / と: 行（い）くって (disse que vai). 〜によると = segundo (fonte): 天気（てんき）予報（よほう）によると雨（あめ）だ. 〜かどうか = se ou não: 来（く）るかどうか分（わ）からない.",
+    "exemplos": [
+      "q30-frase-1",
+      "q30-frase-2",
+      "q30-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

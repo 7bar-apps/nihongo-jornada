@@ -179,7 +179,8 @@
     {
       "id": "saserareru",
       "ponto": "causativa-passiva (-saserareru)",
-      "modulo": null
+      "modulo": "n4-32-sem-fazer",
+      "marca": "させられ"
     },
     {
       "id": "hazu",
@@ -298,12 +299,14 @@
     {
       "id": "kata",
       "ponto": "-kata (maneira de fazer)",
-      "modulo": null
+      "modulo": "n4-31-nominalizar",
+      "marca": "つかいかた"
     },
     {
       "id": "sa",
       "ponto": "-sa (nominalizar adjetivo)",
-      "modulo": null
+      "modulo": "n4-31-nominalizar",
+      "marca": "たかさ"
     },
     {
       "id": "hougaii",
@@ -344,37 +347,44 @@
     {
       "id": "garu",
       "ponto": "-garu / -tagaru (3a pessoa quer / sente)",
-      "modulo": null
+      "modulo": "n4-32-sem-fazer",
+      "marca": "たがる"
     },
     {
       "id": "kadouka",
       "ponto": "-ka dou ka (se ou nao)",
-      "modulo": null
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "かどうか"
     },
     {
       "id": "nominal",
       "ponto": "-no / -koto (nominalizador)",
-      "modulo": null
+      "modulo": "n4-31-nominalizar",
+      "marca": "のが"
     },
     {
       "id": "sonkei",
       "ponto": "keigo respeitoso (o~ni naru / -rareru)",
-      "modulo": null
+      "modulo": "n4-29-keigo",
+      "marca": "になる"
     },
     {
       "id": "kenjou",
       "ponto": "keigo humilde (o~suru / itasu)",
-      "modulo": null
+      "modulo": "n4-29-keigo",
+      "marca": "いたし"
     },
     {
       "id": "gozaimasu",
       "ponto": "-de gozaimasu / gozaimasu (muito polido)",
-      "modulo": null
+      "modulo": "n4-29-keigo",
+      "marca": "ございます"
     },
     {
       "id": "jita",
       "ponto": "verbos transitivos e intransitivos (jita)",
-      "modulo": null
+      "modulo": "n4-31-nominalizar",
+      "marca": "あきません"
     },
     {
       "id": "gasuru",
@@ -385,7 +395,8 @@
     {
       "id": "niyoruto",
       "ponto": "-ni yoru to (segundo)",
-      "modulo": null
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "によると"
     },
     {
       "id": "sounisnai",
@@ -402,52 +413,62 @@
     {
       "id": "bayokatta",
       "ponto": "-ba yokatta (quem me dera ter)",
-      "modulo": null
+      "modulo": "n4-33-desejo-caso",
+      "marca": "ばよかった"
     },
     {
       "id": "toii",
       "ponto": "-to ii / -tara ii (tomara / seria bom)",
-      "modulo": null
+      "modulo": "n4-33-desejo-caso",
+      "marca": "といい"
     },
     {
       "id": "zuni",
       "ponto": "-zu ni (sem fazer)",
-      "modulo": null
+      "modulo": "n4-32-sem-fazer",
+      "marca": "ずに"
     },
     {
       "id": "naide",
       "ponto": "-naide (sem fazer / em vez de)",
-      "modulo": null
+      "modulo": "n4-32-sem-fazer",
+      "marca": "ないで"
     },
     {
       "id": "tehoshii",
       "ponto": "-te hoshii (quero que faca)",
-      "modulo": null
+      "modulo": "n4-32-sem-fazer",
+      "marca": "てほしい"
     },
     {
       "id": "nasai",
       "ponto": "-nasai (ordem suave)",
-      "modulo": null
+      "modulo": "n4-29-keigo",
+      "marca": "なさい"
     },
     {
       "id": "baai",
       "ponto": "-baai (no caso de)",
-      "modulo": null
+      "modulo": "n4-33-desejo-caso",
+      "marca": "ばあい"
     },
     {
       "id": "toiu",
       "ponto": "-to iu (chamado de / que diz)",
-      "modulo": null
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "という"
     },
     {
       "id": "tte",
       "ponto": "-tte (quotativo casual)",
-      "modulo": null
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "って"
     },
     {
       "id": "noni-mokuteki",
       "ponto": "-no ni (para o fim de)",
-      "modulo": null
+      "modulo": "n4-33-desejo-caso",
+      "marca": "のに便"
     }
   ],
   "kanji": [

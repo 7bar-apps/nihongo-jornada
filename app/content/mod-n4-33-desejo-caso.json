@@ -1,0 +1,262 @@
+{
+  "id": "n4-33-desejo-caso",
+  "licoes": [
+    {
+      "id": "n4-33-desejo-caso-1",
+      "titulo": "Arrependimentos",
+      "vocab": [
+        "q33-koukai",
+        "q33-hansei",
+        "q33-chansu",
+        "q33-muda"
+      ],
+      "frases": [
+        "q33-frase-1",
+        "q33-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-33-desejo-caso-2",
+      "titulo": "Desejos",
+      "vocab": [
+        "q33-negai",
+        "q33-kouun",
+        "q33-shiawase",
+        "q33-manzoku"
+      ],
+      "frases": [
+        "q33-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-33-desejo-caso-3",
+      "titulo": "Casos e usos",
+      "vocab": [
+        "q33-baai",
+        "q33-hijou",
+        "q33-dougu",
+        "q33-youto"
+      ],
+      "frases": [
+        "q33-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q33-koukai",
+      "kana": "こうかい",
+      "romaji": "koukai",
+      "pt": "arrependimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "😔"
+    },
+    {
+      "id": "q33-hansei",
+      "kana": "はんせい",
+      "romaji": "hansei",
+      "pt": "reflexão (autocrítica)",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "id": "q33-chansu",
+      "kana": "チャンス",
+      "romaji": "chansu",
+      "pt": "chance",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🍀"
+    },
+    {
+      "id": "q33-muda",
+      "kana": "むだ",
+      "romaji": "muda",
+      "pt": "desperdício",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🗑️"
+    },
+    {
+      "id": "q33-negai",
+      "kana": "ねがい",
+      "romaji": "negai",
+      "pt": "desejo",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🌠"
+    },
+    {
+      "id": "q33-kouun",
+      "kana": "こううん",
+      "romaji": "kouun",
+      "pt": "boa sorte",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🎰"
+    },
+    {
+      "id": "q33-shiawase",
+      "kana": "しあわせ",
+      "romaji": "shiawase",
+      "pt": "felicidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "q33-manzoku",
+      "kana": "まんぞく",
+      "romaji": "manzoku",
+      "pt": "satisfação",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "q33-baai",
+      "kana": "ばあい",
+      "romaji": "baai",
+      "pt": "caso / situação",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "📂"
+    },
+    {
+      "id": "q33-hijou",
+      "kana": "ひじょう",
+      "romaji": "hijou",
+      "pt": "emergência",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🚨"
+    },
+    {
+      "id": "q33-dougu",
+      "kana": "どうぐ",
+      "romaji": "dougu",
+      "pt": "ferramenta",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "q33-youto",
+      "kana": "ようと",
+      "romaji": "youto",
+      "pt": "finalidade / uso",
+      "nivel": "N4",
+      "tags": [
+        "n4-33-desejo-caso"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q33-frase-1",
+      "template": "もっと べんきょうすれ{0}。",
+      "furigana": "もっと べんきょうすれ{0}。",
+      "resposta": "ばよかった",
+      "opcoes": [
+        "たらいい",
+        "ばあいは",
+        "のに",
+        "ばよかった"
+      ],
+      "leituras": {},
+      "pt": "Quem me dera ter estudado mais.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q33-frase-2",
+      "template": "あした はれる{0}。",
+      "furigana": "あした はれる{0}。",
+      "resposta": "といい",
+      "opcoes": [
+        "のに",
+        "といい",
+        "ばよかった",
+        "ばあい"
+      ],
+      "leituras": {},
+      "pt": "Tomara que faça sol amanhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q33-frase-3",
+      "template": "じしんの{0}は、そとに でます。",
+      "furigana": "じしんの{0}は、そとに でます。",
+      "resposta": "ばあい",
+      "opcoes": [
+        "といい",
+        "ばあい",
+        "のに",
+        "ばよかった"
+      ],
+      "leituras": {},
+      "pt": "No caso de terremoto, saia para fora.",
+      "nivel": "N4",
+      "usa": [
+        "q33-baai"
+      ]
+    },
+    {
+      "id": "q33-frase-4",
+      "template": "この どうぐは りょうりに つかう{0}べんりです。",
+      "furigana": "この どうぐは りょうりに つかう{0}べんりです。",
+      "resposta": "のに",
+      "opcoes": [
+        "のに",
+        "といい",
+        "ばよかった",
+        "ばあい"
+      ],
+      "leituras": {},
+      "pt": "Esta ferramenta é útil para cozinhar.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você reflete sobre arrependimentos, desejos e o que fazer em cada caso.",
+  "gramatica": {
+    "titulo": "Desejos e casos",
+    "explicacao_pt": "〜ばよかった = quem me dera ter feito (arrependimento): もっと勉強（べんきょう）すればよかった. 〜といい / 〜たらいい = tomara que / seria bom se: 晴（は）れるといい. 〜場合（ばあい）は = no caso de: 地震（じしん）の場合（ばあい）は外（そと）に出（で）る. 〜のに = para o fim de (com substantivo): この道具（どうぐ）は料理（りょうり）に使（つか）うのに便利（べんり）だ.",
+    "exemplos": [
+      "q33-frase-1",
+      "q33-frase-2",
+      "q33-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

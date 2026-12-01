@@ -1,0 +1,33 @@
+id: n4-30-citar-ouvir
+titulo: Citar e relatar
+tema: 〜という・って・によると・かどうか
+cenario: cidade
+prefixo: q30
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você repassa notícias e boatos que ouviu pela cidade.
+gramatica: Citar e relatar | 〜という = chamado / que diz: 田中（たなか）という人（ひと）(uma pessoa chamada Tanaka); 日本（にほん）は安全（あんぜん）だという. 〜って = versão casual de という / と: 行（い）くって (disse que vai). 〜によると = segundo (fonte): 天気（てんき）予報（よほう）によると雨（あめ）だ. 〜かどうか = se ou não: 来（く）るかどうか分（わ）からない.
+
+## Informação
+じょうほう|じょうほう|informação|📰
+きじ|きじ|artigo (notícia)|📄
+ないよう|ないよう|conteúdo|📋
+だいめい|だいめい|título|🏷️
+
+## Fontes
+ほうそう|ほうそう|transmissão|📡
+ばんぐみ|ばんぐみ|programa (TV)|📺
+こうこく|こうこく|anúncio|📣
+ちょうさ|ちょうさ|pesquisa / levantamento|🔍
+
+## Dúvidas
+ぎもん|ぎもん|dúvida|❓
+かくにん|かくにん|confirmação|✅
+へんじ|へんじ|resposta / réplica|💬
+けっか|けっか|resultado|📊
+
+## frases
+たなか{0}ひとを しっていますか。|という|Conhece uma pessoa chamada Tanaka?|によると,かどうか,って
+かれは あした くる{0}いっていました。|って|Ele disse que vem amanhã.|という,によると,かどうか
+てんきよほう{0}、あしたは あめです。|によると|Segundo a previsão, amanhã chove.|という,かどうか,って
+かれが くる{0}わかりません。|かどうか|Não sei se ele vem.|という,によると,って

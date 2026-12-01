@@ -1,0 +1,277 @@
+{
+  "id": "n4-32-sem-fazer",
+  "licoes": [
+    {
+      "id": "n4-32-sem-fazer-1",
+      "titulo": "Preparar-se",
+      "vocab": [
+        "q32-asanebou",
+        "q32-kesa",
+        "q32-kigae",
+        "q32-shitaku"
+      ],
+      "frases": [
+        "q32-frase-1",
+        "q32-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-32-sem-fazer-2",
+      "titulo": "Pedir",
+      "vocab": [
+        "q32-onegai",
+        "q32-tanomi",
+        "q32-kyouryoku",
+        "q32-enryo"
+      ],
+      "frases": [
+        "q32-frase-2",
+        "q32-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-32-sem-fazer-3",
+      "titulo": "Obrigações",
+      "vocab": [
+        "q32-meirei",
+        "q32-gaman",
+        "q32-fuman",
+        "q32-kinchou"
+      ],
+      "frases": [
+        "q32-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q32-asanebou",
+      "kana": "あさねぼう",
+      "romaji": "asanebou",
+      "pt": "dormir demais de manhã",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "q32-kesa",
+      "kana": "けさ",
+      "romaji": "kesa",
+      "pt": "esta manhã",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "id": "q32-kigae",
+      "kana": "きがえ",
+      "romaji": "kigae",
+      "pt": "troca de roupa",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "q32-shitaku",
+      "kana": "したく",
+      "romaji": "shitaku",
+      "pt": "aprontar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "id": "q32-onegai",
+      "kana": "おねがい",
+      "romaji": "onegai",
+      "pt": "pedido / favor",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "q32-tanomi",
+      "kana": "たのみ",
+      "romaji": "tanomi",
+      "pt": "solicitação",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "id": "q32-kyouryoku",
+      "kana": "きょうりょく",
+      "romaji": "kyouryoku",
+      "pt": "cooperação",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "q32-enryo",
+      "kana": "えんりょ",
+      "romaji": "enryo",
+      "pt": "reserva / cerimônia",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "q32-meirei",
+      "kana": "めいれい",
+      "romaji": "meirei",
+      "pt": "ordem",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "📢"
+    },
+    {
+      "id": "q32-gaman",
+      "kana": "がまん",
+      "romaji": "gaman",
+      "pt": "aguentar / segurar",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "q32-fuman",
+      "kana": "ふまん",
+      "romaji": "fuman",
+      "pt": "insatisfação",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "q32-kinchou",
+      "kana": "きんちょう",
+      "romaji": "kinchou",
+      "pt": "tensão / nervosismo",
+      "nivel": "N4",
+      "tags": [
+        "n4-32-sem-fazer"
+      ],
+      "emoji": "😰"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q32-frase-1",
+      "template": "あさごはんを たべ{0}、でかけました。",
+      "furigana": "あさごはんを たべ{0}、でかけました。",
+      "resposta": "ずに",
+      "opcoes": [
+        "ずに",
+        "たくて",
+        "させられて",
+        "たがって"
+      ],
+      "leituras": {},
+      "pt": "Saí sem tomar café da manhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q32-frase-2",
+      "template": "エアコンを つけ{0}ねました。",
+      "furigana": "エアコンを つけ{0}ねました。",
+      "resposta": "ないで",
+      "opcoes": [
+        "させられて",
+        "ないで",
+        "たがって",
+        "てほしくて"
+      ],
+      "leituras": {},
+      "pt": "Dormi sem ligar o ar-condicionado.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q32-frase-3",
+      "template": "ともだちに しゅくだいを{0}。",
+      "furigana": "ともだちに しゅくだいを{0}。",
+      "resposta": "てつだってほしい",
+      "opcoes": [
+        "てつだいたがる",
+        "てつだわないで",
+        "てつだわせる",
+        "てつだってほしい"
+      ],
+      "leituras": {},
+      "pt": "Quero que o amigo me ajude com a lição.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q32-frase-4",
+      "template": "こどもが そとで あそび{0}。",
+      "furigana": "こどもが そとで あそび{0}。",
+      "resposta": "たがる",
+      "opcoes": [
+        "させられる",
+        "てほしい",
+        "たがる",
+        "たい"
+      ],
+      "leituras": {},
+      "pt": "A criança quer brincar lá fora.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q32-frase-5",
+      "template": "わたしは やさいを{0}。",
+      "furigana": "わたしは やさいを{0}。",
+      "resposta": "たべさせられた",
+      "opcoes": [
+        "たべたがった",
+        "たべさせられた",
+        "たべてほしい",
+        "たべないで"
+      ],
+      "leituras": {},
+      "pt": "Fui obrigado a comer verdura.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Um dia atribulado: o que você faz sem querer, quer e é obrigado a fazer.",
+  "gramatica": {
+    "titulo": "Sem fazer, querer e ser obrigado",
+    "explicacao_pt": "〜ずに / 〜ないで = sem fazer: 朝（あさ）ごはんを食（た）べずに出（で）かけた. 〜てほしい = quero que (outro) faça: 手伝（てつだ）ってほしい. 〜たがる / 〜がる = a 3a pessoa quer / sente: 子供（こども）が外（そと）で遊（あそ）びたがる. 〜させられる = causativa-passiva, ser obrigado a: 野菜（やさい）を食（た）べさせられた.",
+    "exemplos": [
+      "q32-frase-1",
+      "q32-frase-2",
+      "q32-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
