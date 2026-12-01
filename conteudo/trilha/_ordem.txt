@@ -36,6 +36,9 @@ n5-35-ligar-frases
 n5-36-corpo-saude
 n5-37-comida-mais
 n5-38-casa-objetos
+n5-39-cidade
+n5-40-natureza
+n5-41-verbos-dia
 n4-01-nai
 n4-02-ta
 n4-03-jisho

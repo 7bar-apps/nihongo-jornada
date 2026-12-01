@@ -1,0 +1,420 @@
+{
+  "id": "n5-41-verbos-dia",
+  "licoes": [
+    {
+      "id": "n5-41-verbos-dia-1",
+      "titulo": "Abrir e fechar",
+      "vocab": [
+        "p41-akemasu",
+        "p41-shimemasu",
+        "p41-tsukemasu",
+        "p41-norimasu",
+        "p41-orimasu",
+        "p41-tsukimasu"
+      ],
+      "frases": [
+        "p41-frase-1",
+        "p41-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-41-verbos-dia-2",
+      "titulo": "Movimento",
+      "vocab": [
+        "p41-demasu",
+        "p41-tomarimasu",
+        "p41-magarimasu",
+        "p41-watarimasu",
+        "p41-hashirimasu",
+        "p41-arukimasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-41-verbos-dia-3",
+      "titulo": "Dar e receber",
+      "vocab": [
+        "p41-misemasu",
+        "p41-kashimasu",
+        "p41-karimasu",
+        "p41-kaeshimasu",
+        "p41-okurimasu",
+        "p41-moraimasu"
+      ],
+      "frases": [
+        "p41-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-41-verbos-dia-4",
+      "titulo": "Estudar",
+      "vocab": [
+        "p41-tsukaimasu",
+        "p41-tetsudaimasu",
+        "p41-kotaemasu",
+        "p41-narabemasu",
+        "p41-oboemasu",
+        "p41-wasuremasu"
+      ],
+      "frases": [
+        "p41-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p41-akemasu",
+      "kana": "あけます",
+      "romaji": "akemasu",
+      "pt": "abrir",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🔓"
+    },
+    {
+      "id": "p41-shimemasu",
+      "kana": "しめます",
+      "romaji": "shimemasu",
+      "pt": "fechar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🔒"
+    },
+    {
+      "id": "p41-tsukemasu",
+      "kana": "つけます",
+      "romaji": "tsukemasu",
+      "pt": "ligar / acender",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "p41-norimasu",
+      "kana": "のります",
+      "romaji": "norimasu",
+      "pt": "embarcar / subir",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🚃"
+    },
+    {
+      "id": "p41-orimasu",
+      "kana": "おります",
+      "romaji": "orimasu",
+      "pt": "descer",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p41-tsukimasu",
+      "kana": "つきます",
+      "romaji": "tsukimasu",
+      "pt": "chegar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p41-demasu",
+      "kana": "でます",
+      "romaji": "demasu",
+      "pt": "sair",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p41-tomarimasu",
+      "kana": "とまります",
+      "romaji": "tomarimasu",
+      "pt": "parar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🛑"
+    },
+    {
+      "id": "p41-magarimasu",
+      "kana": "まがります",
+      "romaji": "magarimasu",
+      "pt": "virar / dobrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "p41-watarimasu",
+      "kana": "わたります",
+      "romaji": "watarimasu",
+      "pt": "atravessar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🚸"
+    },
+    {
+      "id": "p41-hashirimasu",
+      "kana": "はしります",
+      "romaji": "hashirimasu",
+      "pt": "correr",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "p41-arukimasu",
+      "kana": "あるきます",
+      "romaji": "arukimasu",
+      "pt": "andar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "p41-misemasu",
+      "kana": "みせます",
+      "romaji": "misemasu",
+      "pt": "mostrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "p41-kashimasu",
+      "kana": "かします",
+      "romaji": "kashimasu",
+      "pt": "emprestar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "id": "p41-karimasu",
+      "kana": "かります",
+      "romaji": "karimasu",
+      "pt": "pegar emprestado",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "p41-kaeshimasu",
+      "kana": "かえします",
+      "romaji": "kaeshimasu",
+      "pt": "devolver",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🔙"
+    },
+    {
+      "id": "p41-okurimasu",
+      "kana": "おくります",
+      "romaji": "okurimasu",
+      "pt": "enviar / levar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "📮"
+    },
+    {
+      "id": "p41-moraimasu",
+      "kana": "もらいます",
+      "romaji": "moraimasu",
+      "pt": "receber",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "p41-tsukaimasu",
+      "kana": "つかいます",
+      "romaji": "tsukaimasu",
+      "pt": "usar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "p41-tetsudaimasu",
+      "kana": "てつだいます",
+      "romaji": "tetsudaimasu",
+      "pt": "ajudar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p41-kotaemasu",
+      "kana": "こたえます",
+      "romaji": "kotaemasu",
+      "pt": "responder",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "p41-narabemasu",
+      "kana": "ならべます",
+      "romaji": "narabemasu",
+      "pt": "enfileirar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "📶"
+    },
+    {
+      "id": "p41-oboemasu",
+      "kana": "おぼえます",
+      "romaji": "oboemasu",
+      "pt": "memorizar",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "p41-wasuremasu",
+      "kana": "わすれます",
+      "romaji": "wasuremasu",
+      "pt": "esquecer",
+      "nivel": "N5",
+      "tags": [
+        "n5-41-verbos-dia"
+      ],
+      "emoji": "💭"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p41-frase-1",
+      "template": "さむいので、まどを{0}。",
+      "furigana": "さむいので、まどを{0}。",
+      "resposta": "しめます",
+      "opcoes": [
+        "しめます",
+        "のります",
+        "つけます",
+        "あけます"
+      ],
+      "leituras": {},
+      "pt": "Como está frio, fecho a janela.",
+      "nivel": "N5",
+      "usa": [
+        "p41-shimemasu"
+      ]
+    },
+    {
+      "id": "p41-frase-2",
+      "template": "えきで でんしゃに{0}。",
+      "furigana": "えきで でんしゃに{0}。",
+      "resposta": "のります",
+      "opcoes": [
+        "おります",
+        "のります",
+        "つきます",
+        "でます"
+      ],
+      "leituras": {},
+      "pt": "Embarco no trem na estação.",
+      "nivel": "N5",
+      "usa": [
+        "p41-norimasu"
+      ]
+    },
+    {
+      "id": "p41-frase-3",
+      "template": "ともだちに ほんを{0}。",
+      "furigana": "ともだちに ほんを{0}。",
+      "resposta": "かします",
+      "opcoes": [
+        "かします",
+        "みせます",
+        "かります",
+        "もらいます"
+      ],
+      "leituras": {},
+      "pt": "Empresto um livro ao amigo.",
+      "nivel": "N5",
+      "usa": [
+        "p41-kashimasu"
+      ]
+    },
+    {
+      "id": "p41-frase-4",
+      "template": "あたらしい ことばを{0}。",
+      "furigana": "あたらしい ことばを{0}。",
+      "resposta": "おぼえます",
+      "opcoes": [
+        "こたえます",
+        "わすれます",
+        "つかいます",
+        "おぼえます"
+      ],
+      "leituras": {},
+      "pt": "Memorizo palavras novas.",
+      "nivel": "N5",
+      "usa": [
+        "p41-oboemasu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Um dia cheio: você abre, fecha, empresta e devolve muitas coisas.",
+  "gramatica": {
+    "titulo": "Verbos do dia a dia",
+    "explicacao_pt": "A forma ます é educada e を marca o objeto: ドアをあけます (abro a porta). Muitos vêm em pares opostos: あけます / しめます (abrir / fechar), つけます / けします (ligar / desligar).",
+    "exemplos": [
+      "p41-frase-1",
+      "p41-frase-2",
+      "p41-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

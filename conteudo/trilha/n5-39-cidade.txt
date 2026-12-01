@@ -1,0 +1,47 @@
+id: n5-39-cidade
+titulo: Pela cidade
+tema: vocabulário — lugares, direções
+cenario: vila
+prefixo: p39
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você explora a cidade e aprende a pedir e seguir direções.
+gramatica: Pedir direção | Para perguntar onde fica, use 〜はどこですか: えきはどこですか. に marca o destino; で o lugar da ação. まっすぐ (reto), みぎにまがる (virar à direita).
+
+## Lugares
+えいがかん|えいがかん|cinema|🎬
+びじゅつかん|びじゅつかん|museu|🖼️
+どうぶつえん|どうぶつえん|zoológico|🦁
+だいがく|だいがく|universidade|🎓
+コンビニ|コンビニ|loja de conveniência|🏪
+やっきょく|やっきょく|farmácia|💊
+
+## Na rua
+かど|かど|esquina|📐
+しんごう|しんごう|semáforo|🚦
+こうさてん|こうさてん|cruzamento|🚥
+バスてい|バスてい|ponto de ônibus|🚏
+ちゅうしゃじょう|ちゅうしゃじょう|estacionamento|🅿️
+みなと|みなと|porto|⚓
+
+## Direções
+きた|きた|norte|⬆️
+みなみ|みなみ|sul|⬇️
+ひがし|ひがし|leste|➡️
+にし|にし|oeste|⬅️
+まっすぐ|まっすぐ|reto / em frente|⏫
+むかい|むかい|em frente (de)|↔️
+
+## Perto e longe
+ちかく|ちかく|perto|📍
+まわり|まわり|arredores|🔄
+ばしょ|ばしょ|lugar|📌
+ちず|ちず|mapa|🗺️
+いりぐち|いりぐち|entrada|🚪
+でぐち|でぐち|saída|🚪
+
+## frases
+この{0}を みぎに まがってください。|かど|Vire à direita nesta esquina.|しんごう,みなと,ちず
+{0}が あかです。とまってください。|しんごう|O semáforo está vermelho. Pare.|かど,みなと,でぐち
+えきの{0}に ぎんこうが あります。|ちかく|Perto da estação tem um banco.|きた,みなみ,むかい
+この みちを{0}いってください。|まっすぐ|Siga reto por esta rua.|むかい,ちかく,きた
