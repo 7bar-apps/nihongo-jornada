@@ -244,47 +244,56 @@
     {
       "id": "temo",
       "ponto": "-te mo (mesmo que)",
-      "modulo": null
+      "modulo": "n4-26-listar-condicao",
+      "marca": "ても"
     },
     {
       "id": "to-shizen",
       "ponto": "-to (condicional natural)",
-      "modulo": null
+      "modulo": "n4-26-listar-condicao",
+      "marca": "と開"
     },
     {
       "id": "aidani",
       "ponto": "-aida ni (enquanto)",
-      "modulo": null
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "あいだに"
     },
     {
       "id": "uchini",
       "ponto": "-uchi ni (enquanto ainda)",
-      "modulo": null
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "うちに"
     },
     {
       "id": "mama",
       "ponto": "-mama (no estado de)",
-      "modulo": null
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "まま"
     },
     {
       "id": "tokoro",
       "ponto": "-tokoro (prestes a / acabou de)",
-      "modulo": null
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "ところ"
     },
     {
       "id": "tari",
       "ponto": "-tari -tari (fazer coisas como)",
-      "modulo": null
+      "modulo": "n4-26-listar-condicao",
+      "marca": "たり"
     },
     {
       "id": "bahodo",
       "ponto": "-ba -hodo (quanto mais)",
-      "modulo": null
+      "modulo": "n4-26-listar-condicao",
+      "marca": "ほど"
     },
     {
       "id": "hajimeru",
       "ponto": "-hajimeru / -dasu / -owaru (comecar/terminar)",
-      "modulo": null
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "はじめ"
     },
     {
       "id": "kata",
@@ -311,22 +320,26 @@
     {
       "id": "kotonisuru",
       "ponto": "-koto ni suru (decidir)",
-      "modulo": null
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "ことにし"
     },
     {
       "id": "kotoninaru",
       "ponto": "-koto ni naru (acabar sendo)",
-      "modulo": null
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "ことにな"
     },
     {
       "id": "sasete",
       "ponto": "-sasete kudasai (deixe-me)",
-      "modulo": null
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "させて"
     },
     {
       "id": "yotei",
       "ponto": "-yotei da (planejado)",
-      "modulo": null
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "よてい"
     },
     {
       "id": "garu",
@@ -366,7 +379,8 @@
     {
       "id": "gasuru",
       "ponto": "-ga suru (sentir cheiro / som)",
-      "modulo": null
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "がする"
     },
     {
       "id": "niyoruto",
@@ -376,12 +390,14 @@
     {
       "id": "sounisnai",
       "ponto": "-sou ni nai (nao parece que)",
-      "modulo": null
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "そうにない"
     },
     {
       "id": "tsuzukeru",
       "ponto": "-tsuzukeru (continuar fazendo)",
-      "modulo": null
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "つづけ"
     },
     {
       "id": "bayokatta",

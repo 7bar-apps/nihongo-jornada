@@ -729,6 +729,46 @@
       "requer": "n4-23-proposito"
     },
     {
+      "id": "n4-25-tempo-acoes",
+      "titulo": "Durante e no estado",
+      "tema": "〜あいだに・うちに・まま・ところ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-25-tempo-acoes.json",
+      "cena": "Você aprende a falar de ações no tempo certo.",
+      "requer": "n4-24-dever-conselho"
+    },
+    {
+      "id": "n4-26-listar-condicao",
+      "titulo": "Listar e condições",
+      "tema": "〜たり・ても・と・ば〜ほど",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-26-listar-condicao.json",
+      "cena": "Você conta o que faz nas folgas e como as coisas funcionam.",
+      "requer": "n4-25-tempo-acoes"
+    },
+    {
+      "id": "n4-27-decidir-planejar",
+      "titulo": "Decidir e planejar",
+      "tema": "〜ことにする・ことになる・予定・させてください",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-27-decidir-planejar.json",
+      "cena": "No trabalho, você toma decisões e organiza a agenda.",
+      "requer": "n4-26-listar-condicao"
+    },
+    {
+      "id": "n4-28-comecar-continuar",
+      "titulo": "Começar, seguir e sentir",
+      "tema": "〜はじめる・つづける・そうにない・がする",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-28-comecar-continuar.json",
+      "cena": "Você percebe cheiros, sons e sensações enquanto faz as coisas.",
+      "requer": "n4-27-decidir-planejar"
+    },
+    {
       "id": "n3-01-noticias",
       "titulo": "Notícias",
       "tema": "notícias e opiniões",
@@ -736,7 +776,7 @@
       "cenario": "cidade",
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
-      "requer": "n4-24-dever-conselho"
+      "requer": "n4-28-comecar-continuar"
     },
     {
       "id": "n3-02-hazu",

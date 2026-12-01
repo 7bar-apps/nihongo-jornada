@@ -1,0 +1,33 @@
+id: n4-27-decidir-planejar
+titulo: Decidir e planejar
+tema: 〜ことにする・ことになる・予定・させてください
+cenario: cidade
+prefixo: q27
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: No trabalho, você toma decisões e organiza a agenda.
+gramatica: Decidir e planejar | 〜ことにする = decidir fazer (decisão pessoal): 毎朝（まいあさ）走（はし）ることにした (decidi correr toda manhã). 〜ことになる = ficar decidido (por circunstância): 来月（らいげつ）引（ひ）っ越（こ）すことになった. 〜予定（よてい）だ = está planejado: 三時（さんじ）に会（あ）う予定（よてい）だ. 〜させてください = deixe-me fazer: 私（わたし）にやらせてください.
+
+## Decisões
+けってい|けってい|decisão|✅
+へんこう|へんこう|alteração|🔀
+ちゅうし|ちゅうし|cancelamento|🚫
+えんき|えんき|adiamento|📅
+
+## Planos
+よてい|よてい|plano / agenda|🗓️
+にってい|にってい|cronograma|📆
+もうしこみ|もうしこみ|inscrição|📝
+さんか|さんか|participação|🙋
+
+## Papéis
+たんとう|たんとう|responsável (por)|👤
+たいかい|たいかい|torneio / evento|🏟️
+はっぴょう|はっぴょう|apresentação (trabalho)|🎤
+やくわり|やくわり|papel / função|🎭
+
+## frases
+まいあさ はしる{0}しました。|ことに|Decidi correr toda manhã.|ことになり,よていに,させて
+らいげつ ひっこす{0}なりました。|ことに|Ficou decidido que vou me mudar mês que vem.|ように,よていに,させて
+さんじに かれと あう{0}です。|よてい|Está planejado encontrá-lo às 3h.|ことに,させて,ところ
+この しごとは わたしに{0}ください。|やらせて|Deixe-me fazer este trabalho.|やって,やることに,やるよてい

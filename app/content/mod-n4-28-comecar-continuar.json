@@ -1,0 +1,260 @@
+{
+  "id": "n4-28-comecar-continuar",
+  "licoes": [
+    {
+      "id": "n4-28-comecar-continuar-1",
+      "titulo": "Começar e terminar",
+      "vocab": [
+        "q28-kaishi",
+        "q28-shuuryou",
+        "q28-junchou",
+        "q28-guai"
+      ],
+      "frases": [
+        "q28-frase-1",
+        "q28-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-28-comecar-continuar-2",
+      "titulo": "Sentidos",
+      "vocab": [
+        "q28-nioi",
+        "q28-oto",
+        "q28-koe",
+        "q28-kehai"
+      ],
+      "frases": [
+        "q28-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-28-comecar-continuar-3",
+      "titulo": "Sensações",
+      "vocab": [
+        "q28-zutsuu",
+        "q28-samuke",
+        "q28-itami",
+        "q28-netsuppoi"
+      ],
+      "frases": [
+        "q28-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q28-kaishi",
+      "kana": "かいし",
+      "romaji": "kaishi",
+      "pt": "início",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "▶️"
+    },
+    {
+      "id": "q28-shuuryou",
+      "kana": "しゅうりょう",
+      "romaji": "shuuryou",
+      "pt": "encerramento",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "⏹️"
+    },
+    {
+      "id": "q28-junchou",
+      "kana": "じゅんちょう",
+      "romaji": "junchou",
+      "pt": "bom andamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "q28-guai",
+      "kana": "ぐあい",
+      "romaji": "guai",
+      "pt": "estado / condição",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🩺"
+    },
+    {
+      "id": "q28-nioi",
+      "kana": "におい",
+      "romaji": "nioi",
+      "pt": "cheiro",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "👃"
+    },
+    {
+      "id": "q28-oto",
+      "kana": "おと",
+      "romaji": "oto",
+      "pt": "som",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "q28-koe",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "q28-kehai",
+      "kana": "けはい",
+      "romaji": "kehai",
+      "pt": "indício / presença",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "👻"
+    },
+    {
+      "id": "q28-zutsuu",
+      "kana": "ずつう",
+      "romaji": "zutsuu",
+      "pt": "dor de cabeça",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🤕"
+    },
+    {
+      "id": "q28-samuke",
+      "kana": "さむけ",
+      "romaji": "samuke",
+      "pt": "calafrio",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "q28-itami",
+      "kana": "いたみ",
+      "romaji": "itami",
+      "pt": "dor",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "q28-netsuppoi",
+      "kana": "ねつっぽい",
+      "romaji": "netsuppoi",
+      "pt": "meio febril",
+      "nivel": "N4",
+      "tags": [
+        "n4-28-comecar-continuar"
+      ],
+      "emoji": "🌡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q28-frase-1",
+      "template": "ほんを よみ{0}。",
+      "furigana": "ほんを よみ{0}。",
+      "resposta": "はじめました",
+      "opcoes": [
+        "はじめました",
+        "つづけました",
+        "がします",
+        "おわりそうにない"
+      ],
+      "leituras": {},
+      "pt": "Comecei a ler o livro.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q28-frase-2",
+      "template": "しごとが おおくて、きょうじゅうに おわり{0}。",
+      "furigana": "しごとが おおくて、きょうじゅうに おわり{0}。",
+      "resposta": "そうにない",
+      "opcoes": [
+        "そうにない",
+        "がする",
+        "つづける",
+        "はじめる"
+      ],
+      "leituras": {},
+      "pt": "Tem tanto trabalho que não parece que acaba hoje.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q28-frase-3",
+      "template": "だいどころから いい におい{0}。",
+      "furigana": "だいどころから いい におい{0}。",
+      "resposta": "がする",
+      "opcoes": [
+        "がする",
+        "そうにない",
+        "はじめる",
+        "つづける"
+      ],
+      "leituras": {},
+      "pt": "Vem um cheiro bom da cozinha.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q28-frase-4",
+      "template": "かれは にほんごを べんきょうし{0}。",
+      "furigana": "かれは にほんごを べんきょうし{0}。",
+      "resposta": "つづけています",
+      "opcoes": [
+        "ようです",
+        "つづけています",
+        "がする",
+        "はじめそうにない"
+      ],
+      "leituras": {},
+      "pt": "Ele continua estudando japonês.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você percebe cheiros, sons e sensações enquanto faz as coisas.",
+  "gramatica": {
+    "titulo": "Começar, continuar e sentir",
+    "explicacao_pt": "Base do verbo + はじめる / つづける / おわる: 本（ほん）を読（よ）みはじめる (começar a ler), 読（よ）みつづける (seguir lendo). 〜そうにない = não parece que vai: 終（お）わりそうにない (não parece que vai acabar). 〜がする = sentir cheiro, som ou gosto: いいにおいがする (sinto um cheiro bom).",
+    "exemplos": [
+      "q28-frase-1",
+      "q28-frase-2",
+      "q28-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
