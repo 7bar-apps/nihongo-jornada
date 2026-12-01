@@ -1,0 +1,30 @@
+id: n3-36-centro
+titulo: Centrado em e sem
+tema: 〜をちゅうしんに・にかけて・をこめて・ぬきで
+cenario: cidade
+prefixo: g36
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você fala de foco, abrangência, sentimento e dispensa.
+gramatica: Centrado em e sem | 〜をちゅうしんに = centrado em: とうきょうを ちゅうしんに ひろがる. 〜にかけて = ao longo de (período/área): はるから なつに かけて. 〜をこめて = pondo (sentimento): こころを こめて つくる. 〜ぬきで = sem / dispensando: じょうだん ぬきで はなそう.
+
+## Abrangência
+ちゅうしん|ちゅうしん|centro|🎯
+はんい|はんい|âmbito / alcance|🗺️
+きぼ|きぼ|escala|📏
+
+## Sentimento
+こころ|こころ|coração / sentimento|🫀
+あいじょう|あいじょう|afeto|💞
+かんしん|かんしん|interesse / admiração|👀
+
+## Dispensa
+じょうだん|じょうだん|brincadeira|😄
+しょうりゃく|しょうりゃく|omissão|✂️
+よぶん|よぶん|excesso|➕
+
+## frases
+わかものを{0}に、ブームが ひろがった。|ちゅうしん|A moda se espalhou centrada nos jovens.|にかけて,をこめて,ぬきで
+あきから ふゆ{0}、きおんが さがる。|にかけて|Do outono ao inverno, a temperatura cai.|をちゅうしんに,をこめて,ぬきで
+かんしゃの きもちを{0}、てがみを かいた。|こめて|Escrevi a carta pondo nela minha gratidão.|にかけて,をちゅうしんに,ぬきで
+じょうだん{0}で、まじめに はなそう。|ぬき|Sem brincadeira, vamos falar sério.|にかけて,をこめて,をちゅうしんに

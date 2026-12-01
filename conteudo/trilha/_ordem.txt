@@ -133,6 +133,11 @@ n3-32-sentimento
 n3-33-momento
 n3-34-jaque
 n3-35-cadavez
+n3-36-centro
+n3-37-enfase
+n3-38-comparar
+n3-39-detanto
+n3-40-dizem
 n2-01-okagede
 n2-02-nitaishite
 n2-03-nichigainai

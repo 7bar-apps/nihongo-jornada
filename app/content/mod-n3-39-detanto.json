@@ -1,0 +1,224 @@
+{
+  "id": "n3-39-detanto",
+  "licoes": [
+    {
+      "id": "n3-39-detanto-1",
+      "titulo": "Processo",
+      "vocab": [
+        "g39-nayami",
+        "g39-ketsuron",
+        "g39-katei"
+      ],
+      "frases": [
+        "g39-frase-1",
+        "g39-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-39-detanto-2",
+      "titulo": "Variação",
+      "vocab": [
+        "g39-zouka",
+        "g39-genshou",
+        "g39-hendou"
+      ],
+      "frases": [
+        "g39-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-39-detanto-3",
+      "titulo": "Extremo",
+      "vocab": [
+        "g39-kyokutan",
+        "g39-gendo",
+        "g39-teido"
+      ],
+      "frases": [
+        "g39-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g39-nayami",
+      "kana": "なやみ",
+      "romaji": "nayami",
+      "pt": "aflição",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "😟"
+    },
+    {
+      "id": "g39-ketsuron",
+      "kana": "けつろん",
+      "romaji": "ketsuron",
+      "pt": "conclusão",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "g39-katei",
+      "kana": "かてい",
+      "romaji": "katei",
+      "pt": "processo",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "g39-zouka",
+      "kana": "ぞうか",
+      "romaji": "zouka",
+      "pt": "aumento",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "g39-genshou",
+      "kana": "げんしょう",
+      "romaji": "genshou",
+      "pt": "diminuição",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "g39-hendou",
+      "kana": "へんどう",
+      "romaji": "hendou",
+      "pt": "flutuação",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "〰️"
+    },
+    {
+      "id": "g39-kyokutan",
+      "kana": "きょくたん",
+      "romaji": "kyokutan",
+      "pt": "extremo",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "🔺"
+    },
+    {
+      "id": "g39-gendo",
+      "kana": "げんど",
+      "romaji": "gendo",
+      "pt": "limite máximo",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "🚧"
+    },
+    {
+      "id": "g39-teido",
+      "kana": "ていど",
+      "romaji": "teido",
+      "pt": "grau / nível",
+      "nivel": "N3",
+      "tags": [
+        "n3-39-detanto"
+      ],
+      "emoji": "🎚️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g39-frase-1",
+      "template": "うれしさの{0}、なみだが でた。",
+      "furigana": "うれしさの{0}、なみだが でた。",
+      "resposta": "あまり",
+      "opcoes": [
+        "あげく",
+        "いっぽうだ",
+        "あまり",
+        "すえに"
+      ],
+      "leituras": {},
+      "pt": "De tanta alegria, me vieram lágrimas.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g39-frase-2",
+      "template": "ながく なやんだ{0}、かいしゃを やめた。",
+      "furigana": "ながく なやんだ{0}、かいしゃを やめた。",
+      "resposta": "あげく",
+      "opcoes": [
+        "あまり",
+        "あげく",
+        "いっぽうだ",
+        "すえに"
+      ],
+      "leituras": {},
+      "pt": "Depois de muito sofrer, pedi demissão.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g39-frase-3",
+      "template": "なんども はなしあった{0}、けつろんが でた。",
+      "furigana": "なんども はなしあった{0}、けつろんが でた。",
+      "resposta": "すえに",
+      "opcoes": [
+        "すえに",
+        "あまり",
+        "あげく",
+        "いっぽうだ"
+      ],
+      "leituras": {},
+      "pt": "Após conversar várias vezes, chegamos a uma conclusão.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g39-frase-4",
+      "template": "この まちの じんこうは へる{0}。",
+      "furigana": "この まちの じんこうは へる{0}。",
+      "resposta": "いっぽうだ",
+      "opcoes": [
+        "すえに",
+        "いっぽうだ",
+        "あげく",
+        "あまり"
+      ],
+      "leituras": {},
+      "pt": "A população desta cidade só diminui.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você narra processos de muito esforço e tendências que só crescem.",
+  "gramatica": {
+    "titulo": "De tanto e no fim",
+    "explicacao_pt": "〜あまり = de tanto: しんぱいの あまり ねむれない. 〜あげく = no fim de tanto (ruim): なやんだ あげく やめた. 〜すえに = após muito (esforço): かんがえた すえに きめた. 〜いっぽうだ = só faz (aumentar/piorar): ぶっかは あがる いっぽうだ.",
+    "exemplos": [
+      "g39-frase-1",
+      "g39-frase-2",
+      "g39-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

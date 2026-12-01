@@ -1,0 +1,224 @@
+{
+  "id": "n3-40-dizem",
+  "licoes": [
+    {
+      "id": "n3-40-dizem-1",
+      "titulo": "Informação",
+      "vocab": [
+        "g40-nyuusu",
+        "g40-hanashi",
+        "g40-dengon"
+      ],
+      "frases": [
+        "g40-frase-1",
+        "g40-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-40-dizem-2",
+      "titulo": "Verdade",
+      "vocab": [
+        "g40-shinjitsu",
+        "g40-gimon",
+        "g40-tashikame"
+      ],
+      "frases": [
+        "g40-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-40-dizem-3",
+      "titulo": "Memória",
+      "vocab": [
+        "g40-kiroku",
+        "g40-yotei",
+        "g40-renrakusaki"
+      ],
+      "frases": [
+        "g40-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g40-nyuusu",
+      "kana": "ニュース",
+      "romaji": "nyuusu",
+      "pt": "notícia",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "g40-hanashi",
+      "kana": "はなし",
+      "romaji": "hanashi",
+      "pt": "conversa / história",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "g40-dengon",
+      "kana": "でんごん",
+      "romaji": "dengon",
+      "pt": "recado",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "📩"
+    },
+    {
+      "id": "g40-shinjitsu",
+      "kana": "しんじつ",
+      "romaji": "shinjitsu",
+      "pt": "verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "g40-gimon",
+      "kana": "ぎもん",
+      "romaji": "gimon",
+      "pt": "dúvida",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "❔"
+    },
+    {
+      "id": "g40-tashikame",
+      "kana": "たしかめ",
+      "romaji": "tashikame",
+      "pt": "verificação",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "g40-kiroku",
+      "kana": "きろく",
+      "romaji": "kiroku",
+      "pt": "registro",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "g40-yotei",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "programação",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "g40-renrakusaki",
+      "kana": "れんらくさき",
+      "romaji": "renrakusaki",
+      "pt": "contato (endereço)",
+      "nivel": "N3",
+      "tags": [
+        "n3-40-dizem"
+      ],
+      "emoji": "📇"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g40-frase-1",
+      "template": "てんきよほうに よると、あしたは ゆき{0}。",
+      "furigana": "てんきよほうに よると、あしたは ゆき{0}。",
+      "resposta": "とか",
+      "opcoes": [
+        "っけ",
+        "かどうか",
+        "だって",
+        "とか"
+      ],
+      "leituras": {},
+      "pt": "Pela previsão, dizem que amanhã neva.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g40-frase-2",
+      "template": "あれ、かぎは どこに おいた{0}。",
+      "furigana": "あれ、かぎは どこに おいた{0}。",
+      "resposta": "っけ",
+      "opcoes": [
+        "っけ",
+        "だって",
+        "かどうか",
+        "とか"
+      ],
+      "leituras": {},
+      "pt": "Ué, onde foi mesmo que deixei a chave?",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g40-frase-3",
+      "template": "きいた？かれ、けっこんするん{0}。",
+      "furigana": "きいた？かれ、けっこんするん{0}。",
+      "resposta": "だって",
+      "opcoes": [
+        "かどうか",
+        "っけ",
+        "とか",
+        "だって"
+      ],
+      "leituras": {},
+      "pt": "Soube? Dizem que ele vai se casar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g40-frase-4",
+      "template": "あした かいぎが ある{0}、かくにんして ください。",
+      "furigana": "あした かいぎが ある{0}、かくにんして ください。",
+      "resposta": "かどうか",
+      "opcoes": [
+        "だって",
+        "っけ",
+        "とか",
+        "かどうか"
+      ],
+      "leituras": {},
+      "pt": "Confirme se amanhã há reunião ou não.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você repassa boatos, confirma memórias e expressa dúvida.",
+  "gramatica": {
+    "titulo": "Dizem e confirmar",
+    "explicacao_pt": "〜とか = dizem que / tipo: あした あめだ とか. 〜っけ = era mesmo...? (memória): なまえは なんだ っけ. 〜だって = dizem que / mesmo: かれも いくんだ って. 〜かどうか = se ou não: くるか どうか わからない.",
+    "exemplos": [
+      "g40-frase-1",
+      "g40-frase-2",
+      "g40-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

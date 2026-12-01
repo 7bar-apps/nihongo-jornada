@@ -1,0 +1,224 @@
+{
+  "id": "n3-37-enfase",
+  "licoes": [
+    {
+      "id": "n3-37-enfase-1",
+      "titulo": "Alegria e esforço",
+      "vocab": [
+        "g37-yorokobi",
+        "g37-kurou",
+        "g37-hokori"
+      ],
+      "frases": [
+        "g37-frase-1",
+        "g37-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-37-enfase-2",
+      "titulo": "Convicção",
+      "vocab": [
+        "g37-shinnen",
+        "g37-nesshin",
+        "g37-kakushin"
+      ],
+      "frases": [
+        "g37-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-37-enfase-3",
+      "titulo": "Valor",
+      "vocab": [
+        "g37-chansu",
+        "g37-kachi",
+        "g37-imi"
+      ],
+      "frases": [
+        "g37-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g37-yorokobi",
+      "kana": "よろこび",
+      "romaji": "yorokobi",
+      "pt": "alegria",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "g37-kurou",
+      "kana": "くろう",
+      "romaji": "kurou",
+      "pt": "labuta / sofrimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "😓"
+    },
+    {
+      "id": "g37-hokori",
+      "kana": "ほこり",
+      "romaji": "hokori",
+      "pt": "orgulho",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "g37-shinnen",
+      "kana": "しんねん",
+      "romaji": "shinnen",
+      "pt": "convicção",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "g37-nesshin",
+      "kana": "ねっしん",
+      "romaji": "nesshin",
+      "pt": "entusiasmo",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "g37-kakushin",
+      "kana": "かくしん",
+      "romaji": "kakushin",
+      "pt": "certeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "g37-chansu",
+      "kana": "チャンス",
+      "romaji": "chansu",
+      "pt": "chance",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "🍀"
+    },
+    {
+      "id": "g37-kachi",
+      "kana": "かち",
+      "romaji": "kachi",
+      "pt": "valor",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "g37-imi",
+      "kana": "いみ",
+      "romaji": "imi",
+      "pt": "sentido",
+      "nivel": "N3",
+      "tags": [
+        "n3-37-enfase"
+      ],
+      "emoji": "🔎"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g37-frase-1",
+      "template": "あなたに あえて、どんなに うれしい{0}。",
+      "furigana": "あなたに あえて、どんなに うれしい{0}。",
+      "resposta": "ことか",
+      "opcoes": [
+        "こそ",
+        "ことか",
+        "どんなに",
+        "からこそ"
+      ],
+      "leituras": {},
+      "pt": "Quão feliz estou por ter te encontrado!",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g37-frase-2",
+      "template": "いま{0}、はじめる ときだ。",
+      "furigana": "いま{0}、はじめる ときだ。",
+      "resposta": "こそ",
+      "opcoes": [
+        "からこそ",
+        "どんなに",
+        "こそ",
+        "ことか"
+      ],
+      "leituras": {},
+      "pt": "É justamente agora a hora de começar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g37-frase-3",
+      "template": "しんぱいだ{0}、きびしく いうのだ。",
+      "furigana": "しんぱいだ{0}、きびしく いうのだ。",
+      "resposta": "からこそ",
+      "opcoes": [
+        "どんなに",
+        "こそ",
+        "ことか",
+        "からこそ"
+      ],
+      "leituras": {},
+      "pt": "É justamente por me preocupar que falo com firmeza.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g37-frase-4",
+      "template": "{0}たかくても、ひつようなら かう。",
+      "furigana": "{0}たかくても、ひつようなら かう。",
+      "resposta": "どんなに",
+      "opcoes": [
+        "こそ",
+        "からこそ",
+        "どんなに",
+        "ことか"
+      ],
+      "leituras": {},
+      "pt": "Por mais caro que seja, se for necessário, compro.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você enfatiza sentimentos e razões com força.",
+  "gramatica": {
+    "titulo": "Ênfase e emoção",
+    "explicacao_pt": "〜ことか = quão (emoção forte): どんなに うれしい ことか. 〜こそ = justamente / é que: いまこそ チャンスだ. 〜からこそ = justamente porque: すきだからこそ きびしく する. 〜どんなに〜ても = por mais que: どんなに たかくても かう.",
+    "exemplos": [
+      "g37-frase-1",
+      "g37-frase-2",
+      "g37-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

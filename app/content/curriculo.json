@@ -1369,6 +1369,56 @@
       "requer": "n3-34-jaque"
     },
     {
+      "id": "n3-36-centro",
+      "titulo": "Centrado em e sem",
+      "tema": "〜をちゅうしんに・にかけて・をこめて・ぬきで",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-36-centro.json",
+      "cena": "Você fala de foco, abrangência, sentimento e dispensa.",
+      "requer": "n3-35-cadavez"
+    },
+    {
+      "id": "n3-37-enfase",
+      "titulo": "Ênfase e emoção",
+      "tema": "〜ことか・こそ・からこそ・どんなに〜ても",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-37-enfase.json",
+      "cena": "Você enfatiza sentimentos e razões com força.",
+      "requer": "n3-36-centro"
+    },
+    {
+      "id": "n3-38-comparar",
+      "titulo": "Comparar e contrastar",
+      "tema": "〜というより・にくらべて・はんめん・どちらかというと",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-38-comparar.json",
+      "cena": "Você compara coisas e aponta os dois lados.",
+      "requer": "n3-37-enfase"
+    },
+    {
+      "id": "n3-39-detanto",
+      "titulo": "De tanto e no fim",
+      "tema": "〜あまり・あげく・すえに・いっぽうだ",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-39-detanto.json",
+      "cena": "Você narra processos de muito esforço e tendências que só crescem.",
+      "requer": "n3-38-comparar"
+    },
+    {
+      "id": "n3-40-dizem",
+      "titulo": "Dizem e confirmar",
+      "tema": "〜とか・っけ・だって・かどうか",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-40-dizem.json",
+      "cena": "Você repassa boatos, confirma memórias e expressa dúvida.",
+      "requer": "n3-39-detanto"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1376,7 +1426,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-35-cadavez"
+      "requer": "n3-40-dizem"
     },
     {
       "id": "n2-02-nitaishite",

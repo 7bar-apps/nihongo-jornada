@@ -1,0 +1,30 @@
+id: n3-39-detanto
+titulo: De tanto e no fim
+tema: 〜あまり・あげく・すえに・いっぽうだ
+cenario: kyoto
+prefixo: g39
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você narra processos de muito esforço e tendências que só crescem.
+gramatica: De tanto e no fim | 〜あまり = de tanto: しんぱいの あまり ねむれない. 〜あげく = no fim de tanto (ruim): なやんだ あげく やめた. 〜すえに = após muito (esforço): かんがえた すえに きめた. 〜いっぽうだ = só faz (aumentar/piorar): ぶっかは あがる いっぽうだ.
+
+## Processo
+なやみ|なやみ|aflição|😟
+けつろん|けつろん|conclusão|🏁
+かてい|かてい|processo|🔄
+
+## Variação
+ぞうか|ぞうか|aumento|📈
+げんしょう|げんしょう|diminuição|📉
+へんどう|へんどう|flutuação|〰️
+
+## Extremo
+きょくたん|きょくたん|extremo|🔺
+げんど|げんど|limite máximo|🚧
+ていど|ていど|grau / nível|🎚️
+
+## frases
+うれしさの{0}、なみだが でた。|あまり|De tanta alegria, me vieram lágrimas.|あげく,すえに,いっぽうだ
+ながく なやんだ{0}、かいしゃを やめた。|あげく|Depois de muito sofrer, pedi demissão.|あまり,すえに,いっぽうだ
+なんども はなしあった{0}、けつろんが でた。|すえに|Após conversar várias vezes, chegamos a uma conclusão.|あまり,あげく,いっぽうだ
+この まちの じんこうは へる{0}。|いっぽうだ|A população desta cidade só diminui.|あまり,あげく,すえに
