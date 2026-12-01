@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v46';
+const CACHE = 'nihongo-v47';
 // IMPORTANTE: o CORE lista só o "shell" do app (código + JSON base). Os
 // módulos de conteúdo (content/mod-*.json) NÃO entram aqui de propósito:
 // eles são cacheados sob demanda pelo handler de fetch (network-first) na

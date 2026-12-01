@@ -1,0 +1,30 @@
+id: n3-21-completar
+titulo: Completar e deixar
+tema: 〜きる・きれない・っぱなし・だらけ
+cenario: cidade
+prefixo: g21
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você termina tarefas até o fim — ou deixa tudo pela metade e bagunçado.
+gramatica: Completar e deixar | 〜きる = fazer até o fim: ぜんぶ たべきる (comer tudo). 〜きれない = não conseguir terminar: おおすぎて たべきれない (é demais, não consigo comer tudo). 〜っぱなし = deixar num estado: でんきを つけっぱなし (deixar a luz acesa). 〜だらけ = cheio de: へやが ほこりだらけ (o quarto cheio de poeira).
+
+## Esforço
+どりょく|どりょく|esforço|💪
+かんせい|かんせい|conclusão|🏁
+さいごまで|さいごまで|até o fim|🔚
+
+## Bagunça
+どろ|どろ|lama|🟫
+ほこり|ほこり|poeira|🌫️
+きず|きず|arranhão / marca|🩹
+
+## Estado
+でんき|でんき|luz / eletricidade|💡
+かぎ|かぎ|chave / fechadura|🔑
+じょうたい|じょうたい|estado / condição|📊
+
+## frases
+おおくて ぜんぶ たべ{0}。|きれない|É muito, não consigo comer tudo.|きる,っぱなし,だらけ
+この ほんを いちにちで よみ{0}った。|き|Terminei de ler este livro em um dia.|きれ,ぱなし,だらけ
+でんきを つけ{0}で ねました。|っぱなし|Dormi com a luz acesa.|きる,きれない,だらけ
+こうえんで あそんで どろ{0}に なった。|だらけ|Fiquei coberto de lama brincando no parque.|きる,きれない,っぱなし

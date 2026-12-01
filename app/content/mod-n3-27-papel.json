@@ -1,0 +1,224 @@
+{
+  "id": "n3-27-papel",
+  "licoes": [
+    {
+      "id": "n3-27-papel-1",
+      "titulo": "Funções",
+      "vocab": [
+        "g27-daihyou",
+        "g27-yakume",
+        "g27-tachiba"
+      ],
+      "frases": [
+        "g27-frase-1",
+        "g27-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-27-papel-2",
+      "titulo": "Trocas",
+      "vocab": [
+        "g27-koutai",
+        "g27-dairi",
+        "g27-tokugi"
+      ],
+      "frases": [
+        "g27-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-27-papel-3",
+      "titulo": "Reações",
+      "vocab": [
+        "g27-kandou",
+        "g27-igai",
+        "g27-kinchou"
+      ],
+      "frases": [
+        "g27-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g27-daihyou",
+      "kana": "だいひょう",
+      "romaji": "daihyou",
+      "pt": "representante",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🎙️"
+    },
+    {
+      "id": "g27-yakume",
+      "kana": "やくめ",
+      "romaji": "yakume",
+      "pt": "função / papel",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🎭"
+    },
+    {
+      "id": "g27-tachiba",
+      "kana": "たちば",
+      "romaji": "tachiba",
+      "pt": "posição / ponto de vista",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "g27-koutai",
+      "kana": "こうたい",
+      "romaji": "koutai",
+      "pt": "revezamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "g27-dairi",
+      "kana": "だいり",
+      "romaji": "dairi",
+      "pt": "substituto / procurador",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🪪"
+    },
+    {
+      "id": "g27-tokugi",
+      "kana": "とくぎ",
+      "romaji": "tokugi",
+      "pt": "talento especial",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "g27-kandou",
+      "kana": "かんどう",
+      "romaji": "kandou",
+      "pt": "comoção",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "🥹"
+    },
+    {
+      "id": "g27-igai",
+      "kana": "いがい",
+      "romaji": "igai",
+      "pt": "surpreendente / inesperado",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "😮"
+    },
+    {
+      "id": "g27-kinchou",
+      "kana": "きんちょう",
+      "romaji": "kinchou",
+      "pt": "tensão",
+      "nivel": "N3",
+      "tags": [
+        "n3-27-papel"
+      ],
+      "emoji": "😰"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g27-frase-1",
+      "template": "わたしは つうやく{0}はたらいている。",
+      "furigana": "わたしは つうやく{0}はたらいている。",
+      "resposta": "として",
+      "opcoes": [
+        "にかけては",
+        "として",
+        "ことに",
+        "にかわって"
+      ],
+      "leituras": {},
+      "pt": "Trabalho como intérprete.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g27-frase-2",
+      "template": "びょうきの ちちに{0}、わたしが いった。",
+      "furigana": "びょうきの ちちに{0}、わたしが いった。",
+      "resposta": "かわって",
+      "opcoes": [
+        "かわって",
+        "ことに",
+        "として",
+        "にかけては"
+      ],
+      "leituras": {},
+      "pt": "Em vez do meu pai doente, fui eu.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g27-frase-3",
+      "template": "りょうり{0}、かれは だれにも まけない。",
+      "furigana": "りょうり{0}、かれは だれにも まけない。",
+      "resposta": "にかけては",
+      "opcoes": [
+        "にかわって",
+        "として",
+        "ことに",
+        "にかけては"
+      ],
+      "leituras": {},
+      "pt": "Quando se trata de cozinha, ele não perde para ninguém.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g27-frase-4",
+      "template": "おどろいた{0}、かれは もう いなかった。",
+      "furigana": "おどろいた{0}、かれは もう いなかった。",
+      "resposta": "ことに",
+      "opcoes": [
+        "にかわって",
+        "として",
+        "ことに",
+        "にかけては"
+      ],
+      "leituras": {},
+      "pt": "Para minha surpresa, ele já não estava lá.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala de funções, substituições e reações.",
+  "gramatica": {
+    "titulo": "Papel e surpresa",
+    "explicacao_pt": "〜として = como (papel/função): がくせいとして べんきょうする (estudar como estudante). 〜にかわって = em vez de: しゃちょうに かわって あいさつする. 〜にかけては = quando se trata de: りょうりに かけては まけない. 〜ことに = para minha surpresa: おどろいた ことに, かれは きえた.",
+    "exemplos": [
+      "g27-frase-1",
+      "g27-frase-2",
+      "g27-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

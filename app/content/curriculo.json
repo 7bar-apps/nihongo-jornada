@@ -1219,6 +1219,206 @@
       "requer": "n3-19-wake"
     },
     {
+      "id": "n3-21-completar",
+      "titulo": "Completar e deixar",
+      "tema": "〜きる・きれない・っぱなし・だらけ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-21-completar.json",
+      "cena": "Você termina tarefas até o fim — ou deixa tudo pela metade e bagunçado.",
+      "requer": "n3-20-shi"
+    },
+    {
+      "id": "n3-22-tendencias",
+      "titulo": "Tendências e aparência",
+      "tema": "〜がち・ぎみ・げ・かけ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-22-tendencias.json",
+      "cena": "Você descreve tendências, estados e coisas feitas pela metade.",
+      "requer": "n3-21-completar"
+    },
+    {
+      "id": "n3-23-facil-dificil",
+      "titulo": "Fácil e difícil de fazer",
+      "tema": "〜やすい・にくい・がたい・づらい",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-23-facil-dificil.json",
+      "cena": "Você avalia o que é fácil ou difícil de fazer no dia a dia.",
+      "requer": "n3-22-tendencias"
+    },
+    {
+      "id": "n3-24-causa",
+      "titulo": "Causa e razão",
+      "tema": "〜せいで・ばかりに・だけに・ことから",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-24-causa.json",
+      "cena": "Você explica por que as coisas deram certo — ou errado.",
+      "requer": "n3-23-facil-dificil"
+    },
+    {
+      "id": "n3-25-concessao",
+      "titulo": "Concessão e contraste",
+      "tema": "〜くせに・わりに・といっても・つつ",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-25-concessao.json",
+      "cena": "Você faz ressalvas: apesar disso, na verdade, mesmo que.",
+      "requer": "n3-24-causa"
+    },
+    {
+      "id": "n3-26-conforme",
+      "titulo": "Conforme e baseado em",
+      "tema": "〜によって・をもとに・にしたがって・どおり",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-26-conforme.json",
+      "cena": "Você age conforme regras, planos e fatos.",
+      "requer": "n3-25-concessao"
+    },
+    {
+      "id": "n3-27-papel",
+      "titulo": "Papel e surpresa",
+      "tema": "〜として・にかわって・にかけては・ことに",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-27-papel.json",
+      "cena": "Você fala de funções, substituições e reações.",
+      "requer": "n3-26-conforme"
+    },
+    {
+      "id": "n3-28-alem",
+      "titulo": "Não só... como também",
+      "tema": "〜ばかりか・だけでなく・はもちろん・もかまわず",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-28-alem.json",
+      "cena": "Você acrescenta: não só isto, mas também aquilo.",
+      "requer": "n3-27-papel"
+    },
+    {
+      "id": "n3-29-apenas",
+      "titulo": "Não há senão",
+      "tema": "〜しかない・わけにはいかない・ないわけにはいかない・よりしかたがない",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-29-apenas.json",
+      "cena": "Você enfrenta situações em que só resta uma saída.",
+      "requer": "n3-28-alem"
+    },
+    {
+      "id": "n3-30-certeza",
+      "titulo": "Certeza e impossibilidade",
+      "tema": "〜っこない・わけがない・にきまっている・とはかぎらない",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-30-certeza.json",
+      "cena": "Você julga o que é certo, impossível ou nem sempre verdade.",
+      "requer": "n3-29-apenas"
+    },
+    {
+      "id": "n3-31-natureza",
+      "titulo": "Norma e explicação",
+      "tema": "〜ことだ・ことになっている・ことはない・もので",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-31-natureza.json",
+      "cena": "Você fala de regras combinadas, conselhos e justificativas.",
+      "requer": "n3-30-certeza"
+    },
+    {
+      "id": "n3-32-sentimento",
+      "titulo": "Sentimento incontrolável",
+      "tema": "〜てたまらない・てならない・てしょうがない・ないではいられない",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-32-sentimento.json",
+      "cena": "Você expressa sensações e emoções que não dá para segurar.",
+      "requer": "n3-31-natureza"
+    },
+    {
+      "id": "n3-33-momento",
+      "titulo": "Momento e recém-feito",
+      "tema": "〜さいちゅうに・たて・ところだった・ついでに",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-33-momento.json",
+      "cena": "Você fala do instante exato, do recém-feito e do que quase aconteceu.",
+      "requer": "n3-32-sentimento"
+    },
+    {
+      "id": "n3-34-jaque",
+      "titulo": "Já que e só depois de",
+      "tema": "〜からには・いじょうは・うえで・てはじめて",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-34-jaque.json",
+      "cena": "Você assume compromissos e fala de etapas e descobertas.",
+      "requer": "n3-33-momento"
+    },
+    {
+      "id": "n3-35-cadavez",
+      "titulo": "Toda vez e à medida",
+      "tema": "〜たびに・につれて・とともに・とおして",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-35-cadavez.json",
+      "cena": "Você relaciona mudanças que acontecem juntas ou ao longo do tempo.",
+      "requer": "n3-34-jaque"
+    },
+    {
+      "id": "n3-36-centro",
+      "titulo": "Centrado em e sem",
+      "tema": "〜をちゅうしんに・にかけて・をこめて・ぬきで",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-36-centro.json",
+      "cena": "Você fala de foco, abrangência, sentimento e dispensa.",
+      "requer": "n3-35-cadavez"
+    },
+    {
+      "id": "n3-37-enfase",
+      "titulo": "Ênfase e emoção",
+      "tema": "〜ことか・こそ・からこそ・どんなに〜ても",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-37-enfase.json",
+      "cena": "Você enfatiza sentimentos e razões com força.",
+      "requer": "n3-36-centro"
+    },
+    {
+      "id": "n3-38-comparar",
+      "titulo": "Comparar e contrastar",
+      "tema": "〜というより・にくらべて・はんめん・どちらかというと",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-38-comparar.json",
+      "cena": "Você compara coisas e aponta os dois lados.",
+      "requer": "n3-37-enfase"
+    },
+    {
+      "id": "n3-39-detanto",
+      "titulo": "De tanto e no fim",
+      "tema": "〜あまり・あげく・すえに・いっぽうだ",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-39-detanto.json",
+      "cena": "Você narra processos de muito esforço e tendências que só crescem.",
+      "requer": "n3-38-comparar"
+    },
+    {
+      "id": "n3-40-dizem",
+      "titulo": "Dizem e confirmar",
+      "tema": "〜とか・っけ・だって・かどうか",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-40-dizem.json",
+      "cena": "Você repassa boatos, confirma memórias e expressa dúvida.",
+      "requer": "n3-39-detanto"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1226,7 +1426,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-20-shi"
+      "requer": "n3-40-dizem"
     },
     {
       "id": "n2-02-nitaishite",

@@ -1,0 +1,30 @@
+id: n3-24-causa
+titulo: Causa e razão
+tema: 〜せいで・ばかりに・だけに・ことから
+cenario: cidade
+prefixo: g24
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você explica por que as coisas deram certo — ou errado.
+gramatica: Causa e razão | 〜せいで = por culpa de (ruim): あめのせいで ちこくした (me atrasei por causa da chuva). 〜ばかりに = só por causa de (lamentar): ひとこと いったばかりに けんかに なった. 〜だけに = justamente por: プロだけに じょうずだ (é bom justamente por ser profissional). 〜ことから = pelo fato de (deduzir): けむりが でている ことから かじだと わかった.
+
+## Resultados
+ちこく|ちこく|atraso|⏰
+しっぱい|しっぱい|fracasso|❌
+せいこう|せいこう|sucesso|🎉
+
+## Conflito
+けんか|けんか|briga|💢
+ごかい|ごかい|mal-entendido|🙃
+えいきょう|えいきょう|influência|〰️
+
+## Pistas
+けむり|けむり|fumaça|💨
+あと|あと|marca / rastro|👣
+しょうこ|しょうこ|prova / evidência|🔍
+
+## frases
+ゆきの{0}、でんしゃが とまった。|せいで|Por causa da neve, o trem parou.|ばかりに,だけに,ことから
+うそを ついた{0}、しんようを なくした。|ばかりに|Só por ter mentido, perdi a confiança.|せいで,だけに,ことから
+かれは プロ{0}、プレーが すばらしい。|だけに|Justamente por ser profissional, joga maravilhosamente.|せいで,ばかりに,ことから
+けむりが でている{0}、かじだと わかった。|ことから|Pela fumaça, percebi que era incêndio.|せいで,ばかりに,だけに

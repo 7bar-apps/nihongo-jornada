@@ -1,0 +1,224 @@
+{
+  "id": "n3-30-certeza",
+  "licoes": [
+    {
+      "id": "n3-30-certeza-1",
+      "titulo": "Convicção",
+      "vocab": [
+        "g30-kakushin",
+        "g30-zettai",
+        "g30-atarimae"
+      ],
+      "frases": [
+        "g30-frase-1",
+        "g30-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-30-certeza-2",
+      "titulo": "Acaso",
+      "vocab": [
+        "g30-guuzen",
+        "g30-kanousei",
+        "g30-utagai"
+      ],
+      "frases": [
+        "g30-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-30-certeza-3",
+      "titulo": "Resultado",
+      "vocab": [
+        "g30-yosoku",
+        "g30-kitai",
+        "g30-genjitsu"
+      ],
+      "frases": [
+        "g30-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g30-kakushin",
+      "kana": "かくしん",
+      "romaji": "kakushin",
+      "pt": "convicção",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "g30-zettai",
+      "kana": "ぜったい",
+      "romaji": "zettai",
+      "pt": "absoluto",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "g30-atarimae",
+      "kana": "あたりまえ",
+      "romaji": "atarimae",
+      "pt": "óbvio / natural",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "g30-guuzen",
+      "kana": "ぐうぜん",
+      "romaji": "guuzen",
+      "pt": "coincidência",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "🎲"
+    },
+    {
+      "id": "g30-kanousei",
+      "kana": "かのうせい",
+      "romaji": "kanousei",
+      "pt": "possibilidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "g30-utagai",
+      "kana": "うたがい",
+      "romaji": "utagai",
+      "pt": "dúvida",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "❔"
+    },
+    {
+      "id": "g30-yosoku",
+      "kana": "よそく",
+      "romaji": "yosoku",
+      "pt": "previsão",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "g30-kitai",
+      "kana": "きたい",
+      "romaji": "kitai",
+      "pt": "expectativa",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "🤞"
+    },
+    {
+      "id": "g30-genjitsu",
+      "kana": "げんじつ",
+      "romaji": "genjitsu",
+      "pt": "realidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-30-certeza"
+      ],
+      "emoji": "🌍"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g30-frase-1",
+      "template": "いま から いっても、まにあい{0}。",
+      "furigana": "いま から いっても、まにあい{0}。",
+      "resposta": "っこない",
+      "opcoes": [
+        "っこない",
+        "とはかぎらない",
+        "わけがない",
+        "にきまっている"
+      ],
+      "leituras": {},
+      "pt": "Mesmo indo agora, é impossível chegar a tempo.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g30-frase-2",
+      "template": "まじめな かれが サボる{0}。",
+      "furigana": "まじめな かれが サボる{0}。",
+      "resposta": "わけがない",
+      "opcoes": [
+        "にきまっている",
+        "とはかぎらない",
+        "っこない",
+        "わけがない"
+      ],
+      "leituras": {},
+      "pt": "Não há como o sério dele matar aula.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g30-frase-3",
+      "template": "こんなに れんしゅうしたから、かてる{0}。",
+      "furigana": "こんなに れんしゅうしたから、かてる{0}。",
+      "resposta": "にきまっている",
+      "opcoes": [
+        "わけがない",
+        "にきまっている",
+        "っこない",
+        "とはかぎらない"
+      ],
+      "leituras": {},
+      "pt": "Treinei tanto, com certeza vou ganhar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g30-frase-4",
+      "template": "たかい ものが いい{0}。",
+      "furigana": "たかい ものが いい{0}。",
+      "resposta": "とはかぎらない",
+      "opcoes": [
+        "とはかぎらない",
+        "にきまっている",
+        "わけがない",
+        "っこない"
+      ],
+      "leituras": {},
+      "pt": "O que é caro nem sempre é bom.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você julga o que é certo, impossível ou nem sempre verdade.",
+  "gramatica": {
+    "titulo": "Certeza e impossibilidade",
+    "explicacao_pt": "〜っこない = é impossível que: そんなの できっこない. 〜わけがない = não há como: かれが うそを つくわけがない. 〜にきまっている = com certeza (óbvio): うまく いくに きまっている. 〜とはかぎらない = não necessariamente: たかいものが いいとは かぎらない.",
+    "exemplos": [
+      "g30-frase-1",
+      "g30-frase-2",
+      "g30-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

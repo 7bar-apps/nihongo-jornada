@@ -1,0 +1,30 @@
+id: n3-40-dizem
+titulo: Dizem e confirmar
+tema: 〜とか・っけ・だって・かどうか
+cenario: cidade
+prefixo: g40
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você repassa boatos, confirma memórias e expressa dúvida.
+gramatica: Dizem e confirmar | 〜とか = dizem que / tipo: あした あめだ とか. 〜っけ = era mesmo...? (memória): なまえは なんだ っけ. 〜だって = dizem que / mesmo: かれも いくんだ って. 〜かどうか = se ou não: くるか どうか わからない.
+
+## Informação
+ニュース|ニュース|notícia|📰
+はなし|はなし|conversa / história|💬
+でんごん|でんごん|recado|📩
+
+## Verdade
+しんじつ|しんじつ|verdade|💡
+ぎもん|ぎもん|dúvida|❔
+たしかめ|たしかめ|verificação|🔍
+
+## Memória
+きろく|きろく|registro|📝
+よてい|よてい|programação|🗓️
+れんらくさき|れんらくさき|contato (endereço)|📇
+
+## frases
+てんきよほうに よると、あしたは ゆき{0}。|とか|Pela previsão, dizem que amanhã neva.|っけ,だって,かどうか
+あれ、かぎは どこに おいた{0}。|っけ|Ué, onde foi mesmo que deixei a chave?|とか,だって,かどうか
+きいた？かれ、けっこんするん{0}。|だって|Soube? Dizem que ele vai se casar.|とか,っけ,かどうか
+あした かいぎが ある{0}、かくにんして ください。|かどうか|Confirme se amanhã há reunião ou não.|とか,っけ,だって

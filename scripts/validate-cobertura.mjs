@@ -55,6 +55,11 @@ const gramOk = gramTotal - gramFalta.length;
 // ---- Kanji ----
 const kanjiDefinido = (meta.kanji || []).length > 0;
 const kanjiFalta = (meta.kanji || []).filter((k) => !kanjiEnsinados.has(k));
+const kanjiAlvoNum = (meta.metas_numericas && meta.metas_numericas.kanji) || 0;
+const kanjiAtual = kanjiEnsinados.size;
+const kanjiContagem = !kanjiDefinido && kanjiAlvoNum > 0;
+const kanjiOk = kanjiDefinido ? kanjiFalta.length === 0 : (kanjiContagem && kanjiAtual >= kanjiAlvoNum);
+const faltamKanji = kanjiDefinido ? kanjiFalta.length : Math.max(0, kanjiAlvoNum - kanjiAtual);
 
 // ---- Vocabulario ----
 const vocabDefinido = (meta.vocabulario || []).length > 0;
@@ -69,6 +74,7 @@ const pct = (ok, total) => (total ? Math.round((ok / total) * 100) : 0);
 console.log(`=== Cobertura JLPT ${nivel} ===`);
 console.log(`Gramatica  : ${gramOk}/${gramTotal} (${pct(gramOk, gramTotal)}%)`);
 if (kanjiDefinido) console.log(`Kanji      : ${meta.kanji.length - kanjiFalta.length}/${meta.kanji.length} (${pct(meta.kanji.length - kanjiFalta.length, meta.kanji.length)}%)`);
+else if (kanjiContagem) console.log(`Kanji      : ${kanjiAtual}/${kanjiAlvoNum} kanji (${pct(kanjiAtual, kanjiAlvoNum)}%) — lista-alvo por contagem`);
 else console.log('Kanji      : lista-alvo ainda nao definida');
 if (vocabDefinido) console.log(`Vocabulario: ${meta.vocabulario.length - vocabFalta.length}/${meta.vocabulario.length} (${pct(meta.vocabulario.length - vocabFalta.length, meta.vocabulario.length)}%)`);
 else if (vocabContagem) console.log(`Vocabulario: ${vocabAtual}/${vocabAlvoNum} palavras (${pct(vocabAtual, vocabAlvoNum)}%)`);
@@ -80,7 +86,7 @@ if (!quiet && gramFalta.length) {
 }
 if (!quiet && kanjiFalta.length) console.log(`\n-- Kanji faltando (${kanjiFalta.length}) --\n  ${kanjiFalta.join(' ')}`);
 
-const completo = gramFalta.length === 0 && kanjiFalta.length === 0 && kanjiDefinido && vocabOk;
+const completo = gramFalta.length === 0 && kanjiOk && vocabOk;
 if (completo) { console.log(`\nOK: ${nivel} cobre 100% da lista-alvo.`); process.exit(0); }
-console.log(`\nINCOMPLETO: faltam ${gramFalta.length} gramatica, ${kanjiFalta.length} kanji, ${faltamVocab} vocab.`);
+console.log(`\nINCOMPLETO: faltam ${gramFalta.length} gramatica, ${faltamKanji} kanji, ${faltamVocab} vocab.`);
 process.exit(1);

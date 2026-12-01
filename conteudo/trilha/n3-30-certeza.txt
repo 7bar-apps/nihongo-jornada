@@ -1,0 +1,30 @@
+id: n3-30-certeza
+titulo: Certeza e impossibilidade
+tema: 〜っこない・わけがない・にきまっている・とはかぎらない
+cenario: kyoto
+prefixo: g30
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você julga o que é certo, impossível ou nem sempre verdade.
+gramatica: Certeza e impossibilidade | 〜っこない = é impossível que: そんなの できっこない. 〜わけがない = não há como: かれが うそを つくわけがない. 〜にきまっている = com certeza (óbvio): うまく いくに きまっている. 〜とはかぎらない = não necessariamente: たかいものが いいとは かぎらない.
+
+## Convicção
+かくしん|かくしん|convicção|💯
+ぜったい|ぜったい|absoluto|🚫
+あたりまえ|あたりまえ|óbvio / natural|✔️
+
+## Acaso
+ぐうぜん|ぐうぜん|coincidência|🎲
+かのうせい|かのうせい|possibilidade|🔮
+うたがい|うたがい|dúvida|❔
+
+## Resultado
+よそく|よそく|previsão|📈
+きたい|きたい|expectativa|🤞
+げんじつ|げんじつ|realidade|🌍
+
+## frases
+いま から いっても、まにあい{0}。|っこない|Mesmo indo agora, é impossível chegar a tempo.|わけがない,にきまっている,とはかぎらない
+まじめな かれが サボる{0}。|わけがない|Não há como o sério dele matar aula.|っこない,にきまっている,とはかぎらない
+こんなに れんしゅうしたから、かてる{0}。|にきまっている|Treinei tanto, com certeza vou ganhar.|っこない,わけがない,とはかぎらない
+たかい ものが いい{0}。|とはかぎらない|O que é caro nem sempre é bom.|っこない,わけがない,にきまっている

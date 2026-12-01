@@ -1,0 +1,224 @@
+{
+  "id": "n3-38-comparar",
+  "licoes": [
+    {
+      "id": "n3-38-comparar-1",
+      "titulo": "Qualidades",
+      "vocab": [
+        "g38-tokuchou",
+        "g38-ketten",
+        "g38-riten"
+      ],
+      "frases": [
+        "g38-frase-1",
+        "g38-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-38-comparar-2",
+      "titulo": "Pontos",
+      "vocab": [
+        "g38-nagasho",
+        "g38-tanin",
+        "g38-heikin"
+      ],
+      "frases": [
+        "g38-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-38-comparar-3",
+      "titulo": "Medida",
+      "vocab": [
+        "g38-sa",
+        "g38-wariai",
+        "g38-suuji"
+      ],
+      "frases": [
+        "g38-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g38-tokuchou",
+      "kana": "とくちょう",
+      "romaji": "tokuchou",
+      "pt": "característica",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "🔖"
+    },
+    {
+      "id": "g38-ketten",
+      "kana": "けってん",
+      "romaji": "ketten",
+      "pt": "defeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "g38-riten",
+      "kana": "りてん",
+      "romaji": "riten",
+      "pt": "vantagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "g38-nagasho",
+      "kana": "ながしょ",
+      "romaji": "nagasho",
+      "pt": "ponto forte",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "g38-tanin",
+      "kana": "たにん",
+      "romaji": "tanin",
+      "pt": "outra pessoa",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "g38-heikin",
+      "kana": "へいきん",
+      "romaji": "heikin",
+      "pt": "média",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "g38-sa",
+      "kana": "さ",
+      "romaji": "sa",
+      "pt": "diferença",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "g38-wariai",
+      "kana": "わりあい",
+      "romaji": "wariai",
+      "pt": "proporção",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "g38-suuji",
+      "kana": "すうじ",
+      "romaji": "suuji",
+      "pt": "número / cifra",
+      "nivel": "N3",
+      "tags": [
+        "n3-38-comparar"
+      ],
+      "emoji": "🔢"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g38-frase-1",
+      "template": "これは あお{0}、みどりに ちかい。",
+      "furigana": "これは あお{0}、みどりに ちかい。",
+      "resposta": "というより",
+      "opcoes": [
+        "というより",
+        "はんめん",
+        "どちらかというと",
+        "にくらべて"
+      ],
+      "leituras": {},
+      "pt": "Isto, mais do que azul, é quase verde.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g38-frase-2",
+      "template": "ことし は きょねん{0}、あめが おおい。",
+      "furigana": "ことし は きょねん{0}、あめが おおい。",
+      "resposta": "にくらべて",
+      "opcoes": [
+        "はんめん",
+        "どちらかというと",
+        "にくらべて",
+        "というより"
+      ],
+      "leituras": {},
+      "pt": "Comparado ao ano passado, este ano chove mais.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g38-frase-3",
+      "template": "この しごとは きゅうりょうが いい{0}、いそがしい。",
+      "furigana": "この しごとは きゅうりょうが いい{0}、いそがしい。",
+      "resposta": "はんめん",
+      "opcoes": [
+        "はんめん",
+        "にくらべて",
+        "どちらかというと",
+        "というより"
+      ],
+      "leituras": {},
+      "pt": "Este trabalho paga bem; por outro lado, é corrido.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g38-frase-4",
+      "template": "{0}、インドアが すきです。",
+      "furigana": "{0}、インドアが すきです。",
+      "resposta": "どちらかというと",
+      "opcoes": [
+        "はんめん",
+        "にくらべて",
+        "というより",
+        "どちらかというと"
+      ],
+      "leituras": {},
+      "pt": "Sou mais do tipo que gosta de atividades internas.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você compara coisas e aponta os dois lados.",
+  "gramatica": {
+    "titulo": "Comparar e contrastar",
+    "explicacao_pt": "〜というより = mais do que dizer: あかというより ピンクだ. 〜にくらべて = comparado a: きょねんに くらべて あつい. 〜はんめん = por outro lado: べんりな はんめん, たかい. 〜どちらかというと = mais para: どちらかと いうと いぬが すきだ.",
+    "exemplos": [
+      "g38-frase-1",
+      "g38-frase-2",
+      "g38-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "id": "n3-21-completar",
+  "licoes": [
+    {
+      "id": "n3-21-completar-1",
+      "titulo": "Esforço",
+      "vocab": [
+        "g21-doryoku",
+        "g21-kansei",
+        "g21-saigomade"
+      ],
+      "frases": [
+        "g21-frase-1",
+        "g21-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-21-completar-2",
+      "titulo": "Bagunça",
+      "vocab": [
+        "g21-doro",
+        "g21-hokori",
+        "g21-kizu"
+      ],
+      "frases": [
+        "g21-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-21-completar-3",
+      "titulo": "Estado",
+      "vocab": [
+        "g21-denki",
+        "g21-kagi",
+        "g21-joutai"
+      ],
+      "frases": [
+        "g21-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g21-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "g21-kansei",
+      "kana": "かんせい",
+      "romaji": "kansei",
+      "pt": "conclusão",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "g21-saigomade",
+      "kana": "さいごまで",
+      "romaji": "saigomade",
+      "pt": "até o fim",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🔚"
+    },
+    {
+      "id": "g21-doro",
+      "kana": "どろ",
+      "romaji": "doro",
+      "pt": "lama",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🟫"
+    },
+    {
+      "id": "g21-hokori",
+      "kana": "ほこり",
+      "romaji": "hokori",
+      "pt": "poeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🌫️"
+    },
+    {
+      "id": "g21-kizu",
+      "kana": "きず",
+      "romaji": "kizu",
+      "pt": "arranhão / marca",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🩹"
+    },
+    {
+      "id": "g21-denki",
+      "kana": "でんき",
+      "romaji": "denki",
+      "pt": "luz / eletricidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "g21-kagi",
+      "kana": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave / fechadura",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "g21-joutai",
+      "kana": "じょうたい",
+      "romaji": "joutai",
+      "pt": "estado / condição",
+      "nivel": "N3",
+      "tags": [
+        "n3-21-completar"
+      ],
+      "emoji": "📊"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g21-frase-1",
+      "template": "おおくて ぜんぶ たべ{0}。",
+      "furigana": "おおくて ぜんぶ たべ{0}。",
+      "resposta": "きれない",
+      "opcoes": [
+        "だらけ",
+        "きれない",
+        "っぱなし",
+        "きる"
+      ],
+      "leituras": {},
+      "pt": "É muito, não consigo comer tudo.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g21-frase-2",
+      "template": "この ほんを いちにちで よみ{0}った。",
+      "furigana": "この ほんを いちにちで よみ{0}った。",
+      "resposta": "き",
+      "opcoes": [
+        "き",
+        "きれ",
+        "だらけ",
+        "ぱなし"
+      ],
+      "leituras": {},
+      "pt": "Terminei de ler este livro em um dia.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g21-frase-3",
+      "template": "でんきを つけ{0}で ねました。",
+      "furigana": "でんきを つけ{0}で ねました。",
+      "resposta": "っぱなし",
+      "opcoes": [
+        "っぱなし",
+        "きれない",
+        "きる",
+        "だらけ"
+      ],
+      "leituras": {},
+      "pt": "Dormi com a luz acesa.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g21-frase-4",
+      "template": "こうえんで あそんで どろ{0}に なった。",
+      "furigana": "こうえんで あそんで どろ{0}に なった。",
+      "resposta": "だらけ",
+      "opcoes": [
+        "きる",
+        "きれない",
+        "っぱなし",
+        "だらけ"
+      ],
+      "leituras": {},
+      "pt": "Fiquei coberto de lama brincando no parque.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você termina tarefas até o fim — ou deixa tudo pela metade e bagunçado.",
+  "gramatica": {
+    "titulo": "Completar e deixar",
+    "explicacao_pt": "〜きる = fazer até o fim: ぜんぶ たべきる (comer tudo). 〜きれない = não conseguir terminar: おおすぎて たべきれない (é demais, não consigo comer tudo). 〜っぱなし = deixar num estado: でんきを つけっぱなし (deixar a luz acesa). 〜だらけ = cheio de: へやが ほこりだらけ (o quarto cheio de poeira).",
+    "exemplos": [
+      "g21-frase-1",
+      "g21-frase-2",
+      "g21-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

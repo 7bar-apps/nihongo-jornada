@@ -1,0 +1,30 @@
+id: n3-23-facil-dificil
+titulo: Fácil e difícil de fazer
+tema: 〜やすい・にくい・がたい・づらい
+cenario: kyoto
+prefixo: g23
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você avalia o que é fácil ou difícil de fazer no dia a dia.
+gramatica: Fácil e difícil de fazer | 〜やすい = fácil de: わかりやすい (fácil de entender). 〜にくい = difícil de: たべにくい (difícil de comer). 〜がたい = difícil (formal/abstrato): しんじがたい (difícil de acreditar). 〜づらい = penoso/incômodo de: いいづらい (difícil de dizer).
+
+## Comunicar
+こえ|こえ|voz|🔊
+もじ|もじ|caractere / letra|🔤
+ないよう|ないよう|conteúdo|📄
+
+## Avaliar
+しんよう|しんよう|confiança|🤝
+なぞ|なぞ|mistério|❓
+きょり|きょり|distância|📏
+
+## Usar
+どうぐ|どうぐ|ferramenta|🔧
+きかい|きかい|máquina|⚙️
+そうさ|そうさ|operação / manuseio|🎛️
+
+## frases
+この せんせいの せつめいは わかり{0}です。|やすい|A explicação deste professor é fácil de entender.|にくい,がたい,づらい
+この にくは かたくて たべ{0}。|にくい|Esta carne é dura e difícil de comer.|やすい,がたい,づらい
+そんな はなしは しんじ{0}。|がたい|É difícil acreditar numa história dessas.|やすい,にくい,づらい
+ともだちに ほんとうの ことを いい{0}。|づらい|É difícil dizer a verdade ao amigo.|やすい,にくい,がたい

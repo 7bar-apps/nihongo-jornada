@@ -1,0 +1,30 @@
+id: n3-37-enfase
+titulo: Ênfase e emoção
+tema: 〜ことか・こそ・からこそ・どんなに〜ても
+cenario: kyoto
+prefixo: g37
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você enfatiza sentimentos e razões com força.
+gramatica: Ênfase e emoção | 〜ことか = quão (emoção forte): どんなに うれしい ことか. 〜こそ = justamente / é que: いまこそ チャンスだ. 〜からこそ = justamente porque: すきだからこそ きびしく する. 〜どんなに〜ても = por mais que: どんなに たかくても かう.
+
+## Alegria e esforço
+よろこび|よろこび|alegria|😊
+くろう|くろう|labuta / sofrimento|😓
+ほこり|ほこり|orgulho|🎖️
+
+## Convicção
+しんねん|しんねん|convicção|💪
+ねっしん|ねっしん|entusiasmo|🔥
+かくしん|かくしん|certeza|💯
+
+## Valor
+チャンス|チャンス|chance|🍀
+かち|かち|valor|💎
+いみ|いみ|sentido|🔎
+
+## frases
+あなたに あえて、どんなに うれしい{0}。|ことか|Quão feliz estou por ter te encontrado!|こそ,からこそ,どんなに
+いま{0}、はじめる ときだ。|こそ|É justamente agora a hora de começar.|ことか,からこそ,どんなに
+しんぱいだ{0}、きびしく いうのだ。|からこそ|É justamente por me preocupar que falo com firmeza.|ことか,こそ,どんなに
+{0}たかくても、ひつようなら かう。|どんなに|Por mais caro que seja, se for necessário, compro.|ことか,こそ,からこそ
