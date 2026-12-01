@@ -1,0 +1,30 @@
+id: n3-28-alem
+titulo: Não só... como também
+tema: 〜ばかりか・だけでなく・はもちろん・もかまわず
+cenario: cidade
+prefixo: g28
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você acrescenta: não só isto, mas também aquilo.
+gramatica: Não só... como também | 〜ばかりか = não só (e surpreende): かれは えいごばかりか ちゅうごくごも はなす. 〜だけでなく = não só: あじだけでなく いろどりも たいせつだ. 〜はもちろん = claro que... e também: こどもはもちろん おとなも たのしめる. 〜もかまわず = sem se importar com: ひとめも かまわず ないた.
+
+## Idiomas e arte
+いろどり|いろどり|colorido / combinação|🎨
+ひょうげん|ひょうげん|expressão (artística)|🖼️
+さくひん|さくひん|obra|🏺
+
+## Público
+こども|こども|criança|🧒
+おとな|おとな|adulto|🧑
+せけん|せけん|a sociedade / o público|🌐
+
+## Atenção
+ひとめ|ひとめ|olhares dos outros|👀
+めだつ|めだつ|destacar-se|📣
+えんりょ|えんりょ|reserva / cerimônia|🙇
+
+## frases
+かれは あたまが いい{0}、せいかくも やさしい。|ばかりか|Ele não só é inteligente como também tem bom caráter.|だけでなく,はもちろん,もかまわず
+この みせは あじ{0}、サービスも いい。|だけでなく|Esta loja não só é saborosa como tem bom serviço.|ばかりか,はもちろん,もかまわず
+この こうえんは こども{0}、おとなも たのしめる。|はもちろん|Este parque, claro, agrada crianças e também adultos.|ばかりか,だけでなく,もかまわず
+かのじょは ひとめ{0}、おおごえで ないた。|もかまわず|Ela chorou alto sem se importar com os olhares.|ばかりか,だけでなく,はもちろん

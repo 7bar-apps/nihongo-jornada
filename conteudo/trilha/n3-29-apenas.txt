@@ -1,0 +1,30 @@
+id: n3-29-apenas
+titulo: Não há senão
+tema: 〜しかない・わけにはいかない・ないわけにはいかない・よりしかたがない
+cenario: cidade
+prefixo: g29
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você enfrenta situações em que só resta uma saída.
+gramatica: Não há senão | 〜しかない = só resta: まつしかない (só resta esperar). 〜わけにはいかない = não dá para (por dever/moral): やすむわけには いかない. 〜ないわけにはいかない = não dá para não (tenho que): いかないわけには いかない. 〜よりしかたがない = não há outro jeito senão: あきらめるより しかたがない.
+
+## Dever
+ぎむ|ぎむ|dever|📋
+かくご|かくご|determinação|🪖
+しかた|しかた|jeito / meio|🤷
+
+## Decisão
+せんたく|せんたく|escolha|🔀
+あきらめ|あきらめ|desistência|🏳️
+けつだん|けつだん|decisão|⚖️
+
+## Limite
+げんかい|げんかい|limite|🚧
+ぎりぎり|ぎりぎり|no limite|⏱️
+のこされた|のこされた|que restou|🕳️
+
+## frases
+でんしゃが ないので、あるく{0}。|しかない|Como não há trem, só resta andar.|わけにはいかない,ないわけにはいかない,よりしかたがない
+たいせつな かいぎだから、やすむ{0}。|わけにはいかない|É uma reunião importante, não dá para faltar.|しかない,ないわけにはいかない,よりしかたがない
+しょうたいされたので、いか{0}。|ないわけにはいかない|Fui convidado, então não dá para não ir.|しかない,わけにはいかない,よりしかたがない
+こわれたので、あたらしいのを かう{0}。|よりしかたがない|Quebrou, não há jeito senão comprar outro.|しかない,わけにはいかない,ないわけにはいかない

@@ -123,6 +123,11 @@ n3-22-tendencias
 n3-23-facil-dificil
 n3-24-causa
 n3-25-concessao
+n3-26-conforme
+n3-27-papel
+n3-28-alem
+n3-29-apenas
+n3-30-certeza
 n2-01-okagede
 n2-02-nitaishite
 n2-03-nichigainai
