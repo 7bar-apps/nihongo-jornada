@@ -459,6 +459,36 @@
       "requer": "n5-43-escola-trabalho"
     },
     {
+      "id": "n5-45-adjetivos-extras",
+      "titulo": "Mais adjetivos",
+      "tema": "vocabulário — adjetivos comuns",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-45-adjetivos-extras.json",
+      "cena": "Você descreve tudo à sua volta com mais detalhes.",
+      "requer": "n5-44-hobbies-esporte"
+    },
+    {
+      "id": "n5-46-familia-pessoas",
+      "titulo": "Família e pessoas",
+      "tema": "vocabulário — família, tratamento",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-46-familia-pessoas.json",
+      "cena": "Você conhece a família de um amigo e aprende a chamar cada pessoa.",
+      "requer": "n5-45-adjetivos-extras"
+    },
+    {
+      "id": "n5-47-transporte-viagem",
+      "titulo": "Transporte e viagem",
+      "tema": "vocabulário — transporte, viagem",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-47-transporte-viagem.json",
+      "cena": "Você planeja uma viagem de trem pelo Japão.",
+      "requer": "n5-46-familia-pessoas"
+    },
+    {
       "id": "n4-01-nai",
       "titulo": "Não faço",
       "tema": "forma ない",
@@ -466,7 +496,7 @@
       "cenario": "vila",
       "arquivo": "mod-n4-01-nai.json",
       "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
-      "requer": "n5-44-hobbies-esporte"
+      "requer": "n5-47-transporte-viagem"
     },
     {
       "id": "n4-02-ta",

@@ -1,0 +1,420 @@
+{
+  "id": "n5-47-transporte-viagem",
+  "licoes": [
+    {
+      "id": "n5-47-transporte-viagem-1",
+      "titulo": "Transporte",
+      "vocab": [
+        "p47-chikatetsu",
+        "p47-shinkansen",
+        "p47-takushii",
+        "p47-fune",
+        "p47-torakku",
+        "p47-baiku"
+      ],
+      "frases": [
+        "p47-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-47-transporte-viagem-2",
+      "titulo": "Na viagem",
+      "vocab": [
+        "p47-yoyaku",
+        "p47-pasupooto",
+        "p47-kippuuriba",
+        "p47-koutsuu",
+        "p47-annai",
+        "p47-keshiki"
+      ],
+      "frases": [
+        "p47-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-47-transporte-viagem-3",
+      "titulo": "No caminho",
+      "vocab": [
+        "p47-norikae",
+        "p47-katamichi",
+        "p47-oufuku",
+        "p47-madogawa",
+        "p47-tsuurogawa",
+        "p47-chien"
+      ],
+      "frases": [
+        "p47-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-47-transporte-viagem-4",
+      "titulo": "Hospedagem",
+      "vocab": [
+        "p47-ryokan",
+        "p47-furonto",
+        "p47-chikkuin",
+        "p47-onsen",
+        "p47-miyagemono",
+        "p47-keikaku"
+      ],
+      "frases": [
+        "p47-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p47-chikatetsu",
+      "kana": "ちかてつ",
+      "romaji": "chikatetsu",
+      "pt": "metrô",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚇"
+    },
+    {
+      "id": "p47-shinkansen",
+      "kana": "しんかんせん",
+      "romaji": "shinkansen",
+      "pt": "trem-bala",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚄"
+    },
+    {
+      "id": "p47-takushii",
+      "kana": "タクシー",
+      "romaji": "takushii",
+      "pt": "táxi",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚕"
+    },
+    {
+      "id": "p47-fune",
+      "kana": "ふね",
+      "romaji": "fune",
+      "pt": "navio / barco",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚢"
+    },
+    {
+      "id": "p47-torakku",
+      "kana": "トラック",
+      "romaji": "torakku",
+      "pt": "caminhão",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚚"
+    },
+    {
+      "id": "p47-baiku",
+      "kana": "バイク",
+      "romaji": "baiku",
+      "pt": "moto",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🏍️"
+    },
+    {
+      "id": "p47-yoyaku",
+      "kana": "よやく",
+      "romaji": "yoyaku",
+      "pt": "reserva",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p47-pasupooto",
+      "kana": "パスポート",
+      "romaji": "pasupooto",
+      "pt": "passaporte",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🛂"
+    },
+    {
+      "id": "p47-kippuuriba",
+      "kana": "きっぷうりば",
+      "romaji": "kippuuriba",
+      "pt": "bilheteria",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🎫"
+    },
+    {
+      "id": "p47-koutsuu",
+      "kana": "こうつう",
+      "romaji": "koutsuu",
+      "pt": "trânsito / transporte",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚦"
+    },
+    {
+      "id": "p47-annai",
+      "kana": "あんない",
+      "romaji": "annai",
+      "pt": "informação / guia",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🪧"
+    },
+    {
+      "id": "p47-keshiki",
+      "kana": "けしき",
+      "romaji": "keshiki",
+      "pt": "paisagem",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🏞️"
+    },
+    {
+      "id": "p47-norikae",
+      "kana": "のりかえ",
+      "romaji": "norikae",
+      "pt": "baldeação",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "p47-katamichi",
+      "kana": "かたみち",
+      "romaji": "katamichi",
+      "pt": "só ida",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p47-oufuku",
+      "kana": "おうふく",
+      "romaji": "oufuku",
+      "pt": "ida e volta",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p47-madogawa",
+      "kana": "まどがわ",
+      "romaji": "madogawa",
+      "pt": "lado da janela",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ]
+    },
+    {
+      "id": "p47-tsuurogawa",
+      "kana": "つうろがわ",
+      "romaji": "tsuurogawa",
+      "pt": "lado do corredor",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p47-chien",
+      "kana": "ちえん",
+      "romaji": "chien",
+      "pt": "atraso",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "p47-ryokan",
+      "kana": "りょかん",
+      "romaji": "ryokan",
+      "pt": "pousada japonesa",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "p47-furonto",
+      "kana": "フロント",
+      "romaji": "furonto",
+      "pt": "recepção",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🛎️"
+    },
+    {
+      "id": "p47-chikkuin",
+      "kana": "チェックイン",
+      "romaji": "chiぇkkuin",
+      "pt": "check-in",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "p47-onsen",
+      "kana": "おんせん",
+      "romaji": "onsen",
+      "pt": "fonte termal",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "p47-miyagemono",
+      "kana": "みやげもの",
+      "romaji": "miyagemono",
+      "pt": "lembrança (souvenir)",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "p47-keikaku",
+      "kana": "けいかく",
+      "romaji": "keikaku",
+      "pt": "plano",
+      "nivel": "N5",
+      "tags": [
+        "n5-47-transporte-viagem"
+      ],
+      "emoji": "🗓️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p47-frase-1",
+      "template": "とうきょうまで{0}で いきます。",
+      "furigana": "とうきょうまで{0}で いきます。",
+      "resposta": "しんかんせん",
+      "opcoes": [
+        "ふね",
+        "トラック",
+        "しんかんせん",
+        "タクシー"
+      ],
+      "leituras": {},
+      "pt": "Vou até Tóquio de trem-bala.",
+      "nivel": "N5",
+      "usa": [
+        "p47-shinkansen"
+      ]
+    },
+    {
+      "id": "p47-frase-2",
+      "template": "ホテルを{0}しました。",
+      "furigana": "ホテルを{0}しました。",
+      "resposta": "よやく",
+      "opcoes": [
+        "よやく",
+        "あんない",
+        "こうつう",
+        "けしき"
+      ],
+      "leituras": {},
+      "pt": "Reservei o hotel.",
+      "nivel": "N5",
+      "usa": [
+        "p47-yoyaku"
+      ]
+    },
+    {
+      "id": "p47-frase-3",
+      "template": "つぎの えきで{0}します。",
+      "furigana": "つぎの えきで{0}します。",
+      "resposta": "のりかえ",
+      "opcoes": [
+        "けしき",
+        "あんない",
+        "よやく",
+        "のりかえ"
+      ],
+      "leituras": {},
+      "pt": "Faço baldeação na próxima estação.",
+      "nivel": "N5",
+      "usa": [
+        "p47-norikae"
+      ]
+    },
+    {
+      "id": "p47-frase-4",
+      "template": "りょかんで{0}に はいりました。",
+      "furigana": "りょかんで{0}に はいりました。",
+      "resposta": "おんせん",
+      "opcoes": [
+        "おんせん",
+        "こうつう",
+        "けいかく",
+        "フロント"
+      ],
+      "leituras": {},
+      "pt": "Entrei na fonte termal da pousada.",
+      "nivel": "N5",
+      "usa": [
+        "p47-onsen"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você planeja uma viagem de trem pelo Japão.",
+  "gramatica": {
+    "titulo": "Como ir",
+    "explicacao_pt": "で marca o meio de transporte: でんしゃでいきます (vou de trem). まで marca o destino final: とうきょうまで (até Tóquio).",
+    "exemplos": [
+      "p47-frase-1",
+      "p47-frase-2",
+      "p47-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -42,6 +42,9 @@ n5-41-verbos-dia
 n5-42-roupas-cores
 n5-43-escola-trabalho
 n5-44-hobbies-esporte
+n5-45-adjetivos-extras
+n5-46-familia-pessoas
+n5-47-transporte-viagem
 n4-01-nai
 n4-02-ta
 n4-03-jisho
