@@ -1,0 +1,260 @@
+{
+  "id": "n4-22-parece",
+  "licoes": [
+    {
+      "id": "n4-22-parece-1",
+      "titulo": "Impressões",
+      "vocab": [
+        "q22-kanji",
+        "q22-yousu",
+        "q22-uwasa",
+        "q22-jijitsu"
+      ],
+      "frases": [
+        "q22-frase-1",
+        "q22-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-22-parece-2",
+      "titulo": "Pessoas",
+      "vocab": [
+        "q22-seikaku",
+        "q22-taido",
+        "q22-kibun",
+        "q22-kibou"
+      ],
+      "frases": [
+        "q22-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-22-parece-3",
+      "titulo": "Situações",
+      "vocab": [
+        "q22-jiko",
+        "q22-jishin",
+        "q22-kaji",
+        "q22-henka"
+      ],
+      "frases": [
+        "q22-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q22-kanji",
+      "kana": "かんじ",
+      "romaji": "kanji",
+      "pt": "sensação / impressão",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "💭"
+    },
+    {
+      "id": "q22-yousu",
+      "kana": "ようす",
+      "romaji": "yousu",
+      "pt": "aparência / situação",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "q22-uwasa",
+      "kana": "うわさ",
+      "romaji": "uwasa",
+      "pt": "boato",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "q22-jijitsu",
+      "kana": "じじつ",
+      "romaji": "jijitsu",
+      "pt": "fato",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "q22-seikaku",
+      "kana": "せいかく",
+      "romaji": "seikaku",
+      "pt": "personalidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "q22-taido",
+      "kana": "たいど",
+      "romaji": "taido",
+      "pt": "atitude",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "q22-kibun",
+      "kana": "きぶん",
+      "romaji": "kibun",
+      "pt": "humor / disposição",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "q22-kibou",
+      "kana": "きぼう",
+      "romaji": "kibou",
+      "pt": "esperança",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "q22-jiko",
+      "kana": "じこ",
+      "romaji": "jiko",
+      "pt": "acidente",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "q22-jishin",
+      "kana": "じしん",
+      "romaji": "jishin",
+      "pt": "terremoto",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🌋"
+    },
+    {
+      "id": "q22-kaji",
+      "kana": "かじ",
+      "romaji": "kaji",
+      "pt": "incêndio",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "q22-henka",
+      "kana": "へんか",
+      "romaji": "henka",
+      "pt": "mudança",
+      "nivel": "N4",
+      "tags": [
+        "n4-22-parece"
+      ],
+      "emoji": "🔄"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q22-frase-1",
+      "template": "かれは あした{0}です。",
+      "furigana": "かれは あした{0}です。",
+      "resposta": "くるはず",
+      "opcoes": [
+        "きたよう",
+        "くるはず",
+        "くるらしい",
+        "きたみたい"
+      ],
+      "leituras": {},
+      "pt": "Ele deve vir amanhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q22-frase-2",
+      "template": "てんきよほうでは あした あめ{0}です。",
+      "furigana": "てんきよほうでは あした あめ{0}です。",
+      "resposta": "らしい",
+      "opcoes": [
+        "ようだ",
+        "らしい",
+        "はず",
+        "みたい"
+      ],
+      "leituras": {},
+      "pt": "Segundo a previsão, parece que vai chover.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q22-frase-3",
+      "template": "かのじょは げんき{0}です。",
+      "furigana": "かのじょは げんき{0}です。",
+      "resposta": "みたい",
+      "opcoes": [
+        "はず",
+        "らしい",
+        "みたい",
+        "ように"
+      ],
+      "leituras": {},
+      "pt": "Ela parece estar bem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q22-frase-4",
+      "template": "だれか へやに きた{0}です。",
+      "furigana": "だれか へやに きた{0}です。",
+      "resposta": "よう",
+      "opcoes": [
+        "みたいに",
+        "はず",
+        "よう",
+        "らしく"
+      ],
+      "leituras": {},
+      "pt": "Parece que alguém veio ao quarto.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você junta pistas e tenta adivinhar o que aconteceu na cidade.",
+  "gramatica": {
+    "titulo": "Suposição e aparência",
+    "explicacao_pt": "〜はずだ = deve ser (certeza lógica): 彼（かれ）は来（く）るはずだ (ele deve vir). 〜らしい = parece / dizem (por informação): 雨（あめ）らしい (dizem que vai chover). 〜みたいだ = parece (comparação, casual): 子供（こども）みたいだ (parece criança). 〜ようだ = parece (por evidência, formal): 誰（だれ）か来（き）たようだ (parece que alguém veio).",
+    "exemplos": [
+      "q22-frase-1",
+      "q22-frase-2",
+      "q22-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
