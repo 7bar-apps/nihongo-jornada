@@ -155,22 +155,26 @@
     {
       "id": "te-juju",
       "ponto": "-te ageru / -te kureru / -te morau (favores)",
-      "modulo": null
+      "modulo": "n4-21-favores",
+      "marca": "てくれ"
     },
     {
       "id": "teshimau",
       "ponto": "-te shimau (concluir / sem querer)",
-      "modulo": null
+      "modulo": "n4-21-favores",
+      "marca": "てしまっ"
     },
     {
       "id": "tearu",
       "ponto": "-te aru (estado preparado)",
-      "modulo": null
+      "modulo": "n4-21-favores",
+      "marca": "てある"
     },
     {
       "id": "teiku-tekuru",
       "ponto": "-te iku / -te kuru (ir / vir fazendo)",
-      "modulo": null
+      "modulo": "n4-21-favores",
+      "marca": "ていく"
     },
     {
       "id": "saserareru",
@@ -180,52 +184,62 @@
     {
       "id": "hazu",
       "ponto": "-hazu da (deve ser)",
-      "modulo": null
+      "modulo": "n4-22-parece",
+      "marca": "はず"
     },
     {
       "id": "rashii",
       "ponto": "-rashii (parece / dizem)",
-      "modulo": null
+      "modulo": "n4-22-parece",
+      "marca": "らしい"
     },
     {
       "id": "mitai",
       "ponto": "-mitai da (parece)",
-      "modulo": null
+      "modulo": "n4-22-parece",
+      "marca": "みたい"
     },
     {
       "id": "youda",
       "ponto": "-you da (parece, por evidencia)",
-      "modulo": null
+      "modulo": "n4-22-parece",
+      "marca": "ようだ"
     },
     {
       "id": "tameni",
       "ponto": "-tame ni (para / por causa de)",
-      "modulo": null
+      "modulo": "n4-23-proposito",
+      "marca": "ために"
     },
     {
       "id": "youni-mokuteki",
       "ponto": "-you ni (para que)",
-      "modulo": null
+      "modulo": "n4-23-proposito",
+      "marca": "ように"
     },
     {
       "id": "younisuru",
       "ponto": "-you ni suru (procurar fazer)",
-      "modulo": null
+      "modulo": "n4-23-proposito",
+      "marca": "ようにする"
     },
     {
       "id": "younninaru",
       "ponto": "-you ni naru (passar a)",
-      "modulo": null
+      "modulo": "n4-23-proposito",
+      "marca": "ようにな"
     },
     {
       "id": "nakereba",
       "ponto": "-nakereba naranai (ter de)",
-      "modulo": null
+      "modulo": "n4-24-dever-conselho",
+      "marca": "なければ"
     },
     {
       "id": "nakutemoii",
       "ponto": "-nakute mo ii (nao precisa)",
-      "modulo": null
+      "modulo": "n4-24-dever-conselho",
+      "marca": "なくてもいい"
     },
     {
       "id": "temo",
@@ -285,12 +299,14 @@
     {
       "id": "hougaii",
       "ponto": "-hou ga ii (e melhor fazer)",
-      "modulo": null
+      "modulo": "n4-24-dever-conselho",
+      "marca": "ほうがいい"
     },
     {
       "id": "naihougaii",
       "ponto": "-nai hou ga ii (e melhor nao)",
-      "modulo": null
+      "modulo": "n4-24-dever-conselho",
+      "marca": "ないほうがいい"
     },
     {
       "id": "kotonisuru",

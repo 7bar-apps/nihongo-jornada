@@ -689,6 +689,46 @@
       "requer": "n4-19-naru"
     },
     {
+      "id": "n4-21-favores",
+      "titulo": "Favores e a forma て",
+      "tema": "〜てくれる・てしまう・てある・ていく",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-21-favores.json",
+      "cena": "Entre amigos, você troca favores e organiza a casa.",
+      "requer": "n4-20-mada"
+    },
+    {
+      "id": "n4-22-parece",
+      "titulo": "Parece que...",
+      "tema": "〜はず・らしい・みたい・ようだ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-22-parece.json",
+      "cena": "Você junta pistas e tenta adivinhar o que aconteceu na cidade.",
+      "requer": "n4-21-favores"
+    },
+    {
+      "id": "n4-23-proposito",
+      "titulo": "Para que e virar",
+      "tema": "〜ために・ように・ようにする・ようになる",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-23-proposito.json",
+      "cena": "Você define metas de estudo e saúde para o ano.",
+      "requer": "n4-22-parece"
+    },
+    {
+      "id": "n4-24-dever-conselho",
+      "titulo": "Dever e conselho",
+      "tema": "〜なければ・なくてもいい・ほうがいい",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-24-dever-conselho.json",
+      "cena": "Entre regras e conselhos, você aprende o que deve e o que não deve fazer.",
+      "requer": "n4-23-proposito"
+    },
+    {
       "id": "n3-01-noticias",
       "titulo": "Notícias",
       "tema": "notícias e opiniões",
@@ -696,7 +736,7 @@
       "cenario": "cidade",
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
-      "requer": "n4-20-mada"
+      "requer": "n4-24-dever-conselho"
     },
     {
       "id": "n3-02-hazu",
