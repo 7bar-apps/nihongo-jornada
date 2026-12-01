@@ -1,0 +1,30 @@
+id: n3-22-tendencias
+titulo: Tendências e aparência
+tema: 〜がち・ぎみ・げ・かけ
+cenario: cidade
+prefixo: g22
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você descreve tendências, estados e coisas feitas pela metade.
+gramatica: Tendências e aparência | 〜がち = tende a (ruim): やすみがち (falta muito). 〜ぎみ = meio que: かぜぎみ (meio resfriado). 〜げ = com ar de: さびしげ (com ar de triste). 〜かけ = no meio de fazer: たべかけ (comida pela metade).
+
+## Estados do corpo
+ねぶそく|ねぶそく|falta de sono|😴
+たいちょう|たいちょう|estado físico|🌡️
+きぶん|きぶん|disposição / humor|🙂
+
+## Aparência
+ひょうじょう|ひょうじょう|expressão facial|😐
+ようす|ようす|aspecto / situação|👀
+たいど|たいど|atitude|🧍
+
+## Pela metade
+とちゅう|とちゅう|no meio do caminho|🛣️
+のこり|のこり|resto|🍚
+よていがい|よていがい|fora do previsto|❗
+
+## frases
+かれは{0}で、よく がっこうを やすむ。|やすみがち|Ele falta muito à escola.|やすみぎみ,やすみげ,やすみかけ
+きょうは すこし つかれ{0}です。|ぎみ|Hoje estou meio cansado.|がち,げ,かけ
+あの こは さびし{0}な かおを していた。|げ|Aquela criança tinha um ar de tristeza.|がち,ぎみ,かけ
+たべ{0}の パンが テーブルに あった。|かけ|Havia um pão pela metade na mesa.|がち,ぎみ,げ

@@ -118,6 +118,11 @@ n3-17-tokoro
 n3-18-bakari
 n3-19-wake
 n3-20-shi
+n3-21-completar
+n3-22-tendencias
+n3-23-facil-dificil
+n3-24-causa
+n3-25-concessao
 n2-01-okagede
 n2-02-nitaishite
 n2-03-nichigainai

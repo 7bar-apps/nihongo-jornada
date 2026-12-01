@@ -1,0 +1,129 @@
+{
+  "nivel": "N3",
+  "fonte": "Consenso comunitário (JLPT Sensei, Bunpro, Tae Kim, Genki) — não há lista oficial desde 2010.",
+  "metas_numericas": { "vocabulario": 1500, "kanji": 370, "gramatica": 100 },
+  "kanji": [],
+  "vocabulario": [],
+  "gramatica": [
+    { "id": "niyoruto", "ponto": "segundo / de acordo com (によると)", "modulo": "n3-01-noticias" },
+    { "id": "hazu", "ponto": "deve ser (はず)", "modulo": "n3-02-hazu" },
+    { "id": "rashii", "ponto": "parece que / ouvi dizer (らしい)", "modulo": "n3-03-rashii" },
+    { "id": "youninaru", "ponto": "passar a (ようになる)", "modulo": "n3-04-youni" },
+    { "id": "bahodo", "ponto": "quanto mais... mais (ば〜ほど)", "modulo": "n3-05-bahodo" },
+    { "id": "uchini", "ponto": "enquanto / antes que (うちに)", "modulo": "n3-06-uchini" },
+    { "id": "baai", "ponto": "no caso de (場合)", "modulo": "n3-07-baai" },
+    { "id": "mitai", "ponto": "parece / como (みたい)", "modulo": "n3-08-mitai" },
+    { "id": "souda-you", "ponto": "aparentar (そう)", "modulo": "n3-09-sou" },
+    { "id": "tame", "ponto": "para / por causa de (ため)", "modulo": "n3-10-tame" },
+    { "id": "nitsuite", "ponto": "sobre (について)", "modulo": "n3-11-nitsuite" },
+    { "id": "toiu", "ponto": "chamado / o fato de (という)", "modulo": "n3-12-toiu" },
+    { "id": "noni", "ponto": "embora / apesar de (のに)", "modulo": "n3-13-noni" },
+    { "id": "temo", "ponto": "mesmo que (ても)", "modulo": "n3-14-temo" },
+    { "id": "mama", "ponto": "do jeito que está (まま)", "modulo": "n3-15-mama" },
+    { "id": "beki", "ponto": "deveria (べき)", "modulo": "n3-16-beki" },
+    { "id": "tokoro", "ponto": "prestes a / bem na hora (ところ)", "modulo": "n3-17-tokoro" },
+    { "id": "bakari", "ponto": "só / acabou de (ばかり)", "modulo": "n3-18-bakari" },
+    { "id": "wake", "ponto": "então é por isso (わけ)", "modulo": "n3-19-wake" },
+    { "id": "shi", "ponto": "e ainda / além de (し)", "modulo": "n3-20-shi" },
+
+    { "id": "kiru", "ponto": "fazer completamente (きる)", "modulo": "n3-21-completar", "marca": "きる" },
+    { "id": "kirenai", "ponto": "não conseguir terminar (きれない)", "modulo": "n3-21-completar", "marca": "きれない" },
+    { "id": "ppanashi", "ponto": "deixar (ligado/aberto) (っぱなし)", "modulo": "n3-21-completar", "marca": "っぱなし" },
+    { "id": "darake", "ponto": "cheio de (だらけ)", "modulo": "n3-21-completar", "marca": "だらけ" },
+
+    { "id": "gachi", "ponto": "tende a / propenso a (がち)", "modulo": "n3-22-tendencias", "marca": "がち" },
+    { "id": "gimi", "ponto": "meio que / com ar de (ぎみ)", "modulo": "n3-22-tendencias", "marca": "ぎみ" },
+    { "id": "ge", "ponto": "com cara de (げ)", "modulo": "n3-22-tendencias", "marca": "げ" },
+    { "id": "kake", "ponto": "no meio de fazer (かけ)", "modulo": "n3-22-tendencias", "marca": "かけ" },
+
+    { "id": "yasui", "ponto": "fácil de (やすい)", "modulo": "n3-23-facil-dificil", "marca": "やすい" },
+    { "id": "nikui", "ponto": "difícil de (にくい)", "modulo": "n3-23-facil-dificil", "marca": "にくい" },
+    { "id": "gatai", "ponto": "difícil de (formal) (がたい)", "modulo": "n3-23-facil-dificil", "marca": "がたい" },
+    { "id": "zurai", "ponto": "penoso de (づらい)", "modulo": "n3-23-facil-dificil", "marca": "づらい" },
+
+    { "id": "seide", "ponto": "por culpa de (せいで)", "modulo": "n3-24-causa", "marca": "せいで" },
+    { "id": "bakarini", "ponto": "só por causa de (ばかりに)", "modulo": "n3-24-causa", "marca": "ばかりに" },
+    { "id": "dakeni", "ponto": "justamente por (だけに)", "modulo": "n3-24-causa", "marca": "だけに" },
+    { "id": "kotokara", "ponto": "pelo fato de (ことから)", "modulo": "n3-24-causa", "marca": "ことから" },
+
+    { "id": "kuseni", "ponto": "apesar de (pejorativo) (くせに)", "modulo": "n3-25-concessao", "marca": "くせに" },
+    { "id": "warini", "ponto": "para o que é / apesar de (わりに)", "modulo": "n3-25-concessao", "marca": "わりに" },
+    { "id": "toittemo", "ponto": "mesmo dizendo (といっても)", "modulo": "n3-25-concessao", "marca": "といっても" },
+    { "id": "tsutsu", "ponto": "enquanto / embora (つつ)", "modulo": "n3-25-concessao", "marca": "つつ" },
+
+    { "id": "niyotte", "ponto": "por / dependendo de (によって)", "modulo": "n3-26-conforme", "marca": "によって" },
+    { "id": "womotoni", "ponto": "baseado em (をもとに)", "modulo": "n3-26-conforme", "marca": "をもとに" },
+    { "id": "nishitagatte", "ponto": "conforme (にしたがって)", "modulo": "n3-26-conforme", "marca": "にしたがって" },
+    { "id": "doori", "ponto": "exatamente conforme (どおり)", "modulo": "n3-26-conforme", "marca": "どおり" },
+
+    { "id": "toshite", "ponto": "como (papel) (として)", "modulo": "n3-27-papel", "marca": "として" },
+    { "id": "nikawatte", "ponto": "em vez de (にかわって)", "modulo": "n3-27-papel", "marca": "にかわって" },
+    { "id": "nikaketeha", "ponto": "quando se trata de (にかけては)", "modulo": "n3-27-papel", "marca": "にかけては" },
+    { "id": "kotoni", "ponto": "para minha surpresa (ことに)", "modulo": "n3-27-papel", "marca": "ことに" },
+
+    { "id": "bakarika", "ponto": "não só (ばかりか)", "modulo": "n3-28-alem", "marca": "ばかりか" },
+    { "id": "dakedenaku", "ponto": "não só (だけでなく)", "modulo": "n3-28-alem", "marca": "だけでなく" },
+    { "id": "hamochiron", "ponto": "claro que... e também (はもちろん)", "modulo": "n3-28-alem", "marca": "はもちろん" },
+    { "id": "mokamawazu", "ponto": "sem se importar com (もかまわず)", "modulo": "n3-28-alem", "marca": "もかまわず" },
+
+    { "id": "shikanai", "ponto": "não há senão (しかない)", "modulo": "n3-29-apenas", "marca": "しかない" },
+    { "id": "wakenihaikanai", "ponto": "não dá para (わけにはいかない)", "modulo": "n3-29-apenas", "marca": "わけにはいかない" },
+    { "id": "naiwakeniha", "ponto": "não dá para não (ないわけにはいかない)", "modulo": "n3-29-apenas", "marca": "ないわけにはいかない" },
+    { "id": "yorishikata", "ponto": "não há outro jeito senão (よりしかたがない)", "modulo": "n3-29-apenas", "marca": "よりしかたがない" },
+
+    { "id": "kkonai", "ponto": "impossível que (っこない)", "modulo": "n3-30-certeza", "marca": "っこない" },
+    { "id": "wakeganai", "ponto": "não há como (わけがない)", "modulo": "n3-30-certeza", "marca": "わけがない" },
+    { "id": "nikimatteiru", "ponto": "com certeza (にきまっている)", "modulo": "n3-30-certeza", "marca": "きまっている" },
+    { "id": "tohakagiranai", "ponto": "não necessariamente (とはかぎらない)", "modulo": "n3-30-certeza", "marca": "とはかぎらない" },
+
+    { "id": "kotoda", "ponto": "deveria (ことだ)", "modulo": "n3-31-natureza", "marca": "ことだ" },
+    { "id": "kotoninatteiru", "ponto": "está estabelecido que (ことになっている)", "modulo": "n3-31-natureza", "marca": "ことになっている" },
+    { "id": "kotohanai", "ponto": "não precisa (ことはない)", "modulo": "n3-31-natureza", "marca": "ことはない" },
+    { "id": "monode", "ponto": "porque / dado que (もので)", "modulo": "n3-31-natureza", "marca": "もので" },
+
+    { "id": "tetamaranai", "ponto": "não aguentar de tão (てたまらない)", "modulo": "n3-32-sentimento", "marca": "てたまらない" },
+    { "id": "tenaranai", "ponto": "não conseguir evitar (てならない)", "modulo": "n3-32-sentimento", "marca": "てならない" },
+    { "id": "teshouganai", "ponto": "não ter jeito de tão (てしょうがない)", "modulo": "n3-32-sentimento", "marca": "てしょうがない" },
+    { "id": "naidehairarenai", "ponto": "não poder deixar de (ないではいられない)", "modulo": "n3-32-sentimento", "marca": "ないではいられない" },
+
+    { "id": "saichuuni", "ponto": "bem no meio de (さいちゅうに)", "modulo": "n3-33-momento", "marca": "さいちゅう" },
+    { "id": "tate", "ponto": "recém-feito (たて)", "modulo": "n3-33-momento", "marca": "たて" },
+    { "id": "tokorodatta", "ponto": "quase (ところだった)", "modulo": "n3-33-momento", "marca": "ところだった" },
+    { "id": "tsuideni", "ponto": "aproveitando que (ついでに)", "modulo": "n3-33-momento", "marca": "ついでに" },
+
+    { "id": "karaniha", "ponto": "já que (からには)", "modulo": "n3-34-jaque", "marca": "からには" },
+    { "id": "ijouha", "ponto": "uma vez que (いじょうは)", "modulo": "n3-34-jaque", "marca": "いじょうは" },
+    { "id": "uede", "ponto": "ao fazer / depois de (うえで)", "modulo": "n3-34-jaque", "marca": "うえで" },
+    { "id": "tehajimete", "ponto": "só depois de (てはじめて)", "modulo": "n3-34-jaque", "marca": "てはじめて" },
+
+    { "id": "tabini", "ponto": "toda vez que (たびに)", "modulo": "n3-35-cadavez", "marca": "たびに" },
+    { "id": "nitsurete", "ponto": "à medida que (につれて)", "modulo": "n3-35-cadavez", "marca": "につれて" },
+    { "id": "totomoni", "ponto": "junto com (とともに)", "modulo": "n3-35-cadavez", "marca": "とともに" },
+    { "id": "tooshite", "ponto": "através de (をとおして)", "modulo": "n3-35-cadavez", "marca": "とおして" },
+
+    { "id": "wochuushinni", "ponto": "centrado em (をちゅうしんに)", "modulo": "n3-36-centro", "marca": "ちゅうしんに" },
+    { "id": "nikakete", "ponto": "ao longo de (にかけて)", "modulo": "n3-36-centro", "marca": "にかけて" },
+    { "id": "wokomete", "ponto": "com (sentimento) (をこめて)", "modulo": "n3-36-centro", "marca": "をこめて" },
+    { "id": "nukide", "ponto": "sem (ぬきで)", "modulo": "n3-36-centro", "marca": "ぬきで" },
+
+    { "id": "kotoka", "ponto": "quão (ことか)", "modulo": "n3-37-enfase", "marca": "ことか" },
+    { "id": "koso", "ponto": "justamente (こそ)", "modulo": "n3-37-enfase", "marca": "こそ" },
+    { "id": "karakoso", "ponto": "justamente porque (からこそ)", "modulo": "n3-37-enfase", "marca": "からこそ" },
+    { "id": "donnani", "ponto": "por mais que (どんなに〜ても)", "modulo": "n3-37-enfase", "marca": "どんなに" },
+
+    { "id": "toiuyori", "ponto": "mais do que dizer (というより)", "modulo": "n3-38-comparar", "marca": "というより" },
+    { "id": "nikurabete", "ponto": "comparado a (にくらべて)", "modulo": "n3-38-comparar", "marca": "にくらべて" },
+    { "id": "hanmen", "ponto": "por outro lado (はんめん)", "modulo": "n3-38-comparar", "marca": "はんめん" },
+    { "id": "dochiraka", "ponto": "mais para um lado (どちらかというと)", "modulo": "n3-38-comparar", "marca": "どちらか" },
+
+    { "id": "amari", "ponto": "de tanto (あまり)", "modulo": "n3-39-detanto", "marca": "あまり" },
+    { "id": "ageku", "ponto": "no fim de tanto (あげく)", "modulo": "n3-39-detanto", "marca": "あげく" },
+    { "id": "sueni", "ponto": "após muito (すえに)", "modulo": "n3-39-detanto", "marca": "すえに" },
+    { "id": "ippouda", "ponto": "só faz aumentar (いっぽうだ)", "modulo": "n3-39-detanto", "marca": "いっぽうだ" },
+
+    { "id": "toka", "ponto": "dizem que (とか)", "modulo": "n3-40-dizem", "marca": "とか" },
+    { "id": "kke", "ponto": "era mesmo...? (っけ)", "modulo": "n3-40-dizem", "marca": "っけ" },
+    { "id": "datte", "ponto": "dizem / mesmo (だって)", "modulo": "n3-40-dizem", "marca": "だって" },
+    { "id": "kadouka", "ponto": "se ou não (かどうか)", "modulo": "n3-40-dizem", "marca": "かどうか" }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "n3-24-causa",
+  "licoes": [
+    {
+      "id": "n3-24-causa-1",
+      "titulo": "Resultados",
+      "vocab": [
+        "g24-chikoku",
+        "g24-shippai",
+        "g24-seikou"
+      ],
+      "frases": [
+        "g24-frase-1",
+        "g24-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-24-causa-2",
+      "titulo": "Conflito",
+      "vocab": [
+        "g24-kenka",
+        "g24-gokai",
+        "g24-eikyou"
+      ],
+      "frases": [
+        "g24-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-24-causa-3",
+      "titulo": "Pistas",
+      "vocab": [
+        "g24-kemuri",
+        "g24-ato",
+        "g24-shouko"
+      ],
+      "frases": [
+        "g24-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g24-chikoku",
+      "kana": "ちこく",
+      "romaji": "chikoku",
+      "pt": "atraso",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "g24-shippai",
+      "kana": "しっぱい",
+      "romaji": "shippai",
+      "pt": "fracasso",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "❌"
+    },
+    {
+      "id": "g24-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "g24-kenka",
+      "kana": "けんか",
+      "romaji": "kenka",
+      "pt": "briga",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "💢"
+    },
+    {
+      "id": "g24-gokai",
+      "kana": "ごかい",
+      "romaji": "gokai",
+      "pt": "mal-entendido",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "🙃"
+    },
+    {
+      "id": "g24-eikyou",
+      "kana": "えいきょう",
+      "romaji": "eikyou",
+      "pt": "influência",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "〰️"
+    },
+    {
+      "id": "g24-kemuri",
+      "kana": "けむり",
+      "romaji": "kemuri",
+      "pt": "fumaça",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "💨"
+    },
+    {
+      "id": "g24-ato",
+      "kana": "あと",
+      "romaji": "ato",
+      "pt": "marca / rastro",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "👣"
+    },
+    {
+      "id": "g24-shouko",
+      "kana": "しょうこ",
+      "romaji": "shouko",
+      "pt": "prova / evidência",
+      "nivel": "N3",
+      "tags": [
+        "n3-24-causa"
+      ],
+      "emoji": "🔍"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g24-frase-1",
+      "template": "ゆきの{0}、でんしゃが とまった。",
+      "furigana": "ゆきの{0}、でんしゃが とまった。",
+      "resposta": "せいで",
+      "opcoes": [
+        "ばかりに",
+        "せいで",
+        "だけに",
+        "ことから"
+      ],
+      "leituras": {},
+      "pt": "Por causa da neve, o trem parou.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g24-frase-2",
+      "template": "うそを ついた{0}、しんようを なくした。",
+      "furigana": "うそを ついた{0}、しんようを なくした。",
+      "resposta": "ばかりに",
+      "opcoes": [
+        "ことから",
+        "せいで",
+        "だけに",
+        "ばかりに"
+      ],
+      "leituras": {},
+      "pt": "Só por ter mentido, perdi a confiança.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g24-frase-3",
+      "template": "かれは プロ{0}、プレーが すばらしい。",
+      "furigana": "かれは プロ{0}、プレーが すばらしい。",
+      "resposta": "だけに",
+      "opcoes": [
+        "せいで",
+        "ばかりに",
+        "ことから",
+        "だけに"
+      ],
+      "leituras": {},
+      "pt": "Justamente por ser profissional, joga maravilhosamente.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g24-frase-4",
+      "template": "けむりが でている{0}、かじだと わかった。",
+      "furigana": "けむりが でている{0}、かじだと わかった。",
+      "resposta": "ことから",
+      "opcoes": [
+        "せいで",
+        "だけに",
+        "ばかりに",
+        "ことから"
+      ],
+      "leituras": {},
+      "pt": "Pela fumaça, percebi que era incêndio.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você explica por que as coisas deram certo — ou errado.",
+  "gramatica": {
+    "titulo": "Causa e razão",
+    "explicacao_pt": "〜せいで = por culpa de (ruim): あめのせいで ちこくした (me atrasei por causa da chuva). 〜ばかりに = só por causa de (lamentar): ひとこと いったばかりに けんかに なった. 〜だけに = justamente por: プロだけに じょうずだ (é bom justamente por ser profissional). 〜ことから = pelo fato de (deduzir): けむりが でている ことから かじだと わかった.",
+    "exemplos": [
+      "g24-frase-1",
+      "g24-frase-2",
+      "g24-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

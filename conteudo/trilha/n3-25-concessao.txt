@@ -1,0 +1,30 @@
+id: n3-25-concessao
+titulo: Concessão e contraste
+tema: 〜くせに・わりに・といっても・つつ
+cenario: kyoto
+prefixo: g25
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você faz ressalvas: apesar disso, na verdade, mesmo que.
+gramatica: Concessão e contraste | 〜くせに = apesar de (crítica): しっている くせに おしえない (sabe, mas não ensina). 〜わりに = para o que é: ねだんの わりに おいしい (gostoso para o preço). 〜といっても = mesmo dizendo: やすいといっても せんえんは する (barato, mas custa 1000 ienes). 〜つつ = embora / enquanto: わるいと おもいつつ やめられない.
+
+## Qualidades
+じつりょく|じつりょく|habilidade real|💪
+ねだん|ねだん|preço|🏷️
+かち|かち|valor|💎
+
+## Ressalvas
+ほんね|ほんね|verdadeiro sentimento|🫀
+たてまえ|たてまえ|fachada social|🎭
+むじゅん|むじゅん|contradição|🔀
+
+## Hábitos
+くせ|くせ|mania / vício|🔁
+がまん|がまん|aguentar|😤
+はんせい|はんせい|autocrítica|🤔
+
+## frases
+かれは おかねが ある{0}、けちだ。|くせに|Apesar de ter dinheiro, ele é pão-duro.|わりに,といっても,つつ
+この みせは やすい{0}、とても おいしい。|わりに|Para o preço baixo, esta loja é muito gostosa.|くせに,といっても,つつ
+にほんごが できる{0}、かんじは にがてだ。|といっても|Mesmo sabendo japonês, sou ruim de kanji.|くせに,わりに,つつ
+よくないと おもい{0}、たばこを やめられない。|つつ|Embora ache ruim, não consigo parar de fumar.|くせに,わりに,といっても

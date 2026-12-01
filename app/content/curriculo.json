@@ -1219,6 +1219,56 @@
       "requer": "n3-19-wake"
     },
     {
+      "id": "n3-21-completar",
+      "titulo": "Completar e deixar",
+      "tema": "〜きる・きれない・っぱなし・だらけ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-21-completar.json",
+      "cena": "Você termina tarefas até o fim — ou deixa tudo pela metade e bagunçado.",
+      "requer": "n3-20-shi"
+    },
+    {
+      "id": "n3-22-tendencias",
+      "titulo": "Tendências e aparência",
+      "tema": "〜がち・ぎみ・げ・かけ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-22-tendencias.json",
+      "cena": "Você descreve tendências, estados e coisas feitas pela metade.",
+      "requer": "n3-21-completar"
+    },
+    {
+      "id": "n3-23-facil-dificil",
+      "titulo": "Fácil e difícil de fazer",
+      "tema": "〜やすい・にくい・がたい・づらい",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-23-facil-dificil.json",
+      "cena": "Você avalia o que é fácil ou difícil de fazer no dia a dia.",
+      "requer": "n3-22-tendencias"
+    },
+    {
+      "id": "n3-24-causa",
+      "titulo": "Causa e razão",
+      "tema": "〜せいで・ばかりに・だけに・ことから",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-24-causa.json",
+      "cena": "Você explica por que as coisas deram certo — ou errado.",
+      "requer": "n3-23-facil-dificil"
+    },
+    {
+      "id": "n3-25-concessao",
+      "titulo": "Concessão e contraste",
+      "tema": "〜くせに・わりに・といっても・つつ",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-25-concessao.json",
+      "cena": "Você faz ressalvas: apesar disso, na verdade, mesmo que.",
+      "requer": "n3-24-causa"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1226,7 +1276,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-20-shi"
+      "requer": "n3-25-concessao"
     },
     {
       "id": "n2-02-nitaishite",

@@ -1,0 +1,224 @@
+{
+  "id": "n3-23-facil-dificil",
+  "licoes": [
+    {
+      "id": "n3-23-facil-dificil-1",
+      "titulo": "Comunicar",
+      "vocab": [
+        "g23-koe",
+        "g23-moji",
+        "g23-naiyou"
+      ],
+      "frases": [
+        "g23-frase-1",
+        "g23-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-23-facil-dificil-2",
+      "titulo": "Avaliar",
+      "vocab": [
+        "g23-shinyou",
+        "g23-nazo",
+        "g23-kyori"
+      ],
+      "frases": [
+        "g23-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-23-facil-dificil-3",
+      "titulo": "Usar",
+      "vocab": [
+        "g23-dougu",
+        "g23-kikai",
+        "g23-sousa"
+      ],
+      "frases": [
+        "g23-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g23-koe",
+      "kana": "こえ",
+      "romaji": "koe",
+      "pt": "voz",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "g23-moji",
+      "kana": "もじ",
+      "romaji": "moji",
+      "pt": "caractere / letra",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "🔤"
+    },
+    {
+      "id": "g23-naiyou",
+      "kana": "ないよう",
+      "romaji": "naiyou",
+      "pt": "conteúdo",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "g23-shinyou",
+      "kana": "しんよう",
+      "romaji": "shinyou",
+      "pt": "confiança",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "g23-nazo",
+      "kana": "なぞ",
+      "romaji": "nazo",
+      "pt": "mistério",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "g23-kyori",
+      "kana": "きょり",
+      "romaji": "kyori",
+      "pt": "distância",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "g23-dougu",
+      "kana": "どうぐ",
+      "romaji": "dougu",
+      "pt": "ferramenta",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "g23-kikai",
+      "kana": "きかい",
+      "romaji": "kikai",
+      "pt": "máquina",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "⚙️"
+    },
+    {
+      "id": "g23-sousa",
+      "kana": "そうさ",
+      "romaji": "sousa",
+      "pt": "operação / manuseio",
+      "nivel": "N3",
+      "tags": [
+        "n3-23-facil-dificil"
+      ],
+      "emoji": "🎛️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g23-frase-1",
+      "template": "この せんせいの せつめいは わかり{0}です。",
+      "furigana": "この せんせいの せつめいは わかり{0}です。",
+      "resposta": "やすい",
+      "opcoes": [
+        "づらい",
+        "がたい",
+        "やすい",
+        "にくい"
+      ],
+      "leituras": {},
+      "pt": "A explicação deste professor é fácil de entender.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g23-frase-2",
+      "template": "この にくは かたくて たべ{0}。",
+      "furigana": "この にくは かたくて たべ{0}。",
+      "resposta": "にくい",
+      "opcoes": [
+        "づらい",
+        "やすい",
+        "にくい",
+        "がたい"
+      ],
+      "leituras": {},
+      "pt": "Esta carne é dura e difícil de comer.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g23-frase-3",
+      "template": "そんな はなしは しんじ{0}。",
+      "furigana": "そんな はなしは しんじ{0}。",
+      "resposta": "がたい",
+      "opcoes": [
+        "がたい",
+        "にくい",
+        "やすい",
+        "づらい"
+      ],
+      "leituras": {},
+      "pt": "É difícil acreditar numa história dessas.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g23-frase-4",
+      "template": "ともだちに ほんとうの ことを いい{0}。",
+      "furigana": "ともだちに ほんとうの ことを いい{0}。",
+      "resposta": "づらい",
+      "opcoes": [
+        "にくい",
+        "づらい",
+        "やすい",
+        "がたい"
+      ],
+      "leituras": {},
+      "pt": "É difícil dizer a verdade ao amigo.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você avalia o que é fácil ou difícil de fazer no dia a dia.",
+  "gramatica": {
+    "titulo": "Fácil e difícil de fazer",
+    "explicacao_pt": "〜やすい = fácil de: わかりやすい (fácil de entender). 〜にくい = difícil de: たべにくい (difícil de comer). 〜がたい = difícil (formal/abstrato): しんじがたい (difícil de acreditar). 〜づらい = penoso/incômodo de: いいづらい (difícil de dizer).",
+    "exemplos": [
+      "g23-frase-1",
+      "g23-frase-2",
+      "g23-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
