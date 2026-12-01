@@ -1,0 +1,224 @@
+{
+  "id": "n3-29-apenas",
+  "licoes": [
+    {
+      "id": "n3-29-apenas-1",
+      "titulo": "Dever",
+      "vocab": [
+        "g29-gimu",
+        "g29-kakugo",
+        "g29-shikata"
+      ],
+      "frases": [
+        "g29-frase-1",
+        "g29-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-29-apenas-2",
+      "titulo": "Decisão",
+      "vocab": [
+        "g29-sentaku",
+        "g29-akirame",
+        "g29-ketsudan"
+      ],
+      "frases": [
+        "g29-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-29-apenas-3",
+      "titulo": "Limite",
+      "vocab": [
+        "g29-genkai",
+        "g29-girigiri",
+        "g29-nokosareta"
+      ],
+      "frases": [
+        "g29-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g29-gimu",
+      "kana": "ぎむ",
+      "romaji": "gimu",
+      "pt": "dever",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "g29-kakugo",
+      "kana": "かくご",
+      "romaji": "kakugo",
+      "pt": "determinação",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🪖"
+    },
+    {
+      "id": "g29-shikata",
+      "kana": "しかた",
+      "romaji": "shikata",
+      "pt": "jeito / meio",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "g29-sentaku",
+      "kana": "せんたく",
+      "romaji": "sentaku",
+      "pt": "escolha",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "g29-akirame",
+      "kana": "あきらめ",
+      "romaji": "akirame",
+      "pt": "desistência",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🏳️"
+    },
+    {
+      "id": "g29-ketsudan",
+      "kana": "けつだん",
+      "romaji": "ketsudan",
+      "pt": "decisão",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "g29-genkai",
+      "kana": "げんかい",
+      "romaji": "genkai",
+      "pt": "limite",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🚧"
+    },
+    {
+      "id": "g29-girigiri",
+      "kana": "ぎりぎり",
+      "romaji": "girigiri",
+      "pt": "no limite",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "g29-nokosareta",
+      "kana": "のこされた",
+      "romaji": "nokosareta",
+      "pt": "que restou",
+      "nivel": "N3",
+      "tags": [
+        "n3-29-apenas"
+      ],
+      "emoji": "🕳️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g29-frase-1",
+      "template": "でんしゃが ないので、あるく{0}。",
+      "furigana": "でんしゃが ないので、あるく{0}。",
+      "resposta": "しかない",
+      "opcoes": [
+        "よりしかたがない",
+        "しかない",
+        "ないわけにはいかない",
+        "わけにはいかない"
+      ],
+      "leituras": {},
+      "pt": "Como não há trem, só resta andar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g29-frase-2",
+      "template": "たいせつな かいぎだから、やすむ{0}。",
+      "furigana": "たいせつな かいぎだから、やすむ{0}。",
+      "resposta": "わけにはいかない",
+      "opcoes": [
+        "しかない",
+        "わけにはいかない",
+        "ないわけにはいかない",
+        "よりしかたがない"
+      ],
+      "leituras": {},
+      "pt": "É uma reunião importante, não dá para faltar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g29-frase-3",
+      "template": "しょうたいされたので、いか{0}。",
+      "furigana": "しょうたいされたので、いか{0}。",
+      "resposta": "ないわけにはいかない",
+      "opcoes": [
+        "わけにはいかない",
+        "しかない",
+        "よりしかたがない",
+        "ないわけにはいかない"
+      ],
+      "leituras": {},
+      "pt": "Fui convidado, então não dá para não ir.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g29-frase-4",
+      "template": "こわれたので、あたらしいのを かう{0}。",
+      "furigana": "こわれたので、あたらしいのを かう{0}。",
+      "resposta": "よりしかたがない",
+      "opcoes": [
+        "よりしかたがない",
+        "わけにはいかない",
+        "しかない",
+        "ないわけにはいかない"
+      ],
+      "leituras": {},
+      "pt": "Quebrou, não há jeito senão comprar outro.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você enfrenta situações em que só resta uma saída.",
+  "gramatica": {
+    "titulo": "Não há senão",
+    "explicacao_pt": "〜しかない = só resta: まつしかない (só resta esperar). 〜わけにはいかない = não dá para (por dever/moral): やすむわけには いかない. 〜ないわけにはいかない = não dá para não (tenho que): いかないわけには いかない. 〜よりしかたがない = não há outro jeito senão: あきらめるより しかたがない.",
+    "exemplos": [
+      "g29-frase-1",
+      "g29-frase-2",
+      "g29-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

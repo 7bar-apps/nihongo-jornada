@@ -1,0 +1,224 @@
+{
+  "id": "n3-28-alem",
+  "licoes": [
+    {
+      "id": "n3-28-alem-1",
+      "titulo": "Idiomas e arte",
+      "vocab": [
+        "g28-irodori",
+        "g28-hyougen",
+        "g28-sakuhin"
+      ],
+      "frases": [
+        "g28-frase-1",
+        "g28-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-28-alem-2",
+      "titulo": "Público",
+      "vocab": [
+        "g28-kodomo",
+        "g28-otona",
+        "g28-seken"
+      ],
+      "frases": [
+        "g28-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-28-alem-3",
+      "titulo": "Atenção",
+      "vocab": [
+        "g28-hitome",
+        "g28-medatsu",
+        "g28-enryo"
+      ],
+      "frases": [
+        "g28-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g28-irodori",
+      "kana": "いろどり",
+      "romaji": "irodori",
+      "pt": "colorido / combinação",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "g28-hyougen",
+      "kana": "ひょうげん",
+      "romaji": "hyougen",
+      "pt": "expressão (artística)",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "g28-sakuhin",
+      "kana": "さくひん",
+      "romaji": "sakuhin",
+      "pt": "obra",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🏺"
+    },
+    {
+      "id": "g28-kodomo",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "g28-otona",
+      "kana": "おとな",
+      "romaji": "otona",
+      "pt": "adulto",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "g28-seken",
+      "kana": "せけん",
+      "romaji": "seken",
+      "pt": "a sociedade / o público",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🌐"
+    },
+    {
+      "id": "g28-hitome",
+      "kana": "ひとめ",
+      "romaji": "hitome",
+      "pt": "olhares dos outros",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "g28-medatsu",
+      "kana": "めだつ",
+      "romaji": "medatsu",
+      "pt": "destacar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "g28-enryo",
+      "kana": "えんりょ",
+      "romaji": "enryo",
+      "pt": "reserva / cerimônia",
+      "nivel": "N3",
+      "tags": [
+        "n3-28-alem"
+      ],
+      "emoji": "🙇"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g28-frase-1",
+      "template": "かれは あたまが いい{0}、せいかくも やさしい。",
+      "furigana": "かれは あたまが いい{0}、せいかくも やさしい。",
+      "resposta": "ばかりか",
+      "opcoes": [
+        "はもちろん",
+        "ばかりか",
+        "だけでなく",
+        "もかまわず"
+      ],
+      "leituras": {},
+      "pt": "Ele não só é inteligente como também tem bom caráter.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g28-frase-2",
+      "template": "この みせは あじ{0}、サービスも いい。",
+      "furigana": "この みせは あじ{0}、サービスも いい。",
+      "resposta": "だけでなく",
+      "opcoes": [
+        "はもちろん",
+        "だけでなく",
+        "ばかりか",
+        "もかまわず"
+      ],
+      "leituras": {},
+      "pt": "Esta loja não só é saborosa como tem bom serviço.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g28-frase-3",
+      "template": "この こうえんは こども{0}、おとなも たのしめる。",
+      "furigana": "この こうえんは こども{0}、おとなも たのしめる。",
+      "resposta": "はもちろん",
+      "opcoes": [
+        "もかまわず",
+        "ばかりか",
+        "はもちろん",
+        "だけでなく"
+      ],
+      "leituras": {},
+      "pt": "Este parque, claro, agrada crianças e também adultos.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g28-frase-4",
+      "template": "かのじょは ひとめ{0}、おおごえで ないた。",
+      "furigana": "かのじょは ひとめ{0}、おおごえで ないた。",
+      "resposta": "もかまわず",
+      "opcoes": [
+        "だけでなく",
+        "ばかりか",
+        "はもちろん",
+        "もかまわず"
+      ],
+      "leituras": {},
+      "pt": "Ela chorou alto sem se importar com os olhares.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você acrescenta: não só isto, mas também aquilo.",
+  "gramatica": {
+    "titulo": "Não só... como também",
+    "explicacao_pt": "〜ばかりか = não só (e surpreende): かれは えいごばかりか ちゅうごくごも はなす. 〜だけでなく = não só: あじだけでなく いろどりも たいせつだ. 〜はもちろん = claro que... e também: こどもはもちろん おとなも たのしめる. 〜もかまわず = sem se importar com: ひとめも かまわず ないた.",
+    "exemplos": [
+      "g28-frase-1",
+      "g28-frase-2",
+      "g28-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

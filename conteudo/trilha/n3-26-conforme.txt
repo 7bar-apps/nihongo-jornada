@@ -1,0 +1,30 @@
+id: n3-26-conforme
+titulo: Conforme e baseado em
+tema: 〜によって・をもとに・にしたがって・どおり
+cenario: cidade
+prefixo: g26
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você age conforme regras, planos e fatos.
+gramatica: Conforme e baseado em | 〜によって = por / dependendo de: ひとによって かんがえが ちがう (depende da pessoa). 〜をもとに = baseado em: じじつを もとに はなす (falar com base nos fatos). 〜にしたがって = conforme: ルールに したがって うごく. 〜どおり = exatamente conforme: よていどおり すすむ (seguir conforme o plano).
+
+## Regras
+きじゅん|きじゅん|critério|📐
+ほうしん|ほうしん|diretriz|🧭
+だんかい|だんかい|etapa / fase|🪜
+
+## Fatos
+じじつ|じじつ|fato|📿
+しりょう|しりょう|dados / material|📊
+へんか|へんか|mudança|🔄
+
+## Planos
+てじゅん|てじゅん|procedimento|📋
+もくひょう|もくひょう|meta|🎯
+じゅんじょ|じゅんじょ|ordem / sequência|🔢
+
+## frases
+かんがえかたは ひと{0}ちがう。|によって|O modo de pensar varia conforme a pessoa.|をもとに,にしたがって,どおり
+この えいがは じっさいの じけん{0}つくられた。|をもとに|Este filme foi feito com base num caso real.|によって,にしたがって,どおり
+やじるしに{0}、すすんでください。|したがって|Avance seguindo as setas.|によって,をもとに,どおり
+すべてが よてい{0}に すすんだ。|どおり|Tudo correu conforme o planejado.|によって,をもとに,にしたがって

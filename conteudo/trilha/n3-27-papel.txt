@@ -1,0 +1,30 @@
+id: n3-27-papel
+titulo: Papel e surpresa
+tema: 〜として・にかわって・にかけては・ことに
+cenario: kyoto
+prefixo: g27
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você fala de funções, substituições e reações.
+gramatica: Papel e surpresa | 〜として = como (papel/função): がくせいとして べんきょうする (estudar como estudante). 〜にかわって = em vez de: しゃちょうに かわって あいさつする. 〜にかけては = quando se trata de: りょうりに かけては まけない. 〜ことに = para minha surpresa: おどろいた ことに, かれは きえた.
+
+## Funções
+だいひょう|だいひょう|representante|🎙️
+やくめ|やくめ|função / papel|🎭
+たちば|たちば|posição / ponto de vista|🧍
+
+## Trocas
+こうたい|こうたい|revezamento|🔄
+だいり|だいり|substituto / procurador|🪪
+とくぎ|とくぎ|talento especial|✨
+
+## Reações
+かんどう|かんどう|comoção|🥹
+いがい|いがい|surpreendente / inesperado|😮
+きんちょう|きんちょう|tensão|😰
+
+## frases
+わたしは つうやく{0}はたらいている。|として|Trabalho como intérprete.|にかわって,にかけては,ことに
+びょうきの ちちに{0}、わたしが いった。|かわって|Em vez do meu pai doente, fui eu.|として,にかけては,ことに
+りょうり{0}、かれは だれにも まけない。|にかけては|Quando se trata de cozinha, ele não perde para ninguém.|として,にかわって,ことに
+おどろいた{0}、かれは もう いなかった。|ことに|Para minha surpresa, ele já não estava lá.|として,にかわって,にかけては

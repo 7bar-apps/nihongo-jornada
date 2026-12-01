@@ -1269,6 +1269,56 @@
       "requer": "n3-24-causa"
     },
     {
+      "id": "n3-26-conforme",
+      "titulo": "Conforme e baseado em",
+      "tema": "〜によって・をもとに・にしたがって・どおり",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-26-conforme.json",
+      "cena": "Você age conforme regras, planos e fatos.",
+      "requer": "n3-25-concessao"
+    },
+    {
+      "id": "n3-27-papel",
+      "titulo": "Papel e surpresa",
+      "tema": "〜として・にかわって・にかけては・ことに",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-27-papel.json",
+      "cena": "Você fala de funções, substituições e reações.",
+      "requer": "n3-26-conforme"
+    },
+    {
+      "id": "n3-28-alem",
+      "titulo": "Não só... como também",
+      "tema": "〜ばかりか・だけでなく・はもちろん・もかまわず",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-28-alem.json",
+      "cena": "Você acrescenta: não só isto, mas também aquilo.",
+      "requer": "n3-27-papel"
+    },
+    {
+      "id": "n3-29-apenas",
+      "titulo": "Não há senão",
+      "tema": "〜しかない・わけにはいかない・ないわけにはいかない・よりしかたがない",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-29-apenas.json",
+      "cena": "Você enfrenta situações em que só resta uma saída.",
+      "requer": "n3-28-alem"
+    },
+    {
+      "id": "n3-30-certeza",
+      "titulo": "Certeza e impossibilidade",
+      "tema": "〜っこない・わけがない・にきまっている・とはかぎらない",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-30-certeza.json",
+      "cena": "Você julga o que é certo, impossível ou nem sempre verdade.",
+      "requer": "n3-29-apenas"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1276,7 +1326,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-25-concessao"
+      "requer": "n3-30-certeza"
     },
     {
       "id": "n2-02-nitaishite",

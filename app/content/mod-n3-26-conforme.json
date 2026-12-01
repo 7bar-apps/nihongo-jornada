@@ -1,0 +1,224 @@
+{
+  "id": "n3-26-conforme",
+  "licoes": [
+    {
+      "id": "n3-26-conforme-1",
+      "titulo": "Regras",
+      "vocab": [
+        "g26-kijun",
+        "g26-houshin",
+        "g26-dankai"
+      ],
+      "frases": [
+        "g26-frase-1",
+        "g26-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-26-conforme-2",
+      "titulo": "Fatos",
+      "vocab": [
+        "g26-jijitsu",
+        "g26-shiryou",
+        "g26-henka"
+      ],
+      "frases": [
+        "g26-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-26-conforme-3",
+      "titulo": "Planos",
+      "vocab": [
+        "g26-tejun",
+        "g26-mokuhyou",
+        "g26-junjo"
+      ],
+      "frases": [
+        "g26-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g26-kijun",
+      "kana": "きじゅん",
+      "romaji": "kijun",
+      "pt": "critério",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "g26-houshin",
+      "kana": "ほうしん",
+      "romaji": "houshin",
+      "pt": "diretriz",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "id": "g26-dankai",
+      "kana": "だんかい",
+      "romaji": "dankai",
+      "pt": "etapa / fase",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "🪜"
+    },
+    {
+      "id": "g26-jijitsu",
+      "kana": "じじつ",
+      "romaji": "jijitsu",
+      "pt": "fato",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "📿"
+    },
+    {
+      "id": "g26-shiryou",
+      "kana": "しりょう",
+      "romaji": "shiryou",
+      "pt": "dados / material",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "g26-henka",
+      "kana": "へんか",
+      "romaji": "henka",
+      "pt": "mudança",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "g26-tejun",
+      "kana": "てじゅん",
+      "romaji": "tejun",
+      "pt": "procedimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "g26-mokuhyou",
+      "kana": "もくひょう",
+      "romaji": "mokuhyou",
+      "pt": "meta",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "g26-junjo",
+      "kana": "じゅんじょ",
+      "romaji": "junjo",
+      "pt": "ordem / sequência",
+      "nivel": "N3",
+      "tags": [
+        "n3-26-conforme"
+      ],
+      "emoji": "🔢"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g26-frase-1",
+      "template": "かんがえかたは ひと{0}ちがう。",
+      "furigana": "かんがえかたは ひと{0}ちがう。",
+      "resposta": "によって",
+      "opcoes": [
+        "どおり",
+        "によって",
+        "にしたがって",
+        "をもとに"
+      ],
+      "leituras": {},
+      "pt": "O modo de pensar varia conforme a pessoa.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g26-frase-2",
+      "template": "この えいがは じっさいの じけん{0}つくられた。",
+      "furigana": "この えいがは じっさいの じけん{0}つくられた。",
+      "resposta": "をもとに",
+      "opcoes": [
+        "をもとに",
+        "によって",
+        "にしたがって",
+        "どおり"
+      ],
+      "leituras": {},
+      "pt": "Este filme foi feito com base num caso real.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g26-frase-3",
+      "template": "やじるしに{0}、すすんでください。",
+      "furigana": "やじるしに{0}、すすんでください。",
+      "resposta": "したがって",
+      "opcoes": [
+        "どおり",
+        "したがって",
+        "をもとに",
+        "によって"
+      ],
+      "leituras": {},
+      "pt": "Avance seguindo as setas.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g26-frase-4",
+      "template": "すべてが よてい{0}に すすんだ。",
+      "furigana": "すべてが よてい{0}に すすんだ。",
+      "resposta": "どおり",
+      "opcoes": [
+        "にしたがって",
+        "によって",
+        "をもとに",
+        "どおり"
+      ],
+      "leituras": {},
+      "pt": "Tudo correu conforme o planejado.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você age conforme regras, planos e fatos.",
+  "gramatica": {
+    "titulo": "Conforme e baseado em",
+    "explicacao_pt": "〜によって = por / dependendo de: ひとによって かんがえが ちがう (depende da pessoa). 〜をもとに = baseado em: じじつを もとに はなす (falar com base nos fatos). 〜にしたがって = conforme: ルールに したがって うごく. 〜どおり = exatamente conforme: よていどおり すすむ (seguir conforme o plano).",
+    "exemplos": [
+      "g26-frase-1",
+      "g26-frase-2",
+      "g26-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
