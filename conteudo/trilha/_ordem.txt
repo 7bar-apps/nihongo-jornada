@@ -128,6 +128,11 @@ n3-27-papel
 n3-28-alem
 n3-29-apenas
 n3-30-certeza
+n3-31-natureza
+n3-32-sentimento
+n3-33-momento
+n3-34-jaque
+n3-35-cadavez
 n2-01-okagede
 n2-02-nitaishite
 n2-03-nichigainai

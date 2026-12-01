@@ -1,0 +1,30 @@
+id: n3-32-sentimento
+titulo: Sentimento incontrolável
+tema: 〜てたまらない・てならない・てしょうがない・ないではいられない
+cenario: kyoto
+prefixo: g32
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você expressa sensações e emoções que não dá para segurar.
+gramatica: Sentimento incontrolável | 〜てたまらない = não aguentar de tão: あつくて たまらない. 〜てならない = não consigo evitar sentir: しんぱいで ならない. 〜てしょうがない = não tem jeito de tão: ねむくて しょうがない. 〜ないではいられない = não consigo deixar de: わらわないでは いられない.
+
+## Sensações
+たいくつ|たいくつ|tédio|😑
+いらいら|いらいら|irritação|😣
+むちゅう|むちゅう|absorto / vidrado|🤩
+
+## Emoções fortes
+かんげき|かんげき|forte emoção|🥹
+しょうどう|しょうどう|impulso|⚡
+よくぼう|よくぼう|desejo|🔥
+
+## Reflexo
+なみだ|なみだ|lágrima|😢
+ためいき|ためいき|suspiro|🌬️
+はくしゅ|はくしゅ|aplauso|👏
+
+## frases
+のどが かわいて{0}。|たまらない|Estou com uma sede insuportável.|ならない,しょうがない,ないではいられない
+これからの ことが しんぱいで{0}。|ならない|Não consigo deixar de me preocupar com o futuro.|たまらない,しょうがない,ないではいられない
+きょうは ねむくて{0}。|しょうがない|Hoje estou com um sono que não tem jeito.|たまらない,ならない,ないではいられない
+かわいい こいぬを みると、さわら{0}。|ないではいられない|Quando vejo um cãozinho fofo, não consigo deixar de tocá-lo.|たまらない,ならない,しょうがない

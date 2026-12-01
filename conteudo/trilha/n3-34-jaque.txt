@@ -1,0 +1,30 @@
+id: n3-34-jaque
+titulo: Já que e só depois de
+tema: 〜からには・いじょうは・うえで・てはじめて
+cenario: kyoto
+prefixo: g34
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você assume compromissos e fala de etapas e descobertas.
+gramatica: Já que e só depois de | 〜からには = já que (então vou até o fim): やると いった からには やる. 〜いじょうは = uma vez que: がくせいである いじょうは べんきょうすべきだ. 〜うえで = depois de / ao fazer (para): けいやくの うえで サインする. 〜てはじめて = só depois de: うしなって はじめて たいせつさが わかる.
+
+## Compromisso
+けつい|けつい|resolução|🪖
+けいやく|けいやく|contrato|📄
+じょうけん|じょうけん|condição|📋
+
+## Verificar
+かくにん|かくにん|confirmação|✅
+ほしょう|ほしょう|garantia|🛡️
+せいやく|せいやく|restrição|⛓️
+
+## Descoberta
+きづき|きづき|percepção|💡
+たいせつさ|たいせつさ|importância|💝
+けいけん|けいけん|experiência|📚
+
+## frases
+ひきうけた{0}、さいごまで やります。|からには|Já que aceitei, farei até o fim.|いじょうは,うえで,てはじめて
+やくそくした{0}、まもるべきだ。|いじょうは|Uma vez que prometi, devo cumprir.|からには,うえで,てはじめて
+よく かんがえた{0}で、へんじを します。|うえ|Depois de pensar bem, darei a resposta.|からには,いじょうは,てはじめて
+おやに なっ{0}、おやの きもちが わかった。|てはじめて|Só depois de ser pai entendi o sentimento dos pais.|からには,いじょうは,うえで

@@ -1,0 +1,224 @@
+{
+  "id": "n3-34-jaque",
+  "licoes": [
+    {
+      "id": "n3-34-jaque-1",
+      "titulo": "Compromisso",
+      "vocab": [
+        "g34-ketsui",
+        "g34-keiyaku",
+        "g34-jouken"
+      ],
+      "frases": [
+        "g34-frase-1",
+        "g34-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-34-jaque-2",
+      "titulo": "Verificar",
+      "vocab": [
+        "g34-kakunin",
+        "g34-hoshou",
+        "g34-seiyaku"
+      ],
+      "frases": [
+        "g34-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-34-jaque-3",
+      "titulo": "Descoberta",
+      "vocab": [
+        "g34-kizuki",
+        "g34-taisetsusa",
+        "g34-keiken"
+      ],
+      "frases": [
+        "g34-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g34-ketsui",
+      "kana": "けつい",
+      "romaji": "ketsui",
+      "pt": "resolução",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "🪖"
+    },
+    {
+      "id": "g34-keiyaku",
+      "kana": "けいやく",
+      "romaji": "keiyaku",
+      "pt": "contrato",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "g34-jouken",
+      "kana": "じょうけん",
+      "romaji": "jouken",
+      "pt": "condição",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "g34-kakunin",
+      "kana": "かくにん",
+      "romaji": "kakunin",
+      "pt": "confirmação",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "g34-hoshou",
+      "kana": "ほしょう",
+      "romaji": "hoshou",
+      "pt": "garantia",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "g34-seiyaku",
+      "kana": "せいやく",
+      "romaji": "seiyaku",
+      "pt": "restrição",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "⛓️"
+    },
+    {
+      "id": "g34-kizuki",
+      "kana": "きづき",
+      "romaji": "kizuki",
+      "pt": "percepção",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "g34-taisetsusa",
+      "kana": "たいせつさ",
+      "romaji": "taisetsusa",
+      "pt": "importância",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "💝"
+    },
+    {
+      "id": "g34-keiken",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "pt": "experiência",
+      "nivel": "N3",
+      "tags": [
+        "n3-34-jaque"
+      ],
+      "emoji": "📚"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g34-frase-1",
+      "template": "ひきうけた{0}、さいごまで やります。",
+      "furigana": "ひきうけた{0}、さいごまで やります。",
+      "resposta": "からには",
+      "opcoes": [
+        "てはじめて",
+        "いじょうは",
+        "からには",
+        "うえで"
+      ],
+      "leituras": {},
+      "pt": "Já que aceitei, farei até o fim.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g34-frase-2",
+      "template": "やくそくした{0}、まもるべきだ。",
+      "furigana": "やくそくした{0}、まもるべきだ。",
+      "resposta": "いじょうは",
+      "opcoes": [
+        "いじょうは",
+        "からには",
+        "てはじめて",
+        "うえで"
+      ],
+      "leituras": {},
+      "pt": "Uma vez que prometi, devo cumprir.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g34-frase-3",
+      "template": "よく かんがえた{0}で、へんじを します。",
+      "furigana": "よく かんがえた{0}で、へんじを します。",
+      "resposta": "うえ",
+      "opcoes": [
+        "てはじめて",
+        "からには",
+        "いじょうは",
+        "うえ"
+      ],
+      "leituras": {},
+      "pt": "Depois de pensar bem, darei a resposta.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g34-frase-4",
+      "template": "おやに なっ{0}、おやの きもちが わかった。",
+      "furigana": "おやに なっ{0}、おやの きもちが わかった。",
+      "resposta": "てはじめて",
+      "opcoes": [
+        "うえで",
+        "からには",
+        "いじょうは",
+        "てはじめて"
+      ],
+      "leituras": {},
+      "pt": "Só depois de ser pai entendi o sentimento dos pais.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você assume compromissos e fala de etapas e descobertas.",
+  "gramatica": {
+    "titulo": "Já que e só depois de",
+    "explicacao_pt": "〜からには = já que (então vou até o fim): やると いった からには やる. 〜いじょうは = uma vez que: がくせいである いじょうは べんきょうすべきだ. 〜うえで = depois de / ao fazer (para): けいやくの うえで サインする. 〜てはじめて = só depois de: うしなって はじめて たいせつさが わかる.",
+    "exemplos": [
+      "g34-frase-1",
+      "g34-frase-2",
+      "g34-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,30 @@
+id: n3-35-cadavez
+titulo: Toda vez e à medida
+tema: 〜たびに・につれて・とともに・とおして
+cenario: cidade
+prefixo: g35
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você relaciona mudanças que acontecem juntas ou ao longo do tempo.
+gramatica: Toda vez e à medida | 〜たびに = toda vez que: あう たびに プレゼントを くれる. 〜につれて = à medida que: じかんが たつに つれて わすれる. 〜とともに = junto com: せいちょうと ともに かわる. 〜をとおして = através de / ao longo de: けいけんを とおして まなぶ.
+
+## Mudança
+せいちょう|せいちょう|crescimento|🌱
+しんぽ|しんぽ|progresso|📈
+へんせん|へんせん|transição|🔄
+
+## Tempo
+じだい|じだい|época|🏯
+けいか|けいか|decorrer (do tempo)|⏳
+きおく|きおく|memória|🧠
+
+## Experiência
+けいけん|けいけん|experiência|📚
+こうりゅう|こうりゅう|intercâmbio|🤝
+まなび|まなび|aprendizado|🎓
+
+## frases
+この しゃしんを みる{0}、こどもの ころを おもいだす。|たびに|Toda vez que vejo esta foto, lembro da infância.|につれて,とともに,をとおして
+やまを のぼる{0}、くうきが つめたく なる。|につれて|À medida que subo a montanha, o ar fica frio.|たびに,とともに,をとおして
+けいざいの せいちょう{0}、まちが かわった。|とともに|Junto com o crescimento econômico, a cidade mudou.|たびに,につれて,をとおして
+りゅうがくを{0}、おおくの ともだちが できた。|とおして|Através do intercâmbio, fiz muitos amigos.|たびに,につれて,とともに

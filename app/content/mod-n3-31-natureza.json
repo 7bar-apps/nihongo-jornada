@@ -1,0 +1,224 @@
+{
+  "id": "n3-31-natureza",
+  "licoes": [
+    {
+      "id": "n3-31-natureza-1",
+      "titulo": "Normas",
+      "vocab": [
+        "g31-narawashi",
+        "g31-gishiki",
+        "g31-kinshi"
+      ],
+      "frases": [
+        "g31-frase-1",
+        "g31-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-31-natureza-2",
+      "titulo": "Bom senso",
+      "vocab": [
+        "g31-joushiki",
+        "g31-koudou",
+        "g31-handan"
+      ],
+      "frases": [
+        "g31-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-31-natureza-3",
+      "titulo": "Convívio",
+      "vocab": [
+        "g31-dentou",
+        "g31-reigi",
+        "g31-yakusokugoto"
+      ],
+      "frases": [
+        "g31-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g31-narawashi",
+      "kana": "ならわし",
+      "romaji": "narawashi",
+      "pt": "costume",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "📜"
+    },
+    {
+      "id": "g31-gishiki",
+      "kana": "ぎしき",
+      "romaji": "gishiki",
+      "pt": "cerimônia",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "⛩️"
+    },
+    {
+      "id": "g31-kinshi",
+      "kana": "きんし",
+      "romaji": "kinshi",
+      "pt": "proibição",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "g31-joushiki",
+      "kana": "じょうしき",
+      "romaji": "joushiki",
+      "pt": "senso comum",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "g31-koudou",
+      "kana": "こうどう",
+      "romaji": "koudou",
+      "pt": "comportamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "g31-handan",
+      "kana": "はんだん",
+      "romaji": "handan",
+      "pt": "julgamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "g31-dentou",
+      "kana": "でんとう",
+      "romaji": "dentou",
+      "pt": "tradição",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🎎"
+    },
+    {
+      "id": "g31-reigi",
+      "kana": "れいぎ",
+      "romaji": "reigi",
+      "pt": "boas maneiras",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "g31-yakusokugoto",
+      "kana": "やくそくごと",
+      "romaji": "yakusokugoto",
+      "pt": "combinado",
+      "nivel": "N3",
+      "tags": [
+        "n3-31-natureza"
+      ],
+      "emoji": "🤝"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g31-frase-1",
+      "template": "じょうずに なりたいなら、まいにち れんしゅうする{0}。",
+      "furigana": "じょうずに なりたいなら、まいにち れんしゅうする{0}。",
+      "resposta": "ことだ",
+      "opcoes": [
+        "もので",
+        "ことになっている",
+        "ことはない",
+        "ことだ"
+      ],
+      "leituras": {},
+      "pt": "Se quer melhorar, o melhor é treinar todo dia.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g31-frase-2",
+      "template": "この クラブでは けいごを つかう{0}。",
+      "furigana": "この クラブでは けいごを つかう{0}。",
+      "resposta": "ことになっている",
+      "opcoes": [
+        "ことはない",
+        "ことになっている",
+        "もので",
+        "ことだ"
+      ],
+      "leituras": {},
+      "pt": "Neste clube está combinado usar linguagem formal.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g31-frase-3",
+      "template": "かんたんだから、しんぱいする{0}。",
+      "furigana": "かんたんだから、しんぱいする{0}。",
+      "resposta": "ことはない",
+      "opcoes": [
+        "もので",
+        "ことはない",
+        "ことになっている",
+        "ことだ"
+      ],
+      "leituras": {},
+      "pt": "É fácil, não precisa se preocupar.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g31-frase-4",
+      "template": "みちが こんでいた{0}、おくれました。",
+      "furigana": "みちが こんでいた{0}、おくれました。",
+      "resposta": "もので",
+      "opcoes": [
+        "もので",
+        "ことだ",
+        "ことになっている",
+        "ことはない"
+      ],
+      "leituras": {},
+      "pt": "Como a rua estava cheia, me atrasei.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala de regras combinadas, conselhos e justificativas.",
+  "gramatica": {
+    "titulo": "Norma e explicação",
+    "explicacao_pt": "〜ことだ = o melhor é / deveria: はやく ねることだ. 〜ことになっている = está combinado que: 9じに あつまる ことに なっている. 〜ことはない = não precisa: しんぱいする ことはない. 〜もので = porque / dado que (explicação): いそがしかった もので, へんじが おくれた.",
+    "exemplos": [
+      "g31-frase-1",
+      "g31-frase-2",
+      "g31-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

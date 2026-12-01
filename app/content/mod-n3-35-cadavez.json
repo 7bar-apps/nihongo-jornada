@@ -1,0 +1,224 @@
+{
+  "id": "n3-35-cadavez",
+  "licoes": [
+    {
+      "id": "n3-35-cadavez-1",
+      "titulo": "Mudança",
+      "vocab": [
+        "g35-seichou",
+        "g35-shinpo",
+        "g35-hensen"
+      ],
+      "frases": [
+        "g35-frase-1",
+        "g35-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-35-cadavez-2",
+      "titulo": "Tempo",
+      "vocab": [
+        "g35-jidai",
+        "g35-keika",
+        "g35-kioku"
+      ],
+      "frases": [
+        "g35-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-35-cadavez-3",
+      "titulo": "Experiência",
+      "vocab": [
+        "g35-keiken",
+        "g35-kouryuu",
+        "g35-manabi"
+      ],
+      "frases": [
+        "g35-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g35-seichou",
+      "kana": "せいちょう",
+      "romaji": "seichou",
+      "pt": "crescimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "id": "g35-shinpo",
+      "kana": "しんぽ",
+      "romaji": "shinpo",
+      "pt": "progresso",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "g35-hensen",
+      "kana": "へんせん",
+      "romaji": "hensen",
+      "pt": "transição",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "g35-jidai",
+      "kana": "じだい",
+      "romaji": "jidai",
+      "pt": "época",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "g35-keika",
+      "kana": "けいか",
+      "romaji": "keika",
+      "pt": "decorrer (do tempo)",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "g35-kioku",
+      "kana": "きおく",
+      "romaji": "kioku",
+      "pt": "memória",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "g35-keiken",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "pt": "experiência",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "g35-kouryuu",
+      "kana": "こうりゅう",
+      "romaji": "kouryuu",
+      "pt": "intercâmbio",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "g35-manabi",
+      "kana": "まなび",
+      "romaji": "manabi",
+      "pt": "aprendizado",
+      "nivel": "N3",
+      "tags": [
+        "n3-35-cadavez"
+      ],
+      "emoji": "🎓"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g35-frase-1",
+      "template": "この しゃしんを みる{0}、こどもの ころを おもいだす。",
+      "furigana": "この しゃしんを みる{0}、こどもの ころを おもいだす。",
+      "resposta": "たびに",
+      "opcoes": [
+        "をとおして",
+        "とともに",
+        "につれて",
+        "たびに"
+      ],
+      "leituras": {},
+      "pt": "Toda vez que vejo esta foto, lembro da infância.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g35-frase-2",
+      "template": "やまを のぼる{0}、くうきが つめたく なる。",
+      "furigana": "やまを のぼる{0}、くうきが つめたく なる。",
+      "resposta": "につれて",
+      "opcoes": [
+        "につれて",
+        "をとおして",
+        "たびに",
+        "とともに"
+      ],
+      "leituras": {},
+      "pt": "À medida que subo a montanha, o ar fica frio.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g35-frase-3",
+      "template": "けいざいの せいちょう{0}、まちが かわった。",
+      "furigana": "けいざいの せいちょう{0}、まちが かわった。",
+      "resposta": "とともに",
+      "opcoes": [
+        "とともに",
+        "をとおして",
+        "たびに",
+        "につれて"
+      ],
+      "leituras": {},
+      "pt": "Junto com o crescimento econômico, a cidade mudou.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g35-frase-4",
+      "template": "りゅうがくを{0}、おおくの ともだちが できた。",
+      "furigana": "りゅうがくを{0}、おおくの ともだちが できた。",
+      "resposta": "とおして",
+      "opcoes": [
+        "とおして",
+        "につれて",
+        "とともに",
+        "たびに"
+      ],
+      "leituras": {},
+      "pt": "Através do intercâmbio, fiz muitos amigos.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você relaciona mudanças que acontecem juntas ou ao longo do tempo.",
+  "gramatica": {
+    "titulo": "Toda vez e à medida",
+    "explicacao_pt": "〜たびに = toda vez que: あう たびに プレゼントを くれる. 〜につれて = à medida que: じかんが たつに つれて わすれる. 〜とともに = junto com: せいちょうと ともに かわる. 〜をとおして = através de / ao longo de: けいけんを とおして まなぶ.",
+    "exemplos": [
+      "g35-frase-1",
+      "g35-frase-2",
+      "g35-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

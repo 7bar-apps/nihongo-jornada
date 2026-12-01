@@ -1,0 +1,224 @@
+{
+  "id": "n3-32-sentimento",
+  "licoes": [
+    {
+      "id": "n3-32-sentimento-1",
+      "titulo": "Sensações",
+      "vocab": [
+        "g32-taikutsu",
+        "g32-iraira",
+        "g32-muchuu"
+      ],
+      "frases": [
+        "g32-frase-1",
+        "g32-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-32-sentimento-2",
+      "titulo": "Emoções fortes",
+      "vocab": [
+        "g32-kangeki",
+        "g32-shoudou",
+        "g32-yokubou"
+      ],
+      "frases": [
+        "g32-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-32-sentimento-3",
+      "titulo": "Reflexo",
+      "vocab": [
+        "g32-namida",
+        "g32-tameiki",
+        "g32-hakushu"
+      ],
+      "frases": [
+        "g32-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g32-taikutsu",
+      "kana": "たいくつ",
+      "romaji": "taikutsu",
+      "pt": "tédio",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "😑"
+    },
+    {
+      "id": "g32-iraira",
+      "kana": "いらいら",
+      "romaji": "iraira",
+      "pt": "irritação",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "g32-muchuu",
+      "kana": "むちゅう",
+      "romaji": "muchuu",
+      "pt": "absorto / vidrado",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "🤩"
+    },
+    {
+      "id": "g32-kangeki",
+      "kana": "かんげき",
+      "romaji": "kangeki",
+      "pt": "forte emoção",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "🥹"
+    },
+    {
+      "id": "g32-shoudou",
+      "kana": "しょうどう",
+      "romaji": "shoudou",
+      "pt": "impulso",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "g32-yokubou",
+      "kana": "よくぼう",
+      "romaji": "yokubou",
+      "pt": "desejo",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "g32-namida",
+      "kana": "なみだ",
+      "romaji": "namida",
+      "pt": "lágrima",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "g32-tameiki",
+      "kana": "ためいき",
+      "romaji": "tameiki",
+      "pt": "suspiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "🌬️"
+    },
+    {
+      "id": "g32-hakushu",
+      "kana": "はくしゅ",
+      "romaji": "hakushu",
+      "pt": "aplauso",
+      "nivel": "N3",
+      "tags": [
+        "n3-32-sentimento"
+      ],
+      "emoji": "👏"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g32-frase-1",
+      "template": "のどが かわいて{0}。",
+      "furigana": "のどが かわいて{0}。",
+      "resposta": "たまらない",
+      "opcoes": [
+        "ないではいられない",
+        "たまらない",
+        "しょうがない",
+        "ならない"
+      ],
+      "leituras": {},
+      "pt": "Estou com uma sede insuportável.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g32-frase-2",
+      "template": "これからの ことが しんぱいで{0}。",
+      "furigana": "これからの ことが しんぱいで{0}。",
+      "resposta": "ならない",
+      "opcoes": [
+        "ならない",
+        "ないではいられない",
+        "しょうがない",
+        "たまらない"
+      ],
+      "leituras": {},
+      "pt": "Não consigo deixar de me preocupar com o futuro.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g32-frase-3",
+      "template": "きょうは ねむくて{0}。",
+      "furigana": "きょうは ねむくて{0}。",
+      "resposta": "しょうがない",
+      "opcoes": [
+        "ならない",
+        "ないではいられない",
+        "しょうがない",
+        "たまらない"
+      ],
+      "leituras": {},
+      "pt": "Hoje estou com um sono que não tem jeito.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g32-frase-4",
+      "template": "かわいい こいぬを みると、さわら{0}。",
+      "furigana": "かわいい こいぬを みると、さわら{0}。",
+      "resposta": "ないではいられない",
+      "opcoes": [
+        "ならない",
+        "たまらない",
+        "しょうがない",
+        "ないではいられない"
+      ],
+      "leituras": {},
+      "pt": "Quando vejo um cãozinho fofo, não consigo deixar de tocá-lo.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você expressa sensações e emoções que não dá para segurar.",
+  "gramatica": {
+    "titulo": "Sentimento incontrolável",
+    "explicacao_pt": "〜てたまらない = não aguentar de tão: あつくて たまらない. 〜てならない = não consigo evitar sentir: しんぱいで ならない. 〜てしょうがない = não tem jeito de tão: ねむくて しょうがない. 〜ないではいられない = não consigo deixar de: わらわないでは いられない.",
+    "exemplos": [
+      "g32-frase-1",
+      "g32-frase-2",
+      "g32-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,30 @@
+id: n3-33-momento
+titulo: Momento e recém-feito
+tema: 〜さいちゅうに・たて・ところだった・ついでに
+cenario: cidade
+prefixo: g33
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você fala do instante exato, do recém-feito e do que quase aconteceu.
+gramatica: Momento e recém-feito | 〜さいちゅうに = bem no meio de: しょくじの さいちゅうに でんわが きた. 〜たて = recém-feito: やきたての パン (pão recém-assado). 〜ところだった = quase (não aconteceu): ころぶ ところだった. 〜ついでに = aproveitando que: かいものの ついでに ゆうびんきょくに よった.
+
+## Instante
+しゅんかん|しゅんかん|instante|⏱️
+できごと|できごと|acontecimento|📅
+ばめん|ばめん|cena|🎬
+
+## Frescor
+ゆげ|ゆげ|vapor|♨️
+しんせんさ|しんせんさ|frescor|🥬
+やきたて|やきたて|recém-assado|🍞
+
+## Caminho
+よりみち|よりみち|desvio no caminho|🚶
+ちょくぜん|ちょくぜん|pouco antes|⏮️
+ついで|ついで|oportunidade de passagem|🔁
+
+## frases
+かいぎの{0}に、でんわが なった。|さいちゅう|Bem no meio da reunião, o telefone tocou.|たて,ところだった,ついでに
+やき{0}の パンは とても おいしい。|たて|Pão recém-assado é muito gostoso.|さいちゅう,ところだった,ついでに
+あぶない！くるまに ひかれる{0}。|ところだった|Perigo! Quase fui atropelado pelo carro.|さいちゅう,たて,ついでに
+さんぽの{0}に、ぎゅうにゅうを かった。|ついで|Aproveitando a caminhada, comprei leite.|さいちゅう,たて,ところだった

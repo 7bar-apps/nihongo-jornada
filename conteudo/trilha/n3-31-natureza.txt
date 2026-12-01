@@ -1,0 +1,30 @@
+id: n3-31-natureza
+titulo: Norma e explicação
+tema: 〜ことだ・ことになっている・ことはない・もので
+cenario: cidade
+prefixo: g31
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você fala de regras combinadas, conselhos e justificativas.
+gramatica: Norma e explicação | 〜ことだ = o melhor é / deveria: はやく ねることだ. 〜ことになっている = está combinado que: 9じに あつまる ことに なっている. 〜ことはない = não precisa: しんぱいする ことはない. 〜もので = porque / dado que (explicação): いそがしかった もので, へんじが おくれた.
+
+## Normas
+ならわし|ならわし|costume|📜
+ぎしき|ぎしき|cerimônia|⛩️
+きんし|きんし|proibição|🚫
+
+## Bom senso
+じょうしき|じょうしき|senso comum|🧠
+こうどう|こうどう|comportamento|🚶
+はんだん|はんだん|julgamento|⚖️
+
+## Convívio
+でんとう|でんとう|tradição|🎎
+れいぎ|れいぎ|boas maneiras|🙇
+やくそくごと|やくそくごと|combinado|🤝
+
+## frases
+じょうずに なりたいなら、まいにち れんしゅうする{0}。|ことだ|Se quer melhorar, o melhor é treinar todo dia.|ことになっている,ことはない,もので
+この クラブでは けいごを つかう{0}。|ことになっている|Neste clube está combinado usar linguagem formal.|ことだ,ことはない,もので
+かんたんだから、しんぱいする{0}。|ことはない|É fácil, não precisa se preocupar.|ことだ,ことになっている,もので
+みちが こんでいた{0}、おくれました。|もので|Como a rua estava cheia, me atrasei.|ことだ,ことになっている,ことはない
