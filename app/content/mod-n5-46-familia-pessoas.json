@@ -1,0 +1,420 @@
+{
+  "id": "n5-46-familia-pessoas",
+  "licoes": [
+    {
+      "id": "n5-46-familia-pessoas-1",
+      "titulo": "Família",
+      "vocab": [
+        "p46-ryoushin",
+        "p46-shujin",
+        "p46-tsuma",
+        "p46-musuko",
+        "p46-musume",
+        "p46-kyoudai"
+      ],
+      "frases": [
+        "p46-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-46-familia-pessoas-2",
+      "titulo": "Parentes",
+      "vocab": [
+        "p46-oji",
+        "p46-oba",
+        "p46-itoko",
+        "p46-mago",
+        "p46-shinseki",
+        "p46-fuufu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-46-familia-pessoas-3",
+      "titulo": "Pessoas",
+      "vocab": [
+        "p46-akachan",
+        "p46-otona",
+        "p46-jibun",
+        "p46-koibito",
+        "p46-yuujin",
+        "p46-shiriai"
+      ],
+      "frases": [
+        "p46-frase-2",
+        "p46-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-46-familia-pessoas-4",
+      "titulo": "Tratamento",
+      "vocab": [
+        "p46-okyakusan",
+        "p46-donata",
+        "p46-otagai",
+        "p46-aite",
+        "p46-sewa",
+        "p46-rusu"
+      ],
+      "frases": [
+        "p46-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p46-ryoushin",
+      "kana": "りょうしん",
+      "romaji": "ryoushin",
+      "pt": "pais",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👪"
+    },
+    {
+      "id": "p46-shujin",
+      "kana": "しゅじん",
+      "romaji": "shujin",
+      "pt": "marido (meu)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🤵"
+    },
+    {
+      "id": "p46-tsuma",
+      "kana": "つま",
+      "romaji": "tsuma",
+      "pt": "esposa",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👰"
+    },
+    {
+      "id": "p46-musuko",
+      "kana": "むすこ",
+      "romaji": "musuko",
+      "pt": "filho",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👦"
+    },
+    {
+      "id": "p46-musume",
+      "kana": "むすめ",
+      "romaji": "musume",
+      "pt": "filha",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👧"
+    },
+    {
+      "id": "p46-kyoudai",
+      "kana": "きょうだい",
+      "romaji": "kyoudai",
+      "pt": "irmãos",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👫"
+    },
+    {
+      "id": "p46-oji",
+      "kana": "おじ",
+      "romaji": "oji",
+      "pt": "tio",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "p46-oba",
+      "kana": "おば",
+      "romaji": "oba",
+      "pt": "tia",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "p46-itoko",
+      "kana": "いとこ",
+      "romaji": "itoko",
+      "pt": "primo(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "p46-mago",
+      "kana": "まご",
+      "romaji": "mago",
+      "pt": "neto(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👶"
+    },
+    {
+      "id": "p46-shinseki",
+      "kana": "しんせき",
+      "romaji": "shinseki",
+      "pt": "parente",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p46-fuufu",
+      "kana": "ふうふ",
+      "romaji": "fuufu",
+      "pt": "casal",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "💞"
+    },
+    {
+      "id": "p46-akachan",
+      "kana": "あかちゃん",
+      "romaji": "akachan",
+      "pt": "bebê",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🍼"
+    },
+    {
+      "id": "p46-otona",
+      "kana": "おとな",
+      "romaji": "otona",
+      "pt": "adulto",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "p46-jibun",
+      "kana": "じぶん",
+      "romaji": "jibun",
+      "pt": "si mesmo",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "p46-koibito",
+      "kana": "こいびと",
+      "romaji": "koibito",
+      "pt": "namorado(a)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "p46-yuujin",
+      "kana": "ゆうじん",
+      "romaji": "yuujin",
+      "pt": "amigo (formal)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p46-shiriai",
+      "kana": "しりあい",
+      "romaji": "shiriai",
+      "pt": "conhecido",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "p46-okyakusan",
+      "kana": "おきゃくさん",
+      "romaji": "okyakusan",
+      "pt": "cliente / visita",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "p46-donata",
+      "kana": "どなた",
+      "romaji": "donata",
+      "pt": "quem (formal)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p46-otagai",
+      "kana": "おたがい",
+      "romaji": "otagai",
+      "pt": "um ao outro",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p46-aite",
+      "kana": "あいて",
+      "romaji": "aite",
+      "pt": "o outro / parceiro",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🤼"
+    },
+    {
+      "id": "p46-sewa",
+      "kana": "せわ",
+      "romaji": "sewa",
+      "pt": "cuidado / ajuda",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "id": "p46-rusu",
+      "kana": "るす",
+      "romaji": "rusu",
+      "pt": "ausência (de casa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-46-familia-pessoas"
+      ],
+      "emoji": "🏠"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p46-frase-1",
+      "template": "わたしの{0}は いしゃです。",
+      "furigana": "わたしの{0}は いしゃです。",
+      "resposta": "しゅじん",
+      "opcoes": [
+        "むすめ",
+        "つま",
+        "むすこ",
+        "しゅじん"
+      ],
+      "leituras": {},
+      "pt": "Meu marido é médico.",
+      "nivel": "N5",
+      "usa": [
+        "p46-shujin"
+      ]
+    },
+    {
+      "id": "p46-frase-2",
+      "template": "{0}が うまれました。",
+      "furigana": "{0}が うまれました。",
+      "resposta": "あかちゃん",
+      "opcoes": [
+        "あかちゃん",
+        "おじ",
+        "おば",
+        "おとな"
+      ],
+      "leituras": {},
+      "pt": "Nasceu um bebê.",
+      "nivel": "N5",
+      "usa": [
+        "p46-akachan"
+      ]
+    },
+    {
+      "id": "p46-frase-3",
+      "template": "{0}と えいがを みに いきました。",
+      "furigana": "{0}と えいがを みに いきました。",
+      "resposta": "こいびと",
+      "opcoes": [
+        "しんせき",
+        "あいて",
+        "こいびと",
+        "どなた"
+      ],
+      "leituras": {},
+      "pt": "Fui ao cinema com meu namorado.",
+      "nivel": "N5",
+      "usa": [
+        "p46-koibito"
+      ]
+    },
+    {
+      "id": "p46-frase-4",
+      "template": "{0}は いえに いません。",
+      "furigana": "{0}は いえに いません。",
+      "resposta": "るす",
+      "opcoes": [
+        "るす",
+        "じぶん",
+        "おとな",
+        "せわ"
+      ],
+      "leituras": {},
+      "pt": "Ele está fora de casa.",
+      "nivel": "N5",
+      "usa": [
+        "p46-rusu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você conhece a família de um amigo e aprende a chamar cada pessoa.",
+  "gramatica": {
+    "titulo": "Minha família e a dos outros",
+    "explicacao_pt": "Para a própria família use termos humildes (しゅじん, つま); para a do outro, termos respeitosos. の marca a relação: わたしのむすこ (meu filho).",
+    "exemplos": [
+      "p46-frase-1",
+      "p46-frase-2",
+      "p46-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

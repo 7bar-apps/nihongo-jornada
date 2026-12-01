@@ -1,0 +1,49 @@
+id: n5-45-adjetivos-extras
+titulo: Mais adjetivos
+tema: vocabulário — adjetivos comuns
+cenario: arrozal
+prefixo: p45
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você descreve tudo à sua volta com mais detalhes.
+gramatica: Descrever com adjetivos | Adjetivos-い vêm antes do substantivo (おもいかばん) ou no fim com です (かばんはおもいです). Muitos vêm em pares: おもい / かるい (pesado / leve), つよい / よわい (forte / fraco).
+
+## Tamanho e peso
+みじかい|みじかい|curto|📏
+おもい|おもい|pesado|🏋️
+かるい|かるい|leve|🎈
+ひろい|ひろい|amplo|↔️
+せまい|せまい|estreito|↕️
+ふとい|ふとい|grosso
+かたい|かたい|duro|🗿
+やわらかい|やわらかい|macio|☁️
+
+## Força e luz
+つよい|つよい|forte|💪
+よわい|よわい|fraco|🥀
+あかるい|あかるい|claro / alegre|🔆
+くらい|くらい|escuro|🌑
+はやい|はやい|rápido|⚡
+おそい|おそい|lento / tarde|🐌
+
+## Sabor e estado
+あまい|あまい|doce|🍬
+からい|からい|picante|🌶️
+にがい|にがい|amargo|☕
+すっぱい|すっぱい|azedo|🍋
+きたない|きたない|sujo|🧹
+うるさい|うるさい|barulhento|🔊
+
+## Sentimentos
+うれしい|うれしい|feliz|😊
+かなしい|かなしい|triste|😢
+さびしい|さびしい|solitário|😔
+こわい|こわい|assustador|😱
+あぶない|あぶない|perigoso|⚠️
+わかい|わかい|jovem|🧒
+
+## frases
+この かばんは{0}です。|おもい|Esta bolsa é pesada.|かるい,みじかい,ひろい
+この コーヒーは{0}です。|にがい|Este café é amargo.|あまい,からい,すっぱい
+プレゼントを もらって{0}です。|うれしい|Fiquei feliz ao ganhar o presente.|かなしい,さびしい,こわい
+よるの みちは{0}です。|くらい|A rua à noite é escura.|あかるい,はやい,おそい
