@@ -33,6 +33,9 @@ n5-32-contar-aprox
 n5-33-adjetivos-mais
 n5-34-limites-grau
 n5-35-ligar-frases
+n5-36-corpo-saude
+n5-37-comida-mais
+n5-38-casa-objetos
 n4-01-nai
 n4-02-ta
 n4-03-jisho

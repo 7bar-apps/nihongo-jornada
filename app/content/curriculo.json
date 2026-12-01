@@ -369,6 +369,36 @@
       "requer": "n5-34-limites-grau"
     },
     {
+      "id": "n5-36-corpo-saude",
+      "titulo": "Corpo e saúde",
+      "tema": "vocabulário — corpo, sintomas",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-36-corpo-saude.json",
+      "cena": "Você não está se sentindo bem e vai à clínica da vila.",
+      "requer": "n5-35-ligar-frases"
+    },
+    {
+      "id": "n5-37-comida-mais",
+      "titulo": "Na cozinha",
+      "tema": "vocabulário — comida, temperos",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-37-comida-mais.json",
+      "cena": "Você ajuda a preparar o jantar e aprende os ingredientes.",
+      "requer": "n5-36-corpo-saude"
+    },
+    {
+      "id": "n5-38-casa-objetos",
+      "titulo": "Em casa",
+      "tema": "vocabulário — casa, objetos",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-38-casa-objetos.json",
+      "cena": "Você arruma a nova casa e aprende o nome de cada coisa.",
+      "requer": "n5-37-comida-mais"
+    },
+    {
       "id": "n4-01-nai",
       "titulo": "Não faço",
       "tema": "forma ない",
@@ -376,7 +406,7 @@
       "cenario": "vila",
       "arquivo": "mod-n4-01-nai.json",
       "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
-      "requer": "n5-35-ligar-frases"
+      "requer": "n5-38-casa-objetos"
     },
     {
       "id": "n4-02-ta",

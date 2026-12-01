@@ -1,0 +1,47 @@
+id: n5-38-casa-objetos
+titulo: Em casa
+tema: vocabulário — casa, objetos
+cenario: vila
+prefixo: p38
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você arruma a nova casa e aprende o nome de cada coisa.
+gramatica: Onde as coisas estão | で marca o lugar da ação: だいどころでりょうりします (cozinho na cozinha). に marca onde algo está ou se coloca: ほんをたなにおきます (ponho o livro na prateleira).
+
+## Cômodos
+だいどころ|だいどころ|cozinha|🍳
+おふろ|おふろ|banho / banheira|🛁
+げんかん|げんかん|entrada (hall)|🚪
+かいだん|かいだん|escada|🪜
+ろうか|ろうか|corredor|🚶
+やね|やね|telhado|🏠
+
+## Móveis
+たな|たな|prateleira|🗄️
+ほんだな|ほんだな|estante de livros|📚
+ソファ|ソファ|sofá|🛋️
+カーテン|カーテン|cortina
+ふとん|ふとん|futon|🛌
+でんき|でんき|luz / eletricidade|💡
+
+## Na cozinha
+さら|さら|prato|🍽️
+コップ|コップ|copo|🥛
+ちゃわん|ちゃわん|tigela de arroz|🍚
+なべ|なべ|panela|🍲
+ほうちょう|ほうちょう|faca de cozinha|🔪
+フォーク|フォーク|garfo|🍴
+
+## Coisas do dia
+かぎ|かぎ|chave|🔑
+さいふ|さいふ|carteira|👛
+ざっし|ざっし|revista|📰
+じしょ|じしょ|dicionário|📕
+けしゴム|けしゴム|borracha|🧽
+はさみ|はさみ|tesoura|✂️
+
+## frases
+{0}で ごはんを つくります。|だいどころ|Faço comida na cozinha.|おふろ,げんかん,かいだん
+ほんを{0}に おきます。|ほんだな|Ponho o livro na estante.|おふろ,やね,かぎ
+あさ{0}に はいります。|おふろ|De manhã tomo banho.|げんかん,かいだん,たな
+{0}を かけて、でかけます。|かぎ|Tranco com a chave e saio.|さいふ,じしょ,はさみ
