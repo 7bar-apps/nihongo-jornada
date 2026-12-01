@@ -23,6 +23,10 @@ n5-22-ne-yo
 n5-23-permissao
 n5-24-antes-depois
 n5-25-comparar
+n5-26-quando-vamos
+n5-27-querer-conseguir
+n5-28-alguem-algo
+n5-29-explicar-supor
 n4-01-nai
 n4-02-ta
 n4-03-jisho
