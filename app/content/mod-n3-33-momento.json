@@ -1,0 +1,226 @@
+{
+  "id": "n3-33-momento",
+  "licoes": [
+    {
+      "id": "n3-33-momento-1",
+      "titulo": "Instante",
+      "vocab": [
+        "g33-shunkan",
+        "g33-dekigoto",
+        "g33-bamen"
+      ],
+      "frases": [
+        "g33-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-33-momento-2",
+      "titulo": "Frescor",
+      "vocab": [
+        "g33-yuge",
+        "g33-shinsensa",
+        "g33-yakitate"
+      ],
+      "frases": [
+        "g33-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-33-momento-3",
+      "titulo": "Caminho",
+      "vocab": [
+        "g33-yorimichi",
+        "g33-chokuzen",
+        "g33-tsuide"
+      ],
+      "frases": [
+        "g33-frase-3",
+        "g33-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g33-shunkan",
+      "kana": "しゅんかん",
+      "romaji": "shunkan",
+      "pt": "instante",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "g33-dekigoto",
+      "kana": "できごと",
+      "romaji": "dekigoto",
+      "pt": "acontecimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "g33-bamen",
+      "kana": "ばめん",
+      "romaji": "bamen",
+      "pt": "cena",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "🎬"
+    },
+    {
+      "id": "g33-yuge",
+      "kana": "ゆげ",
+      "romaji": "yuge",
+      "pt": "vapor",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "g33-shinsensa",
+      "kana": "しんせんさ",
+      "romaji": "shinsensa",
+      "pt": "frescor",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "g33-yakitate",
+      "kana": "やきたて",
+      "romaji": "yakitate",
+      "pt": "recém-assado",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "🍞"
+    },
+    {
+      "id": "g33-yorimichi",
+      "kana": "よりみち",
+      "romaji": "yorimichi",
+      "pt": "desvio no caminho",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "g33-chokuzen",
+      "kana": "ちょくぜん",
+      "romaji": "chokuzen",
+      "pt": "pouco antes",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "⏮️"
+    },
+    {
+      "id": "g33-tsuide",
+      "kana": "ついで",
+      "romaji": "tsuide",
+      "pt": "oportunidade de passagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-33-momento"
+      ],
+      "emoji": "🔁"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g33-frase-1",
+      "template": "かいぎの{0}に、でんわが なった。",
+      "furigana": "かいぎの{0}に、でんわが なった。",
+      "resposta": "さいちゅう",
+      "opcoes": [
+        "ところだった",
+        "ついでに",
+        "たて",
+        "さいちゅう"
+      ],
+      "leituras": {},
+      "pt": "Bem no meio da reunião, o telefone tocou.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g33-frase-2",
+      "template": "やき{0}の パンは とても おいしい。",
+      "furigana": "やき{0}の パンは とても おいしい。",
+      "resposta": "たて",
+      "opcoes": [
+        "たて",
+        "ついでに",
+        "さいちゅう",
+        "ところだった"
+      ],
+      "leituras": {},
+      "pt": "Pão recém-assado é muito gostoso.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g33-frase-3",
+      "template": "あぶない！くるまに ひかれる{0}。",
+      "furigana": "あぶない！くるまに ひかれる{0}。",
+      "resposta": "ところだった",
+      "opcoes": [
+        "ところだった",
+        "さいちゅう",
+        "ついでに",
+        "たて"
+      ],
+      "leituras": {},
+      "pt": "Perigo! Quase fui atropelado pelo carro.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g33-frase-4",
+      "template": "さんぽの{0}に、ぎゅうにゅうを かった。",
+      "furigana": "さんぽの{0}に、ぎゅうにゅうを かった。",
+      "resposta": "ついで",
+      "opcoes": [
+        "さいちゅう",
+        "たて",
+        "ついで",
+        "ところだった"
+      ],
+      "leituras": {},
+      "pt": "Aproveitando a caminhada, comprei leite.",
+      "nivel": "N3",
+      "usa": [
+        "g33-tsuide"
+      ]
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você fala do instante exato, do recém-feito e do que quase aconteceu.",
+  "gramatica": {
+    "titulo": "Momento e recém-feito",
+    "explicacao_pt": "〜さいちゅうに = bem no meio de: しょくじの さいちゅうに でんわが きた. 〜たて = recém-feito: やきたての パン (pão recém-assado). 〜ところだった = quase (não aconteceu): ころぶ ところだった. 〜ついでに = aproveitando que: かいものの ついでに ゆうびんきょくに よった.",
+    "exemplos": [
+      "g33-frase-1",
+      "g33-frase-2",
+      "g33-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

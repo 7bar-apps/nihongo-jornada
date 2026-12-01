@@ -1319,6 +1319,56 @@
       "requer": "n3-29-apenas"
     },
     {
+      "id": "n3-31-natureza",
+      "titulo": "Norma e explicação",
+      "tema": "〜ことだ・ことになっている・ことはない・もので",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-31-natureza.json",
+      "cena": "Você fala de regras combinadas, conselhos e justificativas.",
+      "requer": "n3-30-certeza"
+    },
+    {
+      "id": "n3-32-sentimento",
+      "titulo": "Sentimento incontrolável",
+      "tema": "〜てたまらない・てならない・てしょうがない・ないではいられない",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-32-sentimento.json",
+      "cena": "Você expressa sensações e emoções que não dá para segurar.",
+      "requer": "n3-31-natureza"
+    },
+    {
+      "id": "n3-33-momento",
+      "titulo": "Momento e recém-feito",
+      "tema": "〜さいちゅうに・たて・ところだった・ついでに",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-33-momento.json",
+      "cena": "Você fala do instante exato, do recém-feito e do que quase aconteceu.",
+      "requer": "n3-32-sentimento"
+    },
+    {
+      "id": "n3-34-jaque",
+      "titulo": "Já que e só depois de",
+      "tema": "〜からには・いじょうは・うえで・てはじめて",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-34-jaque.json",
+      "cena": "Você assume compromissos e fala de etapas e descobertas.",
+      "requer": "n3-33-momento"
+    },
+    {
+      "id": "n3-35-cadavez",
+      "titulo": "Toda vez e à medida",
+      "tema": "〜たびに・につれて・とともに・とおして",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-35-cadavez.json",
+      "cena": "Você relaciona mudanças que acontecem juntas ou ao longo do tempo.",
+      "requer": "n3-34-jaque"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1326,7 +1376,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-30-certeza"
+      "requer": "n3-35-cadavez"
     },
     {
       "id": "n2-02-nitaishite",
