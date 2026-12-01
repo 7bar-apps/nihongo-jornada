@@ -1,0 +1,35 @@
+id: n5-32-contar-aprox
+titulo: Contar e aproximar
+tema: contadores・ごろ/ぐらい・ずつ・をください
+cenario: vila
+prefixo: p32
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Na feira, você compra quantidades e pede preços.
+gramatica: Contar e aproximar | O japonês usa contadores após o número: 一枚（いちまい）(1 folha/plano), 二本（にほん）(2 objetos longos), 三個（さんこ）(3 objetos), 四人（よにん）(4 pessoas), 五歳（ごさい）(5 anos). Para "por volta de" um horário, use ごろ: 三時（さんじ）ごろ (por volta das 3h); para "aproximadamente" uma quantia, use ぐらい: 千円（せんえん）ぐらい (cerca de 1000 ienes). ずつ = "cada": 一（ひと）つずつ (um de cada). Para pedir algo, substantivo を ください: お水（みず）をください (água, por favor).
+
+## Contadores
+まい|まい|conta folhas / planos|📄
+ほん|ほん|conta objetos longos|🥢
+こ|こ|conta objetos pequenos|🔵
+にん|にん|conta pessoas|🧑
+さい|さい|conta anos de idade|🎂
+
+## Quanto / quando
+ごろ|ごろ|por volta de (hora)|🕒
+ぐらい|ぐらい|aproximadamente|📏
+ずつ|ずつ|cada / de cada vez|🔁
+いくつ|いくつ|quantos?|🔢
+
+## Pedindo
+ください|ください|por favor (me dê)|🙏
+みず|みず|água|💧
+きっぷ|きっぷ|bilhete|🎫
+りんご|りんご|maçã|🍎
+
+## frases
+りんごを さんこ{0}。|ください|Três maçãs, por favor.|ましょう,でした,ですか
+さんじ{0}あいましょう。|ごろ|Vamos nos encontrar por volta das 3h.|ずつ,まい,にん
+この ほんは せんえん{0}です。|ぐらい|Este livro custa uns 1000 ienes.|ごろ,ずつ,まい
+あめを ひとつ{0}たべます。|ずつ|Como um doce de cada vez.|ごろ,ぐらい,こ
+きっぷを にまい{0}。|ください|Dois bilhetes, por favor.|でした,ましょう,ごろ

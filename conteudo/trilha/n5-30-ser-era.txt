@@ -1,0 +1,36 @@
+id: n5-30-ser-era
+titulo: É, não é, era
+tema: じゃありません・でした・この
+cenario: vila
+prefixo: p30
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Numa loja de usados, você aponta coisas e diz o que são (e o que não são).
+gramatica: É, não é, era | Para negar です, use じゃありません (ou ではありません): 学生（がくせい）じゃありません (não sou estudante). No passado, です vira でした e a negativa じゃありませんでした: 昨日（きのう）は休（やす）みでした (ontem foi folga). Para apontar com o substantivo junto, use この / その / あの + coisa: このかばんは私（わたし）のです (esta bolsa é minha). Para perguntar "que tal?", use どうですか: お茶（ちゃ）はどうですか (que tal um chá?).
+
+## Na loja
+かばん|かばん|bolsa|👜
+とけい|とけい|relógio|⌚
+めがね|めがね|óculos|👓
+ぼうし|ぼうし|chapéu|🧢
+きのう|きのう|ontem|📅
+
+## O que é
+がくせい|がくせい|estudante|🎓
+せんせい|せんせい|professor|🏫
+かいしゃいん|かいしゃいん|funcionário|💼
+やすみ|やすみ|folga / descanso|😴
+じゃありません|じゃありません|não é|❌
+
+## Perguntando
+でした|でした|era / foi|⏮️
+この|この|este / esta|👉
+その|その|esse / essa|👈
+どうですか|どうですか|que tal?|🤔
+
+## frases
+わたしは がくせい{0}。|じゃありません|Não sou estudante.|でした,でしょう,ですか
+きのうは{0}。|やすみでした|Ontem foi folga.|やすみじゃ,やすみましょう,やすみます
+{0}かばんは わたしのです。|この|Esta bolsa é minha.|どの,どれ,どこ
+おちゃは{0}。|どうですか|Que tal um chá?|どこですか,でしたか,ましょうか
+ちちは かいしゃいん{0}。|でした|Meu pai era funcionário.|じゃありません,でしょう,ですか

@@ -1,0 +1,34 @@
+id: n5-34-limites-grau
+titulo: Só, apenas e quanto
+tema: だけ・しか〜ない・frequência・grau
+cenario: vila
+prefixo: p34
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você fala de quanto tem, come e faz as coisas no dia a dia.
+gramatica: Só, apenas e com que frequência | だけ = "só" (depois do substantivo): 水（みず）だけ飲（の）みます (bebo só água). しか + verbo negativo = "só / nada além de": 百円（ひゃくえん）しかありません (só tenho 100 ienes). Frequência: よく (frequentemente), ときどき (às vezes), あまり + negativo (pouco), ぜんぜん + negativo (nunca): あまり食（た）べません (como pouco). Grau e quantidade: とても (muito), 少（すこ）し (um pouco), たくさん (muito / vários): とてもおいしい (muito gostoso).
+
+## Só e apenas
+だけ|だけ|só / apenas|☝️
+しか|しか|só (com negativo)|🚫
+ひゃくえん|ひゃくえん|cem ienes|💴
+みず|みず|água|💧
+
+## Frequência
+よく|よく|frequentemente|🔁
+ときどき|ときどき|às vezes|🔀
+あまり|あまり|pouco (com neg.)|📉
+ぜんぜん|ぜんぜん|nunca (com neg.)|🚯
+
+## Quanto
+とても|とても|muito|💯
+すこし|すこし|um pouco|🤏
+たくさん|たくさん|muito / vários|🧺
+ちょっと|ちょっと|um pouquinho|👌
+
+## frases
+みず{0}のみます。|だけ|Bebo só água.|しか,よく,とても
+ひゃくえん{0}ありません。|しか|Só tenho cem ienes.|だけ,あまり,すこし
+にくは{0}たべません。|あまり|Como pouca carne.|とても,たくさん,だけ
+この えいがは{0}おもしろいです。|とても|Este filme é muito interessante.|あまり,ぜんぜん,しか
+やさいを{0}たべます。|たくさん|Como muitos legumes.|しか,あまり,ぜんぜん

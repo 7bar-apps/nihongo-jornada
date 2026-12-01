@@ -1,80 +1,420 @@
 {
   "nivel": "N5",
   "fonte": "Consenso JLPT (JLPT Sensei) cruzado com Genki I e Tae Kim. O JLPT nao publica lista oficial; esta e a lista-padrao usada por escolas e livros. Granularidade pode variar 70-90 pontos conforme a fonte.",
-  "metas_numericas": { "vocabulario": 800, "kanji": 103, "gramatica": 72 },
+  "metas_numericas": {
+    "vocabulario": 800,
+    "kanji": 103,
+    "gramatica": 72
+  },
   "gramatica": [
-    { "id": "saudacoes", "ponto": "Saudacoes e pronomes", "modulo": "n5-01-saudacoes" },
-    { "id": "desu", "ponto": "A wa B desu", "modulo": "n5-02-desu" },
-    { "id": "desu-neg", "ponto": "ja arimasen / dewa arimasen (negativo de desu)", "modulo": null },
-    { "id": "desu-passado", "ponto": "deshita / ja arimasen deshita (passado de desu)", "modulo": null },
-    { "id": "kore", "ponto": "kore / sore / are (pronomes demonstrativos)", "modulo": "n5-03-kore" },
-    { "id": "kono", "ponto": "kono / sono / ano + substantivo", "modulo": null },
-    { "id": "dore", "ponto": "dore / dono / dochira (interrogativos demonstrativos)", "modulo": "n5-28-alguem-algo", "marca": "どれ" },
-    { "id": "no-posse", "ponto": "A no B (posse e ligacao)", "modulo": "n5-04-no" },
-    { "id": "mo", "ponto": "mo = tambem", "modulo": "n5-05-mo" },
-    { "id": "ka", "ponto": "ka (pergunta)", "modulo": "n5-06-ka" },
-    { "id": "koko", "ponto": "koko / soko / asoko (lugar)", "modulo": "n5-07-koko" },
-    { "id": "aru-iru", "ponto": "arimasu / imasu (existencia)", "modulo": "n5-08-aru-iru" },
-    { "id": "posicao", "ponto": "ue / shita / naka / mae / ushiro / tonari (posicao)", "modulo": null },
-    { "id": "numeros", "ponto": "numeros", "modulo": "n5-09-numeros" },
-    { "id": "contadores", "ponto": "contadores (mai / hon / ko / nin / sai / kai)", "modulo": null },
-    { "id": "tempo", "ponto": "datas e horas (ji / fun / youbi)", "modulo": "n5-10-tempo" },
-    { "id": "ni-tempo", "ponto": "ni marcando ponto no tempo", "modulo": null },
-    { "id": "goro-gurai", "ponto": "goro (por volta de) / gurai (aproximadamente)", "modulo": null },
-    { "id": "masu", "ponto": "verbos -masu + wo (objeto)", "modulo": "n5-11-masu" },
-    { "id": "masen", "ponto": "-masen (negativo educado)", "modulo": "n5-11-masu" },
-    { "id": "masu-passado", "ponto": "-mashita / -masen deshita", "modulo": "n5-17-passado" },
-    { "id": "mashou", "ponto": "-mashou / -mashou ka (vamos)", "modulo": "n5-26-quando-vamos", "marca": "ましょう" },
-    { "id": "masenka", "ponto": "-masen ka (convite)", "modulo": "n5-26-quando-vamos", "marca": "ませんか" },
-    { "id": "ir-vir", "ponto": "ikimasu / kimasu / kaerimasu + e / ni", "modulo": "n5-12-ir-vir" },
-    { "id": "ni-ikimasu", "ponto": "verbo-stem + ni ikimasu (ir para fazer)", "modulo": "n5-26-quando-vamos", "marca": "に行" },
-    { "id": "de-lugar", "ponto": "de = lugar da acao e meio", "modulo": "n5-13-de" },
-    { "id": "to-e-com", "ponto": "to = e / com", "modulo": "n5-14-to" },
-    { "id": "ya", "ponto": "ya (e, lista nao exaustiva)", "modulo": null },
-    { "id": "ni-au", "ponto": "ni au / ni noru (ni com certos verbos)", "modulo": null },
-    { "id": "adj-i", "ponto": "adjetivos -i", "modulo": "n5-15-adj-i" },
-    { "id": "adj-na", "ponto": "adjetivos -na", "modulo": "n5-16-adj-na" },
-    { "id": "adj-passado", "ponto": "passado de adjetivos (-katta / deshita)", "modulo": null },
-    { "id": "adj-te", "ponto": "ligacao de adjetivos (-kute / de)", "modulo": null },
-    { "id": "adj-adverbio", "ponto": "adverbio a partir de adjetivo (-ku / ni)", "modulo": null },
-    { "id": "passado", "ponto": "passado educado (visao geral)", "modulo": "n5-17-passado" },
-    { "id": "te-kudasai", "ponto": "-te kudasai (pedido)", "modulo": "n5-18-te-kudasai" },
-    { "id": "te-encadear", "ponto": "forma -te encadeando acoes", "modulo": null },
-    { "id": "temoii", "ponto": "-te mo ii desu (permissao)", "modulo": "n5-23-permissao", "marca": "てもいい" },
-    { "id": "tewaikemasen", "ponto": "-te wa ikemasen (proibicao)", "modulo": "n5-23-permissao", "marca": "てはいけません" },
-    { "id": "naidekudasai", "ponto": "-naide kudasai (por favor nao)", "modulo": "n5-23-permissao", "marca": "ないで" },
-    { "id": "teiru", "ponto": "-te imasu (acao em curso / estado)", "modulo": "n5-19-teiru" },
-    { "id": "tekara", "ponto": "-te kara (depois de fazer)", "modulo": "n5-24-antes-depois", "marca": "てから" },
-    { "id": "maeni", "ponto": "mae ni (antes de)", "modulo": "n5-24-antes-depois", "marca": "まえに" },
-    { "id": "atode", "ponto": "ato de (depois de)", "modulo": "n5-24-antes-depois", "marca": "あとで" },
-    { "id": "tai", "ponto": "-tai = quero fazer", "modulo": "n5-20-tai" },
-    { "id": "hoshii", "ponto": "ga hoshii = querer (substantivo)", "modulo": "n5-27-querer-conseguir", "marca": "ほしい" },
-    { "id": "kotogadekiru", "ponto": "koto ga dekiru (poder / conseguir)", "modulo": "n5-27-querer-conseguir", "marca": "ことができ" },
-    { "id": "wakaru-dekiru", "ponto": "ga wakarimasu / ga dekimasu", "modulo": "n5-27-querer-conseguir", "marca": "わかります" },
-    { "id": "kara-made", "ponto": "kara / made (de ... ate)", "modulo": "n5-21-kara-made" },
-    { "id": "kara-razao", "ponto": "kara (porque, razao)", "modulo": "n5-29-explicar-supor", "marca": "から" },
-    { "id": "ne-yo", "ponto": "ne / yo (particulas finais)", "modulo": "n5-22-ne-yo" },
-    { "id": "ga-sujeito", "ponto": "ga (sujeito)", "modulo": null },
-    { "id": "ga-mas", "ponto": "ga (mas, contraste)", "modulo": "n5-29-explicar-supor", "marca": "ですが" },
-    { "id": "ndesu", "ponto": "n desu / no desu (explicativo)", "modulo": "n5-29-explicar-supor", "marca": "んです" },
-    { "id": "deshou", "ponto": "deshou (provavelmente / nao e?)", "modulo": "n5-29-explicar-supor", "marca": "でしょう" },
-    { "id": "yori", "ponto": "yori (comparacao)", "modulo": "n5-25-comparar", "marca": "より" },
-    { "id": "hou-ga", "ponto": "no hou ga ... yori (preferencia)", "modulo": "n5-25-comparar", "marca": "のほうが" },
-    { "id": "ichiban", "ponto": "de ichiban (superlativo)", "modulo": "n5-25-comparar", "marca": "いちばん" },
-    { "id": "suki", "ponto": "ga suki / kirai / jouzu / heta", "modulo": "n5-25-comparar", "marca": "すき" },
-    { "id": "shika", "ponto": "shika ... nai (so / apenas)", "modulo": null },
-    { "id": "dake", "ponto": "dake (so)", "modulo": null },
-    { "id": "zutsu", "ponto": "zutsu (cada / de cada vez)", "modulo": null },
-    { "id": "kudasai-noun", "ponto": "substantivo wo kudasai (me da ...)", "modulo": null },
-    { "id": "dou-desuka", "ponto": "dou desu ka (que tal / como e?)", "modulo": null },
-    { "id": "gimonshi", "ponto": "interrogativos (nani / dare / itsu / ikura / doko / dou)", "modulo": "n5-28-alguem-algo", "marca": "なに" },
-    { "id": "nanika", "ponto": "nanika / dareka / dokoka (algo / alguem)", "modulo": "n5-28-alguem-algo", "marca": "なにか" },
-    { "id": "nanimo", "ponto": "nanimo / daremo ... nai (nada / ninguem)", "modulo": "n5-28-alguem-algo", "marca": "なにも" },
-    { "id": "mou-mada", "ponto": "mou ... mashita / mada ... te imasen", "modulo": null },
-    { "id": "hindo", "ponto": "yoku / amari / zenzen (frequencia)", "modulo": null },
-    { "id": "grau", "ponto": "totemo / sukoshi / takusan (grau e quantidade)", "modulo": null },
-    { "id": "naru", "ponto": "-ku naru / ni naru (tornar-se)", "modulo": null },
-    { "id": "conjuncoes", "ponto": "soshite / sorekara / demo / shikashi", "modulo": null }
+    {
+      "id": "saudacoes",
+      "ponto": "Saudacoes e pronomes",
+      "modulo": "n5-01-saudacoes"
+    },
+    {
+      "id": "desu",
+      "ponto": "A wa B desu",
+      "modulo": "n5-02-desu"
+    },
+    {
+      "id": "desu-neg",
+      "ponto": "ja arimasen / dewa arimasen (negativo de desu)",
+      "modulo": "n5-30-ser-era",
+      "marca": "じゃありません"
+    },
+    {
+      "id": "desu-passado",
+      "ponto": "deshita / ja arimasen deshita (passado de desu)",
+      "modulo": "n5-30-ser-era",
+      "marca": "でした"
+    },
+    {
+      "id": "kore",
+      "ponto": "kore / sore / are (pronomes demonstrativos)",
+      "modulo": "n5-03-kore"
+    },
+    {
+      "id": "kono",
+      "ponto": "kono / sono / ano + substantivo",
+      "modulo": "n5-30-ser-era",
+      "marca": "この"
+    },
+    {
+      "id": "dore",
+      "ponto": "dore / dono / dochira (interrogativos demonstrativos)",
+      "modulo": "n5-28-alguem-algo",
+      "marca": "どれ"
+    },
+    {
+      "id": "no-posse",
+      "ponto": "A no B (posse e ligacao)",
+      "modulo": "n5-04-no"
+    },
+    {
+      "id": "mo",
+      "ponto": "mo = tambem",
+      "modulo": "n5-05-mo"
+    },
+    {
+      "id": "ka",
+      "ponto": "ka (pergunta)",
+      "modulo": "n5-06-ka"
+    },
+    {
+      "id": "koko",
+      "ponto": "koko / soko / asoko (lugar)",
+      "modulo": "n5-07-koko"
+    },
+    {
+      "id": "aru-iru",
+      "ponto": "arimasu / imasu (existencia)",
+      "modulo": "n5-08-aru-iru"
+    },
+    {
+      "id": "posicao",
+      "ponto": "ue / shita / naka / mae / ushiro / tonari (posicao)",
+      "modulo": "n5-31-onde-com",
+      "marca": "うえ"
+    },
+    {
+      "id": "numeros",
+      "ponto": "numeros",
+      "modulo": "n5-09-numeros"
+    },
+    {
+      "id": "contadores",
+      "ponto": "contadores (mai / hon / ko / nin / sai / kai)",
+      "modulo": "n5-32-contar-aprox",
+      "marca": "まい"
+    },
+    {
+      "id": "tempo",
+      "ponto": "datas e horas (ji / fun / youbi)",
+      "modulo": "n5-10-tempo"
+    },
+    {
+      "id": "ni-tempo",
+      "ponto": "ni marcando ponto no tempo",
+      "modulo": "n5-31-onde-com",
+      "marca": "に起"
+    },
+    {
+      "id": "goro-gurai",
+      "ponto": "goro (por volta de) / gurai (aproximadamente)",
+      "modulo": "n5-32-contar-aprox",
+      "marca": "ごろ"
+    },
+    {
+      "id": "masu",
+      "ponto": "verbos -masu + wo (objeto)",
+      "modulo": "n5-11-masu"
+    },
+    {
+      "id": "masen",
+      "ponto": "-masen (negativo educado)",
+      "modulo": "n5-11-masu"
+    },
+    {
+      "id": "masu-passado",
+      "ponto": "-mashita / -masen deshita",
+      "modulo": "n5-17-passado"
+    },
+    {
+      "id": "mashou",
+      "ponto": "-mashou / -mashou ka (vamos)",
+      "modulo": "n5-26-quando-vamos",
+      "marca": "ましょう"
+    },
+    {
+      "id": "masenka",
+      "ponto": "-masen ka (convite)",
+      "modulo": "n5-26-quando-vamos",
+      "marca": "ませんか"
+    },
+    {
+      "id": "ir-vir",
+      "ponto": "ikimasu / kimasu / kaerimasu + e / ni",
+      "modulo": "n5-12-ir-vir"
+    },
+    {
+      "id": "ni-ikimasu",
+      "ponto": "verbo-stem + ni ikimasu (ir para fazer)",
+      "modulo": "n5-26-quando-vamos",
+      "marca": "に行"
+    },
+    {
+      "id": "de-lugar",
+      "ponto": "de = lugar da acao e meio",
+      "modulo": "n5-13-de"
+    },
+    {
+      "id": "to-e-com",
+      "ponto": "to = e / com",
+      "modulo": "n5-14-to"
+    },
+    {
+      "id": "ya",
+      "ponto": "ya (e, lista nao exaustiva)",
+      "modulo": "n5-31-onde-com",
+      "marca": "や"
+    },
+    {
+      "id": "ni-au",
+      "ponto": "ni au / ni noru (ni com certos verbos)",
+      "modulo": "n5-31-onde-com",
+      "marca": "に会"
+    },
+    {
+      "id": "adj-i",
+      "ponto": "adjetivos -i",
+      "modulo": "n5-15-adj-i"
+    },
+    {
+      "id": "adj-na",
+      "ponto": "adjetivos -na",
+      "modulo": "n5-16-adj-na"
+    },
+    {
+      "id": "adj-passado",
+      "ponto": "passado de adjetivos (-katta / deshita)",
+      "modulo": "n5-33-adjetivos-mais",
+      "marca": "かった"
+    },
+    {
+      "id": "adj-te",
+      "ponto": "ligacao de adjetivos (-kute / de)",
+      "modulo": "n5-33-adjetivos-mais",
+      "marca": "くて"
+    },
+    {
+      "id": "adj-adverbio",
+      "ponto": "adverbio a partir de adjetivo (-ku / ni)",
+      "modulo": "n5-33-adjetivos-mais",
+      "marca": "はやく"
+    },
+    {
+      "id": "passado",
+      "ponto": "passado educado (visao geral)",
+      "modulo": "n5-17-passado"
+    },
+    {
+      "id": "te-kudasai",
+      "ponto": "-te kudasai (pedido)",
+      "modulo": "n5-18-te-kudasai"
+    },
+    {
+      "id": "te-encadear",
+      "ponto": "forma -te encadeando acoes",
+      "modulo": "n5-35-ligar-frases",
+      "marca": "て、"
+    },
+    {
+      "id": "temoii",
+      "ponto": "-te mo ii desu (permissao)",
+      "modulo": "n5-23-permissao",
+      "marca": "てもいい"
+    },
+    {
+      "id": "tewaikemasen",
+      "ponto": "-te wa ikemasen (proibicao)",
+      "modulo": "n5-23-permissao",
+      "marca": "てはいけません"
+    },
+    {
+      "id": "naidekudasai",
+      "ponto": "-naide kudasai (por favor nao)",
+      "modulo": "n5-23-permissao",
+      "marca": "ないで"
+    },
+    {
+      "id": "teiru",
+      "ponto": "-te imasu (acao em curso / estado)",
+      "modulo": "n5-19-teiru"
+    },
+    {
+      "id": "tekara",
+      "ponto": "-te kara (depois de fazer)",
+      "modulo": "n5-24-antes-depois",
+      "marca": "てから"
+    },
+    {
+      "id": "maeni",
+      "ponto": "mae ni (antes de)",
+      "modulo": "n5-24-antes-depois",
+      "marca": "まえに"
+    },
+    {
+      "id": "atode",
+      "ponto": "ato de (depois de)",
+      "modulo": "n5-24-antes-depois",
+      "marca": "あとで"
+    },
+    {
+      "id": "tai",
+      "ponto": "-tai = quero fazer",
+      "modulo": "n5-20-tai"
+    },
+    {
+      "id": "hoshii",
+      "ponto": "ga hoshii = querer (substantivo)",
+      "modulo": "n5-27-querer-conseguir",
+      "marca": "ほしい"
+    },
+    {
+      "id": "kotogadekiru",
+      "ponto": "koto ga dekiru (poder / conseguir)",
+      "modulo": "n5-27-querer-conseguir",
+      "marca": "ことができ"
+    },
+    {
+      "id": "wakaru-dekiru",
+      "ponto": "ga wakarimasu / ga dekimasu",
+      "modulo": "n5-27-querer-conseguir",
+      "marca": "わかります"
+    },
+    {
+      "id": "kara-made",
+      "ponto": "kara / made (de ... ate)",
+      "modulo": "n5-21-kara-made"
+    },
+    {
+      "id": "kara-razao",
+      "ponto": "kara (porque, razao)",
+      "modulo": "n5-29-explicar-supor",
+      "marca": "から"
+    },
+    {
+      "id": "ne-yo",
+      "ponto": "ne / yo (particulas finais)",
+      "modulo": "n5-22-ne-yo"
+    },
+    {
+      "id": "ga-sujeito",
+      "ponto": "ga (sujeito)",
+      "modulo": "n5-35-ligar-frases",
+      "marca": "が降"
+    },
+    {
+      "id": "ga-mas",
+      "ponto": "ga (mas, contraste)",
+      "modulo": "n5-29-explicar-supor",
+      "marca": "ですが"
+    },
+    {
+      "id": "ndesu",
+      "ponto": "n desu / no desu (explicativo)",
+      "modulo": "n5-29-explicar-supor",
+      "marca": "んです"
+    },
+    {
+      "id": "deshou",
+      "ponto": "deshou (provavelmente / nao e?)",
+      "modulo": "n5-29-explicar-supor",
+      "marca": "でしょう"
+    },
+    {
+      "id": "yori",
+      "ponto": "yori (comparacao)",
+      "modulo": "n5-25-comparar",
+      "marca": "より"
+    },
+    {
+      "id": "hou-ga",
+      "ponto": "no hou ga ... yori (preferencia)",
+      "modulo": "n5-25-comparar",
+      "marca": "のほうが"
+    },
+    {
+      "id": "ichiban",
+      "ponto": "de ichiban (superlativo)",
+      "modulo": "n5-25-comparar",
+      "marca": "いちばん"
+    },
+    {
+      "id": "suki",
+      "ponto": "ga suki / kirai / jouzu / heta",
+      "modulo": "n5-25-comparar",
+      "marca": "すき"
+    },
+    {
+      "id": "shika",
+      "ponto": "shika ... nai (so / apenas)",
+      "modulo": "n5-34-limites-grau",
+      "marca": "しか"
+    },
+    {
+      "id": "dake",
+      "ponto": "dake (so)",
+      "modulo": "n5-34-limites-grau",
+      "marca": "だけ"
+    },
+    {
+      "id": "zutsu",
+      "ponto": "zutsu (cada / de cada vez)",
+      "modulo": "n5-32-contar-aprox",
+      "marca": "ずつ"
+    },
+    {
+      "id": "kudasai-noun",
+      "ponto": "substantivo wo kudasai (me da ...)",
+      "modulo": "n5-32-contar-aprox",
+      "marca": "をください"
+    },
+    {
+      "id": "dou-desuka",
+      "ponto": "dou desu ka (que tal / como e?)",
+      "modulo": "n5-30-ser-era",
+      "marca": "どうですか"
+    },
+    {
+      "id": "gimonshi",
+      "ponto": "interrogativos (nani / dare / itsu / ikura / doko / dou)",
+      "modulo": "n5-28-alguem-algo",
+      "marca": "なに"
+    },
+    {
+      "id": "nanika",
+      "ponto": "nanika / dareka / dokoka (algo / alguem)",
+      "modulo": "n5-28-alguem-algo",
+      "marca": "なにか"
+    },
+    {
+      "id": "nanimo",
+      "ponto": "nanimo / daremo ... nai (nada / ninguem)",
+      "modulo": "n5-28-alguem-algo",
+      "marca": "なにも"
+    },
+    {
+      "id": "mou-mada",
+      "ponto": "mou ... mashita / mada ... te imasen",
+      "modulo": "n5-35-ligar-frases",
+      "marca": "もう"
+    },
+    {
+      "id": "hindo",
+      "ponto": "yoku / amari / zenzen (frequencia)",
+      "modulo": "n5-34-limites-grau",
+      "marca": "あまり"
+    },
+    {
+      "id": "grau",
+      "ponto": "totemo / sukoshi / takusan (grau e quantidade)",
+      "modulo": "n5-34-limites-grau",
+      "marca": "とても"
+    },
+    {
+      "id": "naru",
+      "ponto": "-ku naru / ni naru (tornar-se)",
+      "modulo": "n5-33-adjetivos-mais",
+      "marca": "くなる"
+    },
+    {
+      "id": "conjuncoes",
+      "ponto": "soshite / sorekara / demo / shikashi",
+      "modulo": "n5-35-ligar-frases",
+      "marca": "それから"
+    }
   ],
   "kanji": [],
   "vocabulario": []

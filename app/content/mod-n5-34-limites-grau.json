@@ -1,0 +1,287 @@
+{
+  "id": "n5-34-limites-grau",
+  "licoes": [
+    {
+      "id": "n5-34-limites-grau-1",
+      "titulo": "Só e apenas",
+      "vocab": [
+        "p34-dake",
+        "p34-shika",
+        "p34-hyakuen",
+        "p34-mizu"
+      ],
+      "frases": [
+        "p34-frase-1",
+        "p34-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-34-limites-grau-2",
+      "titulo": "Frequência",
+      "vocab": [
+        "p34-yoku",
+        "p34-tokidoki",
+        "p34-amari",
+        "p34-zenzen"
+      ],
+      "frases": [
+        "p34-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-34-limites-grau-3",
+      "titulo": "Quanto",
+      "vocab": [
+        "p34-totemo",
+        "p34-sukoshi",
+        "p34-takusan",
+        "p34-chotto"
+      ],
+      "frases": [
+        "p34-frase-4",
+        "p34-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p34-dake",
+      "kana": "だけ",
+      "romaji": "dake",
+      "pt": "só / apenas",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "p34-shika",
+      "kana": "しか",
+      "romaji": "shika",
+      "pt": "só (com negativo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p34-hyakuen",
+      "kana": "ひゃくえん",
+      "romaji": "hyakuen",
+      "pt": "cem ienes",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "p34-mizu",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "p34-yoku",
+      "kana": "よく",
+      "romaji": "yoku",
+      "pt": "frequentemente",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p34-tokidoki",
+      "kana": "ときどき",
+      "romaji": "tokidoki",
+      "pt": "às vezes",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "p34-amari",
+      "kana": "あまり",
+      "romaji": "amari",
+      "pt": "pouco (com neg.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "p34-zenzen",
+      "kana": "ぜんぜん",
+      "romaji": "zenzen",
+      "pt": "nunca (com neg.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🚯"
+    },
+    {
+      "id": "p34-totemo",
+      "kana": "とても",
+      "romaji": "totemo",
+      "pt": "muito",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "p34-sukoshi",
+      "kana": "すこし",
+      "romaji": "sukoshi",
+      "pt": "um pouco",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🤏"
+    },
+    {
+      "id": "p34-takusan",
+      "kana": "たくさん",
+      "romaji": "takusan",
+      "pt": "muito / vários",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "🧺"
+    },
+    {
+      "id": "p34-chotto",
+      "kana": "ちょっと",
+      "romaji": "chotto",
+      "pt": "um pouquinho",
+      "nivel": "N5",
+      "tags": [
+        "n5-34-limites-grau"
+      ],
+      "emoji": "👌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p34-frase-1",
+      "template": "みず{0}のみます。",
+      "furigana": "みず{0}のみます。",
+      "resposta": "だけ",
+      "opcoes": [
+        "だけ",
+        "しか",
+        "とても",
+        "よく"
+      ],
+      "leituras": {},
+      "pt": "Bebo só água.",
+      "nivel": "N5",
+      "usa": [
+        "p34-dake"
+      ]
+    },
+    {
+      "id": "p34-frase-2",
+      "template": "ひゃくえん{0}ありません。",
+      "furigana": "ひゃくえん{0}ありません。",
+      "resposta": "しか",
+      "opcoes": [
+        "あまり",
+        "すこし",
+        "しか",
+        "だけ"
+      ],
+      "leituras": {},
+      "pt": "Só tenho cem ienes.",
+      "nivel": "N5",
+      "usa": [
+        "p34-shika"
+      ]
+    },
+    {
+      "id": "p34-frase-3",
+      "template": "にくは{0}たべません。",
+      "furigana": "にくは{0}たべません。",
+      "resposta": "あまり",
+      "opcoes": [
+        "たくさん",
+        "あまり",
+        "だけ",
+        "とても"
+      ],
+      "leituras": {},
+      "pt": "Como pouca carne.",
+      "nivel": "N5",
+      "usa": [
+        "p34-amari"
+      ]
+    },
+    {
+      "id": "p34-frase-4",
+      "template": "この えいがは{0}おもしろいです。",
+      "furigana": "この えいがは{0}おもしろいです。",
+      "resposta": "とても",
+      "opcoes": [
+        "しか",
+        "ぜんぜん",
+        "とても",
+        "あまり"
+      ],
+      "leituras": {},
+      "pt": "Este filme é muito interessante.",
+      "nivel": "N5",
+      "usa": [
+        "p34-totemo"
+      ]
+    },
+    {
+      "id": "p34-frase-5",
+      "template": "やさいを{0}たべます。",
+      "furigana": "やさいを{0}たべます。",
+      "resposta": "たくさん",
+      "opcoes": [
+        "たくさん",
+        "ぜんぜん",
+        "しか",
+        "あまり"
+      ],
+      "leituras": {},
+      "pt": "Como muitos legumes.",
+      "nivel": "N5",
+      "usa": [
+        "p34-takusan"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você fala de quanto tem, come e faz as coisas no dia a dia.",
+  "gramatica": {
+    "titulo": "Só, apenas e com que frequência",
+    "explicacao_pt": "だけ = \"só\" (depois do substantivo): 水（みず）だけ飲（の）みます (bebo só água). しか + verbo negativo = \"só / nada além de\": 百円（ひゃくえん）しかありません (só tenho 100 ienes). Frequência: よく (frequentemente), ときどき (às vezes), あまり + negativo (pouco), ぜんぜん + negativo (nunca): あまり食（た）べません (como pouco). Grau e quantidade: とても (muito), 少（すこ）し (um pouco), たくさん (muito / vários): とてもおいしい (muito gostoso).",
+    "exemplos": [
+      "p34-frase-1",
+      "p34-frase-2",
+      "p34-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

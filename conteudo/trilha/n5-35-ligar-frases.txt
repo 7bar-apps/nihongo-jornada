@@ -1,0 +1,34 @@
+id: n5-35-ligar-frases
+titulo: Ligar e conectar
+tema: forma て・が (sujeito)・もう/まだ・conjunções
+cenario: arrozal
+prefixo: p35
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você conta a sequência do seu dia, do começo ao fim.
+gramatica: Ligar e conectar frases | A forma て liga ações em sequência: 朝（あさ）起（お）きて、顔（かお）を洗（あら）って、食（た）べます (acordo, lavo o rosto e como). が marca o sujeito, sobretudo em algo novo ou com certos verbos: 雨（あめ）が降（ふ）ります (chove); 音楽（おんがく）が好（す）きです. もう + passado = "já"; まだ + negativo = "ainda não": もう食（た）べました (já comi); まだ食（た）べていません (ainda não comi). Para conectar frases: そして (e então), それから (depois), でも / しかし (mas).
+
+## Ligando ações
+おきて|おきて|acordar e...|⏰
+あらって|あらって|lavar e...|🧼
+たべて|たべて|comer e...|🍽️
+いって|いって|ir e...|🚶
+
+## Já ou ainda não
+もう|もう|já|✅
+まだ|まだ|ainda (não)|⏳
+それから|それから|depois / e então|➡️
+そして|そして|e / além disso|➕
+
+## Mas
+でも|でも|mas|↔️
+しかし|しかし|porém|🔁
+あめ|あめ|chuva|🌧️
+おんがく|おんがく|música|🎵
+
+## frases
+あさ おきて、かおを{0}、たべます。|あらって|Acordo, lavo o rosto e como.|あらう,あらった,あらいます
+そとは あめ{0}ふります。|が|Lá fora chove.|を,に,で
+ばんごはんは{0}たべました。|もう|Já jantei.|まだ,でも,そして
+しゅくだいは{0}おわっていません。|まだ|Ainda não terminei a lição de casa.|もう,でも,そして
+コーヒーを のみました。{0}、でかけました。|それから|Tomei café. Depois saí.|でも,しかし,まだ
