@@ -1,0 +1,421 @@
+{
+  "id": "n5-44-hobbies-esporte",
+  "licoes": [
+    {
+      "id": "n5-44-hobbies-esporte-1",
+      "titulo": "Esportes",
+      "vocab": [
+        "p44-suiei",
+        "p44-yakyuu",
+        "p44-tenisu",
+        "p44-takkyuu",
+        "p44-sukii",
+        "p44-tsuri"
+      ],
+      "frases": [
+        "p44-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-44-hobbies-esporte-2",
+      "titulo": "Música e arte",
+      "vocab": [
+        "p44-gitaa",
+        "p44-uta",
+        "p44-e",
+        "p44-shumi",
+        "p44-odori",
+        "p44-ensou"
+      ],
+      "frases": [
+        "p44-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-44-hobbies-esporte-3",
+      "titulo": "Lazer",
+      "vocab": [
+        "p44-dokusho",
+        "p44-sanpo",
+        "p44-haikingu",
+        "p44-kyanpu",
+        "p44-paate",
+        "p44-pikunikku"
+      ],
+      "frases": [
+        "p44-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-44-hobbies-esporte-4",
+      "titulo": "Competir",
+      "vocab": [
+        "p44-shiai",
+        "p44-chiimu",
+        "p44-senshu",
+        "p44-shoubu",
+        "p44-kyousou",
+        "p44-ruuru"
+      ],
+      "frases": [
+        "p44-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p44-suiei",
+      "kana": "すいえい",
+      "romaji": "suiei",
+      "pt": "natação",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "id": "p44-yakyuu",
+      "kana": "やきゅう",
+      "romaji": "yakyuu",
+      "pt": "beisebol",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "⚾"
+    },
+    {
+      "id": "p44-tenisu",
+      "kana": "テニス",
+      "romaji": "tenisu",
+      "pt": "tênis",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎾"
+    },
+    {
+      "id": "p44-takkyuu",
+      "kana": "たっきゅう",
+      "romaji": "takkyuu",
+      "pt": "tênis de mesa",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏓"
+    },
+    {
+      "id": "p44-sukii",
+      "kana": "スキー",
+      "romaji": "sukii",
+      "pt": "esqui",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎿"
+    },
+    {
+      "id": "p44-tsuri",
+      "kana": "つり",
+      "romaji": "tsuri",
+      "pt": "pesca",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎣"
+    },
+    {
+      "id": "p44-gitaa",
+      "kana": "ギター",
+      "romaji": "gitaa",
+      "pt": "violão",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎸"
+    },
+    {
+      "id": "p44-uta",
+      "kana": "うた",
+      "romaji": "uta",
+      "pt": "canção",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎤"
+    },
+    {
+      "id": "p44-e",
+      "kana": "え",
+      "romaji": "e",
+      "pt": "desenho / quadro",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "p44-shumi",
+      "kana": "しゅみ",
+      "romaji": "shumi",
+      "pt": "hobby",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "p44-odori",
+      "kana": "おどり",
+      "romaji": "odori",
+      "pt": "dança",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "💃"
+    },
+    {
+      "id": "p44-ensou",
+      "kana": "えんそう",
+      "romaji": "ensou",
+      "pt": "execução musical",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎵"
+    },
+    {
+      "id": "p44-dokusho",
+      "kana": "どくしょ",
+      "romaji": "dokusho",
+      "pt": "leitura",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "p44-sanpo",
+      "kana": "さんぽ",
+      "romaji": "sanpo",
+      "pt": "caminhada / passeio",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p44-haikingu",
+      "kana": "ハイキング",
+      "romaji": "haikingu",
+      "pt": "trilha / caminhada",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🥾"
+    },
+    {
+      "id": "p44-kyanpu",
+      "kana": "キャンプ",
+      "romaji": "kyanpu",
+      "pt": "acampamento",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏕️"
+    },
+    {
+      "id": "p44-paate",
+      "kana": "パーティー",
+      "romaji": "paateぃ",
+      "pt": "festa",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "p44-pikunikku",
+      "kana": "ピクニック",
+      "romaji": "pikunikku",
+      "pt": "piquenique",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🧺"
+    },
+    {
+      "id": "p44-shiai",
+      "kana": "しあい",
+      "romaji": "shiai",
+      "pt": "partida / jogo",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "p44-chiimu",
+      "kana": "チーム",
+      "romaji": "chiimu",
+      "pt": "time",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "p44-senshu",
+      "kana": "せんしゅ",
+      "romaji": "senshu",
+      "pt": "atleta",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "p44-shoubu",
+      "kana": "しょうぶ",
+      "romaji": "shoubu",
+      "pt": "disputa",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "⚔️"
+    },
+    {
+      "id": "p44-kyousou",
+      "kana": "きょうそう",
+      "romaji": "kyousou",
+      "pt": "competição",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "id": "p44-ruuru",
+      "kana": "ルール",
+      "romaji": "ruuru",
+      "pt": "regra",
+      "nivel": "N5",
+      "tags": [
+        "n5-44-hobbies-esporte"
+      ],
+      "emoji": "📏"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p44-frase-1",
+      "template": "なつに うみで{0}を します。",
+      "furigana": "なつに うみで{0}を します。",
+      "resposta": "すいえい",
+      "opcoes": [
+        "つり",
+        "スキー",
+        "やきゅう",
+        "すいえい"
+      ],
+      "leituras": {},
+      "pt": "No verão nado no mar.",
+      "nivel": "N5",
+      "usa": [
+        "p44-suiei"
+      ]
+    },
+    {
+      "id": "p44-frase-2",
+      "template": "わたしの{0}は どくしょです。",
+      "furigana": "わたしの{0}は どくしょです。",
+      "resposta": "しゅみ",
+      "opcoes": [
+        "しあい",
+        "ルール",
+        "チーム",
+        "しゅみ"
+      ],
+      "leituras": {},
+      "pt": "Meu hobby é leitura.",
+      "nivel": "N5",
+      "usa": [
+        "p44-shumi"
+      ]
+    },
+    {
+      "id": "p44-frase-3",
+      "template": "こうえんで{0}を します。",
+      "furigana": "こうえんで{0}を します。",
+      "resposta": "さんぽ",
+      "opcoes": [
+        "さんぽ",
+        "しあい",
+        "ルール",
+        "えんそう"
+      ],
+      "leituras": {},
+      "pt": "Faço uma caminhada no parque.",
+      "nivel": "N5",
+      "usa": [
+        "p44-sanpo"
+      ]
+    },
+    {
+      "id": "p44-frase-4",
+      "template": "あした やきゅうの{0}が あります。",
+      "furigana": "あした やきゅうの{0}が あります。",
+      "resposta": "しあい",
+      "opcoes": [
+        "ルール",
+        "しあい",
+        "しゅみ",
+        "チーム"
+      ],
+      "leituras": {},
+      "pt": "Amanhã tem um jogo de beisebol.",
+      "nivel": "N5",
+      "usa": [
+        "p44-shiai"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "No fim de semana, você descobre os passatempos da vila.",
+  "gramatica": {
+    "titulo": "Passatempos",
+    "explicacao_pt": "が marca o que se gosta ou sabe fazer: サッカーがすきです (gosto de futebol). を marca o que se pratica: ギターをひきます (toco violão).",
+    "exemplos": [
+      "p44-frase-1",
+      "p44-frase-2",
+      "p44-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
