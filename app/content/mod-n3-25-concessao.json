@@ -1,0 +1,224 @@
+{
+  "id": "n3-25-concessao",
+  "licoes": [
+    {
+      "id": "n3-25-concessao-1",
+      "titulo": "Qualidades",
+      "vocab": [
+        "g25-jitsuryoku",
+        "g25-nedan",
+        "g25-kachi"
+      ],
+      "frases": [
+        "g25-frase-1",
+        "g25-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-25-concessao-2",
+      "titulo": "Ressalvas",
+      "vocab": [
+        "g25-honne",
+        "g25-tatemae",
+        "g25-mujun"
+      ],
+      "frases": [
+        "g25-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-25-concessao-3",
+      "titulo": "Hábitos",
+      "vocab": [
+        "g25-kuse",
+        "g25-gaman",
+        "g25-hansei"
+      ],
+      "frases": [
+        "g25-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g25-jitsuryoku",
+      "kana": "じつりょく",
+      "romaji": "jitsuryoku",
+      "pt": "habilidade real",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "g25-nedan",
+      "kana": "ねだん",
+      "romaji": "nedan",
+      "pt": "preço",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "g25-kachi",
+      "kana": "かち",
+      "romaji": "kachi",
+      "pt": "valor",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "💎"
+    },
+    {
+      "id": "g25-honne",
+      "kana": "ほんね",
+      "romaji": "honne",
+      "pt": "verdadeiro sentimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🫀"
+    },
+    {
+      "id": "g25-tatemae",
+      "kana": "たてまえ",
+      "romaji": "tatemae",
+      "pt": "fachada social",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🎭"
+    },
+    {
+      "id": "g25-mujun",
+      "kana": "むじゅん",
+      "romaji": "mujun",
+      "pt": "contradição",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "g25-kuse",
+      "kana": "くせ",
+      "romaji": "kuse",
+      "pt": "mania / vício",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "g25-gaman",
+      "kana": "がまん",
+      "romaji": "gaman",
+      "pt": "aguentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "g25-hansei",
+      "kana": "はんせい",
+      "romaji": "hansei",
+      "pt": "autocrítica",
+      "nivel": "N3",
+      "tags": [
+        "n3-25-concessao"
+      ],
+      "emoji": "🤔"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g25-frase-1",
+      "template": "かれは おかねが ある{0}、けちだ。",
+      "furigana": "かれは おかねが ある{0}、けちだ。",
+      "resposta": "くせに",
+      "opcoes": [
+        "といっても",
+        "つつ",
+        "くせに",
+        "わりに"
+      ],
+      "leituras": {},
+      "pt": "Apesar de ter dinheiro, ele é pão-duro.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g25-frase-2",
+      "template": "この みせは やすい{0}、とても おいしい。",
+      "furigana": "この みせは やすい{0}、とても おいしい。",
+      "resposta": "わりに",
+      "opcoes": [
+        "わりに",
+        "といっても",
+        "つつ",
+        "くせに"
+      ],
+      "leituras": {},
+      "pt": "Para o preço baixo, esta loja é muito gostosa.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g25-frase-3",
+      "template": "にほんごが できる{0}、かんじは にがてだ。",
+      "furigana": "にほんごが できる{0}、かんじは にがてだ。",
+      "resposta": "といっても",
+      "opcoes": [
+        "つつ",
+        "といっても",
+        "くせに",
+        "わりに"
+      ],
+      "leituras": {},
+      "pt": "Mesmo sabendo japonês, sou ruim de kanji.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g25-frase-4",
+      "template": "よくないと おもい{0}、たばこを やめられない。",
+      "furigana": "よくないと おもい{0}、たばこを やめられない。",
+      "resposta": "つつ",
+      "opcoes": [
+        "くせに",
+        "わりに",
+        "といっても",
+        "つつ"
+      ],
+      "leituras": {},
+      "pt": "Embora ache ruim, não consigo parar de fumar.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você faz ressalvas: apesar disso, na verdade, mesmo que.",
+  "gramatica": {
+    "titulo": "Concessão e contraste",
+    "explicacao_pt": "〜くせに = apesar de (crítica): しっている くせに おしえない (sabe, mas não ensina). 〜わりに = para o que é: ねだんの わりに おいしい (gostoso para o preço). 〜といっても = mesmo dizendo: やすいといっても せんえんは する (barato, mas custa 1000 ienes). 〜つつ = embora / enquanto: わるいと おもいつつ やめられない.",
+    "exemplos": [
+      "g25-frase-1",
+      "g25-frase-2",
+      "g25-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

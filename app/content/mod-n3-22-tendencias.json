@@ -1,0 +1,224 @@
+{
+  "id": "n3-22-tendencias",
+  "licoes": [
+    {
+      "id": "n3-22-tendencias-1",
+      "titulo": "Estados do corpo",
+      "vocab": [
+        "g22-nebusoku",
+        "g22-taichou",
+        "g22-kibun"
+      ],
+      "frases": [
+        "g22-frase-1",
+        "g22-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-22-tendencias-2",
+      "titulo": "Aparência",
+      "vocab": [
+        "g22-hyoujou",
+        "g22-yousu",
+        "g22-taido"
+      ],
+      "frases": [
+        "g22-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n3-22-tendencias-3",
+      "titulo": "Pela metade",
+      "vocab": [
+        "g22-tochuu",
+        "g22-nokori",
+        "g22-yoteigai"
+      ],
+      "frases": [
+        "g22-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "g22-nebusoku",
+      "kana": "ねぶそく",
+      "romaji": "nebusoku",
+      "pt": "falta de sono",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "g22-taichou",
+      "kana": "たいちょう",
+      "romaji": "taichou",
+      "pt": "estado físico",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "🌡️"
+    },
+    {
+      "id": "g22-kibun",
+      "kana": "きぶん",
+      "romaji": "kibun",
+      "pt": "disposição / humor",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "g22-hyoujou",
+      "kana": "ひょうじょう",
+      "romaji": "hyoujou",
+      "pt": "expressão facial",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "😐"
+    },
+    {
+      "id": "g22-yousu",
+      "kana": "ようす",
+      "romaji": "yousu",
+      "pt": "aspecto / situação",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "g22-taido",
+      "kana": "たいど",
+      "romaji": "taido",
+      "pt": "atitude",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "id": "g22-tochuu",
+      "kana": "とちゅう",
+      "romaji": "tochuu",
+      "pt": "no meio do caminho",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "🛣️"
+    },
+    {
+      "id": "g22-nokori",
+      "kana": "のこり",
+      "romaji": "nokori",
+      "pt": "resto",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "g22-yoteigai",
+      "kana": "よていがい",
+      "romaji": "yoteigai",
+      "pt": "fora do previsto",
+      "nivel": "N3",
+      "tags": [
+        "n3-22-tendencias"
+      ],
+      "emoji": "❗"
+    }
+  ],
+  "frases": [
+    {
+      "id": "g22-frase-1",
+      "template": "かれは{0}で、よく がっこうを やすむ。",
+      "furigana": "かれは{0}で、よく がっこうを やすむ。",
+      "resposta": "やすみがち",
+      "opcoes": [
+        "やすみげ",
+        "やすみがち",
+        "やすみかけ",
+        "やすみぎみ"
+      ],
+      "leituras": {},
+      "pt": "Ele falta muito à escola.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g22-frase-2",
+      "template": "きょうは すこし つかれ{0}です。",
+      "furigana": "きょうは すこし つかれ{0}です。",
+      "resposta": "ぎみ",
+      "opcoes": [
+        "がち",
+        "かけ",
+        "げ",
+        "ぎみ"
+      ],
+      "leituras": {},
+      "pt": "Hoje estou meio cansado.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g22-frase-3",
+      "template": "あの こは さびし{0}な かおを していた。",
+      "furigana": "あの こは さびし{0}な かおを していた。",
+      "resposta": "げ",
+      "opcoes": [
+        "ぎみ",
+        "かけ",
+        "げ",
+        "がち"
+      ],
+      "leituras": {},
+      "pt": "Aquela criança tinha um ar de tristeza.",
+      "nivel": "N3",
+      "usa": []
+    },
+    {
+      "id": "g22-frase-4",
+      "template": "たべ{0}の パンが テーブルに あった。",
+      "furigana": "たべ{0}の パンが テーブルに あった。",
+      "resposta": "かけ",
+      "opcoes": [
+        "ぎみ",
+        "がち",
+        "かけ",
+        "げ"
+      ],
+      "leituras": {},
+      "pt": "Havia um pão pela metade na mesa.",
+      "nivel": "N3",
+      "usa": []
+    }
+  ],
+  "nivel": "N3",
+  "cena": "Você descreve tendências, estados e coisas feitas pela metade.",
+  "gramatica": {
+    "titulo": "Tendências e aparência",
+    "explicacao_pt": "〜がち = tende a (ruim): やすみがち (falta muito). 〜ぎみ = meio que: かぜぎみ (meio resfriado). 〜げ = com ar de: さびしげ (com ar de triste). 〜かけ = no meio de fazer: たべかけ (comida pela metade).",
+    "exemplos": [
+      "g22-frase-1",
+      "g22-frase-2",
+      "g22-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
