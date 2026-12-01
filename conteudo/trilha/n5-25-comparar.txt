@@ -1,0 +1,35 @@
+id: n5-25-comparar
+titulo: Comparar e preferir
+tema: 〜より・〜のほうが・いちばん
+cenario: vila
+prefixo: p25
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Na feira da vila, você compara tamanhos, preços e gostos.
+gramatica: Comparar e preferir | Para comparar, use より (do que): 山（やま）は海（うみ）より高（たか）いです (a montanha é mais alta que o mar). Para dizer a preferência, A のほうが B より: 犬（いぬ）のほうが猫（ねこ）より好（す）きです (gosto mais de cachorro do que de gato). Para o superlativo, 〜でいちばん (o mais ... de): このみせでいちばん安（やす）いです (é o mais barato desta loja). 好（す）き e 上手（じょうず）pedem が: およぐのが上手（じょうず）です (é bom em nadar).
+
+## Na feira
+やさい|やさい|verdura|🥬
+くだもの|くだもの|fruta|🍎
+さかな|さかな|peixe|🐟
+ねだん|ねだん|preço|💰
+あじ|あじ|sabor|😋
+
+## Comparar
+より|より|do que (comparação)|⚖️
+ほうが|ほうが|o lado de / mais|👉
+いちばん|いちばん|o mais / número um|🥇
+おなじ|おなじ|igual / mesmo|🟰
+
+## Gostos
+すき|すき|gostar|❤️
+きらい|きらい|não gostar|💔
+じょうず|じょうず|habilidoso|👏
+へた|へた|ruim (em algo)|😅
+
+## frases
+やまは うみ{0}たかいです。|より|A montanha é mais alta que o mar.|のほうが,でいちばん,から
+いぬの{0}ねこより すきです。|ほうが|Gosto mais de cachorro do que de gato.|より,いちばん,から
+このみせで{0}やすいです。|いちばん|É o mais barato desta loja.|より,ほうが,おなじ
+わたしは さかなが{0}です。|すき|Eu gosto de peixe.|きらい,じょうず,へた
+あには およぐのが{0}です。|じょうず|Meu irmão é bom em nadar.|へた,すき,きらい

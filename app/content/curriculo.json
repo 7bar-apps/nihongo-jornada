@@ -239,6 +239,36 @@
       "requer": "n5-21-kara-made"
     },
     {
+      "id": "n5-23-permissao",
+      "titulo": "Pode e não pode",
+      "tema": "〜てもいい e 〜てはいけません",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-23-permissao.json",
+      "cena": "Você visita um templo e precisa aprender as regras do lugar.",
+      "requer": "n5-22-ne-yo"
+    },
+    {
+      "id": "n5-24-antes-depois",
+      "titulo": "Antes e depois",
+      "tema": "〜てから・まえに・あとで",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-24-antes-depois.json",
+      "cena": "Você organiza a rotina do dia na fazenda: o que vem antes e o que vem depois.",
+      "requer": "n5-23-permissao"
+    },
+    {
+      "id": "n5-25-comparar",
+      "titulo": "Comparar e preferir",
+      "tema": "〜より・〜のほうが・いちばん",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-25-comparar.json",
+      "cena": "Na feira da vila, você compara tamanhos, preços e gostos.",
+      "requer": "n5-24-antes-depois"
+    },
+    {
       "id": "n4-01-nai",
       "titulo": "Não faço",
       "tema": "forma ない",
@@ -246,7 +276,7 @@
       "cenario": "vila",
       "arquivo": "mod-n4-01-nai.json",
       "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
-      "requer": "n5-22-ne-yo"
+      "requer": "n5-25-comparar"
     },
     {
       "id": "n4-02-ta",

@@ -41,11 +41,19 @@ for (const m of modsN5) for (const v of (m.vocab || [])) {
   if (v.kana) vocabFormas.add(v.kana);
 }
 
+// Texto completo de um modulo (gramatica + frases), para checar a "marca".
+const textoMod = new Map(modsN5.map((m) => [m.id, JSON.stringify(m)]));
+
 // ---- Checagem gramatica ----
+// Um ponto so conta como coberto se: o modulo existe, tem bloco de gramatica
+// e (quando ha "marca") a forma aparece de fato no modulo — nao basta mapear.
 const gramFalta = [];
 for (const g of meta.gramatica) {
-  const ok = g.modulo && modIds.has(g.modulo) && comGramatica.has(g.modulo);
-  if (!ok) gramFalta.push(g);
+  const temMod = g.modulo && modIds.has(g.modulo) && comGramatica.has(g.modulo);
+  const temMarca = !g.marca || (textoMod.get(g.modulo) || '').includes(g.marca);
+  if (!temMod || !temMarca) {
+    gramFalta.push({ ...g, motivo: !temMod ? 'sem modulo' : `marca "${g.marca}" ausente no modulo` });
+  }
 }
 const gramTotal = meta.gramatica.length;
 const gramOk = gramTotal - gramFalta.length;
@@ -72,7 +80,7 @@ else console.log('Vocabulario: lista-alvo ainda nao definida (secao vazia)');
 if (!quiet) {
   if (gramFalta.length) {
     console.log(`\n-- Gramatica faltando (${gramFalta.length}) --`);
-    for (const g of gramFalta) console.log(`  [ ] ${g.id.padEnd(16)} ${g.ponto}`);
+    for (const g of gramFalta) console.log(`  [ ] ${g.id.padEnd(16)} ${g.ponto}${g.motivo && g.motivo !== 'sem modulo' ? `  (${g.motivo})` : ''}`);
   }
   if (kanjiFalta.length) console.log(`\n-- Kanji faltando (${kanjiFalta.length}) --\n  ${kanjiFalta.join(' ')}`);
   if (vocabFalta.length) console.log(`\n-- Vocabulario faltando (${vocabFalta.length}) --\n  ${vocabFalta.slice(0, 50).join(' ')}${vocabFalta.length > 50 ? ' ...' : ''}`);
