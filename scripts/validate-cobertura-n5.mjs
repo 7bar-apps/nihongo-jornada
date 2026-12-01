@@ -34,11 +34,12 @@ const comGramatica = new Set(modsN5.filter((m) => m.gramatica).map((m) => m.id))
 // Kanji ensinados = uniao de licoes[].kanji de todos os modulos N5.
 const kanjiEnsinados = new Set(modsN5.flatMap((m) => (m.licoes || []).flatMap((l) => l.kanji || [])));
 // Vocabulario = formas escritas (kanji se houver, senao kana) e tambem a kana.
-const vocabFormas = new Set();
+const vocabFormas = new Set(); // escritas (kanji e kana) — para casar lista explicita
+const palavras = new Set();     // palavras unicas por leitura — para a contagem
 for (const m of modsN5) for (const v of (m.vocab || [])) {
   if (v.onyomi) continue; // linhas de kanji isolado nao contam como palavra
   if (v.kanji) vocabFormas.add(v.kanji);
-  if (v.kana) vocabFormas.add(v.kana);
+  if (v.kana) { vocabFormas.add(v.kana); palavras.add(v.kana); }
 }
 
 // Texto completo de um modulo (gramatica + frases), para checar a "marca".
@@ -63,8 +64,14 @@ const kanjiFalta = (meta.kanji || []).filter((k) => !kanjiEnsinados.has(k));
 const kanjiDefinido = (meta.kanji || []).length > 0;
 
 // ---- Checagem vocabulario ----
-const vocabFalta = (meta.vocabulario || []).filter((w) => !vocabFormas.has(w));
+// Dois modos: lista explicita (item a item) ou meta numerica (por contagem).
 const vocabDefinido = (meta.vocabulario || []).length > 0;
+const vocabAlvoNum = (meta.metas_numericas && meta.metas_numericas.vocabulario) || 0;
+const vocabAtual = palavras.size;
+const vocabFalta = vocabDefinido ? (meta.vocabulario || []).filter((w) => !vocabFormas.has(w)) : [];
+const vocabContagem = !vocabDefinido && vocabAlvoNum > 0;
+const vocabOk = vocabDefinido ? vocabFalta.length === 0 : (vocabContagem && vocabAtual >= vocabAlvoNum);
+const faltamVocab = vocabDefinido ? vocabFalta.length : Math.max(0, vocabAlvoNum - vocabAtual);
 
 // ---- Relatorio ----
 const quiet = process.argv.includes('--quiet');
@@ -75,6 +82,7 @@ console.log(`Gramatica : ${gramOk}/${gramTotal} (${pct(gramOk, gramTotal)}%)`);
 if (kanjiDefinido) console.log(`Kanji     : ${meta.kanji.length - kanjiFalta.length}/${meta.kanji.length} (${pct(meta.kanji.length - kanjiFalta.length, meta.kanji.length)}%)`);
 else console.log('Kanji     : lista-alvo ainda nao definida (secao vazia)');
 if (vocabDefinido) console.log(`Vocabulario: ${meta.vocabulario.length - vocabFalta.length}/${meta.vocabulario.length} (${pct(meta.vocabulario.length - vocabFalta.length, meta.vocabulario.length)}%)`);
+else if (vocabContagem) console.log(`Vocabulario: ${vocabAtual}/${vocabAlvoNum} palavras (${pct(vocabAtual, vocabAlvoNum)}%)`);
 else console.log('Vocabulario: lista-alvo ainda nao definida (secao vazia)');
 
 if (!quiet) {
@@ -86,12 +94,12 @@ if (!quiet) {
   if (vocabFalta.length) console.log(`\n-- Vocabulario faltando (${vocabFalta.length}) --\n  ${vocabFalta.slice(0, 50).join(' ')}${vocabFalta.length > 50 ? ' ...' : ''}`);
 }
 
-const faltaTotal = gramFalta.length + kanjiFalta.length + vocabFalta.length;
-if (faltaTotal === 0 && kanjiDefinido && vocabDefinido) {
+const completo = gramFalta.length === 0 && kanjiFalta.length === 0 && kanjiDefinido && vocabOk;
+if (completo) {
   console.log('\nOK: N5 cobre 100% da lista-alvo.');
   process.exit(0);
 } else {
-  console.log(`\nINCOMPLETO: faltam ${gramFalta.length} gramatica, ${kanjiFalta.length} kanji, ${vocabFalta.length} vocab` +
-    `${kanjiDefinido ? '' : ' (+ lista de kanji pendente)'}${vocabDefinido ? '' : ' (+ lista de vocab pendente)'}.`);
+  console.log(`\nINCOMPLETO: faltam ${gramFalta.length} gramatica, ${kanjiFalta.length} kanji, ${faltamVocab} vocab` +
+    `${kanjiDefinido ? '' : ' (+ lista de kanji pendente)'}${vocabDefinido || vocabContagem ? '' : ' (+ meta de vocab pendente)'}.`);
   process.exit(1);
 }
