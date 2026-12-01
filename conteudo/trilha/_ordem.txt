@@ -27,6 +27,12 @@ n5-26-quando-vamos
 n5-27-querer-conseguir
 n5-28-alguem-algo
 n5-29-explicar-supor
+n5-30-ser-era
+n5-31-onde-com
+n5-32-contar-aprox
+n5-33-adjetivos-mais
+n5-34-limites-grau
+n5-35-ligar-frases
 n4-01-nai
 n4-02-ta
 n4-03-jisho

@@ -1,0 +1,35 @@
+id: n5-31-onde-com
+titulo: Onde e com o quê
+tema: posição・や・に (alvo e hora)
+cenario: arrozal
+prefixo: p31
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você descreve o seu quarto e combina encontros com os amigos.
+gramatica: Onde, com quem, quando | Palavras de posição + の: つくえの上（うえ）(em cima da mesa), いすの下（した）(embaixo da cadeira), はこの中（なか）(dentro da caixa), 前（まえ）/ 後（うし）ろ / となり. Para listar exemplos sem esgotar, use や: ペンやノート (canetas, cadernos etc.). に marca o alvo de certos verbos: 友（とも）だちに会（あ）います (encontro um amigo). に também marca a hora exata: 七時（しちじ）に起（お）きます (acordo às sete).
+
+## No quarto
+つくえ|つくえ|mesa / escrivaninha|🗄️
+いす|いす|cadeira|🪑
+はこ|はこ|caixa|📦
+へや|へや|quarto|🚪
+まど|まど|janela
+
+## Posições
+うえ|うえ|em cima|⬆️
+した|した|embaixo|⬇️
+なか|なか|dentro|🔵
+となり|となり|ao lado|↔️
+
+## Combinar
+ともだち|ともだち|amigo|👫
+やくそく|やくそく|compromisso|🤝
+えき|えき|estação|🚉
+あう|あう|encontrar|🙌
+
+## frases
+つくえの{0}に ほんが あります。|うえ|Tem um livro em cima da mesa.|した,なか,となり
+ねこは いすの{0}に います。|した|O gato está embaixo da cadeira.|うえ,なか,となり
+ペン{0}ノートを かいました。|や|Comprei canetas, cadernos etc.|と,も,を
+あした ともだち{0}あいます。|に|Amanhã encontro um amigo.|を,で,へ
+しちじ{0}おきます。|に|Acordo às sete.|で,を,へ

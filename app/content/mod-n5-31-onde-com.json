@@ -1,0 +1,292 @@
+{
+  "id": "n5-31-onde-com",
+  "licoes": [
+    {
+      "id": "n5-31-onde-com-1",
+      "titulo": "No quarto",
+      "vocab": [
+        "p31-tsukue",
+        "p31-isu",
+        "p31-hako",
+        "p31-heya",
+        "p31-mado"
+      ],
+      "frases": [
+        "p31-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-31-onde-com-2",
+      "titulo": "Posições",
+      "vocab": [
+        "p31-ue",
+        "p31-shita",
+        "p31-naka",
+        "p31-tonari"
+      ],
+      "frases": [
+        "p31-frase-1",
+        "p31-frase-2",
+        "p31-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-31-onde-com-3",
+      "titulo": "Combinar",
+      "vocab": [
+        "p31-tomodachi",
+        "p31-yakusoku",
+        "p31-eki",
+        "p31-au"
+      ],
+      "frases": [
+        "p31-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p31-tsukue",
+      "kana": "つくえ",
+      "romaji": "tsukue",
+      "pt": "mesa / escrivaninha",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🗄️"
+    },
+    {
+      "id": "p31-isu",
+      "kana": "いす",
+      "romaji": "isu",
+      "pt": "cadeira",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "p31-hako",
+      "kana": "はこ",
+      "romaji": "hako",
+      "pt": "caixa",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "p31-heya",
+      "kana": "へや",
+      "romaji": "heya",
+      "pt": "quarto",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p31-mado",
+      "kana": "まど",
+      "romaji": "mado",
+      "pt": "janela",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ]
+    },
+    {
+      "id": "p31-ue",
+      "kana": "うえ",
+      "romaji": "ue",
+      "pt": "em cima",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "id": "p31-shita",
+      "kana": "した",
+      "romaji": "shita",
+      "pt": "embaixo",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "⬇️"
+    },
+    {
+      "id": "p31-naka",
+      "kana": "なか",
+      "romaji": "naka",
+      "pt": "dentro",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "p31-tonari",
+      "kana": "となり",
+      "romaji": "tonari",
+      "pt": "ao lado",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p31-tomodachi",
+      "kana": "ともだち",
+      "romaji": "tomodachi",
+      "pt": "amigo",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "👫"
+    },
+    {
+      "id": "p31-yakusoku",
+      "kana": "やくそく",
+      "romaji": "yakusoku",
+      "pt": "compromisso",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p31-eki",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "estação",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🚉"
+    },
+    {
+      "id": "p31-au",
+      "kana": "あう",
+      "romaji": "au",
+      "pt": "encontrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-31-onde-com"
+      ],
+      "emoji": "🙌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p31-frase-1",
+      "template": "つくえの{0}に ほんが あります。",
+      "furigana": "つくえの{0}に ほんが あります。",
+      "resposta": "うえ",
+      "opcoes": [
+        "なか",
+        "した",
+        "うえ",
+        "となり"
+      ],
+      "leituras": {},
+      "pt": "Tem um livro em cima da mesa.",
+      "nivel": "N5",
+      "usa": [
+        "p31-ue"
+      ]
+    },
+    {
+      "id": "p31-frase-2",
+      "template": "ねこは いすの{0}に います。",
+      "furigana": "ねこは いすの{0}に います。",
+      "resposta": "した",
+      "opcoes": [
+        "なか",
+        "した",
+        "うえ",
+        "となり"
+      ],
+      "leituras": {},
+      "pt": "O gato está embaixo da cadeira.",
+      "nivel": "N5",
+      "usa": [
+        "p31-shita"
+      ]
+    },
+    {
+      "id": "p31-frase-3",
+      "template": "ペン{0}ノートを かいました。",
+      "furigana": "ペン{0}ノートを かいました。",
+      "resposta": "や",
+      "opcoes": [
+        "も",
+        "を",
+        "や",
+        "と"
+      ],
+      "leituras": {},
+      "pt": "Comprei canetas, cadernos etc.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p31-frase-4",
+      "template": "あした ともだち{0}あいます。",
+      "furigana": "あした ともだち{0}あいます。",
+      "resposta": "に",
+      "opcoes": [
+        "に",
+        "へ",
+        "で",
+        "を"
+      ],
+      "leituras": {},
+      "pt": "Amanhã encontro um amigo.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p31-frase-5",
+      "template": "しちじ{0}おきます。",
+      "furigana": "しちじ{0}おきます。",
+      "resposta": "に",
+      "opcoes": [
+        "で",
+        "に",
+        "へ",
+        "を"
+      ],
+      "leituras": {},
+      "pt": "Acordo às sete.",
+      "nivel": "N5",
+      "usa": []
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você descreve o seu quarto e combina encontros com os amigos.",
+  "gramatica": {
+    "titulo": "Onde, com quem, quando",
+    "explicacao_pt": "Palavras de posição + の: つくえの上（うえ）(em cima da mesa), いすの下（した）(embaixo da cadeira), はこの中（なか）(dentro da caixa), 前（まえ）/ 後（うし）ろ / となり. Para listar exemplos sem esgotar, use や: ペンやノート (canetas, cadernos etc.). に marca o alvo de certos verbos: 友（とも）だちに会（あ）います (encontro um amigo). に também marca a hora exata: 七時（しちじ）に起（お）きます (acordo às sete).",
+    "exemplos": [
+      "p31-frase-1",
+      "p31-frase-2",
+      "p31-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

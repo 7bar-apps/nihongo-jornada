@@ -1,0 +1,284 @@
+{
+  "id": "n5-35-ligar-frases",
+  "licoes": [
+    {
+      "id": "n5-35-ligar-frases-1",
+      "titulo": "Ligando ações",
+      "vocab": [
+        "p35-okite",
+        "p35-aratte",
+        "p35-tabete",
+        "p35-itte"
+      ],
+      "frases": [
+        "p35-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-35-ligar-frases-2",
+      "titulo": "Já ou ainda não",
+      "vocab": [
+        "p35-mou",
+        "p35-mada",
+        "p35-sorekara",
+        "p35-soshite"
+      ],
+      "frases": [
+        "p35-frase-2",
+        "p35-frase-3",
+        "p35-frase-4",
+        "p35-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-35-ligar-frases-3",
+      "titulo": "Mas",
+      "vocab": [
+        "p35-demo",
+        "p35-shikashi",
+        "p35-ame",
+        "p35-ongaku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p35-okite",
+      "kana": "おきて",
+      "romaji": "okite",
+      "pt": "acordar e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "p35-aratte",
+      "kana": "あらって",
+      "romaji": "aratte",
+      "pt": "lavar e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🧼"
+    },
+    {
+      "id": "p35-tabete",
+      "kana": "たべて",
+      "romaji": "tabete",
+      "pt": "comer e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p35-itte",
+      "kana": "いって",
+      "romaji": "itte",
+      "pt": "ir e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p35-mou",
+      "kana": "もう",
+      "romaji": "mou",
+      "pt": "já",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p35-mada",
+      "kana": "まだ",
+      "romaji": "mada",
+      "pt": "ainda (não)",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "p35-sorekara",
+      "kana": "それから",
+      "romaji": "sorekara",
+      "pt": "depois / e então",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "p35-soshite",
+      "kana": "そして",
+      "romaji": "soshite",
+      "pt": "e / além disso",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "p35-demo",
+      "kana": "でも",
+      "romaji": "demo",
+      "pt": "mas",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p35-shikashi",
+      "kana": "しかし",
+      "romaji": "shikashi",
+      "pt": "porém",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p35-ame",
+      "kana": "あめ",
+      "romaji": "ame",
+      "pt": "chuva",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🌧️"
+    },
+    {
+      "id": "p35-ongaku",
+      "kana": "おんがく",
+      "romaji": "ongaku",
+      "pt": "música",
+      "nivel": "N5",
+      "tags": [
+        "n5-35-ligar-frases"
+      ],
+      "emoji": "🎵"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p35-frase-1",
+      "template": "あさ おきて、かおを{0}、たべます。",
+      "furigana": "あさ おきて、かおを{0}、たべます。",
+      "resposta": "あらって",
+      "opcoes": [
+        "あらって",
+        "あらった",
+        "あらう",
+        "あらいます"
+      ],
+      "leituras": {},
+      "pt": "Acordo, lavo o rosto e como.",
+      "nivel": "N5",
+      "usa": [
+        "p35-aratte"
+      ]
+    },
+    {
+      "id": "p35-frase-2",
+      "template": "そとは あめ{0}ふります。",
+      "furigana": "そとは あめ{0}ふります。",
+      "resposta": "が",
+      "opcoes": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "leituras": {},
+      "pt": "Lá fora chove.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p35-frase-3",
+      "template": "ばんごはんは{0}たべました。",
+      "furigana": "ばんごはんは{0}たべました。",
+      "resposta": "もう",
+      "opcoes": [
+        "まだ",
+        "もう",
+        "そして",
+        "でも"
+      ],
+      "leituras": {},
+      "pt": "Já jantei.",
+      "nivel": "N5",
+      "usa": [
+        "p35-mou"
+      ]
+    },
+    {
+      "id": "p35-frase-4",
+      "template": "しゅくだいは{0}おわっていません。",
+      "furigana": "しゅくだいは{0}おわっていません。",
+      "resposta": "まだ",
+      "opcoes": [
+        "まだ",
+        "でも",
+        "そして",
+        "もう"
+      ],
+      "leituras": {},
+      "pt": "Ainda não terminei a lição de casa.",
+      "nivel": "N5",
+      "usa": [
+        "p35-mada"
+      ]
+    },
+    {
+      "id": "p35-frase-5",
+      "template": "コーヒーを のみました。{0}、でかけました。",
+      "furigana": "コーヒーを のみました。{0}、でかけました。",
+      "resposta": "それから",
+      "opcoes": [
+        "まだ",
+        "しかし",
+        "でも",
+        "それから"
+      ],
+      "leituras": {},
+      "pt": "Tomei café. Depois saí.",
+      "nivel": "N5",
+      "usa": [
+        "p35-sorekara"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você conta a sequência do seu dia, do começo ao fim.",
+  "gramatica": {
+    "titulo": "Ligar e conectar frases",
+    "explicacao_pt": "A forma て liga ações em sequência: 朝（あさ）起（お）きて、顔（かお）を洗（あら）って、食（た）べます (acordo, lavo o rosto e como). が marca o sujeito, sobretudo em algo novo ou com certos verbos: 雨（あめ）が降（ふ）ります (chove); 音楽（おんがく）が好（す）きです. もう + passado = \"já\"; まだ + negativo = \"ainda não\": もう食（た）べました (já comi); まだ食（た）べていません (ainda não comi). Para conectar frases: そして (e então), それから (depois), でも / しかし (mas).",
+    "exemplos": [
+      "p35-frase-1",
+      "p35-frase-2",
+      "p35-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

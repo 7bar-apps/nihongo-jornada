@@ -1,0 +1,298 @@
+{
+  "id": "n5-32-contar-aprox",
+  "licoes": [
+    {
+      "id": "n5-32-contar-aprox-1",
+      "titulo": "Contadores",
+      "vocab": [
+        "p32-mai",
+        "p32-hon",
+        "p32-ko",
+        "p32-nin",
+        "p32-sai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-32-contar-aprox-2",
+      "titulo": "Quanto / quando",
+      "vocab": [
+        "p32-goro",
+        "p32-gurai",
+        "p32-zutsu",
+        "p32-ikutsu"
+      ],
+      "frases": [
+        "p32-frase-2",
+        "p32-frase-3",
+        "p32-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-32-contar-aprox-3",
+      "titulo": "Pedindo",
+      "vocab": [
+        "p32-kudasai",
+        "p32-mizu",
+        "p32-kippu",
+        "p32-ringo"
+      ],
+      "frases": [
+        "p32-frase-1",
+        "p32-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p32-mai",
+      "kana": "まい",
+      "romaji": "mai",
+      "pt": "conta folhas / planos",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "p32-hon",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "conta objetos longos",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🥢"
+    },
+    {
+      "id": "p32-ko",
+      "kana": "こ",
+      "romaji": "ko",
+      "pt": "conta objetos pequenos",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "p32-nin",
+      "kana": "にん",
+      "romaji": "nin",
+      "pt": "conta pessoas",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "p32-sai",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "conta anos de idade",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "id": "p32-goro",
+      "kana": "ごろ",
+      "romaji": "goro",
+      "pt": "por volta de (hora)",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🕒"
+    },
+    {
+      "id": "p32-gurai",
+      "kana": "ぐらい",
+      "romaji": "gurai",
+      "pt": "aproximadamente",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "p32-zutsu",
+      "kana": "ずつ",
+      "romaji": "zutsu",
+      "pt": "cada / de cada vez",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p32-ikutsu",
+      "kana": "いくつ",
+      "romaji": "ikutsu",
+      "pt": "quantos?",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "p32-kudasai",
+      "kana": "ください",
+      "romaji": "kudasai",
+      "pt": "por favor (me dê)",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "p32-mizu",
+      "kana": "みず",
+      "romaji": "mizu",
+      "pt": "água",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "p32-kippu",
+      "kana": "きっぷ",
+      "romaji": "kippu",
+      "pt": "bilhete",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🎫"
+    },
+    {
+      "id": "p32-ringo",
+      "kana": "りんご",
+      "romaji": "ringo",
+      "pt": "maçã",
+      "nivel": "N5",
+      "tags": [
+        "n5-32-contar-aprox"
+      ],
+      "emoji": "🍎"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p32-frase-1",
+      "template": "りんごを さんこ{0}。",
+      "furigana": "りんごを さんこ{0}。",
+      "resposta": "ください",
+      "opcoes": [
+        "でした",
+        "ですか",
+        "ください",
+        "ましょう"
+      ],
+      "leituras": {},
+      "pt": "Três maçãs, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p32-kudasai"
+      ]
+    },
+    {
+      "id": "p32-frase-2",
+      "template": "さんじ{0}あいましょう。",
+      "furigana": "さんじ{0}あいましょう。",
+      "resposta": "ごろ",
+      "opcoes": [
+        "まい",
+        "にん",
+        "ずつ",
+        "ごろ"
+      ],
+      "leituras": {},
+      "pt": "Vamos nos encontrar por volta das 3h.",
+      "nivel": "N5",
+      "usa": [
+        "p32-goro"
+      ]
+    },
+    {
+      "id": "p32-frase-3",
+      "template": "この ほんは せんえん{0}です。",
+      "furigana": "この ほんは せんえん{0}です。",
+      "resposta": "ぐらい",
+      "opcoes": [
+        "ぐらい",
+        "ごろ",
+        "まい",
+        "ずつ"
+      ],
+      "leituras": {},
+      "pt": "Este livro custa uns 1000 ienes.",
+      "nivel": "N5",
+      "usa": [
+        "p32-gurai"
+      ]
+    },
+    {
+      "id": "p32-frase-4",
+      "template": "あめを ひとつ{0}たべます。",
+      "furigana": "あめを ひとつ{0}たべます。",
+      "resposta": "ずつ",
+      "opcoes": [
+        "ずつ",
+        "ごろ",
+        "こ",
+        "ぐらい"
+      ],
+      "leituras": {},
+      "pt": "Como um doce de cada vez.",
+      "nivel": "N5",
+      "usa": [
+        "p32-zutsu"
+      ]
+    },
+    {
+      "id": "p32-frase-5",
+      "template": "きっぷを にまい{0}。",
+      "furigana": "きっぷを にまい{0}。",
+      "resposta": "ください",
+      "opcoes": [
+        "ください",
+        "でした",
+        "ごろ",
+        "ましょう"
+      ],
+      "leituras": {},
+      "pt": "Dois bilhetes, por favor.",
+      "nivel": "N5",
+      "usa": [
+        "p32-kudasai"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na feira, você compra quantidades e pede preços.",
+  "gramatica": {
+    "titulo": "Contar e aproximar",
+    "explicacao_pt": "O japonês usa contadores após o número: 一枚（いちまい）(1 folha/plano), 二本（にほん）(2 objetos longos), 三個（さんこ）(3 objetos), 四人（よにん）(4 pessoas), 五歳（ごさい）(5 anos). Para \"por volta de\" um horário, use ごろ: 三時（さんじ）ごろ (por volta das 3h); para \"aproximadamente\" uma quantia, use ぐらい: 千円（せんえん）ぐらい (cerca de 1000 ienes). ずつ = \"cada\": 一（ひと）つずつ (um de cada). Para pedir algo, substantivo を ください: お水（みず）をください (água, por favor).",
+    "exemplos": [
+      "p32-frase-1",
+      "p32-frase-2",
+      "p32-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
