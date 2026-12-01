@@ -20,6 +20,9 @@ n5-19-teiru
 n5-20-tai
 n5-21-kara-made
 n5-22-ne-yo
+n5-23-permissao
+n5-24-antes-depois
+n5-25-comparar
 n4-01-nai
 n4-02-ta
 n4-03-jisho

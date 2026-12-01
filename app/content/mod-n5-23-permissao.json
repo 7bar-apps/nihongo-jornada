@@ -1,0 +1,320 @@
+{
+  "id": "n5-23-permissao",
+  "licoes": [
+    {
+      "id": "n5-23-permissao-1",
+      "titulo": "No templo",
+      "vocab": [
+        "p23-otera",
+        "p23-kamisama",
+        "p23-nomimono",
+        "p23-kutsu",
+        "p23-shashin"
+      ],
+      "frases": [
+        "p23-frase-1",
+        "p23-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-23-permissao-2",
+      "titulo": "O que se faz",
+      "vocab": [
+        "p23-hairimasu",
+        "p23-suwarimasu",
+        "p23-torimasu",
+        "p23-sawarimasu",
+        "p23-araimasu"
+      ],
+      "frases": [
+        "p23-frase-2",
+        "p23-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-23-permissao-3",
+      "titulo": "Pedidos",
+      "vocab": [
+        "p23-nugimasu",
+        "p23-keshimasu",
+        "p23-shizukani",
+        "p23-dame"
+      ],
+      "frases": [
+        "p23-frase-3",
+        "p23-frase-6"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p23-otera",
+      "kana": "おてら",
+      "romaji": "otera",
+      "pt": "templo budista",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🏯"
+    },
+    {
+      "id": "p23-kamisama",
+      "kana": "かみさま",
+      "romaji": "kamisama",
+      "pt": "deus / espírito",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "⛩️"
+    },
+    {
+      "id": "p23-nomimono",
+      "kana": "のみもの",
+      "romaji": "nomimono",
+      "pt": "bebida",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "p23-kutsu",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "pt": "sapato",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "id": "p23-shashin",
+      "kanji": "写真",
+      "kana": "しゃしん",
+      "romaji": "shashin",
+      "pt": "foto",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "📷"
+    },
+    {
+      "id": "p23-hairimasu",
+      "kanji": "入ります",
+      "kana": "はいります",
+      "romaji": "hairimasu",
+      "pt": "entrar",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p23-suwarimasu",
+      "kana": "すわります",
+      "romaji": "suwarimasu",
+      "pt": "sentar",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🪑"
+    },
+    {
+      "id": "p23-torimasu",
+      "kana": "とります",
+      "romaji": "torimasu",
+      "pt": "tirar (foto)",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "📸"
+    },
+    {
+      "id": "p23-sawarimasu",
+      "kana": "さわります",
+      "romaji": "sawarimasu",
+      "pt": "tocar",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "✋"
+    },
+    {
+      "id": "p23-araimasu",
+      "kana": "あらいます",
+      "romaji": "araimasu",
+      "pt": "lavar",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🧼"
+    },
+    {
+      "id": "p23-nugimasu",
+      "kana": "ぬぎます",
+      "romaji": "nugimasu",
+      "pt": "tirar (calçado)",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🧦"
+    },
+    {
+      "id": "p23-keshimasu",
+      "kana": "けします",
+      "romaji": "keshimasu",
+      "pt": "desligar / apagar",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🔌"
+    },
+    {
+      "id": "p23-shizukani",
+      "kana": "しずかに",
+      "romaji": "shizukani",
+      "pt": "em silêncio",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "p23-dame",
+      "kana": "だめ",
+      "romaji": "dame",
+      "pt": "não pode / proibido",
+      "nivel": "N5",
+      "tags": [
+        "n5-23-permissao"
+      ],
+      "emoji": "🚫"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p23-frase-1",
+      "template": "おてらに{0}もいいです。",
+      "furigana": "おてらに{0}もいいです。",
+      "resposta": "はいって",
+      "opcoes": [
+        "はいらない",
+        "はいって",
+        "はいっては",
+        "はいりたく"
+      ],
+      "leituras": {},
+      "pt": "Pode entrar no templo.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p23-frase-2",
+      "template": "ここで しゃしんを{0}はいけません。",
+      "furigana": "ここで しゃしんを{0}はいけません。",
+      "resposta": "とって",
+      "opcoes": [
+        "とりたい",
+        "とって",
+        "とっても",
+        "とった"
+      ],
+      "leituras": {},
+      "pt": "Não pode tirar fotos aqui.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p23-frase-3",
+      "template": "くつを{0}ください。",
+      "furigana": "くつを{0}ください。",
+      "resposta": "ぬいで",
+      "opcoes": [
+        "ぬいで",
+        "ぬがない",
+        "ぬいでも",
+        "ぬぎたい"
+      ],
+      "leituras": {},
+      "pt": "Tire os sapatos, por favor.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p23-frase-4",
+      "template": "かみさまに{0}はいけません。",
+      "furigana": "かみさまに{0}はいけません。",
+      "resposta": "さわって",
+      "opcoes": [
+        "さわっても",
+        "さわりたい",
+        "さわらない",
+        "さわって"
+      ],
+      "leituras": {},
+      "pt": "Não pode tocar na imagem do deus.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p23-frase-5",
+      "template": "ここに{0}もいいですか。",
+      "furigana": "ここに{0}もいいですか。",
+      "resposta": "すわって",
+      "opcoes": [
+        "すわりたく",
+        "すわらない",
+        "すわっては",
+        "すわって"
+      ],
+      "leituras": {},
+      "pt": "Posso sentar aqui?",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p23-frase-6",
+      "template": "でんわを{0}ください。",
+      "furigana": "でんわを{0}ください。",
+      "resposta": "けさないで",
+      "opcoes": [
+        "けしても",
+        "けして",
+        "けさないで",
+        "けした"
+      ],
+      "leituras": {},
+      "pt": "Não desligue o telefone, por favor.",
+      "nivel": "N5",
+      "usa": []
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você visita um templo e precisa aprender as regras do lugar.",
+  "gramatica": {
+    "titulo": "Permissão e proibição",
+    "explicacao_pt": "Para dar permissão, use a forma て + もいいです: 入（はい）ってもいいです (pode entrar). Para proibir, use て + はいけません: 写真（しゃしん）を撮（と）ってはいけません (não pode tirar fotos). Para pedir que NÃO se faça algo, use 〜ないでください: 電話（でんわ）を消（け）さないでください (não desligue o telefone, por favor).",
+    "exemplos": [
+      "p23-frase-1",
+      "p23-frase-2",
+      "p23-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
