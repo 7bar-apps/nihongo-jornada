@@ -1,0 +1,216 @@
+{
+  "id": "n4-47-estudo-escola",
+  "licoes": [
+    {
+      "id": "n4-47-estudo-escola-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w47-kougi",
+        "w47-kyouju",
+        "w47-gakuhi",
+        "w47-shougakukin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-47-estudo-escola-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w47-seiseki",
+        "w47-goukaku",
+        "w47-shikenkan",
+        "w47-yoshuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-47-estudo-escola-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w47-fukushuu",
+        "w47-sakubun",
+        "w47-kiso",
+        "w47-chishiki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-47-estudo-escola-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w47-senmon",
+        "w47-sotsugyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w47-kougi",
+      "kana": "こうぎ",
+      "romaji": "kougi",
+      "pt": "aula / palestra",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "w47-kyouju",
+      "kana": "きょうじゅ",
+      "romaji": "kyouju",
+      "pt": "professor universitário",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "w47-gakuhi",
+      "kana": "がくひ",
+      "romaji": "gakuhi",
+      "pt": "mensalidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "w47-shougakukin",
+      "kana": "しょうがくきん",
+      "romaji": "shougakukin",
+      "pt": "bolsa de estudo",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "w47-seiseki",
+      "kana": "せいせき",
+      "romaji": "seiseki",
+      "pt": "nota / desempenho",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "📊"
+    },
+    {
+      "id": "w47-goukaku",
+      "kana": "ごうかく",
+      "romaji": "goukaku",
+      "pt": "aprovação",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "id": "w47-shikenkan",
+      "kana": "しけんかん",
+      "romaji": "shikenkan",
+      "pt": "examinador",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🧐"
+    },
+    {
+      "id": "w47-yoshuu",
+      "kana": "よしゅう",
+      "romaji": "yoshuu",
+      "pt": "estudo prévio",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "w47-fukushuu",
+      "kana": "ふくしゅう",
+      "romaji": "fukushuu",
+      "pt": "revisão",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "w47-sakubun",
+      "kana": "さくぶん",
+      "romaji": "sakubun",
+      "pt": "redação",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "id": "w47-kiso",
+      "kana": "きそ",
+      "romaji": "kiso",
+      "pt": "base / fundamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🧱"
+    },
+    {
+      "id": "w47-chishiki",
+      "kana": "ちしき",
+      "romaji": "chishiki",
+      "pt": "conhecimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": "w47-senmon",
+      "kana": "せんもん",
+      "romaji": "senmon",
+      "pt": "especialidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "w47-sotsugyou",
+      "kana": "そつぎょう",
+      "romaji": "sotsugyou",
+      "pt": "formatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-47-estudo-escola"
+      ],
+      "emoji": "🎓"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de estudo e escola.",
+  "gramatica": {
+    "titulo": "No estudo",
+    "explicacao_pt": "を marca o que se estuda: さくぶんを かきます (escrevo a redação). が marca o resultado: せいせきが よかったです (a nota foi boa). に marca a meta: ごうかくに むかって がんばります.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

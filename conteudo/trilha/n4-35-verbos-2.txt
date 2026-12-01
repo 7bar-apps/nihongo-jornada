@@ -1,0 +1,32 @@
+id: n4-35-verbos-2
+titulo: Verbos do dia a dia 2
+tema: vocabulário N4 — verbos do dia a dia 2
+cenario: vila
+prefixo: w35
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de verbos do dia a dia 2.
+gramatica: Verbos novos | Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.
+
+## Parte 1
+しらせる|しらせる|avisar|📢
+すすむ|すすむ|avançar|➡️
+そだてる|そだてる|criar / cultivar|🌱
+たずねる|たずねる|perguntar / visitar|❓
+
+## Parte 2
+たてる|たてる|construir / erguer|🏗️
+たりる|たりる|ser suficiente|👌
+つたえる|つたえる|transmitir / avisar|📩
+つつむ|つつむ|embrulhar|🎁
+
+## Parte 3
+つづける|つづける|continuar|🔁
+とどける|とどける|entregar|📦
+なおす|なおす|consertar|🛠️
+なおる|なおる|ficar curado / consertado|💊
+
+## Parte 4
+なげる|なげる|arremessar|🥎
+にげる|にげる|fugir|🏃
+ぬすむ|ぬすむ|roubar|🦹

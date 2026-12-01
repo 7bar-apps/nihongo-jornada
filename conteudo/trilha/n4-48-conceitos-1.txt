@@ -1,0 +1,30 @@
+id: n4-48-conceitos-1
+titulo: Ideias e conceitos 1
+tema: vocabulário N4 — ideias e conceitos 1
+cenario: cidade
+prefixo: w48
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de ideias e conceitos 1.
+gramatica: Ideias | Palavras abstratas aparecem com の e が: りゆうが あります (há um motivo), じかんの きかん (o período de tempo). について marca o assunto: けいかくについて はなします.
+
+## Parte 1
+きかん|きかん|período|📆
+きげん|きげん|prazo|⏳
+しめきり|しめきり|data-limite|🚩
+じこく|じこく|horário exato|🕰️
+
+## Parte 2
+しゅるい|しゅるい|tipo / espécie|🗂️
+ほうほう|ほうほう|método|🧭
+もくてき|もくてき|objetivo|🎯
+かず|かず|quantidade|🔢
+
+## Parte 3
+はんぶん|はんぶん|metade|➗
+ぶぶん|ぶぶん|parte|🧩
+ぜんぶ|ぜんぶ|tudo|💠
+いがい|いがい|exceto / além de|➕
+
+## Parte 4
+ほか|ほか|outro|🔀

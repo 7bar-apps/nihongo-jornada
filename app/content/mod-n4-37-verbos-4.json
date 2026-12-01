@@ -1,0 +1,228 @@
+{
+  "id": "n4-37-verbos-4",
+  "licoes": [
+    {
+      "id": "n4-37-verbos-4-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w37-shikaru",
+        "w37-homeru",
+        "w37-kamau",
+        "w37-kikoeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-37-verbos-4-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w37-mieru",
+        "w37-kawaku",
+        "w37-musu",
+        "w37-tsukamaeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-37-verbos-4-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w37-taoreru",
+        "w37-otosu",
+        "w37-hikkosu",
+        "w37-atsumaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-37-verbos-4-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w37-utsuru",
+        "w37-otozureru",
+        "w37-kakusu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w37-shikaru",
+      "kana": "しかる",
+      "romaji": "shikaru",
+      "pt": "repreender",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "w37-homeru",
+      "kana": "ほめる",
+      "romaji": "homeru",
+      "pt": "elogiar",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "👏"
+    },
+    {
+      "id": "w37-kamau",
+      "kana": "かまう",
+      "romaji": "kamau",
+      "pt": "importar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "w37-kikoeru",
+      "kana": "きこえる",
+      "romaji": "kikoeru",
+      "pt": "ser ouvido",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "👂"
+    },
+    {
+      "id": "w37-mieru",
+      "kana": "みえる",
+      "romaji": "mieru",
+      "pt": "ser visto",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "👁️"
+    },
+    {
+      "id": "w37-kawaku",
+      "kana": "かわく",
+      "romaji": "kawaku",
+      "pt": "secar",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🌵"
+    },
+    {
+      "id": "w37-musu",
+      "kana": "むす",
+      "romaji": "musu",
+      "pt": "cozinhar no vapor",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "w37-tsukamaeru",
+      "kana": "つかまえる",
+      "romaji": "tsukamaeru",
+      "pt": "capturar",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🧤"
+    },
+    {
+      "id": "w37-taoreru",
+      "kana": "たおれる",
+      "romaji": "taoreru",
+      "pt": "cair / desabar",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🤕"
+    },
+    {
+      "id": "w37-otosu",
+      "kana": "おとす",
+      "romaji": "otosu",
+      "pt": "deixar cair",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "⬇️"
+    },
+    {
+      "id": "w37-hikkosu",
+      "kana": "ひっこす",
+      "romaji": "hikkosu",
+      "pt": "mudar de casa",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🚚"
+    },
+    {
+      "id": "w37-atsumaru",
+      "kana": "あつまる",
+      "romaji": "atsumaru",
+      "pt": "reunir-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "w37-utsuru",
+      "kana": "うつる",
+      "romaji": "utsuru",
+      "pt": "mudar-se / refletir",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "w37-otozureru",
+      "kana": "おとずれる",
+      "romaji": "otozureru",
+      "pt": "visitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "w37-kakusu",
+      "kana": "かくす",
+      "romaji": "kakusu",
+      "pt": "esconder",
+      "nivel": "N4",
+      "tags": [
+        "n4-37-verbos-4"
+      ],
+      "emoji": "🙈"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 4.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

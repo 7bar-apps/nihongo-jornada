@@ -1,0 +1,172 @@
+{
+  "id": "n4-51-corpo-partes",
+  "licoes": [
+    {
+      "id": "n4-51-corpo-partes-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w51-kaminoke",
+        "w51-hige",
+        "w51-hitai",
+        "w51-hoo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-51-corpo-partes-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w51-kuchibiru",
+        "w51-kata",
+        "w51-hiji",
+        "w51-hiza"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-51-corpo-partes-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w51-tsume",
+        "w51-iki",
+        "w51-namida"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w51-kaminoke",
+      "kana": "かみのけ",
+      "romaji": "kaminoke",
+      "pt": "cabelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "w51-hige",
+      "kana": "ひげ",
+      "romaji": "hige",
+      "pt": "barba",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "🧔"
+    },
+    {
+      "id": "w51-hitai",
+      "kana": "ひたい",
+      "romaji": "hitai",
+      "pt": "testa",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "😤"
+    },
+    {
+      "id": "w51-hoo",
+      "kana": "ほお",
+      "romaji": "hoo",
+      "pt": "bochecha",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "w51-kuchibiru",
+      "kana": "くちびる",
+      "romaji": "kuchibiru",
+      "pt": "lábio",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "👄"
+    },
+    {
+      "id": "w51-kata",
+      "kana": "かた",
+      "romaji": "kata",
+      "pt": "ombro",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "id": "w51-hiji",
+      "kana": "ひじ",
+      "romaji": "hiji",
+      "pt": "cotovelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "w51-hiza",
+      "kana": "ひざ",
+      "romaji": "hiza",
+      "pt": "joelho",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "🦵"
+    },
+    {
+      "id": "w51-tsume",
+      "kana": "つめ",
+      "romaji": "tsume",
+      "pt": "unha",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "💅"
+    },
+    {
+      "id": "w51-iki",
+      "kana": "いき",
+      "romaji": "iki",
+      "pt": "respiração",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "💨"
+    },
+    {
+      "id": "w51-namida",
+      "kana": "なみだ",
+      "romaji": "namida",
+      "pt": "lágrima",
+      "nivel": "N4",
+      "tags": [
+        "n4-51-corpo-partes"
+      ],
+      "emoji": "😢"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de partes do corpo.",
+  "gramatica": {
+    "titulo": "O corpo",
+    "explicacao_pt": "が marca a parte que dói ou se move: かたが いたいです (o ombro dói). を marca o que se cuida: はを みがきます (escovo os dentes).",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

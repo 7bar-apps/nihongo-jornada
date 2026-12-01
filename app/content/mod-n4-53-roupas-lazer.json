@@ -1,0 +1,184 @@
+{
+  "id": "n4-53-roupas-lazer",
+  "licoes": [
+    {
+      "id": "n4-53-roupas-lazer-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w53-youfuku",
+        "w53-moyou",
+        "w53-midoriiro",
+        "w53-kiiro"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-53-roupas-lazer-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w53-haiiro",
+        "w53-ongakukai",
+        "w53-tenrankai",
+        "w53-ryokousaki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-53-roupas-lazer-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w53-nobori",
+        "w53-ehon",
+        "w53-shousetsu",
+        "w53-ouen"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w53-youfuku",
+      "kana": "ようふく",
+      "romaji": "youfuku",
+      "pt": "roupa ocidental",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "👗"
+    },
+    {
+      "id": "w53-moyou",
+      "kana": "もよう",
+      "romaji": "moyou",
+      "pt": "estampa",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "w53-midoriiro",
+      "kana": "みどりいろ",
+      "romaji": "midoriiro",
+      "pt": "verde",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🟢"
+    },
+    {
+      "id": "w53-kiiro",
+      "kana": "きいろ",
+      "romaji": "kiiro",
+      "pt": "amarelo",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🟡"
+    },
+    {
+      "id": "w53-haiiro",
+      "kana": "はいいろ",
+      "romaji": "haiiro",
+      "pt": "cinza",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "⬜"
+    },
+    {
+      "id": "w53-ongakukai",
+      "kana": "おんがくかい",
+      "romaji": "ongakukai",
+      "pt": "concerto",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🎵"
+    },
+    {
+      "id": "w53-tenrankai",
+      "kana": "てんらんかい",
+      "romaji": "tenrankai",
+      "pt": "exposição",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "w53-ryokousaki",
+      "kana": "りょこうさき",
+      "romaji": "ryokousaki",
+      "pt": "destino de viagem",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "w53-nobori",
+      "kana": "のぼり",
+      "romaji": "nobori",
+      "pt": "escalada",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "🧗"
+    },
+    {
+      "id": "w53-ehon",
+      "kana": "えほん",
+      "romaji": "ehon",
+      "pt": "livro ilustrado",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "w53-shousetsu",
+      "kana": "しょうせつ",
+      "romaji": "shousetsu",
+      "pt": "romance (livro)",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "📕"
+    },
+    {
+      "id": "w53-ouen",
+      "kana": "おうえん",
+      "romaji": "ouen",
+      "pt": "torcida / apoio",
+      "nivel": "N4",
+      "tags": [
+        "n4-53-roupas-lazer"
+      ],
+      "emoji": "📣"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de roupas e lazer.",
+  "gramatica": {
+    "titulo": "Roupas e lazer",
+    "explicacao_pt": "を marca o que se veste/faz: きものを きます (visto o quimono), しゃしんを とります (tiro foto). が marca o gosto: まんがが すきです.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

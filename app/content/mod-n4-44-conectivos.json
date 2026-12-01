@@ -1,0 +1,148 @@
+{
+  "id": "n4-44-conectivos",
+  "licoes": [
+    {
+      "id": "n4-44-conectivos-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w44-keredomo",
+        "w44-soreni",
+        "w44-tokorode",
+        "w44-sorede"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-44-conectivos-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w44-suruto",
+        "w44-tadashi",
+        "w44-matawa",
+        "w44-tsumari"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-44-conectivos-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w44-sonoue"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w44-keredomo",
+      "kana": "けれども",
+      "romaji": "keredomo",
+      "pt": "porém",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "w44-soreni",
+      "kana": "それに",
+      "romaji": "soreni",
+      "pt": "além disso",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "w44-tokorode",
+      "kana": "ところで",
+      "romaji": "tokorode",
+      "pt": "a propósito",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "💬"
+    },
+    {
+      "id": "w44-sorede",
+      "kana": "それで",
+      "romaji": "sorede",
+      "pt": "por isso",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "w44-suruto",
+      "kana": "すると",
+      "romaji": "suruto",
+      "pt": "então (na hora)",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "⏩"
+    },
+    {
+      "id": "w44-tadashi",
+      "kana": "ただし",
+      "romaji": "tadashi",
+      "pt": "contudo",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "w44-matawa",
+      "kana": "または",
+      "romaji": "matawa",
+      "pt": "ou",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "w44-tsumari",
+      "kana": "つまり",
+      "romaji": "tsumari",
+      "pt": "ou seja",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "🟰"
+    },
+    {
+      "id": "w44-sonoue",
+      "kana": "そのうえ",
+      "romaji": "sonoue",
+      "pt": "ademais",
+      "nivel": "N4",
+      "tags": [
+        "n4-44-conectivos"
+      ],
+      "emoji": "⬆️"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de conectivos de frase.",
+  "gramatica": {
+    "titulo": "Conectivos",
+    "explicacao_pt": "Ligam frases: それに (além disso), でも / けれども (porém), だから (por isso), または (ou). Começam a segunda frase: あめです。でも いきます (está chovendo; mas vou).",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

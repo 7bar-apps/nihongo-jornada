@@ -1,0 +1,184 @@
+{
+  "id": "n4-50-mundo-trabalho",
+  "licoes": [
+    {
+      "id": "n4-50-mundo-trabalho-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w50-sagyou",
+        "w50-rirekisho",
+        "w50-kyuujin",
+        "w50-tenshoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-50-mundo-trabalho-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w50-taishoku",
+        "w50-shikaku",
+        "w50-seihin",
+        "w50-hinshitsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-50-mundo-trabalho-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w50-nougyou",
+        "w50-gyogyou",
+        "w50-kougyou",
+        "w50-shougyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w50-sagyou",
+      "kana": "さぎょう",
+      "romaji": "sagyou",
+      "pt": "trabalho operacional",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🦺"
+    },
+    {
+      "id": "w50-rirekisho",
+      "kana": "りれきしょ",
+      "romaji": "rirekisho",
+      "pt": "currículo",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "📃"
+    },
+    {
+      "id": "w50-kyuujin",
+      "kana": "きゅうじん",
+      "romaji": "kyuujin",
+      "pt": "vaga de emprego",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "w50-tenshoku",
+      "kana": "てんしょく",
+      "romaji": "tenshoku",
+      "pt": "troca de emprego",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "id": "w50-taishoku",
+      "kana": "たいしょく",
+      "romaji": "taishoku",
+      "pt": "aposentar-se / demitir-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "👋"
+    },
+    {
+      "id": "w50-shikaku",
+      "kana": "しかく",
+      "romaji": "shikaku",
+      "pt": "qualificação",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "id": "w50-seihin",
+      "kana": "せいひん",
+      "romaji": "seihin",
+      "pt": "produto",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "w50-hinshitsu",
+      "kana": "ひんしつ",
+      "romaji": "hinshitsu",
+      "pt": "qualidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "w50-nougyou",
+      "kana": "のうぎょう",
+      "romaji": "nougyou",
+      "pt": "agricultura",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🌾"
+    },
+    {
+      "id": "w50-gyogyou",
+      "kana": "ぎょぎょう",
+      "romaji": "gyogyou",
+      "pt": "pesca (indústria)",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🎣"
+    },
+    {
+      "id": "w50-kougyou",
+      "kana": "こうぎょう",
+      "romaji": "kougyou",
+      "pt": "indústria",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🏭"
+    },
+    {
+      "id": "w50-shougyou",
+      "kana": "しょうぎょう",
+      "romaji": "shougyou",
+      "pt": "comércio",
+      "nivel": "N4",
+      "tags": [
+        "n4-50-mundo-trabalho"
+      ],
+      "emoji": "🏪"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de mundo do trabalho.",
+  "gramatica": {
+    "titulo": "No trabalho",
+    "explicacao_pt": "を marca a tarefa: かいぎを します (faço a reunião). に marca o lugar/pessoa: しゅっちょうに いきます (vou em viagem de trabalho). の liga função: ぶかの やくわり.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

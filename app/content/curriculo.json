@@ -819,6 +819,206 @@
       "requer": "n4-32-sem-fazer"
     },
     {
+      "id": "n4-34-verbos-1",
+      "titulo": "Verbos do dia a dia 1",
+      "tema": "vocabulário N4 — verbos do dia a dia 1",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-34-verbos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 1.",
+      "requer": "n4-33-desejo-caso"
+    },
+    {
+      "id": "n4-35-verbos-2",
+      "titulo": "Verbos do dia a dia 2",
+      "tema": "vocabulário N4 — verbos do dia a dia 2",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-35-verbos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 2.",
+      "requer": "n4-34-verbos-1"
+    },
+    {
+      "id": "n4-36-verbos-3",
+      "titulo": "Verbos do dia a dia 3",
+      "tema": "vocabulário N4 — verbos do dia a dia 3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n4-36-verbos-3.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 3.",
+      "requer": "n4-35-verbos-2"
+    },
+    {
+      "id": "n4-37-verbos-4",
+      "titulo": "Verbos do dia a dia 4",
+      "tema": "vocabulário N4 — verbos do dia a dia 4",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n4-37-verbos-4.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 4.",
+      "requer": "n4-36-verbos-3"
+    },
+    {
+      "id": "n4-38-verbos-5",
+      "titulo": "Verbos do dia a dia 5",
+      "tema": "vocabulário N4 — verbos do dia a dia 5",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n4-38-verbos-5.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 5.",
+      "requer": "n4-37-verbos-4"
+    },
+    {
+      "id": "n4-39-verbos-6",
+      "titulo": "Verbos do dia a dia 6",
+      "tema": "vocabulário N4 — verbos do dia a dia 6",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-39-verbos-6.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 6.",
+      "requer": "n4-38-verbos-5"
+    },
+    {
+      "id": "n4-40-verbos-7",
+      "titulo": "Verbos do dia a dia 7",
+      "tema": "vocabulário N4 — verbos do dia a dia 7",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-40-verbos-7.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 7.",
+      "requer": "n4-39-verbos-6"
+    },
+    {
+      "id": "n4-41-adjetivos-1",
+      "titulo": "Adjetivos úteis 1",
+      "tema": "vocabulário N4 — adjetivos úteis 1",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-41-adjetivos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 1.",
+      "requer": "n4-40-verbos-7"
+    },
+    {
+      "id": "n4-42-adjetivos-2",
+      "titulo": "Adjetivos úteis 2",
+      "tema": "vocabulário N4 — adjetivos úteis 2",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-42-adjetivos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 2.",
+      "requer": "n4-41-adjetivos-1"
+    },
+    {
+      "id": "n4-43-adverbios",
+      "titulo": "Advérbios",
+      "tema": "vocabulário N4 — advérbios",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-43-adverbios.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de advérbios.",
+      "requer": "n4-42-adjetivos-2"
+    },
+    {
+      "id": "n4-44-conectivos",
+      "titulo": "Conectivos de frase",
+      "tema": "vocabulário N4 — conectivos de frase",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-44-conectivos.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de conectivos de frase.",
+      "requer": "n4-43-adverbios"
+    },
+    {
+      "id": "n4-45-casa-vida",
+      "titulo": "Casa e utensílios",
+      "tema": "vocabulário N4 — casa e utensílios",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-45-casa-vida.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de casa e utensílios.",
+      "requer": "n4-44-conectivos"
+    },
+    {
+      "id": "n4-46-lugares-cidade",
+      "titulo": "Lugares da cidade",
+      "tema": "vocabulário N4 — lugares da cidade",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-46-lugares-cidade.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de lugares da cidade.",
+      "requer": "n4-45-casa-vida"
+    },
+    {
+      "id": "n4-47-estudo-escola",
+      "titulo": "Estudo e escola",
+      "tema": "vocabulário N4 — estudo e escola",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-47-estudo-escola.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de estudo e escola.",
+      "requer": "n4-46-lugares-cidade"
+    },
+    {
+      "id": "n4-48-conceitos-1",
+      "titulo": "Ideias e conceitos 1",
+      "tema": "vocabulário N4 — ideias e conceitos 1",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-48-conceitos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 1.",
+      "requer": "n4-47-estudo-escola"
+    },
+    {
+      "id": "n4-49-conceitos-2",
+      "titulo": "Ideias e conceitos 2",
+      "tema": "vocabulário N4 — ideias e conceitos 2",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-49-conceitos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 2.",
+      "requer": "n4-48-conceitos-1"
+    },
+    {
+      "id": "n4-50-mundo-trabalho",
+      "titulo": "Mundo do trabalho",
+      "tema": "vocabulário N4 — mundo do trabalho",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-50-mundo-trabalho.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de mundo do trabalho.",
+      "requer": "n4-49-conceitos-2"
+    },
+    {
+      "id": "n4-51-corpo-partes",
+      "titulo": "Partes do corpo",
+      "tema": "vocabulário N4 — partes do corpo",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n4-51-corpo-partes.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de partes do corpo.",
+      "requer": "n4-50-mundo-trabalho"
+    },
+    {
+      "id": "n4-52-natureza-comida",
+      "titulo": "Natureza e comida",
+      "tema": "vocabulário N4 — natureza e comida",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n4-52-natureza-comida.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de natureza e comida.",
+      "requer": "n4-51-corpo-partes"
+    },
+    {
+      "id": "n4-53-roupas-lazer",
+      "titulo": "Roupas e lazer",
+      "tema": "vocabulário N4 — roupas e lazer",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n4-53-roupas-lazer.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de roupas e lazer.",
+      "requer": "n4-52-natureza-comida"
+    },
+    {
       "id": "n3-01-noticias",
       "titulo": "Notícias",
       "tema": "notícias e opiniões",
@@ -826,7 +1026,7 @@
       "cenario": "cidade",
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
-      "requer": "n4-33-desejo-caso"
+      "requer": "n4-53-roupas-lazer"
     },
     {
       "id": "n3-02-hazu",

@@ -1,0 +1,204 @@
+{
+  "id": "n4-49-conceitos-2",
+  "licoes": [
+    {
+      "id": "n4-49-conceitos-2-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w49-jiyuu",
+        "w49-kankei",
+        "w49-chigai",
+        "w49-yosou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-49-conceitos-2-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w49-setsumeisho",
+        "w49-riyuusho",
+        "w49-kyori",
+        "w49-sokudo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-49-conceitos-2-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w49-ondo",
+        "w49-bunka",
+        "w49-nenrei",
+        "w49-sedai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-49-conceitos-2-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w49-shusshin"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w49-jiyuu",
+      "kana": "じゆう",
+      "romaji": "jiyuu",
+      "pt": "liberdade",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🕊️"
+    },
+    {
+      "id": "w49-kankei",
+      "kana": "かんけい",
+      "romaji": "kankei",
+      "pt": "relação",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "w49-chigai",
+      "kana": "ちがい",
+      "romaji": "chigai",
+      "pt": "diferença",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "w49-yosou",
+      "kana": "よそう",
+      "romaji": "yosou",
+      "pt": "previsão",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🔮"
+    },
+    {
+      "id": "w49-setsumeisho",
+      "kana": "せつめいしょ",
+      "romaji": "setsumeisho",
+      "pt": "manual",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "📘"
+    },
+    {
+      "id": "w49-riyuusho",
+      "kana": "りゆうしょ",
+      "romaji": "riyuusho",
+      "pt": "justificativa",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "w49-kyori",
+      "kana": "きょり",
+      "romaji": "kyori",
+      "pt": "distância",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "w49-sokudo",
+      "kana": "そくど",
+      "romaji": "sokudo",
+      "pt": "velocidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🚀"
+    },
+    {
+      "id": "w49-ondo",
+      "kana": "おんど",
+      "romaji": "ondo",
+      "pt": "temperatura",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🌡️"
+    },
+    {
+      "id": "w49-bunka",
+      "kana": "ぶんか",
+      "romaji": "bunka",
+      "pt": "cultura",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🎎"
+    },
+    {
+      "id": "w49-nenrei",
+      "kana": "ねんれい",
+      "romaji": "nenrei",
+      "pt": "idade",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "id": "w49-sedai",
+      "kana": "せだい",
+      "romaji": "sedai",
+      "pt": "geração",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "👴"
+    },
+    {
+      "id": "w49-shusshin",
+      "kana": "しゅっしん",
+      "romaji": "shusshin",
+      "pt": "terra natal",
+      "nivel": "N4",
+      "tags": [
+        "n4-49-conceitos-2"
+      ],
+      "emoji": "🗾"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 2.",
+  "gramatica": {
+    "titulo": "Ideias",
+    "explicacao_pt": "Palavras abstratas aparecem com の e が: りゆうが あります (há um motivo), じかんの きかん (o período de tempo). について marca o assunto: けいかくについて はなします.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

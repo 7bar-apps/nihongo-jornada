@@ -1,0 +1,160 @@
+{
+  "id": "n4-46-lugares-cidade",
+  "licoes": [
+    {
+      "id": "n4-46-lugares-cidade-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w46-biyoushitsu",
+        "w46-shoubousho",
+        "w46-shiyakusho",
+        "w46-yuuenchi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-46-lugares-cidade-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w46-kyoukai",
+        "w46-danchi",
+        "w46-suizokukan",
+        "w46-toshoshitsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-46-lugares-cidade-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w46-hiroba",
+        "w46-oudanhodou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w46-biyoushitsu",
+      "kana": "びようしつ",
+      "romaji": "biyoushitsu",
+      "pt": "salão de beleza",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "w46-shoubousho",
+      "kana": "しょうぼうしょ",
+      "romaji": "shoubousho",
+      "pt": "corpo de bombeiros",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🚒"
+    },
+    {
+      "id": "w46-shiyakusho",
+      "kana": "しやくしょ",
+      "romaji": "shiyakusho",
+      "pt": "prefeitura",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🏛️"
+    },
+    {
+      "id": "w46-yuuenchi",
+      "kana": "ゆうえんち",
+      "romaji": "yuuenchi",
+      "pt": "parque de diversões",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🎡"
+    },
+    {
+      "id": "w46-kyoukai",
+      "kana": "きょうかい",
+      "romaji": "kyoukai",
+      "pt": "igreja",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "⛪"
+    },
+    {
+      "id": "w46-danchi",
+      "kana": "だんち",
+      "romaji": "danchi",
+      "pt": "conjunto habitacional",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🏘️"
+    },
+    {
+      "id": "w46-suizokukan",
+      "kana": "すいぞくかん",
+      "romaji": "suizokukan",
+      "pt": "aquário",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🐠"
+    },
+    {
+      "id": "w46-toshoshitsu",
+      "kana": "としょしつ",
+      "romaji": "toshoshitsu",
+      "pt": "sala de leitura",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "w46-hiroba",
+      "kana": "ひろば",
+      "romaji": "hiroba",
+      "pt": "praça",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "⛲"
+    },
+    {
+      "id": "w46-oudanhodou",
+      "kana": "おうだんほどう",
+      "romaji": "oudanhodou",
+      "pt": "faixa de pedestres",
+      "nivel": "N4",
+      "tags": [
+        "n4-46-lugares-cidade"
+      ],
+      "emoji": "🚸"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de lugares da cidade.",
+  "gramatica": {
+    "titulo": "Na cidade",
+    "explicacao_pt": "に marca o destino: ゆうびんきょくに いきます (vou ao correio). で marca onde se faz algo: こうばんで ききます (pergunto no posto policial).",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

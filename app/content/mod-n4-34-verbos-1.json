@@ -1,0 +1,228 @@
+{
+  "id": "n4-34-verbos-1",
+  "licoes": [
+    {
+      "id": "n4-34-verbos-1-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w34-annaisuru",
+        "w34-uketsukeru",
+        "w34-erabu",
+        "w34-okureru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-34-verbos-1-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w34-okoru",
+        "w34-odoroku",
+        "w34-kazaru",
+        "w34-katazukeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-34-verbos-1-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w34-kayou",
+        "w34-kigaeru",
+        "w34-kuraberu",
+        "w34-kowasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-34-verbos-1-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w34-kowareru",
+        "w34-sagasu",
+        "w34-sasou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w34-annaisuru",
+      "kana": "あんないする",
+      "romaji": "annaisuru",
+      "pt": "guiar / mostrar o caminho",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "id": "w34-uketsukeru",
+      "kana": "うけつける",
+      "romaji": "uketsukeru",
+      "pt": "atender / receber (pedido)",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "📨"
+    },
+    {
+      "id": "w34-erabu",
+      "kana": "えらぶ",
+      "romaji": "erabu",
+      "pt": "escolher",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "w34-okureru",
+      "kana": "おくれる",
+      "romaji": "okureru",
+      "pt": "atrasar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "w34-okoru",
+      "kana": "おこる",
+      "romaji": "okoru",
+      "pt": "ficar bravo",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "😠"
+    },
+    {
+      "id": "w34-odoroku",
+      "kana": "おどろく",
+      "romaji": "odoroku",
+      "pt": "assustar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "😲"
+    },
+    {
+      "id": "w34-kazaru",
+      "kana": "かざる",
+      "romaji": "kazaru",
+      "pt": "decorar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "w34-katazukeru",
+      "kana": "かたづける",
+      "romaji": "katazukeru",
+      "pt": "arrumar / organizar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🧹"
+    },
+    {
+      "id": "w34-kayou",
+      "kana": "かよう",
+      "romaji": "kayou",
+      "pt": "frequentar / ir e voltar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "w34-kigaeru",
+      "kana": "きがえる",
+      "romaji": "kigaeru",
+      "pt": "trocar de roupa",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "w34-kuraberu",
+      "kana": "くらべる",
+      "romaji": "kuraberu",
+      "pt": "comparar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "w34-kowasu",
+      "kana": "こわす",
+      "romaji": "kowasu",
+      "pt": "quebrar (algo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🔨"
+    },
+    {
+      "id": "w34-kowareru",
+      "kana": "こわれる",
+      "romaji": "kowareru",
+      "pt": "quebrar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "💔"
+    },
+    {
+      "id": "w34-sagasu",
+      "kana": "さがす",
+      "romaji": "sagasu",
+      "pt": "procurar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "w34-sasou",
+      "kana": "さそう",
+      "romaji": "sasou",
+      "pt": "convidar",
+      "nivel": "N4",
+      "tags": [
+        "n4-34-verbos-1"
+      ],
+      "emoji": "🙋"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 1.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
