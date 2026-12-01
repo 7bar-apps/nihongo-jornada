@@ -1,5 +1,11 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v44';
+const CACHE = 'nihongo-v45';
+// IMPORTANTE: o CORE lista só o "shell" do app (código + JSON base). Os
+// módulos de conteúdo (content/mod-*.json) NÃO entram aqui de propósito:
+// eles são cacheados sob demanda pelo handler de fetch (network-first) na
+// primeira visita. Assim, adicionar/renomear módulo nunca quebra a
+// instalação do SW. addAll() é atômico: um único 404 faz a instalação
+// inteira falhar e o usuário fica preso na versão antiga em cache.
 const CORE = [
   './',
   './index.html',
@@ -34,18 +40,6 @@ const CORE = [
   './content/curriculo.json',
   './content/kana.json',
   './content/strokes.json',
-  './content/mod-hiragana.json',
-  './content/mod-katakana.json',
-  './content/mod-apresentacoes.json',
-  './content/mod-profissoes.json',
-  './content/mod-pessoas.json',
-  './content/mod-familia.json',
-  './content/mod-coisas.json',
-  './content/mod-numeros.json',
-  './content/mod-rotina.json',
-  './content/mod-lugares.json',
-  './content/mod-descrevendo.json',
-  './content/mod-kanji-n5.json',
 ];
 
 self.addEventListener('install', (e) => {
