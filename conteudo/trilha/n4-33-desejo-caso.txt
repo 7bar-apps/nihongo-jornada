@@ -1,0 +1,33 @@
+id: n4-33-desejo-caso
+titulo: Desejos e casos
+tema: 〜ばよかった・といい・場合・のに
+cenario: cidade
+prefixo: q33
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você reflete sobre arrependimentos, desejos e o que fazer em cada caso.
+gramatica: Desejos e casos | 〜ばよかった = quem me dera ter feito (arrependimento): もっと勉強（べんきょう）すればよかった. 〜といい / 〜たらいい = tomara que / seria bom se: 晴（は）れるといい. 〜場合（ばあい）は = no caso de: 地震（じしん）の場合（ばあい）は外（そと）に出（で）る. 〜のに = para o fim de (com substantivo): この道具（どうぐ）は料理（りょうり）に使（つか）うのに便利（べんり）だ.
+
+## Arrependimentos
+こうかい|こうかい|arrependimento|😔
+はんせい|はんせい|reflexão (autocrítica)|🤔
+チャンス|チャンス|chance|🍀
+むだ|むだ|desperdício|🗑️
+
+## Desejos
+ねがい|ねがい|desejo|🌠
+こううん|こううん|boa sorte|🎰
+しあわせ|しあわせ|felicidade|😊
+まんぞく|まんぞく|satisfação|😌
+
+## Casos e usos
+ばあい|ばあい|caso / situação|📂
+ひじょう|ひじょう|emergência|🚨
+どうぐ|どうぐ|ferramenta|🔧
+ようと|ようと|finalidade / uso|🎯
+
+## frases
+もっと べんきょうすれ{0}。|ばよかった|Quem me dera ter estudado mais.|たらいい,ばあいは,のに
+あした はれる{0}。|といい|Tomara que faça sol amanhã.|ばよかった,ばあい,のに
+じしんの{0}は、そとに でます。|ばあい|No caso de terremoto, saia para fora.|ばよかった,といい,のに
+この どうぐは りょうりに つかう{0}べんりです。|のに|Esta ferramenta é útil para cozinhar.|ばよかった,といい,ばあい

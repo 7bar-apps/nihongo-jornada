@@ -239,6 +239,256 @@
       "requer": "n5-21-kara-made"
     },
     {
+      "id": "n5-23-permissao",
+      "titulo": "Pode e não pode",
+      "tema": "〜てもいい e 〜てはいけません",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-23-permissao.json",
+      "cena": "Você visita um templo e precisa aprender as regras do lugar.",
+      "requer": "n5-22-ne-yo"
+    },
+    {
+      "id": "n5-24-antes-depois",
+      "titulo": "Antes e depois",
+      "tema": "〜てから・まえに・あとで",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-24-antes-depois.json",
+      "cena": "Você organiza a rotina do dia na fazenda: o que vem antes e o que vem depois.",
+      "requer": "n5-23-permissao"
+    },
+    {
+      "id": "n5-25-comparar",
+      "titulo": "Comparar e preferir",
+      "tema": "〜より・〜のほうが・いちばん",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-25-comparar.json",
+      "cena": "Na feira da vila, você compara tamanhos, preços e gostos.",
+      "requer": "n5-24-antes-depois"
+    },
+    {
+      "id": "n5-26-quando-vamos",
+      "titulo": "Vamos juntos?",
+      "tema": "〜ましょう・ませんか・〜に行きます",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-26-quando-vamos.json",
+      "cena": "Você quer combinar um passeio com os amigos da vila.",
+      "requer": "n5-25-comparar"
+    },
+    {
+      "id": "n5-27-querer-conseguir",
+      "titulo": "Querer e conseguir",
+      "tema": "〜がほしい・ことができる・わかります",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-27-querer-conseguir.json",
+      "cena": "Na escola da vila, você fala do que quer e do que já consegue fazer.",
+      "requer": "n5-26-quando-vamos"
+    },
+    {
+      "id": "n5-28-alguem-algo",
+      "titulo": "Alguém, algo, ninguém",
+      "tema": "疑問詞・〜か・〜も〜ない",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-28-alguem-algo.json",
+      "cena": "Você perde uma coisa na estação e precisa perguntar a todo mundo.",
+      "requer": "n5-27-querer-conseguir"
+    },
+    {
+      "id": "n5-29-explicar-supor",
+      "titulo": "Explicar e supor",
+      "tema": "〜んです・でしょう・から・が",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-29-explicar-supor.json",
+      "cena": "Você não está se sentindo bem e precisa explicar o que houve.",
+      "requer": "n5-28-alguem-algo"
+    },
+    {
+      "id": "n5-30-ser-era",
+      "titulo": "É, não é, era",
+      "tema": "じゃありません・でした・この",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-30-ser-era.json",
+      "cena": "Numa loja de usados, você aponta coisas e diz o que são (e o que não são).",
+      "requer": "n5-29-explicar-supor"
+    },
+    {
+      "id": "n5-31-onde-com",
+      "titulo": "Onde e com o quê",
+      "tema": "posição・や・に (alvo e hora)",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-31-onde-com.json",
+      "cena": "Você descreve o seu quarto e combina encontros com os amigos.",
+      "requer": "n5-30-ser-era"
+    },
+    {
+      "id": "n5-32-contar-aprox",
+      "titulo": "Contar e aproximar",
+      "tema": "contadores・ごろ/ぐらい・ずつ・をください",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-32-contar-aprox.json",
+      "cena": "Na feira, você compra quantidades e pede preços.",
+      "requer": "n5-31-onde-com"
+    },
+    {
+      "id": "n5-33-adjetivos-mais",
+      "titulo": "Adjetivos — era, e, virar",
+      "tema": "〜かった・〜くて/で・〜く/に・〜なる",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-33-adjetivos-mais.json",
+      "cena": "Você descreve como as coisas eram e como elas ficaram com o tempo.",
+      "requer": "n5-32-contar-aprox"
+    },
+    {
+      "id": "n5-34-limites-grau",
+      "titulo": "Só, apenas e quanto",
+      "tema": "だけ・しか〜ない・frequência・grau",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-34-limites-grau.json",
+      "cena": "Você fala de quanto tem, come e faz as coisas no dia a dia.",
+      "requer": "n5-33-adjetivos-mais"
+    },
+    {
+      "id": "n5-35-ligar-frases",
+      "titulo": "Ligar e conectar",
+      "tema": "forma て・が (sujeito)・もう/まだ・conjunções",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-35-ligar-frases.json",
+      "cena": "Você conta a sequência do seu dia, do começo ao fim.",
+      "requer": "n5-34-limites-grau"
+    },
+    {
+      "id": "n5-36-corpo-saude",
+      "titulo": "Corpo e saúde",
+      "tema": "vocabulário — corpo, sintomas",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-36-corpo-saude.json",
+      "cena": "Você não está se sentindo bem e vai à clínica da vila.",
+      "requer": "n5-35-ligar-frases"
+    },
+    {
+      "id": "n5-37-comida-mais",
+      "titulo": "Na cozinha",
+      "tema": "vocabulário — comida, temperos",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-37-comida-mais.json",
+      "cena": "Você ajuda a preparar o jantar e aprende os ingredientes.",
+      "requer": "n5-36-corpo-saude"
+    },
+    {
+      "id": "n5-38-casa-objetos",
+      "titulo": "Em casa",
+      "tema": "vocabulário — casa, objetos",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-38-casa-objetos.json",
+      "cena": "Você arruma a nova casa e aprende o nome de cada coisa.",
+      "requer": "n5-37-comida-mais"
+    },
+    {
+      "id": "n5-39-cidade",
+      "titulo": "Pela cidade",
+      "tema": "vocabulário — lugares, direções",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-39-cidade.json",
+      "cena": "Você explora a cidade e aprende a pedir e seguir direções.",
+      "requer": "n5-38-casa-objetos"
+    },
+    {
+      "id": "n5-40-natureza",
+      "titulo": "Natureza e clima",
+      "tema": "vocabulário — natureza, estações",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-40-natureza.json",
+      "cena": "Você viaja pelo campo e observa a paisagem em cada estação.",
+      "requer": "n5-39-cidade"
+    },
+    {
+      "id": "n5-41-verbos-dia",
+      "titulo": "Ações do dia",
+      "tema": "vocabulário — verbos comuns",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-41-verbos-dia.json",
+      "cena": "Um dia cheio: você abre, fecha, empresta e devolve muitas coisas.",
+      "requer": "n5-40-natureza"
+    },
+    {
+      "id": "n5-42-roupas-cores",
+      "titulo": "Roupas e cores",
+      "tema": "vocabulário — roupas, cores",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-42-roupas-cores.json",
+      "cena": "Você monta o guarda-roupa e aprende a descrever as cores.",
+      "requer": "n5-41-verbos-dia"
+    },
+    {
+      "id": "n5-43-escola-trabalho",
+      "titulo": "Escola e trabalho",
+      "tema": "vocabulário — estudo, trabalho",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-43-escola-trabalho.json",
+      "cena": "Entre a escola e o primeiro emprego, você aprende as palavras do dia.",
+      "requer": "n5-42-roupas-cores"
+    },
+    {
+      "id": "n5-44-hobbies-esporte",
+      "titulo": "Lazer e esporte",
+      "tema": "vocabulário — passatempos",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-44-hobbies-esporte.json",
+      "cena": "No fim de semana, você descobre os passatempos da vila.",
+      "requer": "n5-43-escola-trabalho"
+    },
+    {
+      "id": "n5-45-adjetivos-extras",
+      "titulo": "Mais adjetivos",
+      "tema": "vocabulário — adjetivos comuns",
+      "tipo": "tronco",
+      "cenario": "arrozal",
+      "arquivo": "mod-n5-45-adjetivos-extras.json",
+      "cena": "Você descreve tudo à sua volta com mais detalhes.",
+      "requer": "n5-44-hobbies-esporte"
+    },
+    {
+      "id": "n5-46-familia-pessoas",
+      "titulo": "Família e pessoas",
+      "tema": "vocabulário — família, tratamento",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-46-familia-pessoas.json",
+      "cena": "Você conhece a família de um amigo e aprende a chamar cada pessoa.",
+      "requer": "n5-45-adjetivos-extras"
+    },
+    {
+      "id": "n5-47-transporte-viagem",
+      "titulo": "Transporte e viagem",
+      "tema": "vocabulário — transporte, viagem",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n5-47-transporte-viagem.json",
+      "cena": "Você planeja uma viagem de trem pelo Japão.",
+      "requer": "n5-46-familia-pessoas"
+    },
+    {
       "id": "n4-01-nai",
       "titulo": "Não faço",
       "tema": "forma ない",
@@ -246,7 +496,7 @@
       "cenario": "vila",
       "arquivo": "mod-n4-01-nai.json",
       "cena": "De volta à vila, você conta o que NÃO faz mais no dia a dia.",
-      "requer": "n5-22-ne-yo"
+      "requer": "n5-47-transporte-viagem"
     },
     {
       "id": "n4-02-ta",
@@ -439,6 +689,336 @@
       "requer": "n4-19-naru"
     },
     {
+      "id": "n4-21-favores",
+      "titulo": "Favores e a forma て",
+      "tema": "〜てくれる・てしまう・てある・ていく",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-21-favores.json",
+      "cena": "Entre amigos, você troca favores e organiza a casa.",
+      "requer": "n4-20-mada"
+    },
+    {
+      "id": "n4-22-parece",
+      "titulo": "Parece que...",
+      "tema": "〜はず・らしい・みたい・ようだ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-22-parece.json",
+      "cena": "Você junta pistas e tenta adivinhar o que aconteceu na cidade.",
+      "requer": "n4-21-favores"
+    },
+    {
+      "id": "n4-23-proposito",
+      "titulo": "Para que e virar",
+      "tema": "〜ために・ように・ようにする・ようになる",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-23-proposito.json",
+      "cena": "Você define metas de estudo e saúde para o ano.",
+      "requer": "n4-22-parece"
+    },
+    {
+      "id": "n4-24-dever-conselho",
+      "titulo": "Dever e conselho",
+      "tema": "〜なければ・なくてもいい・ほうがいい",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-24-dever-conselho.json",
+      "cena": "Entre regras e conselhos, você aprende o que deve e o que não deve fazer.",
+      "requer": "n4-23-proposito"
+    },
+    {
+      "id": "n4-25-tempo-acoes",
+      "titulo": "Durante e no estado",
+      "tema": "〜あいだに・うちに・まま・ところ",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-25-tempo-acoes.json",
+      "cena": "Você aprende a falar de ações no tempo certo.",
+      "requer": "n4-24-dever-conselho"
+    },
+    {
+      "id": "n4-26-listar-condicao",
+      "titulo": "Listar e condições",
+      "tema": "〜たり・ても・と・ば〜ほど",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-26-listar-condicao.json",
+      "cena": "Você conta o que faz nas folgas e como as coisas funcionam.",
+      "requer": "n4-25-tempo-acoes"
+    },
+    {
+      "id": "n4-27-decidir-planejar",
+      "titulo": "Decidir e planejar",
+      "tema": "〜ことにする・ことになる・予定・させてください",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-27-decidir-planejar.json",
+      "cena": "No trabalho, você toma decisões e organiza a agenda.",
+      "requer": "n4-26-listar-condicao"
+    },
+    {
+      "id": "n4-28-comecar-continuar",
+      "titulo": "Começar, seguir e sentir",
+      "tema": "〜はじめる・つづける・そうにない・がする",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-28-comecar-continuar.json",
+      "cena": "Você percebe cheiros, sons e sensações enquanto faz as coisas.",
+      "requer": "n4-27-decidir-planejar"
+    },
+    {
+      "id": "n4-29-keigo",
+      "titulo": "Linguagem formal",
+      "tema": "keigo — respeitoso, humilde, でございます",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-29-keigo.json",
+      "cena": "No trabalho, você aprende a falar com clientes e superiores.",
+      "requer": "n4-28-comecar-continuar"
+    },
+    {
+      "id": "n4-30-citar-ouvir",
+      "titulo": "Citar e relatar",
+      "tema": "〜という・って・によると・かどうか",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-30-citar-ouvir.json",
+      "cena": "Você repassa notícias e boatos que ouviu pela cidade.",
+      "requer": "n4-29-keigo"
+    },
+    {
+      "id": "n4-31-nominalizar",
+      "titulo": "Virar substantivo",
+      "tema": "〜の/こと・〜さ・〜方・自他動詞",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-31-nominalizar.json",
+      "cena": "Você aprende a falar de ações e qualidades como coisas.",
+      "requer": "n4-30-citar-ouvir"
+    },
+    {
+      "id": "n4-32-sem-fazer",
+      "titulo": "Sem fazer, querer, obrigado",
+      "tema": "〜ずに/ないで・てほしい・たがる・させられる",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-32-sem-fazer.json",
+      "cena": "Um dia atribulado: o que você faz sem querer, quer e é obrigado a fazer.",
+      "requer": "n4-31-nominalizar"
+    },
+    {
+      "id": "n4-33-desejo-caso",
+      "titulo": "Desejos e casos",
+      "tema": "〜ばよかった・といい・場合・のに",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-33-desejo-caso.json",
+      "cena": "Você reflete sobre arrependimentos, desejos e o que fazer em cada caso.",
+      "requer": "n4-32-sem-fazer"
+    },
+    {
+      "id": "n4-34-verbos-1",
+      "titulo": "Verbos do dia a dia 1",
+      "tema": "vocabulário N4 — verbos do dia a dia 1",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-34-verbos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 1.",
+      "requer": "n4-33-desejo-caso"
+    },
+    {
+      "id": "n4-35-verbos-2",
+      "titulo": "Verbos do dia a dia 2",
+      "tema": "vocabulário N4 — verbos do dia a dia 2",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-35-verbos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 2.",
+      "requer": "n4-34-verbos-1"
+    },
+    {
+      "id": "n4-36-verbos-3",
+      "titulo": "Verbos do dia a dia 3",
+      "tema": "vocabulário N4 — verbos do dia a dia 3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n4-36-verbos-3.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 3.",
+      "requer": "n4-35-verbos-2"
+    },
+    {
+      "id": "n4-37-verbos-4",
+      "titulo": "Verbos do dia a dia 4",
+      "tema": "vocabulário N4 — verbos do dia a dia 4",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n4-37-verbos-4.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 4.",
+      "requer": "n4-36-verbos-3"
+    },
+    {
+      "id": "n4-38-verbos-5",
+      "titulo": "Verbos do dia a dia 5",
+      "tema": "vocabulário N4 — verbos do dia a dia 5",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n4-38-verbos-5.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 5.",
+      "requer": "n4-37-verbos-4"
+    },
+    {
+      "id": "n4-39-verbos-6",
+      "titulo": "Verbos do dia a dia 6",
+      "tema": "vocabulário N4 — verbos do dia a dia 6",
+      "tipo": "tronco",
+      "cenario": "mercado",
+      "arquivo": "mod-n4-39-verbos-6.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 6.",
+      "requer": "n4-38-verbos-5"
+    },
+    {
+      "id": "n4-40-verbos-7",
+      "titulo": "Verbos do dia a dia 7",
+      "tema": "vocabulário N4 — verbos do dia a dia 7",
+      "tipo": "tronco",
+      "cenario": "estrada",
+      "arquivo": "mod-n4-40-verbos-7.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 7.",
+      "requer": "n4-39-verbos-6"
+    },
+    {
+      "id": "n4-41-adjetivos-1",
+      "titulo": "Adjetivos úteis 1",
+      "tema": "vocabulário N4 — adjetivos úteis 1",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-41-adjetivos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 1.",
+      "requer": "n4-40-verbos-7"
+    },
+    {
+      "id": "n4-42-adjetivos-2",
+      "titulo": "Adjetivos úteis 2",
+      "tema": "vocabulário N4 — adjetivos úteis 2",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-42-adjetivos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 2.",
+      "requer": "n4-41-adjetivos-1"
+    },
+    {
+      "id": "n4-43-adverbios",
+      "titulo": "Advérbios",
+      "tema": "vocabulário N4 — advérbios",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-43-adverbios.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de advérbios.",
+      "requer": "n4-42-adjetivos-2"
+    },
+    {
+      "id": "n4-44-conectivos",
+      "titulo": "Conectivos de frase",
+      "tema": "vocabulário N4 — conectivos de frase",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-44-conectivos.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de conectivos de frase.",
+      "requer": "n4-43-adverbios"
+    },
+    {
+      "id": "n4-45-casa-vida",
+      "titulo": "Casa e utensílios",
+      "tema": "vocabulário N4 — casa e utensílios",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n4-45-casa-vida.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de casa e utensílios.",
+      "requer": "n4-44-conectivos"
+    },
+    {
+      "id": "n4-46-lugares-cidade",
+      "titulo": "Lugares da cidade",
+      "tema": "vocabulário N4 — lugares da cidade",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-46-lugares-cidade.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de lugares da cidade.",
+      "requer": "n4-45-casa-vida"
+    },
+    {
+      "id": "n4-47-estudo-escola",
+      "titulo": "Estudo e escola",
+      "tema": "vocabulário N4 — estudo e escola",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-47-estudo-escola.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de estudo e escola.",
+      "requer": "n4-46-lugares-cidade"
+    },
+    {
+      "id": "n4-48-conceitos-1",
+      "titulo": "Ideias e conceitos 1",
+      "tema": "vocabulário N4 — ideias e conceitos 1",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-48-conceitos-1.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 1.",
+      "requer": "n4-47-estudo-escola"
+    },
+    {
+      "id": "n4-49-conceitos-2",
+      "titulo": "Ideias e conceitos 2",
+      "tema": "vocabulário N4 — ideias e conceitos 2",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n4-49-conceitos-2.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 2.",
+      "requer": "n4-48-conceitos-1"
+    },
+    {
+      "id": "n4-50-mundo-trabalho",
+      "titulo": "Mundo do trabalho",
+      "tema": "vocabulário N4 — mundo do trabalho",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n4-50-mundo-trabalho.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de mundo do trabalho.",
+      "requer": "n4-49-conceitos-2"
+    },
+    {
+      "id": "n4-51-corpo-partes",
+      "titulo": "Partes do corpo",
+      "tema": "vocabulário N4 — partes do corpo",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n4-51-corpo-partes.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de partes do corpo.",
+      "requer": "n4-50-mundo-trabalho"
+    },
+    {
+      "id": "n4-52-natureza-comida",
+      "titulo": "Natureza e comida",
+      "tema": "vocabulário N4 — natureza e comida",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n4-52-natureza-comida.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de natureza e comida.",
+      "requer": "n4-51-corpo-partes"
+    },
+    {
+      "id": "n4-53-roupas-lazer",
+      "titulo": "Roupas e lazer",
+      "tema": "vocabulário N4 — roupas e lazer",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n4-53-roupas-lazer.json",
+      "cena": "Você amplia seu vocabulário com palavras novas de roupas e lazer.",
+      "requer": "n4-52-natureza-comida"
+    },
+    {
       "id": "n3-01-noticias",
       "titulo": "Notícias",
       "tema": "notícias e opiniões",
@@ -446,7 +1026,7 @@
       "cenario": "cidade",
       "arquivo": "mod-n3-01-noticias.json",
       "cena": "Você acompanha as notícias da cidade e dá a sua opinião.",
-      "requer": "n4-20-mada"
+      "requer": "n4-53-roupas-lazer"
     },
     {
       "id": "n3-02-hazu",

@@ -1,0 +1,228 @@
+{
+  "id": "n4-39-verbos-6",
+  "licoes": [
+    {
+      "id": "n4-39-verbos-6-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w39-niru",
+        "w39-nuru",
+        "w39-nobasu",
+        "w39-harau"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-39-verbos-6-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w39-hiyasu",
+        "w39-fuyasu",
+        "w39-mazeru",
+        "w39-moushikomu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-39-verbos-6-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w39-yakusu",
+        "w39-yobu",
+        "w39-wakeru",
+        "w39-ugokasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-39-verbos-6-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w39-kakeru",
+        "w39-uketoru",
+        "w39-kazoeru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w39-niru",
+      "kana": "にる",
+      "romaji": "niru",
+      "pt": "parecer-se / cozinhar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🍲"
+    },
+    {
+      "id": "w39-nuru",
+      "kana": "ぬる",
+      "romaji": "nuru",
+      "pt": "passar / pintar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🖌️"
+    },
+    {
+      "id": "w39-nobasu",
+      "kana": "のばす",
+      "romaji": "nobasu",
+      "pt": "esticar / adiar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "w39-harau",
+      "kana": "はらう",
+      "romaji": "harau",
+      "pt": "pagar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "w39-hiyasu",
+      "kana": "ひやす",
+      "romaji": "hiyasu",
+      "pt": "resfriar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "w39-fuyasu",
+      "kana": "ふやす",
+      "romaji": "fuyasu",
+      "pt": "aumentar (algo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "w39-mazeru",
+      "kana": "まぜる",
+      "romaji": "mazeru",
+      "pt": "misturar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🥄"
+    },
+    {
+      "id": "w39-moushikomu",
+      "kana": "もうしこむ",
+      "romaji": "moushikomu",
+      "pt": "inscrever-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "w39-yakusu",
+      "kana": "やくす",
+      "romaji": "yakusu",
+      "pt": "traduzir",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🌐"
+    },
+    {
+      "id": "w39-yobu",
+      "kana": "よぶ",
+      "romaji": "yobu",
+      "pt": "chamar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "📣"
+    },
+    {
+      "id": "w39-wakeru",
+      "kana": "わける",
+      "romaji": "wakeru",
+      "pt": "dividir",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "➗"
+    },
+    {
+      "id": "w39-ugokasu",
+      "kana": "うごかす",
+      "romaji": "ugokasu",
+      "pt": "movimentar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🕹️"
+    },
+    {
+      "id": "w39-kakeru",
+      "kana": "かける",
+      "romaji": "kakeru",
+      "pt": "pendurar / sentar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🪝"
+    },
+    {
+      "id": "w39-uketoru",
+      "kana": "うけとる",
+      "romaji": "uketoru",
+      "pt": "receber / aceitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "id": "w39-kazoeru",
+      "kana": "かぞえる",
+      "romaji": "kazoeru",
+      "pt": "contar",
+      "nivel": "N4",
+      "tags": [
+        "n4-39-verbos-6"
+      ],
+      "emoji": "🔢"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 6.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

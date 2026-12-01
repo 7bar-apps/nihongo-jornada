@@ -1,0 +1,33 @@
+id: n4-21-favores
+titulo: Favores e a forma て
+tema: 〜てくれる・てしまう・てある・ていく
+cenario: cidade
+prefixo: q21
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Entre amigos, você troca favores e organiza a casa.
+gramatica: Favores e nuances da forma て | Favores: 〜てくれる (fazem por mim), 〜てあげる (faço por alguém), 〜てもらう (recebo o favor): 友（とも）だちが手伝（てつだ）ってくれた (um amigo me ajudou). 〜てしまう = terminar algo ou fazer sem querer: 全部（ぜんぶ）食（た）べてしまった (acabei comendo tudo). 〜てある = estado deixado pronto: 窓（まど）が開（あ）けてある (a janela está aberta). 〜ていく / 〜てくる = ação que segue adiante / que vem até agora: 覚（おぼ）えていく (ir memorizando).
+
+## Favores
+てつだい|てつだい|ajuda|🤝
+しょうかい|しょうかい|apresentação|👋
+れんらく|れんらく|contato / aviso|📞
+おみまい|おみまい|visita (a doente)|🏥
+
+## Sem querer
+わすれもの|わすれもの|coisa esquecida|🧳
+ちこく|ちこく|atraso|⏰
+しっぱい|しっぱい|erro / falha|❌
+こわします|こわします|quebrar|💥
+
+## Preparar
+じゅんび|じゅんび|preparação|📦
+かざります|かざります|decorar|🎍
+あつめます|あつめます|juntar / coletar|🧺
+つつみます|つつみます|embrulhar|🎁
+
+## frases
+ともだちが しゅくだいを{0}。|てつだってくれた|Um amigo me ajudou com a lição.|てつだってあげた,てつだっておいた,てつだっている
+アイスを ぜんぶ{0}。|たべてしまった|Acabei comendo todo o sorvete.|たべてある,たべていく,たべてくれた
+かべに えが{0}。|かざってある|Há um quadro pendurado na parede.|かざってくる,かざってあげる,かざってしまう
+にほんごを すこしずつ{0}。|おぼえていく|Vou memorizando japonês aos poucos.|おぼえてある,おぼえてくれる,おぼえてしまう

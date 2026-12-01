@@ -1,0 +1,308 @@
+{
+  "id": "n5-30-ser-era",
+  "licoes": [
+    {
+      "id": "n5-30-ser-era-1",
+      "titulo": "Na loja",
+      "vocab": [
+        "p30-kaban",
+        "p30-tokei",
+        "p30-megane",
+        "p30-boushi",
+        "p30-kinou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-30-ser-era-2",
+      "titulo": "O que é",
+      "vocab": [
+        "p30-gakusei",
+        "p30-sensei",
+        "p30-kaishain",
+        "p30-yasumi",
+        "p30-jaarimasen"
+      ],
+      "frases": [
+        "p30-frase-1",
+        "p30-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-30-ser-era-3",
+      "titulo": "Perguntando",
+      "vocab": [
+        "p30-deshita",
+        "p30-kono",
+        "p30-sono",
+        "p30-doudesuka"
+      ],
+      "frases": [
+        "p30-frase-3",
+        "p30-frase-4",
+        "p30-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p30-kaban",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "pt": "bolsa",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "p30-tokei",
+      "kana": "とけい",
+      "romaji": "tokei",
+      "pt": "relógio",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "⌚"
+    },
+    {
+      "id": "p30-megane",
+      "kana": "めがね",
+      "romaji": "megane",
+      "pt": "óculos",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "👓"
+    },
+    {
+      "id": "p30-boushi",
+      "kana": "ぼうし",
+      "romaji": "boushi",
+      "pt": "chapéu",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "🧢"
+    },
+    {
+      "id": "p30-kinou",
+      "kana": "きのう",
+      "romaji": "kinou",
+      "pt": "ontem",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p30-gakusei",
+      "kana": "がくせい",
+      "romaji": "gakusei",
+      "pt": "estudante",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "🎓"
+    },
+    {
+      "id": "p30-sensei",
+      "kana": "せんせい",
+      "romaji": "sensei",
+      "pt": "professor",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "p30-kaishain",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "funcionário",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p30-yasumi",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga / descanso",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "p30-jaarimasen",
+      "kana": "じゃありません",
+      "romaji": "jaarimasen",
+      "pt": "não é",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "❌"
+    },
+    {
+      "id": "p30-deshita",
+      "kana": "でした",
+      "romaji": "deshita",
+      "pt": "era / foi",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "⏮️"
+    },
+    {
+      "id": "p30-kono",
+      "kana": "この",
+      "romaji": "kono",
+      "pt": "este / esta",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p30-sono",
+      "kana": "その",
+      "romaji": "sono",
+      "pt": "esse / essa",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "👈"
+    },
+    {
+      "id": "p30-doudesuka",
+      "kana": "どうですか",
+      "romaji": "doudesuka",
+      "pt": "que tal?",
+      "nivel": "N5",
+      "tags": [
+        "n5-30-ser-era"
+      ],
+      "emoji": "🤔"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p30-frase-1",
+      "template": "わたしは がくせい{0}。",
+      "furigana": "わたしは がくせい{0}。",
+      "resposta": "じゃありません",
+      "opcoes": [
+        "ですか",
+        "じゃありません",
+        "でした",
+        "でしょう"
+      ],
+      "leituras": {},
+      "pt": "Não sou estudante.",
+      "nivel": "N5",
+      "usa": [
+        "p30-jaarimasen"
+      ]
+    },
+    {
+      "id": "p30-frase-2",
+      "template": "きのうは{0}。",
+      "furigana": "きのうは{0}。",
+      "resposta": "やすみでした",
+      "opcoes": [
+        "やすみでした",
+        "やすみます",
+        "やすみじゃ",
+        "やすみましょう"
+      ],
+      "leituras": {},
+      "pt": "Ontem foi folga.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p30-frase-3",
+      "template": "{0}かばんは わたしのです。",
+      "furigana": "{0}かばんは わたしのです。",
+      "resposta": "この",
+      "opcoes": [
+        "どの",
+        "どれ",
+        "どこ",
+        "この"
+      ],
+      "leituras": {},
+      "pt": "Esta bolsa é minha.",
+      "nivel": "N5",
+      "usa": [
+        "p30-kono"
+      ]
+    },
+    {
+      "id": "p30-frase-4",
+      "template": "おちゃは{0}。",
+      "furigana": "おちゃは{0}。",
+      "resposta": "どうですか",
+      "opcoes": [
+        "ましょうか",
+        "でしたか",
+        "どうですか",
+        "どこですか"
+      ],
+      "leituras": {},
+      "pt": "Que tal um chá?",
+      "nivel": "N5",
+      "usa": [
+        "p30-doudesuka"
+      ]
+    },
+    {
+      "id": "p30-frase-5",
+      "template": "ちちは かいしゃいん{0}。",
+      "furigana": "ちちは かいしゃいん{0}。",
+      "resposta": "でした",
+      "opcoes": [
+        "じゃありません",
+        "でしょう",
+        "ですか",
+        "でした"
+      ],
+      "leituras": {},
+      "pt": "Meu pai era funcionário.",
+      "nivel": "N5",
+      "usa": [
+        "p30-deshita"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Numa loja de usados, você aponta coisas e diz o que são (e o que não são).",
+  "gramatica": {
+    "titulo": "É, não é, era",
+    "explicacao_pt": "Para negar です, use じゃありません (ou ではありません): 学生（がくせい）じゃありません (não sou estudante). No passado, です vira でした e a negativa じゃありませんでした: 昨日（きのう）は休（やす）みでした (ontem foi folga). Para apontar com o substantivo junto, use この / その / あの + coisa: このかばんは私（わたし）のです (esta bolsa é minha). Para perguntar \"que tal?\", use どうですか: お茶（ちゃ）はどうですか (que tal um chá?).",
+    "exemplos": [
+      "p30-frase-1",
+      "p30-frase-2",
+      "p30-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

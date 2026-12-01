@@ -1,0 +1,172 @@
+{
+  "id": "n4-40-verbos-7",
+  "licoes": [
+    {
+      "id": "n4-40-verbos-7-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w40-kubaru",
+        "w40-tataku",
+        "w40-tsukamu",
+        "w40-nareru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-40-verbos-7-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w40-hosu",
+        "w40-mamoru",
+        "w40-migaku",
+        "w40-yorokobu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-40-verbos-7-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w40-wataru",
+        "w40-ukeru",
+        "w40-okonau"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w40-kubaru",
+      "kana": "くばる",
+      "romaji": "kubaru",
+      "pt": "distribuir",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "📬"
+    },
+    {
+      "id": "w40-tataku",
+      "kana": "たたく",
+      "romaji": "tataku",
+      "pt": "bater",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "✊"
+    },
+    {
+      "id": "w40-tsukamu",
+      "kana": "つかむ",
+      "romaji": "tsukamu",
+      "pt": "agarrar",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🫳"
+    },
+    {
+      "id": "w40-nareru",
+      "kana": "なれる",
+      "romaji": "nareru",
+      "pt": "acostumar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "w40-hosu",
+      "kana": "ほす",
+      "romaji": "hosu",
+      "pt": "secar ao sol",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "☀️"
+    },
+    {
+      "id": "w40-mamoru",
+      "kana": "まもる",
+      "romaji": "mamoru",
+      "pt": "proteger",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🛡️"
+    },
+    {
+      "id": "w40-migaku",
+      "kana": "みがく",
+      "romaji": "migaku",
+      "pt": "polir / escovar",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🪥"
+    },
+    {
+      "id": "w40-yorokobu",
+      "kana": "よろこぶ",
+      "romaji": "yorokobu",
+      "pt": "alegrar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🥳"
+    },
+    {
+      "id": "w40-wataru",
+      "kana": "わたる",
+      "romaji": "wataru",
+      "pt": "atravessar",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🌉"
+    },
+    {
+      "id": "w40-ukeru",
+      "kana": "うける",
+      "romaji": "ukeru",
+      "pt": "receber / fazer (prova)",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "📥"
+    },
+    {
+      "id": "w40-okonau",
+      "kana": "おこなう",
+      "romaji": "okonau",
+      "pt": "realizar",
+      "nivel": "N4",
+      "tags": [
+        "n4-40-verbos-7"
+      ],
+      "emoji": "🎬"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 7.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

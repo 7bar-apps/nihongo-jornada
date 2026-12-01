@@ -1,0 +1,33 @@
+id: n4-31-nominalizar
+titulo: Virar substantivo
+tema: 〜の/こと・〜さ・〜方・自他動詞
+cenario: cidade
+prefixo: q31
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você aprende a falar de ações e qualidades como coisas.
+gramatica: Transformar em substantivo | 〜の / 〜こと transformam o verbo em substantivo: 泳（およ）ぐのが好（す）きだ (gosto de nadar); 話（はな）すことが大切（たいせつ）だ. 〜さ transforma o adjetivo: 高（たか）さ (altura), 広（ひろ）さ (área). 〜方（かた） = maneira de fazer: 使（つか）い方（かた）. Verbos transitivos e intransitivos em par: 開（あ）ける (abrir algo) / 開（あ）く (abrir-se).
+
+## Gostos e ações
+たいせつ|たいせつ|importante|⭐
+とくい|とくい|bom em (algo)|💪
+にがて|にがて|ruim em / não curte|😓
+きょうみ|きょうみ|interesse|🎯
+
+## Medidas
+たかさ|たかさ|altura|📏
+おおきさ|おおきさ|tamanho|📐
+ながさ|ながさ|comprimento|📐
+おもさ|おもさ|peso|⚖️
+
+## Modo de fazer
+つかいかた|つかいかた|modo de usar|🔧
+つくりかた|つくりかた|modo de fazer|🍳
+よみかた|よみかた|modo de ler|📖
+かきかた|かきかた|modo de escrever|✍️
+
+## frases
+わたしは およぐ{0}すきです。|のが|Eu gosto de nadar.|のを,ことを,さが
+この やまの{0}は たかいです。|たかさ|A altura desta montanha é grande.|ながさ,おもさ,つかいかた
+この きかいの{0}を おしえてください。|つかいかた|Ensine o modo de usar esta máquina.|よみかた,たかさ,のが
+かぎを かけると ドアが{0}。|あきません|Se trancar, a porta não abre.|あけません,のが,かた

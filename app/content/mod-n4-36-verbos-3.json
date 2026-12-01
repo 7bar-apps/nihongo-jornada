@@ -1,0 +1,228 @@
+{
+  "id": "n4-36-verbos-3",
+  "licoes": [
+    {
+      "id": "n4-36-verbos-3-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w36-nureru",
+        "w36-nokoru",
+        "w36-hirou",
+        "w36-fueru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-36-verbos-3-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w36-heru",
+        "w36-maniau",
+        "w36-mitsukaru",
+        "w36-mukaeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-36-verbos-3-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w36-modoru",
+        "w36-yakunitatsu",
+        "w36-yogoreru",
+        "w36-wakasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-36-verbos-3-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w36-waku",
+        "w36-warau",
+        "w36-sawagu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w36-nureru",
+      "kana": "ぬれる",
+      "romaji": "nureru",
+      "pt": "molhar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "w36-nokoru",
+      "kana": "のこる",
+      "romaji": "nokoru",
+      "pt": "sobrar / restar",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "w36-hirou",
+      "kana": "ひろう",
+      "romaji": "hirou",
+      "pt": "catar / recolher",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🫳"
+    },
+    {
+      "id": "w36-fueru",
+      "kana": "ふえる",
+      "romaji": "fueru",
+      "pt": "aumentar",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "w36-heru",
+      "kana": "へる",
+      "romaji": "heru",
+      "pt": "diminuir",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "📉"
+    },
+    {
+      "id": "w36-maniau",
+      "kana": "まにあう",
+      "romaji": "maniau",
+      "pt": "chegar a tempo",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "⏱️"
+    },
+    {
+      "id": "w36-mitsukaru",
+      "kana": "みつかる",
+      "romaji": "mitsukaru",
+      "pt": "ser encontrado",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🔦"
+    },
+    {
+      "id": "w36-mukaeru",
+      "kana": "むかえる",
+      "romaji": "mukaeru",
+      "pt": "ir buscar / receber",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "w36-modoru",
+      "kana": "もどる",
+      "romaji": "modoru",
+      "pt": "voltar",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "w36-yakunitatsu",
+      "kana": "やくにたつ",
+      "romaji": "yakunitatsu",
+      "pt": "ser útil",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🧰"
+    },
+    {
+      "id": "w36-yogoreru",
+      "kana": "よごれる",
+      "romaji": "yogoreru",
+      "pt": "sujar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🫧"
+    },
+    {
+      "id": "w36-wakasu",
+      "kana": "わかす",
+      "romaji": "wakasu",
+      "pt": "ferver (água)",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "🫖"
+    },
+    {
+      "id": "w36-waku",
+      "kana": "わく",
+      "romaji": "waku",
+      "pt": "ferver / brotar",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "♨️"
+    },
+    {
+      "id": "w36-warau",
+      "kana": "わらう",
+      "romaji": "warau",
+      "pt": "rir",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "😂"
+    },
+    {
+      "id": "w36-sawagu",
+      "kana": "さわぐ",
+      "romaji": "sawagu",
+      "pt": "fazer barulho / agitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-36-verbos-3"
+      ],
+      "emoji": "📣"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 3.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

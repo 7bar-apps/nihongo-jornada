@@ -1,0 +1,26 @@
+id: n4-45-casa-vida
+titulo: Casa e utensílios
+tema: vocabulário N4 — casa e utensílios
+cenario: vila
+prefixo: w45
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de casa e utensílios.
+gramatica: Em casa | の liga coisa e lugar: だいどころの たな (a prateleira da cozinha). に marca onde algo está: ひきだしに あります (está na gaveta). を marca o que se usa: かぎを つかいます.
+
+## Parte 1
+おしいれ|おしいれ|armário embutido|🚪
+すいどう|すいどう|água encanada|🚰
+ガス|ガス|gás|🔥
+すいはんき|すいはんき|panela de arroz elétrica|🍚
+
+## Parte 2
+そうじき|そうじき|aspirador|🧹
+はぶらし|はぶらし|escova de dentes|🪥
+せっけん|せっけん|sabonete|🧼
+タオル|タオル|toalha|🧻
+
+## Parte 3
+まくら|まくら|travesseiro|💤
+ごみばこ|ごみばこ|lixeira|🗑️
+どうぐばこ|どうぐばこ|caixa de ferramentas|🧰

@@ -1,0 +1,240 @@
+{
+  "id": "n4-52-natureza-comida",
+  "licoes": [
+    {
+      "id": "n4-52-natureza-comida-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w52-chou",
+        "w52-hebi",
+        "w52-nezumi",
+        "w52-kuma"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-52-natureza-comida-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w52-eda",
+        "w52-ha",
+        "w52-suna",
+        "w52-shokuji"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-52-natureza-comida-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w52-komugi",
+        "w52-mame",
+        "w52-su",
+        "w52-tabemono"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-52-natureza-comida-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w52-okazu",
+        "w52-bentou",
+        "w52-reitou",
+        "w52-shinsen"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w52-chou",
+      "kana": "ちょう",
+      "romaji": "chou",
+      "pt": "borboleta",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🦋"
+    },
+    {
+      "id": "w52-hebi",
+      "kana": "へび",
+      "romaji": "hebi",
+      "pt": "cobra",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🐍"
+    },
+    {
+      "id": "w52-nezumi",
+      "kana": "ねずみ",
+      "romaji": "nezumi",
+      "pt": "rato",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🐭"
+    },
+    {
+      "id": "w52-kuma",
+      "kana": "くま",
+      "romaji": "kuma",
+      "pt": "urso",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🐻"
+    },
+    {
+      "id": "w52-eda",
+      "kana": "えだ",
+      "romaji": "eda",
+      "pt": "galho",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🌿"
+    },
+    {
+      "id": "w52-ha",
+      "kana": "は",
+      "romaji": "ha",
+      "pt": "folha",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🍃"
+    },
+    {
+      "id": "w52-suna",
+      "kana": "すな",
+      "romaji": "suna",
+      "pt": "areia",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "w52-shokuji",
+      "kana": "しょくじ",
+      "romaji": "shokuji",
+      "pt": "refeição",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "w52-komugi",
+      "kana": "こむぎ",
+      "romaji": "komugi",
+      "pt": "trigo",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🌾"
+    },
+    {
+      "id": "w52-mame",
+      "kana": "まめ",
+      "romaji": "mame",
+      "pt": "feijão / grão",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🫘"
+    },
+    {
+      "id": "w52-su",
+      "kana": "す",
+      "romaji": "su",
+      "pt": "vinagre",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🧴"
+    },
+    {
+      "id": "w52-tabemono",
+      "kana": "たべもの",
+      "romaji": "tabemono",
+      "pt": "comida",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "w52-okazu",
+      "kana": "おかず",
+      "romaji": "okazu",
+      "pt": "acompanhamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🍛"
+    },
+    {
+      "id": "w52-bentou",
+      "kana": "べんとう",
+      "romaji": "bentou",
+      "pt": "marmita",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "w52-reitou",
+      "kana": "れいとう",
+      "romaji": "reitou",
+      "pt": "congelado",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "id": "w52-shinsen",
+      "kana": "しんせん",
+      "romaji": "shinsen",
+      "pt": "fresco",
+      "nivel": "N4",
+      "tags": [
+        "n4-52-natureza-comida"
+      ],
+      "emoji": "🥬"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de natureza e comida.",
+  "gramatica": {
+    "titulo": "Natureza e comida",
+    "explicacao_pt": "を marca o que se come/vê: ごはんを たべます. が marca o que aparece: むしが います (há um inseto). で marca o modo: あぶらで やきます (frito no óleo).",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

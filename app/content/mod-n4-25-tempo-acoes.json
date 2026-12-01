@@ -1,0 +1,260 @@
+{
+  "id": "n4-25-tempo-acoes",
+  "licoes": [
+    {
+      "id": "n4-25-tempo-acoes-1",
+      "titulo": "Momentos do dia",
+      "vocab": [
+        "q25-tochuu",
+        "q25-kyuuni",
+        "q25-saisho",
+        "q25-saigo"
+      ],
+      "frases": [
+        "q25-frase-1",
+        "q25-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-25-tempo-acoes-2",
+      "titulo": "Rotina",
+      "vocab": [
+        "q25-youji",
+        "q25-junban",
+        "q25-sorosoro",
+        "q25-choudo"
+      ],
+      "frases": [
+        "q25-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-25-tempo-acoes-3",
+      "titulo": "Estado",
+      "vocab": [
+        "q25-sonomama",
+        "q25-rusuban",
+        "q25-hirune",
+        "q25-imanimo"
+      ],
+      "frases": [
+        "q25-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q25-tochuu",
+      "kana": "とちゅう",
+      "romaji": "tochuu",
+      "pt": "no meio do caminho",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🛣️"
+    },
+    {
+      "id": "q25-kyuuni",
+      "kana": "きゅうに",
+      "romaji": "kyuuni",
+      "pt": "de repente",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "q25-saisho",
+      "kana": "さいしょ",
+      "romaji": "saisho",
+      "pt": "início",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🥇"
+    },
+    {
+      "id": "q25-saigo",
+      "kana": "さいご",
+      "romaji": "saigo",
+      "pt": "fim / último",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🔚"
+    },
+    {
+      "id": "q25-youji",
+      "kana": "ようじ",
+      "romaji": "youji",
+      "pt": "afazer / compromisso",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "q25-junban",
+      "kana": "じゅんばん",
+      "romaji": "junban",
+      "pt": "ordem / vez",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "q25-sorosoro",
+      "kana": "そろそろ",
+      "romaji": "sorosoro",
+      "pt": "já quase na hora",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🕐"
+    },
+    {
+      "id": "q25-choudo",
+      "kana": "ちょうど",
+      "romaji": "choudo",
+      "pt": "exatamente",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "q25-sonomama",
+      "kana": "そのまま",
+      "romaji": "sonomama",
+      "pt": "assim mesmo",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "q25-rusuban",
+      "kana": "るすばん",
+      "romaji": "rusuban",
+      "pt": "ficar de guarda (casa)",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "q25-hirune",
+      "kana": "ひるね",
+      "romaji": "hirune",
+      "pt": "soneca",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "q25-imanimo",
+      "kana": "いまにも",
+      "romaji": "imanimo",
+      "pt": "a qualquer momento",
+      "nivel": "N4",
+      "tags": [
+        "n4-25-tempo-acoes"
+      ],
+      "emoji": "⏰"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q25-frase-1",
+      "template": "るすの{0}、てがみが きました。",
+      "furigana": "るすの{0}、てがみが きました。",
+      "resposta": "あいだに",
+      "opcoes": [
+        "まま",
+        "うちに",
+        "あいだに",
+        "ところ"
+      ],
+      "leituras": {},
+      "pt": "Enquanto eu estava fora, chegou uma carta.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q25-frase-2",
+      "template": "あつい{0}たべてください。",
+      "furigana": "あつい{0}たべてください。",
+      "resposta": "うちに",
+      "opcoes": [
+        "まま",
+        "ところ",
+        "あいだに",
+        "うちに"
+      ],
+      "leituras": {},
+      "pt": "Coma enquanto está quente.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q25-frase-3",
+      "template": "でんきを つけた{0}ねました。",
+      "furigana": "でんきを つけた{0}ねました。",
+      "resposta": "まま",
+      "opcoes": [
+        "あいだに",
+        "まま",
+        "ところ",
+        "うちに"
+      ],
+      "leituras": {},
+      "pt": "Dormi com a luz acesa.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q25-frase-4",
+      "template": "いま でかける{0}です。",
+      "furigana": "いま でかける{0}です。",
+      "resposta": "ところ",
+      "opcoes": [
+        "まま",
+        "あいだに",
+        "ところ",
+        "うちに"
+      ],
+      "leituras": {},
+      "pt": "Estou prestes a sair agora.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você aprende a falar de ações no tempo certo.",
+  "gramatica": {
+    "titulo": "Durante e no estado",
+    "explicacao_pt": "〜あいだに = durante um intervalo: 留守（るす）のあいだに手紙（てがみ）が来（き）た (chegou carta enquanto eu estava fora). 〜うちに = enquanto ainda, antes que mude: 熱（あつ）いうちに食（た）べて (coma enquanto está quente). 〜まま = no estado de, sem mudar: 電気（でんき）をつけたまま寝（ね）た (dormi com a luz acesa). 〜ところ = momento exato: 今（いま）出（で）かけるところだ (estou prestes a sair).",
+    "exemplos": [
+      "q25-frase-1",
+      "q25-frase-2",
+      "q25-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

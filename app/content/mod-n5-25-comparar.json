@@ -1,0 +1,298 @@
+{
+  "id": "n5-25-comparar",
+  "licoes": [
+    {
+      "id": "n5-25-comparar-1",
+      "titulo": "Na feira",
+      "vocab": [
+        "p25-yasai",
+        "p25-kudamono",
+        "p25-sakana",
+        "p25-nedan",
+        "p25-aji"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-25-comparar-2",
+      "titulo": "Comparar",
+      "vocab": [
+        "p25-yori",
+        "p25-houga",
+        "p25-ichiban",
+        "p25-onaji"
+      ],
+      "frases": [
+        "p25-frase-1",
+        "p25-frase-2",
+        "p25-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-25-comparar-3",
+      "titulo": "Gostos",
+      "vocab": [
+        "p25-suki",
+        "p25-kirai",
+        "p25-jouzu",
+        "p25-heta"
+      ],
+      "frases": [
+        "p25-frase-4",
+        "p25-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p25-yasai",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "pt": "verdura",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "p25-kudamono",
+      "kana": "くだもの",
+      "romaji": "kudamono",
+      "pt": "fruta",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "🍎"
+    },
+    {
+      "id": "p25-sakana",
+      "kana": "さかな",
+      "romaji": "sakana",
+      "pt": "peixe",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "🐟"
+    },
+    {
+      "id": "p25-nedan",
+      "kana": "ねだん",
+      "romaji": "nedan",
+      "pt": "preço",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "p25-aji",
+      "kana": "あじ",
+      "romaji": "aji",
+      "pt": "sabor",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "😋"
+    },
+    {
+      "id": "p25-yori",
+      "kana": "より",
+      "romaji": "yori",
+      "pt": "do que (comparação)",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "p25-houga",
+      "kana": "ほうが",
+      "romaji": "houga",
+      "pt": "o lado de / mais",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "p25-ichiban",
+      "kana": "いちばん",
+      "romaji": "ichiban",
+      "pt": "o mais / número um",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "🥇"
+    },
+    {
+      "id": "p25-onaji",
+      "kana": "おなじ",
+      "romaji": "onaji",
+      "pt": "igual / mesmo",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "🟰"
+    },
+    {
+      "id": "p25-suki",
+      "kana": "すき",
+      "romaji": "suki",
+      "pt": "gostar",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "p25-kirai",
+      "kana": "きらい",
+      "romaji": "kirai",
+      "pt": "não gostar",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "💔"
+    },
+    {
+      "id": "p25-jouzu",
+      "kana": "じょうず",
+      "romaji": "jouzu",
+      "pt": "habilidoso",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "👏"
+    },
+    {
+      "id": "p25-heta",
+      "kana": "へた",
+      "romaji": "heta",
+      "pt": "ruim (em algo)",
+      "nivel": "N5",
+      "tags": [
+        "n5-25-comparar"
+      ],
+      "emoji": "😅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p25-frase-1",
+      "template": "やまは うみ{0}たかいです。",
+      "furigana": "やまは うみ{0}たかいです。",
+      "resposta": "より",
+      "opcoes": [
+        "より",
+        "から",
+        "でいちばん",
+        "のほうが"
+      ],
+      "leituras": {},
+      "pt": "A montanha é mais alta que o mar.",
+      "nivel": "N5",
+      "usa": [
+        "p25-yori"
+      ]
+    },
+    {
+      "id": "p25-frase-2",
+      "template": "いぬの{0}ねこより すきです。",
+      "furigana": "いぬの{0}ねこより すきです。",
+      "resposta": "ほうが",
+      "opcoes": [
+        "から",
+        "ほうが",
+        "より",
+        "いちばん"
+      ],
+      "leituras": {},
+      "pt": "Gosto mais de cachorro do que de gato.",
+      "nivel": "N5",
+      "usa": [
+        "p25-houga"
+      ]
+    },
+    {
+      "id": "p25-frase-3",
+      "template": "このみせで{0}やすいです。",
+      "furigana": "このみせで{0}やすいです。",
+      "resposta": "いちばん",
+      "opcoes": [
+        "ほうが",
+        "より",
+        "いちばん",
+        "おなじ"
+      ],
+      "leituras": {},
+      "pt": "É o mais barato desta loja.",
+      "nivel": "N5",
+      "usa": [
+        "p25-ichiban"
+      ]
+    },
+    {
+      "id": "p25-frase-4",
+      "template": "わたしは さかなが{0}です。",
+      "furigana": "わたしは さかなが{0}です。",
+      "resposta": "すき",
+      "opcoes": [
+        "じょうず",
+        "きらい",
+        "すき",
+        "へた"
+      ],
+      "leituras": {},
+      "pt": "Eu gosto de peixe.",
+      "nivel": "N5",
+      "usa": [
+        "p25-suki"
+      ]
+    },
+    {
+      "id": "p25-frase-5",
+      "template": "あには およぐのが{0}です。",
+      "furigana": "あには およぐのが{0}です。",
+      "resposta": "じょうず",
+      "opcoes": [
+        "きらい",
+        "へた",
+        "すき",
+        "じょうず"
+      ],
+      "leituras": {},
+      "pt": "Meu irmão é bom em nadar.",
+      "nivel": "N5",
+      "usa": [
+        "p25-jouzu"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na feira da vila, você compara tamanhos, preços e gostos.",
+  "gramatica": {
+    "titulo": "Comparar e preferir",
+    "explicacao_pt": "Para comparar, use より (do que): 山（やま）は海（うみ）より高（たか）いです (a montanha é mais alta que o mar). Para dizer a preferência, A のほうが B より: 犬（いぬ）のほうが猫（ねこ）より好（す）きです (gosto mais de cachorro do que de gato). Para o superlativo, 〜でいちばん (o mais ... de): このみせでいちばん安（やす）いです (é o mais barato desta loja). 好（す）き e 上手（じょうず）pedem が: およぐのが上手（じょうず）です (é bom em nadar).",
+    "exemplos": [
+      "p25-frase-1",
+      "p25-frase-2",
+      "p25-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

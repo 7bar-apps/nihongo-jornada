@@ -1,0 +1,33 @@
+id: n4-23-proposito
+titulo: Para que e virar
+tema: 〜ために・ように・ようにする・ようになる
+cenario: cidade
+prefixo: q23
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você define metas de estudo e saúde para o ano.
+gramatica: Objetivo e mudança | 〜ために = para / por causa de (objetivo, com verbo volitivo ou substantivo): 健康（けんこう）のために歩（ある）く (ando pela saúde). 〜ように = para que (com potencial ou não-volitivo): 見（み）えるように大（おお）きく書（か）く (escrevo grande para que se veja). 〜ようにする = esforçar-se para: 毎日（まいにち）運動（うんどう）するようにする. 〜ようになる = passar a (mudança): 泳（およ）げるようになった (passei a conseguir nadar).
+
+## Metas
+けんこう|けんこう|saúde|💪
+もくひょう|もくひょう|meta / objetivo|🎯
+りゆう|りゆう|motivo|❓
+けいけん|けいけん|experiência|🧗
+
+## Esforço
+どりょく|どりょく|esforço|🔥
+しゅうかん|しゅうかん|hábito|🔁
+せいこう|せいこう|sucesso|🏆
+ちょうせん|ちょうせん|desafio|⚔️
+
+## Progresso
+じょうたつ|じょうたつ|progresso (habilidade)|📈
+せいちょう|せいちょう|crescimento|🌱
+のうりょく|のうりょく|capacidade|💡
+きろく|きろく|recorde / registro|📊
+
+## frases
+{0}ために まいにち はしります。|けんこうの|Corro todo dia pela saúde.|けんこうように,けんこうので,けんこうから
+みんなが きこえる{0}おおきい こえで はなします。|ように|Falo alto para que todos ouçam.|ために,ので,けど
+まいにち やさいを たべる{0}。|ようにする|Procuro comer verduras todo dia.|ようになる,ために,はずだ
+にほんごが はなせる{0}。|ようになった|Passei a conseguir falar japonês.|ようにした,ために,らしい

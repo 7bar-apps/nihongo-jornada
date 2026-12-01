@@ -1,0 +1,298 @@
+{
+  "id": "n5-28-alguem-algo",
+  "licoes": [
+    {
+      "id": "n5-28-alguem-algo-1",
+      "titulo": "Perguntas",
+      "vocab": [
+        "p28-nani",
+        "p28-dare",
+        "p28-itsu",
+        "p28-doko",
+        "p28-ikura"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-28-alguem-algo-2",
+      "titulo": "Algum / algo",
+      "vocab": [
+        "p28-nanika",
+        "p28-dareka",
+        "p28-dokoka",
+        "p28-dore"
+      ],
+      "frases": [
+        "p28-frase-1",
+        "p28-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-28-alguem-algo-3",
+      "titulo": "Nenhum",
+      "vocab": [
+        "p28-nanimo",
+        "p28-daremo",
+        "p28-dochira",
+        "p28-mitsukarimasen"
+      ],
+      "frases": [
+        "p28-frase-2",
+        "p28-frase-3",
+        "p28-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p28-nani",
+      "kana": "なに",
+      "romaji": "nani",
+      "pt": "o quê",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p28-dare",
+      "kana": "だれ",
+      "romaji": "dare",
+      "pt": "quem",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "p28-itsu",
+      "kana": "いつ",
+      "romaji": "itsu",
+      "pt": "quando",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "p28-doko",
+      "kana": "どこ",
+      "romaji": "doko",
+      "pt": "onde",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "📍"
+    },
+    {
+      "id": "p28-ikura",
+      "kana": "いくら",
+      "romaji": "ikura",
+      "pt": "quanto (custa)",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "p28-nanika",
+      "kana": "なにか",
+      "romaji": "nanika",
+      "pt": "alguma coisa",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "p28-dareka",
+      "kana": "だれか",
+      "romaji": "dareka",
+      "pt": "alguém",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "👤"
+    },
+    {
+      "id": "p28-dokoka",
+      "kana": "どこか",
+      "romaji": "dokoka",
+      "pt": "algum lugar",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "id": "p28-dore",
+      "kana": "どれ",
+      "romaji": "dore",
+      "pt": "qual (deles)",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "p28-nanimo",
+      "kana": "なにも",
+      "romaji": "nanimo",
+      "pt": "nada",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🚯"
+    },
+    {
+      "id": "p28-daremo",
+      "kana": "だれも",
+      "romaji": "daremo",
+      "pt": "ninguém",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "p28-dochira",
+      "kana": "どちら",
+      "romaji": "dochira",
+      "pt": "qual dos dois",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p28-mitsukarimasen",
+      "kana": "みつかりません",
+      "romaji": "mitsukarimasen",
+      "pt": "não se encontra",
+      "nivel": "N5",
+      "tags": [
+        "n5-28-alguem-algo"
+      ],
+      "emoji": "🔎"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p28-frase-1",
+      "template": "つくえの うえに{0}ありますか。",
+      "furigana": "つくえの うえに{0}ありますか。",
+      "resposta": "なにか",
+      "opcoes": [
+        "どこか",
+        "なにも",
+        "なにか",
+        "だれか"
+      ],
+      "leituras": {},
+      "pt": "Tem alguma coisa na mesa?",
+      "nivel": "N5",
+      "usa": [
+        "p28-nanika"
+      ]
+    },
+    {
+      "id": "p28-frase-2",
+      "template": "きょうしつに{0}いません。",
+      "furigana": "きょうしつに{0}いません。",
+      "resposta": "だれも",
+      "opcoes": [
+        "どこか",
+        "だれも",
+        "だれか",
+        "なにも"
+      ],
+      "leituras": {},
+      "pt": "Não há ninguém na sala.",
+      "nivel": "N5",
+      "usa": [
+        "p28-daremo"
+      ]
+    },
+    {
+      "id": "p28-frase-3",
+      "template": "あさごはんを{0}たべませんでした。",
+      "furigana": "あさごはんを{0}たべませんでした。",
+      "resposta": "なにも",
+      "opcoes": [
+        "なにも",
+        "なにか",
+        "どこか",
+        "だれも"
+      ],
+      "leituras": {},
+      "pt": "Não comi nada de manhã.",
+      "nivel": "N5",
+      "usa": [
+        "p28-nanimo"
+      ]
+    },
+    {
+      "id": "p28-frase-4",
+      "template": "これと それ、{0}が すきですか。",
+      "furigana": "これと それ、{0}が すきですか。",
+      "resposta": "どちら",
+      "opcoes": [
+        "どれ",
+        "いつ",
+        "どちら",
+        "どこ"
+      ],
+      "leituras": {},
+      "pt": "Qual dos dois você prefere?",
+      "nivel": "N5",
+      "usa": [
+        "p28-dochira"
+      ]
+    },
+    {
+      "id": "p28-frase-5",
+      "template": "あのみせで{0}かいましたか。",
+      "furigana": "あのみせで{0}かいましたか。",
+      "resposta": "なにか",
+      "opcoes": [
+        "どちら",
+        "だれか",
+        "なにか",
+        "なにも"
+      ],
+      "leituras": {},
+      "pt": "Comprou alguma coisa naquela loja?",
+      "nivel": "N5",
+      "usa": [
+        "p28-nanika"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você perde uma coisa na estação e precisa perguntar a todo mundo.",
+  "gramatica": {
+    "titulo": "Perguntar e responder vagamente",
+    "explicacao_pt": "As palavras de pergunta: 何（なに）(o quê), 誰（だれ）(quem), いつ (quando), どこ (onde), いくら (quanto custa), どう (como). Com か viram \"algum\": 何（なに）か (alguma coisa), 誰（だれ）か (alguém), どこか (algum lugar). Com も e verbo negativo viram \"nenhum\": 何（なに）も食（た）べません (não como nada); 誰（だれ）もいません (não há ninguém). Para escolher, use どれ (qual deles), どの + substantivo, どちら (qual dos dois).",
+    "exemplos": [
+      "p28-frase-1",
+      "p28-frase-2",
+      "p28-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

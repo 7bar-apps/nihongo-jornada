@@ -1,0 +1,264 @@
+{
+  "id": "n4-31-nominalizar",
+  "licoes": [
+    {
+      "id": "n4-31-nominalizar-1",
+      "titulo": "Gostos e ações",
+      "vocab": [
+        "q31-taisetsu",
+        "q31-tokui",
+        "q31-nigate",
+        "q31-kyoumi"
+      ],
+      "frases": [
+        "q31-frase-1",
+        "q31-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-31-nominalizar-2",
+      "titulo": "Medidas",
+      "vocab": [
+        "q31-takasa",
+        "q31-ookisa",
+        "q31-nagasa",
+        "q31-omosa"
+      ],
+      "frases": [
+        "q31-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-31-nominalizar-3",
+      "titulo": "Modo de fazer",
+      "vocab": [
+        "q31-tsukaikata",
+        "q31-tsukurikata",
+        "q31-yomikata",
+        "q31-kakikata"
+      ],
+      "frases": [
+        "q31-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q31-taisetsu",
+      "kana": "たいせつ",
+      "romaji": "taisetsu",
+      "pt": "importante",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "q31-tokui",
+      "kana": "とくい",
+      "romaji": "tokui",
+      "pt": "bom em (algo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "q31-nigate",
+      "kana": "にがて",
+      "romaji": "nigate",
+      "pt": "ruim em / não curte",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "😓"
+    },
+    {
+      "id": "q31-kyoumi",
+      "kana": "きょうみ",
+      "romaji": "kyoumi",
+      "pt": "interesse",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "q31-takasa",
+      "kana": "たかさ",
+      "romaji": "takasa",
+      "pt": "altura",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "q31-ookisa",
+      "kana": "おおきさ",
+      "romaji": "ookisa",
+      "pt": "tamanho",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "q31-nagasa",
+      "kana": "ながさ",
+      "romaji": "nagasa",
+      "pt": "comprimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": "q31-omosa",
+      "kana": "おもさ",
+      "romaji": "omosa",
+      "pt": "peso",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "q31-tsukaikata",
+      "kana": "つかいかた",
+      "romaji": "tsukaikata",
+      "pt": "modo de usar",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "q31-tsukurikata",
+      "kana": "つくりかた",
+      "romaji": "tsukurikata",
+      "pt": "modo de fazer",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "q31-yomikata",
+      "kana": "よみかた",
+      "romaji": "yomikata",
+      "pt": "modo de ler",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "q31-kakikata",
+      "kana": "かきかた",
+      "romaji": "kakikata",
+      "pt": "modo de escrever",
+      "nivel": "N4",
+      "tags": [
+        "n4-31-nominalizar"
+      ],
+      "emoji": "✍️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q31-frase-1",
+      "template": "わたしは およぐ{0}すきです。",
+      "furigana": "わたしは およぐ{0}すきです。",
+      "resposta": "のが",
+      "opcoes": [
+        "さが",
+        "のが",
+        "のを",
+        "ことを"
+      ],
+      "leituras": {},
+      "pt": "Eu gosto de nadar.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q31-frase-2",
+      "template": "この やまの{0}は たかいです。",
+      "furigana": "この やまの{0}は たかいです。",
+      "resposta": "たかさ",
+      "opcoes": [
+        "ながさ",
+        "たかさ",
+        "つかいかた",
+        "おもさ"
+      ],
+      "leituras": {},
+      "pt": "A altura desta montanha é grande.",
+      "nivel": "N4",
+      "usa": [
+        "q31-takasa"
+      ]
+    },
+    {
+      "id": "q31-frase-3",
+      "template": "この きかいの{0}を おしえてください。",
+      "furigana": "この きかいの{0}を おしえてください。",
+      "resposta": "つかいかた",
+      "opcoes": [
+        "たかさ",
+        "つかいかた",
+        "よみかた",
+        "のが"
+      ],
+      "leituras": {},
+      "pt": "Ensine o modo de usar esta máquina.",
+      "nivel": "N4",
+      "usa": [
+        "q31-tsukaikata"
+      ]
+    },
+    {
+      "id": "q31-frase-4",
+      "template": "かぎを かけると ドアが{0}。",
+      "furigana": "かぎを かけると ドアが{0}。",
+      "resposta": "あきません",
+      "opcoes": [
+        "あけません",
+        "かた",
+        "あきません",
+        "のが"
+      ],
+      "leituras": {},
+      "pt": "Se trancar, a porta não abre.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você aprende a falar de ações e qualidades como coisas.",
+  "gramatica": {
+    "titulo": "Transformar em substantivo",
+    "explicacao_pt": "〜の / 〜こと transformam o verbo em substantivo: 泳（およ）ぐのが好（す）きだ (gosto de nadar); 話（はな）すことが大切（たいせつ）だ. 〜さ transforma o adjetivo: 高（たか）さ (altura), 広（ひろ）さ (área). 〜方（かた） = maneira de fazer: 使（つか）い方（かた）. Verbos transitivos e intransitivos em par: 開（あ）ける (abrir algo) / 開（あ）く (abrir-se).",
+    "exemplos": [
+      "q31-frase-1",
+      "q31-frase-2",
+      "q31-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

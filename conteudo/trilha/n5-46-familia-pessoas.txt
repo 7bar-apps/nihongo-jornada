@@ -1,0 +1,47 @@
+id: n5-46-familia-pessoas
+titulo: Família e pessoas
+tema: vocabulário — família, tratamento
+cenario: vila
+prefixo: p46
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você conhece a família de um amigo e aprende a chamar cada pessoa.
+gramatica: Minha família e a dos outros | Para a própria família use termos humildes (しゅじん, つま); para a do outro, termos respeitosos. の marca a relação: わたしのむすこ (meu filho).
+
+## Família
+りょうしん|りょうしん|pais|👪
+しゅじん|しゅじん|marido (meu)|🤵
+つま|つま|esposa|👰
+むすこ|むすこ|filho|👦
+むすめ|むすめ|filha|👧
+きょうだい|きょうだい|irmãos|👫
+
+## Parentes
+おじ|おじ|tio|👨
+おば|おば|tia|👩
+いとこ|いとこ|primo(a)|🧑
+まご|まご|neto(a)|👶
+しんせき|しんせき|parente|🌳
+ふうふ|ふうふ|casal|💞
+
+## Pessoas
+あかちゃん|あかちゃん|bebê|🍼
+おとな|おとな|adulto|🧑
+じぶん|じぶん|si mesmo|🙋
+こいびと|こいびと|namorado(a)|❤️
+ゆうじん|ゆうじん|amigo (formal)|🤝
+しりあい|しりあい|conhecido|👋
+
+## Tratamento
+おきゃくさん|おきゃくさん|cliente / visita|🙇
+どなた|どなた|quem (formal)|❓
+おたがい|おたがい|um ao outro|🔁
+あいて|あいて|o outro / parceiro|🤼
+せわ|せわ|cuidado / ajuda|🤲
+るす|るす|ausência (de casa)|🏠
+
+## frases
+わたしの{0}は いしゃです。|しゅじん|Meu marido é médico.|つま,むすこ,むすめ
+{0}が うまれました。|あかちゃん|Nasceu um bebê.|おとな,おじ,おば
+{0}と えいがを みに いきました。|こいびと|Fui ao cinema com meu namorado.|しんせき,どなた,あいて
+{0}は いえに いません。|るす|Ele está fora de casa.|おとな,じぶん,せわ

@@ -1,0 +1,417 @@
+{
+  "id": "n5-36-corpo-saude",
+  "licoes": [
+    {
+      "id": "n5-36-corpo-saude-1",
+      "titulo": "O corpo",
+      "vocab": [
+        "p36-me",
+        "p36-nodo",
+        "p36-yubi",
+        "p36-ude",
+        "p36-kami",
+        "p36-senaka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-36-corpo-saude-2",
+      "titulo": "Sintomas",
+      "vocab": [
+        "p36-netsu",
+        "p36-kusuri",
+        "p36-kega",
+        "p36-seki",
+        "p36-chuusha",
+        "p36-taichou"
+      ],
+      "frases": [
+        "p36-frase-2",
+        "p36-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-36-corpo-saude-3",
+      "titulo": "Está doendo",
+      "vocab": [
+        "p36-itai",
+        "p36-darui",
+        "p36-memai",
+        "p36-hakike",
+        "p36-tsurai",
+        "p36-kayui"
+      ],
+      "frases": [
+        "p36-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-36-corpo-saude-4",
+      "titulo": "Cuidar-se",
+      "vocab": [
+        "p36-naorimasu",
+        "p36-nyuuin",
+        "p36-taiin",
+        "p36-muri",
+        "p36-daijini",
+        "p36-yasumimashou"
+      ],
+      "frases": [
+        "p36-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p36-me",
+      "kana": "め",
+      "romaji": "me",
+      "pt": "olho",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "👁️"
+    },
+    {
+      "id": "p36-nodo",
+      "kana": "のど",
+      "romaji": "nodo",
+      "pt": "garganta",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p36-yubi",
+      "kana": "ゆび",
+      "romaji": "yubi",
+      "pt": "dedo",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "☝️"
+    },
+    {
+      "id": "p36-ude",
+      "kana": "うで",
+      "romaji": "ude",
+      "pt": "braço",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p36-kami",
+      "kana": "かみ",
+      "romaji": "kami",
+      "pt": "cabelo",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "💇"
+    },
+    {
+      "id": "p36-senaka",
+      "kana": "せなか",
+      "romaji": "senaka",
+      "pt": "costas",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🔙"
+    },
+    {
+      "id": "p36-netsu",
+      "kana": "ねつ",
+      "romaji": "netsu",
+      "pt": "febre",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🌡️"
+    },
+    {
+      "id": "p36-kusuri",
+      "kana": "くすり",
+      "romaji": "kusuri",
+      "pt": "remédio",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "💊"
+    },
+    {
+      "id": "p36-kega",
+      "kana": "けが",
+      "romaji": "kega",
+      "pt": "ferimento",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🩹"
+    },
+    {
+      "id": "p36-seki",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "tosse",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😷"
+    },
+    {
+      "id": "p36-chuusha",
+      "kana": "ちゅうしゃ",
+      "romaji": "chuusha",
+      "pt": "injeção",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "💉"
+    },
+    {
+      "id": "p36-taichou",
+      "kana": "たいちょう",
+      "romaji": "taichou",
+      "pt": "estado de saúde",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "p36-itai",
+      "kana": "いたい",
+      "romaji": "itai",
+      "pt": "dói / doloroso",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "p36-darui",
+      "kana": "だるい",
+      "romaji": "darui",
+      "pt": "mole / sem energia",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "p36-memai",
+      "kana": "めまい",
+      "romaji": "memai",
+      "pt": "tontura",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😵"
+    },
+    {
+      "id": "p36-hakike",
+      "kana": "はきけ",
+      "romaji": "hakike",
+      "pt": "enjoo",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🤢"
+    },
+    {
+      "id": "p36-tsurai",
+      "kana": "つらい",
+      "romaji": "tsurai",
+      "pt": "sofrido / difícil",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😖"
+    },
+    {
+      "id": "p36-kayui",
+      "kana": "かゆい",
+      "romaji": "kayui",
+      "pt": "coceira",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ]
+    },
+    {
+      "id": "p36-naorimasu",
+      "kana": "なおります",
+      "romaji": "naorimasu",
+      "pt": "sarar",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "id": "p36-nyuuin",
+      "kana": "にゅういん",
+      "romaji": "nyuuin",
+      "pt": "internação",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🛏️"
+    },
+    {
+      "id": "p36-taiin",
+      "kana": "たいいん",
+      "romaji": "taiin",
+      "pt": "alta (hospital)",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🏥"
+    },
+    {
+      "id": "p36-muri",
+      "kana": "むり",
+      "romaji": "muri",
+      "pt": "exagero / não dá",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "p36-daijini",
+      "kana": "だいじに",
+      "romaji": "daijini",
+      "pt": "cuide-se bem",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "p36-yasumimashou",
+      "kana": "やすみましょう",
+      "romaji": "yasumimashou",
+      "pt": "vamos descansar",
+      "nivel": "N5",
+      "tags": [
+        "n5-36-corpo-saude"
+      ],
+      "emoji": "😌"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p36-frase-1",
+      "template": "あたまが{0}です。",
+      "furigana": "あたまが{0}です。",
+      "resposta": "いたい",
+      "opcoes": [
+        "いたい",
+        "だるい",
+        "つらい",
+        "かゆい"
+      ],
+      "leituras": {},
+      "pt": "Estou com dor de cabeça.",
+      "nivel": "N5",
+      "usa": [
+        "p36-itai"
+      ]
+    },
+    {
+      "id": "p36-frase-2",
+      "template": "{0}が あります。くすりを のみます。",
+      "furigana": "{0}が あります。くすりを のみます。",
+      "resposta": "ねつ",
+      "opcoes": [
+        "めまい",
+        "ねつ",
+        "けが",
+        "せき"
+      ],
+      "leituras": {},
+      "pt": "Tenho febre. Vou tomar remédio.",
+      "nivel": "N5",
+      "usa": [
+        "p36-netsu"
+      ]
+    },
+    {
+      "id": "p36-frase-3",
+      "template": "びょういんで{0}を しました。",
+      "furigana": "びょういんで{0}を しました。",
+      "resposta": "ちゅうしゃ",
+      "opcoes": [
+        "けが",
+        "くすり",
+        "ねつ",
+        "ちゅうしゃ"
+      ],
+      "leituras": {},
+      "pt": "Tomei uma injeção no hospital.",
+      "nivel": "N5",
+      "usa": [
+        "p36-chuusha"
+      ]
+    },
+    {
+      "id": "p36-frase-4",
+      "template": "むりを しないで、{0}に してください。",
+      "furigana": "むりを しないで、{0}に してください。",
+      "resposta": "だいじ",
+      "opcoes": [
+        "はきけ",
+        "だるい",
+        "めまい",
+        "だいじ"
+      ],
+      "leituras": {},
+      "pt": "Não force, se cuide.",
+      "nivel": "N5",
+      "usa": []
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você não está se sentindo bem e vai à clínica da vila.",
+  "gramatica": {
+    "titulo": "Dizer o que dói",
+    "explicacao_pt": "Para dizer que uma parte do corpo dói, use 〜がいたいです: あたまがいたいです (dói a cabeça). Para um sintoma, use 〜があります: ねつがあります (estou com febre). Para pedir cuidado, おだいじに (melhoras!).",
+    "exemplos": [
+      "p36-frase-1",
+      "p36-frase-2",
+      "p36-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

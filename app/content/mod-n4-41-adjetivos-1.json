@@ -1,0 +1,172 @@
+{
+  "id": "n4-41-adjetivos-1",
+  "licoes": [
+    {
+      "id": "n4-41-adjetivos-1-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w41-utsukushii",
+        "w41-komakai",
+        "w41-fukai",
+        "w41-asai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-41-adjetivos-1-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w41-umai",
+        "w41-kibishii",
+        "w41-hidoi",
+        "w41-tadashii"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-41-adjetivos-1-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w41-fukaina",
+        "w41-okashii",
+        "w41-anzenna"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w41-utsukushii",
+      "kana": "うつくしい",
+      "romaji": "utsukushii",
+      "pt": "belo",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🌺"
+    },
+    {
+      "id": "w41-komakai",
+      "kana": "こまかい",
+      "romaji": "komakai",
+      "pt": "miúdo / detalhado",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": "w41-fukai",
+      "kana": "ふかい",
+      "romaji": "fukai",
+      "pt": "profundo",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "w41-asai",
+      "kana": "あさい",
+      "romaji": "asai",
+      "pt": "raso",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🏖️"
+    },
+    {
+      "id": "w41-umai",
+      "kana": "うまい",
+      "romaji": "umai",
+      "pt": "saboroso / habilidoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "😋"
+    },
+    {
+      "id": "w41-kibishii",
+      "kana": "きびしい",
+      "romaji": "kibishii",
+      "pt": "rigoroso",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "w41-hidoi",
+      "kana": "ひどい",
+      "romaji": "hidoi",
+      "pt": "terrível",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "w41-tadashii",
+      "kana": "ただしい",
+      "romaji": "tadashii",
+      "pt": "correto",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "w41-fukaina",
+      "kana": "ふかいな",
+      "romaji": "fukaina",
+      "pt": "desagradável",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "😣"
+    },
+    {
+      "id": "w41-okashii",
+      "kana": "おかしい",
+      "romaji": "okashii",
+      "pt": "estranho / engraçado",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🤡"
+    },
+    {
+      "id": "w41-anzenna",
+      "kana": "あんぜんな",
+      "romaji": "anzenna",
+      "pt": "seguro",
+      "nivel": "N4",
+      "tags": [
+        "n4-41-adjetivos-1"
+      ],
+      "emoji": "🦺"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 1.",
+  "gramatica": {
+    "titulo": "Adjetivos",
+    "explicacao_pt": "I-adjetivos terminam em い e vêm antes do nome: かたい いし (pedra dura). Na-adjetivos levam な: あんぜんな みち (caminho seguro). No passado i-adjetivo vira 〜かった: うれしかった.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

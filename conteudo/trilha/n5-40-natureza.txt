@@ -1,0 +1,47 @@
+id: n5-40-natureza
+titulo: Natureza e clima
+tema: vocabulário — natureza, estações
+cenario: arrozal
+prefixo: p40
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você viaja pelo campo e observa a paisagem em cada estação.
+gramatica: Falar do tempo | です com o clima: あめです (está chovendo). 〜くなる / 〜になる para mudança: さむくなる (esfriar). As estações: はる, なつ, あき, ふゆ.
+
+## No céu
+そら|そら|céu|🌤️
+くも|くも|nuvem|☁️
+ほし|ほし|estrela|⭐
+つき|つき|lua|🌙
+たいよう|たいよう|sol|☀️
+にじ|にじ|arco-íris|🌈
+
+## Paisagem
+やま|やま|montanha|⛰️
+かわ|かわ|rio|🏞️
+もり|もり|floresta|🌲
+き|き|árvore|🌳
+くさ|くさ|grama|🌿
+いけ|いけ|lago|🦆
+
+## Clima
+すずしい|すずしい|fresco|🍃
+あたたかい|あたたかい|morno|🌡️
+つめたい|つめたい|frio (ao toque)|🧊
+かみなり|かみなり|trovão|⚡
+たいふう|たいふう|tufão|🌀
+きせつ|きせつ|estação do ano|🗓️
+
+## Estações
+はる|はる|primavera|🌸
+なつ|なつ|verão|🏖️
+あき|あき|outono|🍁
+ふゆ|ふゆ|inverno|⛄
+こおり|こおり|gelo|🧊
+あめ|あめ|chuva|🌧️
+
+## frases
+よるの{0}が きれいです。|ほし|As estrelas da noite são bonitas.|くも,たいよう,そら
+{0}に さくらが さきます。|はる|Na primavera florescem as cerejeiras.|なつ,あき,ふゆ
+{0}が きて、あめが つよく なりました。|たいふう|Veio um tufão e a chuva ficou forte.|にじ,こおり,くさ
+なつは あついですが、{0}は さむいです。|ふゆ|No verão é quente, mas no inverno é frio.|はる,あき,きせつ

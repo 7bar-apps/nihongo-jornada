@@ -1,0 +1,47 @@
+id: n5-44-hobbies-esporte
+titulo: Lazer e esporte
+tema: vocabulário — passatempos
+cenario: vila
+prefixo: p44
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: No fim de semana, você descobre os passatempos da vila.
+gramatica: Passatempos | が marca o que se gosta ou sabe fazer: サッカーがすきです (gosto de futebol). を marca o que se pratica: ギターをひきます (toco violão).
+
+## Esportes
+すいえい|すいえい|natação|🏊
+やきゅう|やきゅう|beisebol|⚾
+テニス|テニス|tênis|🎾
+たっきゅう|たっきゅう|tênis de mesa|🏓
+スキー|スキー|esqui|🎿
+つり|つり|pesca|🎣
+
+## Música e arte
+ギター|ギター|violão|🎸
+うた|うた|canção|🎤
+え|え|desenho / quadro|🖼️
+しゅみ|しゅみ|hobby|🎯
+おどり|おどり|dança|💃
+えんそう|えんそう|execução musical|🎵
+
+## Lazer
+どくしょ|どくしょ|leitura|📖
+さんぽ|さんぽ|caminhada / passeio|🚶
+ハイキング|ハイキング|trilha / caminhada|🥾
+キャンプ|キャンプ|acampamento|🏕️
+パーティー|パーティー|festa|🎉
+ピクニック|ピクニック|piquenique|🧺
+
+## Competir
+しあい|しあい|partida / jogo|🏆
+チーム|チーム|time|👥
+せんしゅ|せんしゅ|atleta|🏅
+しょうぶ|しょうぶ|disputa|⚔️
+きょうそう|きょうそう|competição|🏁
+ルール|ルール|regra|📏
+
+## frases
+なつに うみで{0}を します。|すいえい|No verão nado no mar.|スキー,つり,やきゅう
+わたしの{0}は どくしょです。|しゅみ|Meu hobby é leitura.|しあい,チーム,ルール
+こうえんで{0}を します。|さんぽ|Faço uma caminhada no parque.|しあい,えんそう,ルール
+あした やきゅうの{0}が あります。|しあい|Amanhã tem um jogo de beisebol.|しゅみ,チーム,ルール

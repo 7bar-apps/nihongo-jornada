@@ -1,0 +1,419 @@
+{
+  "id": "n5-38-casa-objetos",
+  "licoes": [
+    {
+      "id": "n5-38-casa-objetos-1",
+      "titulo": "Cômodos",
+      "vocab": [
+        "p38-daidokoro",
+        "p38-ofuro",
+        "p38-genkan",
+        "p38-kaidan",
+        "p38-rouka",
+        "p38-yane"
+      ],
+      "frases": [
+        "p38-frase-1",
+        "p38-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-38-casa-objetos-2",
+      "titulo": "Móveis",
+      "vocab": [
+        "p38-tana",
+        "p38-hondana",
+        "p38-sofu",
+        "p38-kaaten",
+        "p38-futon",
+        "p38-denki"
+      ],
+      "frases": [
+        "p38-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-38-casa-objetos-3",
+      "titulo": "Na cozinha",
+      "vocab": [
+        "p38-sara",
+        "p38-koppu",
+        "p38-chawan",
+        "p38-nabe",
+        "p38-houchou",
+        "p38-fuku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-38-casa-objetos-4",
+      "titulo": "Coisas do dia",
+      "vocab": [
+        "p38-kagi",
+        "p38-saifu",
+        "p38-zasshi",
+        "p38-jisho",
+        "p38-keshigomu",
+        "p38-hasami"
+      ],
+      "frases": [
+        "p38-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p38-daidokoro",
+      "kana": "だいどころ",
+      "romaji": "daidokoro",
+      "pt": "cozinha",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "p38-ofuro",
+      "kana": "おふろ",
+      "romaji": "ofuro",
+      "pt": "banho / banheira",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🛁"
+    },
+    {
+      "id": "p38-genkan",
+      "kana": "げんかん",
+      "romaji": "genkan",
+      "pt": "entrada (hall)",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "p38-kaidan",
+      "kana": "かいだん",
+      "romaji": "kaidan",
+      "pt": "escada",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🪜"
+    },
+    {
+      "id": "p38-rouka",
+      "kana": "ろうか",
+      "romaji": "rouka",
+      "pt": "corredor",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p38-yane",
+      "kana": "やね",
+      "romaji": "yane",
+      "pt": "telhado",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "p38-tana",
+      "kana": "たな",
+      "romaji": "tana",
+      "pt": "prateleira",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🗄️"
+    },
+    {
+      "id": "p38-hondana",
+      "kana": "ほんだな",
+      "romaji": "hondana",
+      "pt": "estante de livros",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "p38-sofu",
+      "kana": "ソファ",
+      "romaji": "sofuぁ",
+      "pt": "sofá",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🛋️"
+    },
+    {
+      "id": "p38-kaaten",
+      "kana": "カーテン",
+      "romaji": "kaaten",
+      "pt": "cortina",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ]
+    },
+    {
+      "id": "p38-futon",
+      "kana": "ふとん",
+      "romaji": "futon",
+      "pt": "futon",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🛌"
+    },
+    {
+      "id": "p38-denki",
+      "kana": "でんき",
+      "romaji": "denki",
+      "pt": "luz / eletricidade",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "p38-sara",
+      "kana": "さら",
+      "romaji": "sara",
+      "pt": "prato",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p38-koppu",
+      "kana": "コップ",
+      "romaji": "koppu",
+      "pt": "copo",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🥛"
+    },
+    {
+      "id": "p38-chawan",
+      "kana": "ちゃわん",
+      "romaji": "chawan",
+      "pt": "tigela de arroz",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "p38-nabe",
+      "kana": "なべ",
+      "romaji": "nabe",
+      "pt": "panela",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🍲"
+    },
+    {
+      "id": "p38-houchou",
+      "kana": "ほうちょう",
+      "romaji": "houchou",
+      "pt": "faca de cozinha",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🔪"
+    },
+    {
+      "id": "p38-fuku",
+      "kana": "フォーク",
+      "romaji": "fuぉku",
+      "pt": "garfo",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🍴"
+    },
+    {
+      "id": "p38-kagi",
+      "kana": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🔑"
+    },
+    {
+      "id": "p38-saifu",
+      "kana": "さいふ",
+      "romaji": "saifu",
+      "pt": "carteira",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "👛"
+    },
+    {
+      "id": "p38-zasshi",
+      "kana": "ざっし",
+      "romaji": "zasshi",
+      "pt": "revista",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "📰"
+    },
+    {
+      "id": "p38-jisho",
+      "kana": "じしょ",
+      "romaji": "jisho",
+      "pt": "dicionário",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "📕"
+    },
+    {
+      "id": "p38-keshigomu",
+      "kana": "けしゴム",
+      "romaji": "keshigomu",
+      "pt": "borracha",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "🧽"
+    },
+    {
+      "id": "p38-hasami",
+      "kana": "はさみ",
+      "romaji": "hasami",
+      "pt": "tesoura",
+      "nivel": "N5",
+      "tags": [
+        "n5-38-casa-objetos"
+      ],
+      "emoji": "✂️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p38-frase-1",
+      "template": "{0}で ごはんを つくります。",
+      "furigana": "{0}で ごはんを つくります。",
+      "resposta": "だいどころ",
+      "opcoes": [
+        "だいどころ",
+        "かいだん",
+        "おふろ",
+        "げんかん"
+      ],
+      "leituras": {},
+      "pt": "Faço comida na cozinha.",
+      "nivel": "N5",
+      "usa": [
+        "p38-daidokoro"
+      ]
+    },
+    {
+      "id": "p38-frase-2",
+      "template": "ほんを{0}に おきます。",
+      "furigana": "ほんを{0}に おきます。",
+      "resposta": "ほんだな",
+      "opcoes": [
+        "やね",
+        "かぎ",
+        "おふろ",
+        "ほんだな"
+      ],
+      "leituras": {},
+      "pt": "Ponho o livro na estante.",
+      "nivel": "N5",
+      "usa": [
+        "p38-hondana"
+      ]
+    },
+    {
+      "id": "p38-frase-3",
+      "template": "あさ{0}に はいります。",
+      "furigana": "あさ{0}に はいります。",
+      "resposta": "おふろ",
+      "opcoes": [
+        "げんかん",
+        "たな",
+        "おふろ",
+        "かいだん"
+      ],
+      "leituras": {},
+      "pt": "De manhã tomo banho.",
+      "nivel": "N5",
+      "usa": [
+        "p38-ofuro"
+      ]
+    },
+    {
+      "id": "p38-frase-4",
+      "template": "{0}を かけて、でかけます。",
+      "furigana": "{0}を かけて、でかけます。",
+      "resposta": "かぎ",
+      "opcoes": [
+        "かぎ",
+        "さいふ",
+        "はさみ",
+        "じしょ"
+      ],
+      "leituras": {},
+      "pt": "Tranco com a chave e saio.",
+      "nivel": "N5",
+      "usa": [
+        "p38-kagi"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você arruma a nova casa e aprende o nome de cada coisa.",
+  "gramatica": {
+    "titulo": "Onde as coisas estão",
+    "explicacao_pt": "で marca o lugar da ação: だいどころでりょうりします (cozinho na cozinha). に marca onde algo está ou se coloca: ほんをたなにおきます (ponho o livro na prateleira).",
+    "exemplos": [
+      "p38-frase-1",
+      "p38-frase-2",
+      "p38-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

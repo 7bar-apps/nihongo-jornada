@@ -1,0 +1,34 @@
+id: n4-32-sem-fazer
+titulo: Sem fazer, querer, obrigado
+tema: 〜ずに/ないで・てほしい・たがる・させられる
+cenario: cidade
+prefixo: q32
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Um dia atribulado: o que você faz sem querer, quer e é obrigado a fazer.
+gramatica: Sem fazer, querer e ser obrigado | 〜ずに / 〜ないで = sem fazer: 朝（あさ）ごはんを食（た）べずに出（で）かけた. 〜てほしい = quero que (outro) faça: 手伝（てつだ）ってほしい. 〜たがる / 〜がる = a 3a pessoa quer / sente: 子供（こども）が外（そと）で遊（あそ）びたがる. 〜させられる = causativa-passiva, ser obrigado a: 野菜（やさい）を食（た）べさせられた.
+
+## Preparar-se
+あさねぼう|あさねぼう|dormir demais de manhã|😴
+けさ|けさ|esta manhã|🌅
+きがえ|きがえ|troca de roupa|👕
+したく|したく|aprontar-se|🎒
+
+## Pedir
+おねがい|おねがい|pedido / favor|🙏
+たのみ|たのみ|solicitação|🤲
+きょうりょく|きょうりょく|cooperação|🤝
+えんりょ|えんりょ|reserva / cerimônia|🙇
+
+## Obrigações
+めいれい|めいれい|ordem|📢
+がまん|がまん|aguentar / segurar|😤
+ふまん|ふまん|insatisfação|😠
+きんちょう|きんちょう|tensão / nervosismo|😰
+
+## frases
+あさごはんを たべ{0}、でかけました。|ずに|Saí sem tomar café da manhã.|たくて,たがって,させられて
+エアコンを つけ{0}ねました。|ないで|Dormi sem ligar o ar-condicionado.|たがって,させられて,てほしくて
+ともだちに しゅくだいを{0}。|てつだってほしい|Quero que o amigo me ajude com a lição.|てつだいたがる,てつだわせる,てつだわないで
+こどもが そとで あそび{0}。|たがる|A criança quer brincar lá fora.|たい,てほしい,させられる
+わたしは やさいを{0}。|たべさせられた|Fui obrigado a comer verdura.|たべたがった,たべてほしい,たべないで

@@ -1,0 +1,47 @@
+id: n5-47-transporte-viagem
+titulo: Transporte e viagem
+tema: vocabulário — transporte, viagem
+cenario: vila
+prefixo: p47
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você planeja uma viagem de trem pelo Japão.
+gramatica: Como ir | で marca o meio de transporte: でんしゃでいきます (vou de trem). まで marca o destino final: とうきょうまで (até Tóquio).
+
+## Transporte
+ちかてつ|ちかてつ|metrô|🚇
+しんかんせん|しんかんせん|trem-bala|🚄
+タクシー|タクシー|táxi|🚕
+ふね|ふね|navio / barco|🚢
+トラック|トラック|caminhão|🚚
+バイク|バイク|moto|🏍️
+
+## Na viagem
+よやく|よやく|reserva|📅
+パスポート|パスポート|passaporte|🛂
+きっぷうりば|きっぷうりば|bilheteria|🎫
+こうつう|こうつう|trânsito / transporte|🚦
+あんない|あんない|informação / guia|🪧
+けしき|けしき|paisagem|🏞️
+
+## No caminho
+のりかえ|のりかえ|baldeação|🔄
+かたみち|かたみち|só ida|➡️
+おうふく|おうふく|ida e volta|🔁
+まどがわ|まどがわ|lado da janela
+つうろがわ|つうろがわ|lado do corredor|🚶
+ちえん|ちえん|atraso|⏰
+
+## Hospedagem
+りょかん|りょかん|pousada japonesa|🏯
+フロント|フロント|recepção|🛎️
+チェックイン|チェックイン|check-in|🔑
+おんせん|おんせん|fonte termal|♨️
+みやげもの|みやげもの|lembrança (souvenir)|🎁
+けいかく|けいかく|plano|🗓️
+
+## frases
+とうきょうまで{0}で いきます。|しんかんせん|Vou até Tóquio de trem-bala.|タクシー,ふね,トラック
+ホテルを{0}しました。|よやく|Reservei o hotel.|あんない,けしき,こうつう
+つぎの えきで{0}します。|のりかえ|Faço baldeação na próxima estação.|よやく,けしき,あんない
+りょかんで{0}に はいりました。|おんせん|Entrei na fonte termal da pousada.|フロント,けいかく,こうつう

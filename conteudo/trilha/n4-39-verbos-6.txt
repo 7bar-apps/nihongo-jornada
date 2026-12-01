@@ -1,0 +1,32 @@
+id: n4-39-verbos-6
+titulo: Verbos do dia a dia 6
+tema: vocabulário N4 — verbos do dia a dia 6
+cenario: mercado
+prefixo: w39
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de verbos do dia a dia 6.
+gramatica: Verbos novos | Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.
+
+## Parte 1
+にる|にる|parecer-se / cozinhar|🍲
+ぬる|ぬる|passar / pintar|🖌️
+のばす|のばす|esticar / adiar|📏
+はらう|はらう|pagar|💸
+
+## Parte 2
+ひやす|ひやす|resfriar|🧊
+ふやす|ふやす|aumentar (algo)|➕
+まぜる|まぜる|misturar|🥄
+もうしこむ|もうしこむ|inscrever-se|📝
+
+## Parte 3
+やくす|やくす|traduzir|🌐
+よぶ|よぶ|chamar|📣
+わける|わける|dividir|➗
+うごかす|うごかす|movimentar|🕹️
+
+## Parte 4
+かける|かける|pendurar / sentar|🪝
+うけとる|うけとる|receber / aceitar|🤲
+かぞえる|かぞえる|contar|🔢

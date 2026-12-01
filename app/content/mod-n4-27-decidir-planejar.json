@@ -1,0 +1,261 @@
+{
+  "id": "n4-27-decidir-planejar",
+  "licoes": [
+    {
+      "id": "n4-27-decidir-planejar-1",
+      "titulo": "Decisões",
+      "vocab": [
+        "q27-kettei",
+        "q27-henkou",
+        "q27-chuushi",
+        "q27-enki"
+      ],
+      "frases": [
+        "q27-frase-1",
+        "q27-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-27-decidir-planejar-2",
+      "titulo": "Planos",
+      "vocab": [
+        "q27-yotei",
+        "q27-nittei",
+        "q27-moushikomi",
+        "q27-sanka"
+      ],
+      "frases": [
+        "q27-frase-2",
+        "q27-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-27-decidir-planejar-3",
+      "titulo": "Papéis",
+      "vocab": [
+        "q27-tantou",
+        "q27-taikai",
+        "q27-happyou",
+        "q27-yakuwari"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q27-kettei",
+      "kana": "けってい",
+      "romaji": "kettei",
+      "pt": "decisão",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "q27-henkou",
+      "kana": "へんこう",
+      "romaji": "henkou",
+      "pt": "alteração",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🔀"
+    },
+    {
+      "id": "q27-chuushi",
+      "kana": "ちゅうし",
+      "romaji": "chuushi",
+      "pt": "cancelamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "q27-enki",
+      "kana": "えんき",
+      "romaji": "enki",
+      "pt": "adiamento",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "q27-yotei",
+      "kana": "よてい",
+      "romaji": "yotei",
+      "pt": "plano / agenda",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "id": "q27-nittei",
+      "kana": "にってい",
+      "romaji": "nittei",
+      "pt": "cronograma",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "q27-moushikomi",
+      "kana": "もうしこみ",
+      "romaji": "moushikomi",
+      "pt": "inscrição",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "q27-sanka",
+      "kana": "さんか",
+      "romaji": "sanka",
+      "pt": "participação",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "q27-tantou",
+      "kana": "たんとう",
+      "romaji": "tantou",
+      "pt": "responsável (por)",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "👤"
+    },
+    {
+      "id": "q27-taikai",
+      "kana": "たいかい",
+      "romaji": "taikai",
+      "pt": "torneio / evento",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🏟️"
+    },
+    {
+      "id": "q27-happyou",
+      "kana": "はっぴょう",
+      "romaji": "happyou",
+      "pt": "apresentação (trabalho)",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🎤"
+    },
+    {
+      "id": "q27-yakuwari",
+      "kana": "やくわり",
+      "romaji": "yakuwari",
+      "pt": "papel / função",
+      "nivel": "N4",
+      "tags": [
+        "n4-27-decidir-planejar"
+      ],
+      "emoji": "🎭"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q27-frase-1",
+      "template": "まいあさ はしる{0}しました。",
+      "furigana": "まいあさ はしる{0}しました。",
+      "resposta": "ことに",
+      "opcoes": [
+        "よていに",
+        "ことに",
+        "ことになり",
+        "させて"
+      ],
+      "leituras": {},
+      "pt": "Decidi correr toda manhã.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q27-frase-2",
+      "template": "らいげつ ひっこす{0}なりました。",
+      "furigana": "らいげつ ひっこす{0}なりました。",
+      "resposta": "ことに",
+      "opcoes": [
+        "させて",
+        "ことに",
+        "ように",
+        "よていに"
+      ],
+      "leituras": {},
+      "pt": "Ficou decidido que vou me mudar mês que vem.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q27-frase-3",
+      "template": "さんじに かれと あう{0}です。",
+      "furigana": "さんじに かれと あう{0}です。",
+      "resposta": "よてい",
+      "opcoes": [
+        "ことに",
+        "ところ",
+        "よてい",
+        "させて"
+      ],
+      "leituras": {},
+      "pt": "Está planejado encontrá-lo às 3h.",
+      "nivel": "N4",
+      "usa": [
+        "q27-yotei"
+      ]
+    },
+    {
+      "id": "q27-frase-4",
+      "template": "この しごとは わたしに{0}ください。",
+      "furigana": "この しごとは わたしに{0}ください。",
+      "resposta": "やらせて",
+      "opcoes": [
+        "やらせて",
+        "やるよてい",
+        "やることに",
+        "やって"
+      ],
+      "leituras": {},
+      "pt": "Deixe-me fazer este trabalho.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "No trabalho, você toma decisões e organiza a agenda.",
+  "gramatica": {
+    "titulo": "Decidir e planejar",
+    "explicacao_pt": "〜ことにする = decidir fazer (decisão pessoal): 毎朝（まいあさ）走（はし）ることにした (decidi correr toda manhã). 〜ことになる = ficar decidido (por circunstância): 来月（らいげつ）引（ひ）っ越（こ）すことになった. 〜予定（よてい）だ = está planejado: 三時（さんじ）に会（あ）う予定（よてい）だ. 〜させてください = deixe-me fazer: 私（わたし）にやらせてください.",
+    "exemplos": [
+      "q27-frase-1",
+      "q27-frase-2",
+      "q27-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

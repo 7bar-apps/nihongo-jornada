@@ -1,0 +1,172 @@
+{
+  "id": "n4-45-casa-vida",
+  "licoes": [
+    {
+      "id": "n4-45-casa-vida-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w45-oshiire",
+        "w45-suidou",
+        "w45-gasu",
+        "w45-suihanki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-45-casa-vida-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w45-soujiki",
+        "w45-haburashi",
+        "w45-sekken",
+        "w45-taoru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-45-casa-vida-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w45-makura",
+        "w45-gomibako",
+        "w45-dougubako"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w45-oshiire",
+      "kana": "おしいれ",
+      "romaji": "oshiire",
+      "pt": "armário embutido",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "id": "w45-suidou",
+      "kana": "すいどう",
+      "romaji": "suidou",
+      "pt": "água encanada",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🚰"
+    },
+    {
+      "id": "w45-gasu",
+      "kana": "ガス",
+      "romaji": "gasu",
+      "pt": "gás",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "w45-suihanki",
+      "kana": "すいはんき",
+      "romaji": "suihanki",
+      "pt": "panela de arroz elétrica",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "w45-soujiki",
+      "kana": "そうじき",
+      "romaji": "soujiki",
+      "pt": "aspirador",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🧹"
+    },
+    {
+      "id": "w45-haburashi",
+      "kana": "はぶらし",
+      "romaji": "haburashi",
+      "pt": "escova de dentes",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🪥"
+    },
+    {
+      "id": "w45-sekken",
+      "kana": "せっけん",
+      "romaji": "sekken",
+      "pt": "sabonete",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🧼"
+    },
+    {
+      "id": "w45-taoru",
+      "kana": "タオル",
+      "romaji": "taoru",
+      "pt": "toalha",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🧻"
+    },
+    {
+      "id": "w45-makura",
+      "kana": "まくら",
+      "romaji": "makura",
+      "pt": "travesseiro",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "💤"
+    },
+    {
+      "id": "w45-gomibako",
+      "kana": "ごみばこ",
+      "romaji": "gomibako",
+      "pt": "lixeira",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🗑️"
+    },
+    {
+      "id": "w45-dougubako",
+      "kana": "どうぐばこ",
+      "romaji": "dougubako",
+      "pt": "caixa de ferramentas",
+      "nivel": "N4",
+      "tags": [
+        "n4-45-casa-vida"
+      ],
+      "emoji": "🧰"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de casa e utensílios.",
+  "gramatica": {
+    "titulo": "Em casa",
+    "explicacao_pt": "の liga coisa e lugar: だいどころの たな (a prateleira da cozinha). に marca onde algo está: ひきだしに あります (está na gaveta). を marca o que se usa: かぎを つかいます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

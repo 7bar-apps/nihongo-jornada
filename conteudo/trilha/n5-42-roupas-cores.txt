@@ -1,0 +1,47 @@
+id: n5-42-roupas-cores
+titulo: Roupas e cores
+tema: vocabulário — roupas, cores
+cenario: vila
+prefixo: p42
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você monta o guarda-roupa e aprende a descrever as cores.
+gramatica: Vestir e descrever | を marca a roupa: シャツをきます (visto uma camisa). A cor vem antes como adjetivo: あかいシャツ (camisa vermelha). いろ = cor.
+
+## Roupas
+シャツ|シャツ|camisa|👕
+ズボン|ズボン|calça|👖
+スカート|スカート|saia|👗
+くつした|くつした|meias|🧦
+コート|コート|casaco|🧥
+セーター|セーター|suéter|🧶
+
+## Acessórios
+てぶくろ|てぶくろ|luvas|🧤
+ネクタイ|ネクタイ|gravata|👔
+ゆびわ|ゆびわ|anel|💍
+ベルト|ベルト|cinto|➿
+うわぎ|うわぎ|jaqueta|🧥
+したぎ|したぎ|roupa de baixo|🩲
+
+## Cores
+いろ|いろ|cor|🎨
+しろい|しろい|branco|⬜
+あおい|あおい|azul|🔵
+みどり|みどり|verde|🟢
+ちゃいろ|ちゃいろ|marrom|🟤
+むらさき|むらさき|roxo|🟣
+
+## Mais cores
+ピンク|ピンク|rosa|🌸
+オレンジ|オレンジ|laranja|🟠
+きんいろ|きんいろ|dourado|🟡
+ぎんいろ|ぎんいろ|prateado|⚪
+こい|こい|escuro (cor)|🌑
+うすい|うすい|claro / fino|🔅
+
+## frases
+さむいので{0}を きます。|コート|Como está frio, visto um casaco.|ズボン,くつした,ネクタイ
+しごとで{0}を します。|ネクタイ|No trabalho uso gravata.|てぶくろ,ゆびわ,スカート
+そらは{0}です。|あおい|O céu é azul.|しろい,みどり,ちゃいろ
+この はなは{0}です。|むらさき|Esta flor é roxa.|みどり,ちゃいろ,きんいろ

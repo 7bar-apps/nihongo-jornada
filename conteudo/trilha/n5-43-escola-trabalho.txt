@@ -1,0 +1,47 @@
+id: n5-43-escola-trabalho
+titulo: Escola e trabalho
+tema: vocabulário — estudo, trabalho
+cenario: arrozal
+prefixo: p43
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Entre a escola e o primeiro emprego, você aprende as palavras do dia.
+gramatica: Na escola e no trabalho | で marca o lugar da ação: きょうしつでべんきょうします (estudo na sala). を marca o objeto: しゅくだいをします (faço a lição).
+
+## Na sala
+きょうしつ|きょうしつ|sala de aula|🏫
+こくばん|こくばん|lousa|📋
+しゅくだい|しゅくだい|lição de casa|📝
+テスト|テスト|teste|💯
+しけん|しけん|prova / exame|📄
+せいと|せいと|aluno|🎒
+
+## Estudar
+もんだい|もんだい|problema / questão|❓
+こたえ|こたえ|resposta|✅
+いみ|いみ|significado|💡
+せつめい|せつめい|explicação|🗣️
+れんしゅう|れんしゅう|prática|🔁
+しつもん|しつもん|pergunta|🙋
+
+## No trabalho
+かいしゃ|かいしゃ|empresa|🏢
+かいぎ|かいぎ|reunião|👥
+めいし|めいし|cartão de visita|📇
+きゅうりょう|きゅうりょう|salário|💴
+しゅっちょう|しゅっちょう|viagem de negócios|✈️
+ざんぎょう|ざんぎょう|hora extra|🌙
+
+## Pessoas e papéis
+しゃちょう|しゃちょう|presidente da empresa|💼
+どうりょう|どうりょう|colega de trabalho|🤝
+きゃく|きゃく|cliente|🙇
+アルバイト|アルバイト|trabalho de meio período|🕐
+めんせつ|めんせつ|entrevista|🗣️
+そうだん|そうだん|consulta / conversa|💬
+
+## frases
+あしたは すうがくの{0}が あります。|テスト|Amanhã tenho prova de matemática.|しゅくだい,かいぎ,めいし
+せんせいに{0}を します。|しつもん|Faço uma pergunta ao professor.|こたえ,れんしゅう,かいぎ
+まいにち かんじを{0}します。|れんしゅう|Pratico kanji todo dia.|しつもん,せつめい,かいぎ
+かいしゃで{0}が あります。|かいぎ|Tenho uma reunião na empresa.|しゅくだい,テスト,めいし

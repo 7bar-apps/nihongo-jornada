@@ -1,0 +1,420 @@
+{
+  "id": "n5-42-roupas-cores",
+  "licoes": [
+    {
+      "id": "n5-42-roupas-cores-1",
+      "titulo": "Roupas",
+      "vocab": [
+        "p42-shatsu",
+        "p42-zubon",
+        "p42-sukaato",
+        "p42-kutsushita",
+        "p42-kooto",
+        "p42-seetaa"
+      ],
+      "frases": [
+        "p42-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-42-roupas-cores-2",
+      "titulo": "Acessórios",
+      "vocab": [
+        "p42-tebukuro",
+        "p42-nekutai",
+        "p42-yubiwa",
+        "p42-beruto",
+        "p42-uwagi",
+        "p42-shitagi"
+      ],
+      "frases": [
+        "p42-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-42-roupas-cores-3",
+      "titulo": "Cores",
+      "vocab": [
+        "p42-iro",
+        "p42-shiroi",
+        "p42-aoi",
+        "p42-midori",
+        "p42-chairo",
+        "p42-murasaki"
+      ],
+      "frases": [
+        "p42-frase-3",
+        "p42-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-42-roupas-cores-4",
+      "titulo": "Mais cores",
+      "vocab": [
+        "p42-pinku",
+        "p42-orenji",
+        "p42-kiniro",
+        "p42-giniro",
+        "p42-koi",
+        "p42-usui"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p42-shatsu",
+      "kana": "シャツ",
+      "romaji": "shatsu",
+      "pt": "camisa",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "p42-zubon",
+      "kana": "ズボン",
+      "romaji": "zubon",
+      "pt": "calça",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "👖"
+    },
+    {
+      "id": "p42-sukaato",
+      "kana": "スカート",
+      "romaji": "sukaato",
+      "pt": "saia",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "👗"
+    },
+    {
+      "id": "p42-kutsushita",
+      "kana": "くつした",
+      "romaji": "kutsushita",
+      "pt": "meias",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🧦"
+    },
+    {
+      "id": "p42-kooto",
+      "kana": "コート",
+      "romaji": "kooto",
+      "pt": "casaco",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🧥"
+    },
+    {
+      "id": "p42-seetaa",
+      "kana": "セーター",
+      "romaji": "seetaa",
+      "pt": "suéter",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🧶"
+    },
+    {
+      "id": "p42-tebukuro",
+      "kana": "てぶくろ",
+      "romaji": "tebukuro",
+      "pt": "luvas",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🧤"
+    },
+    {
+      "id": "p42-nekutai",
+      "kana": "ネクタイ",
+      "romaji": "nekutai",
+      "pt": "gravata",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "👔"
+    },
+    {
+      "id": "p42-yubiwa",
+      "kana": "ゆびわ",
+      "romaji": "yubiwa",
+      "pt": "anel",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "💍"
+    },
+    {
+      "id": "p42-beruto",
+      "kana": "ベルト",
+      "romaji": "beruto",
+      "pt": "cinto",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "➿"
+    },
+    {
+      "id": "p42-uwagi",
+      "kana": "うわぎ",
+      "romaji": "uwagi",
+      "pt": "jaqueta",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🧥"
+    },
+    {
+      "id": "p42-shitagi",
+      "kana": "したぎ",
+      "romaji": "shitagi",
+      "pt": "roupa de baixo",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🩲"
+    },
+    {
+      "id": "p42-iro",
+      "kana": "いろ",
+      "romaji": "iro",
+      "pt": "cor",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "p42-shiroi",
+      "kana": "しろい",
+      "romaji": "shiroi",
+      "pt": "branco",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "⬜"
+    },
+    {
+      "id": "p42-aoi",
+      "kana": "あおい",
+      "romaji": "aoi",
+      "pt": "azul",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🔵"
+    },
+    {
+      "id": "p42-midori",
+      "kana": "みどり",
+      "romaji": "midori",
+      "pt": "verde",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🟢"
+    },
+    {
+      "id": "p42-chairo",
+      "kana": "ちゃいろ",
+      "romaji": "chairo",
+      "pt": "marrom",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🟤"
+    },
+    {
+      "id": "p42-murasaki",
+      "kana": "むらさき",
+      "romaji": "murasaki",
+      "pt": "roxo",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🟣"
+    },
+    {
+      "id": "p42-pinku",
+      "kana": "ピンク",
+      "romaji": "pinku",
+      "pt": "rosa",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "p42-orenji",
+      "kana": "オレンジ",
+      "romaji": "orenji",
+      "pt": "laranja",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🟠"
+    },
+    {
+      "id": "p42-kiniro",
+      "kana": "きんいろ",
+      "romaji": "kiniro",
+      "pt": "dourado",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🟡"
+    },
+    {
+      "id": "p42-giniro",
+      "kana": "ぎんいろ",
+      "romaji": "giniro",
+      "pt": "prateado",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "⚪"
+    },
+    {
+      "id": "p42-koi",
+      "kana": "こい",
+      "romaji": "koi",
+      "pt": "escuro (cor)",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🌑"
+    },
+    {
+      "id": "p42-usui",
+      "kana": "うすい",
+      "romaji": "usui",
+      "pt": "claro / fino",
+      "nivel": "N5",
+      "tags": [
+        "n5-42-roupas-cores"
+      ],
+      "emoji": "🔅"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p42-frase-1",
+      "template": "さむいので{0}を きます。",
+      "furigana": "さむいので{0}を きます。",
+      "resposta": "コート",
+      "opcoes": [
+        "コート",
+        "ズボン",
+        "くつした",
+        "ネクタイ"
+      ],
+      "leituras": {},
+      "pt": "Como está frio, visto um casaco.",
+      "nivel": "N5",
+      "usa": [
+        "p42-kooto"
+      ]
+    },
+    {
+      "id": "p42-frase-2",
+      "template": "しごとで{0}を します。",
+      "furigana": "しごとで{0}を します。",
+      "resposta": "ネクタイ",
+      "opcoes": [
+        "てぶくろ",
+        "スカート",
+        "ネクタイ",
+        "ゆびわ"
+      ],
+      "leituras": {},
+      "pt": "No trabalho uso gravata.",
+      "nivel": "N5",
+      "usa": [
+        "p42-nekutai"
+      ]
+    },
+    {
+      "id": "p42-frase-3",
+      "template": "そらは{0}です。",
+      "furigana": "そらは{0}です。",
+      "resposta": "あおい",
+      "opcoes": [
+        "みどり",
+        "あおい",
+        "しろい",
+        "ちゃいろ"
+      ],
+      "leituras": {},
+      "pt": "O céu é azul.",
+      "nivel": "N5",
+      "usa": [
+        "p42-aoi"
+      ]
+    },
+    {
+      "id": "p42-frase-4",
+      "template": "この はなは{0}です。",
+      "furigana": "この はなは{0}です。",
+      "resposta": "むらさき",
+      "opcoes": [
+        "きんいろ",
+        "みどり",
+        "ちゃいろ",
+        "むらさき"
+      ],
+      "leituras": {},
+      "pt": "Esta flor é roxa.",
+      "nivel": "N5",
+      "usa": [
+        "p42-murasaki"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você monta o guarda-roupa e aprende a descrever as cores.",
+  "gramatica": {
+    "titulo": "Vestir e descrever",
+    "explicacao_pt": "を marca a roupa: シャツをきます (visto uma camisa). A cor vem antes como adjetivo: あかいシャツ (camisa vermelha). いろ = cor.",
+    "exemplos": [
+      "p42-frase-1",
+      "p42-frase-2",
+      "p42-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

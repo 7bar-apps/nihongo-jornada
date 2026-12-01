@@ -1,0 +1,34 @@
+id: n5-33-adjetivos-mais
+titulo: Adjetivos — era, e, virar
+tema: 〜かった・〜くて/で・〜く/に・〜なる
+cenario: arrozal
+prefixo: p33
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você descreve como as coisas eram e como elas ficaram com o tempo.
+gramatica: Adjetivos — passado, ligação e advérbio | Adjetivo-い no passado vira 〜かった: 楽（たの）しかった (foi divertido); negativo passado くなかった. Adjetivo-な no passado usa でした: 静（しず）かでした. Para ligar dois adjetivos, -い vira くて e -な vira で: 安（やす）くておいしい (barato e gostoso); 静（しず）かできれい (silencioso e bonito). Para virar advérbio, -い vira く e -な vira に: 早（はや）く起（お）きる (acordar cedo); 上手（じょうず）に話（はな）す (falar bem). Para "tornar-se", use くなる / になる: 寒（さむ）くなる (esfriar); 元気（げんき）になる (ficar bem).
+
+## Como era
+たのしかった|たのしかった|foi divertido|😄
+さむかった|さむかった|estava frio|🥶
+たかかった|たかかった|estava caro|💸
+しずかでした|しずかでした|estava silencioso|🤫
+
+## Ligando
+やすくて|やすくて|barato e...|💰
+おおきくて|おおきくて|grande e...|🐘
+きれいで|きれいで|bonito e...|🌸
+べんりで|べんりで|prático e...|🔧
+
+## Virando
+はやく|はやく|cedo / rápido (adv.)|🏃
+げんきに|げんきに|com energia (adv.)|💪
+さむくなる|さむくなる|esfriar|❄️
+げんきになる|げんきになる|ficar bem|🌈
+
+## frases
+きのうの パーティーは{0}です。|たのしかった|A festa de ontem foi divertida.|たのしい,たのしくて,たのしく
+この レストランは{0}おいしいです。|やすくて|Este restaurante é barato e gostoso.|やすい,やすく,やすかった
+あさ{0}おきます。|はやく|Acordo cedo de manhã.|はやい,はやくて,はやかった
+ふゆは{0}。|さむくなる|No inverno esfria.|さむい,さむくて,さむかった
+この へやは しずか{0}きれいです。|で|Este quarto é silencioso e bonito.|くて,かった,に

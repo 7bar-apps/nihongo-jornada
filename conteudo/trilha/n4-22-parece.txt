@@ -1,0 +1,33 @@
+id: n4-22-parece
+titulo: Parece que...
+tema: 〜はず・らしい・みたい・ようだ
+cenario: cidade
+prefixo: q22
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você junta pistas e tenta adivinhar o que aconteceu na cidade.
+gramatica: Suposição e aparência | 〜はずだ = deve ser (certeza lógica): 彼（かれ）は来（く）るはずだ (ele deve vir). 〜らしい = parece / dizem (por informação): 雨（あめ）らしい (dizem que vai chover). 〜みたいだ = parece (comparação, casual): 子供（こども）みたいだ (parece criança). 〜ようだ = parece (por evidência, formal): 誰（だれ）か来（き）たようだ (parece que alguém veio).
+
+## Impressões
+かんじ|かんじ|sensação / impressão|💭
+ようす|ようす|aparência / situação|👀
+うわさ|うわさ|boato|🗣️
+じじつ|じじつ|fato|📋
+
+## Pessoas
+せいかく|せいかく|personalidade|🙂
+たいど|たいど|atitude|🙋
+きぶん|きぶん|humor / disposição|😊
+きぼう|きぼう|esperança|🌟
+
+## Situações
+じこ|じこ|acidente|🚗
+じしん|じしん|terremoto|🌋
+かじ|かじ|incêndio|🔥
+へんか|へんか|mudança|🔄
+
+## frases
+かれは あした{0}です。|くるはず|Ele deve vir amanhã.|くるらしい,きたみたい,きたよう
+てんきよほうでは あした あめ{0}です。|らしい|Segundo a previsão, parece que vai chover.|はず,みたい,ようだ
+かのじょは げんき{0}です。|みたい|Ela parece estar bem.|はず,らしい,ように
+だれか へやに きた{0}です。|よう|Parece que alguém veio ao quarto.|はず,らしく,みたいに

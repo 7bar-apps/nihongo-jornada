@@ -1,0 +1,420 @@
+{
+  "id": "n5-37-comida-mais",
+  "licoes": [
+    {
+      "id": "n5-37-comida-mais-1",
+      "titulo": "Carnes e proteína",
+      "vocab": [
+        "p37-niku",
+        "p37-butaniku",
+        "p37-toriniku",
+        "p37-gyuuniku",
+        "p37-ebi",
+        "p37-toufu"
+      ],
+      "frases": [
+        "p37-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-37-comida-mais-2",
+      "titulo": "Bebidas e temperos",
+      "vocab": [
+        "p37-gyuunyuu",
+        "p37-koucha",
+        "p37-shio",
+        "p37-satou",
+        "p37-shouyu",
+        "p37-bataa"
+      ],
+      "frases": [
+        "p37-frase-2",
+        "p37-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-37-comida-mais-3",
+      "titulo": "Frutas e doces",
+      "vocab": [
+        "p37-banana",
+        "p37-ichigo",
+        "p37-suika",
+        "p37-keeki",
+        "p37-chokoreeto",
+        "p37-okashi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-37-comida-mais-4",
+      "titulo": "Legumes",
+      "vocab": [
+        "p37-tamanegi",
+        "p37-ninjin",
+        "p37-jagaimo",
+        "p37-tomato",
+        "p37-kyabetsu",
+        "p37-kyuuri"
+      ],
+      "frases": [
+        "p37-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p37-niku",
+      "kana": "にく",
+      "romaji": "niku",
+      "pt": "carne",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥩"
+    },
+    {
+      "id": "p37-butaniku",
+      "kana": "ぶたにく",
+      "romaji": "butaniku",
+      "pt": "carne de porco",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🐖"
+    },
+    {
+      "id": "p37-toriniku",
+      "kana": "とりにく",
+      "romaji": "toriniku",
+      "pt": "frango",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🐔"
+    },
+    {
+      "id": "p37-gyuuniku",
+      "kana": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "pt": "carne bovina",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🐄"
+    },
+    {
+      "id": "p37-ebi",
+      "kana": "えび",
+      "romaji": "ebi",
+      "pt": "camarão",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🦐"
+    },
+    {
+      "id": "p37-toufu",
+      "kana": "とうふ",
+      "romaji": "toufu",
+      "pt": "tofu",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥡"
+    },
+    {
+      "id": "p37-gyuunyuu",
+      "kana": "ぎゅうにゅう",
+      "romaji": "gyuunyuu",
+      "pt": "leite",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥛"
+    },
+    {
+      "id": "p37-koucha",
+      "kana": "こうちゃ",
+      "romaji": "koucha",
+      "pt": "chá preto",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "p37-shio",
+      "kana": "しお",
+      "romaji": "shio",
+      "pt": "sal",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🧂"
+    },
+    {
+      "id": "p37-satou",
+      "kana": "さとう",
+      "romaji": "satou",
+      "pt": "açúcar",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "p37-shouyu",
+      "kana": "しょうゆ",
+      "romaji": "shouyu",
+      "pt": "shoyu",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍶"
+    },
+    {
+      "id": "p37-bataa",
+      "kana": "バター",
+      "romaji": "bataa",
+      "pt": "manteiga",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🧈"
+    },
+    {
+      "id": "p37-banana",
+      "kana": "バナナ",
+      "romaji": "banana",
+      "pt": "banana",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍌"
+    },
+    {
+      "id": "p37-ichigo",
+      "kana": "いちご",
+      "romaji": "ichigo",
+      "pt": "morango",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍓"
+    },
+    {
+      "id": "p37-suika",
+      "kana": "すいか",
+      "romaji": "suika",
+      "pt": "melancia",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍉"
+    },
+    {
+      "id": "p37-keeki",
+      "kana": "ケーキ",
+      "romaji": "keeki",
+      "pt": "bolo",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍰"
+    },
+    {
+      "id": "p37-chokoreeto",
+      "kana": "チョコレート",
+      "romaji": "chokoreeto",
+      "pt": "chocolate",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍫"
+    },
+    {
+      "id": "p37-okashi",
+      "kana": "おかし",
+      "romaji": "okashi",
+      "pt": "doce / guloseima",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍘"
+    },
+    {
+      "id": "p37-tamanegi",
+      "kana": "たまねぎ",
+      "romaji": "tamanegi",
+      "pt": "cebola",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🧅"
+    },
+    {
+      "id": "p37-ninjin",
+      "kana": "にんじん",
+      "romaji": "ninjin",
+      "pt": "cenoura",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥕"
+    },
+    {
+      "id": "p37-jagaimo",
+      "kana": "じゃがいも",
+      "romaji": "jagaimo",
+      "pt": "batata",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥔"
+    },
+    {
+      "id": "p37-tomato",
+      "kana": "トマト",
+      "romaji": "tomato",
+      "pt": "tomate",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🍅"
+    },
+    {
+      "id": "p37-kyabetsu",
+      "kana": "キャベツ",
+      "romaji": "kyabetsu",
+      "pt": "repolho",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "p37-kyuuri",
+      "kana": "きゅうり",
+      "romaji": "kyuuri",
+      "pt": "pepino",
+      "nivel": "N5",
+      "tags": [
+        "n5-37-comida-mais"
+      ],
+      "emoji": "🥒"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p37-frase-1",
+      "template": "ばんごはんに{0}を たべました。",
+      "furigana": "ばんごはんに{0}を たべました。",
+      "resposta": "にく",
+      "opcoes": [
+        "バター",
+        "しお",
+        "さとう",
+        "にく"
+      ],
+      "leituras": {},
+      "pt": "Comi carne no jantar.",
+      "nivel": "N5",
+      "usa": [
+        "p37-niku"
+      ]
+    },
+    {
+      "id": "p37-frase-2",
+      "template": "コーヒーに{0}を いれます。",
+      "furigana": "コーヒーに{0}を いれます。",
+      "resposta": "さとう",
+      "opcoes": [
+        "しょうゆ",
+        "しお",
+        "さとう",
+        "バター"
+      ],
+      "leituras": {},
+      "pt": "Ponho açúcar no café.",
+      "nivel": "N5",
+      "usa": [
+        "p37-satou"
+      ]
+    },
+    {
+      "id": "p37-frase-3",
+      "template": "あさ{0}を のみます。",
+      "furigana": "あさ{0}を のみます。",
+      "resposta": "ぎゅうにゅう",
+      "opcoes": [
+        "ぎゅうにゅう",
+        "しお",
+        "こうちゃ",
+        "バター"
+      ],
+      "leituras": {},
+      "pt": "De manhã bebo leite.",
+      "nivel": "N5",
+      "usa": [
+        "p37-gyuunyuu"
+      ]
+    },
+    {
+      "id": "p37-frase-4",
+      "template": "サラダに{0}を いれます。",
+      "furigana": "サラダに{0}を いれます。",
+      "resposta": "トマト",
+      "opcoes": [
+        "ケーキ",
+        "バナナ",
+        "チョコレート",
+        "トマト"
+      ],
+      "leituras": {},
+      "pt": "Ponho tomate na salada.",
+      "nivel": "N5",
+      "usa": [
+        "p37-tomato"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você ajuda a preparar o jantar e aprende os ingredientes.",
+  "gramatica": {
+    "titulo": "Na mesa",
+    "explicacao_pt": "を marca o que se come ou bebe: ごはんをたべます. Para pedir, 〜をください: みずをください (água, por favor). が marca gosto: やさいがすきです (gosto de verdura).",
+    "exemplos": [
+      "p37-frase-1",
+      "p37-frase-2",
+      "p37-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

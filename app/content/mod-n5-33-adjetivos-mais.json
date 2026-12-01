@@ -1,0 +1,285 @@
+{
+  "id": "n5-33-adjetivos-mais",
+  "licoes": [
+    {
+      "id": "n5-33-adjetivos-mais-1",
+      "titulo": "Como era",
+      "vocab": [
+        "p33-tanoshikatta",
+        "p33-samukatta",
+        "p33-takakatta",
+        "p33-shizukadeshita"
+      ],
+      "frases": [
+        "p33-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-33-adjetivos-mais-2",
+      "titulo": "Ligando",
+      "vocab": [
+        "p33-yasukute",
+        "p33-ookikute",
+        "p33-kireide",
+        "p33-benride"
+      ],
+      "frases": [
+        "p33-frase-2",
+        "p33-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-33-adjetivos-mais-3",
+      "titulo": "Virando",
+      "vocab": [
+        "p33-hayaku",
+        "p33-genkini",
+        "p33-samukunaru",
+        "p33-genkininaru"
+      ],
+      "frases": [
+        "p33-frase-3",
+        "p33-frase-4"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p33-tanoshikatta",
+      "kana": "たのしかった",
+      "romaji": "tanoshikatta",
+      "pt": "foi divertido",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "😄"
+    },
+    {
+      "id": "p33-samukatta",
+      "kana": "さむかった",
+      "romaji": "samukatta",
+      "pt": "estava frio",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🥶"
+    },
+    {
+      "id": "p33-takakatta",
+      "kana": "たかかった",
+      "romaji": "takakatta",
+      "pt": "estava caro",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "p33-shizukadeshita",
+      "kana": "しずかでした",
+      "romaji": "shizukadeshita",
+      "pt": "estava silencioso",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "id": "p33-yasukute",
+      "kana": "やすくて",
+      "romaji": "yasukute",
+      "pt": "barato e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "p33-ookikute",
+      "kana": "おおきくて",
+      "romaji": "ookikute",
+      "pt": "grande e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🐘"
+    },
+    {
+      "id": "p33-kireide",
+      "kana": "きれいで",
+      "romaji": "kireide",
+      "pt": "bonito e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "id": "p33-benride",
+      "kana": "べんりで",
+      "romaji": "benride",
+      "pt": "prático e...",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "id": "p33-hayaku",
+      "kana": "はやく",
+      "romaji": "hayaku",
+      "pt": "cedo / rápido (adv.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "p33-genkini",
+      "kana": "げんきに",
+      "romaji": "genkini",
+      "pt": "com energia (adv.)",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p33-samukunaru",
+      "kana": "さむくなる",
+      "romaji": "samukunaru",
+      "pt": "esfriar",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "❄️"
+    },
+    {
+      "id": "p33-genkininaru",
+      "kana": "げんきになる",
+      "romaji": "genkininaru",
+      "pt": "ficar bem",
+      "nivel": "N5",
+      "tags": [
+        "n5-33-adjetivos-mais"
+      ],
+      "emoji": "🌈"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p33-frase-1",
+      "template": "きのうの パーティーは{0}です。",
+      "furigana": "きのうの パーティーは{0}です。",
+      "resposta": "たのしかった",
+      "opcoes": [
+        "たのしかった",
+        "たのしく",
+        "たのしい",
+        "たのしくて"
+      ],
+      "leituras": {},
+      "pt": "A festa de ontem foi divertida.",
+      "nivel": "N5",
+      "usa": [
+        "p33-tanoshikatta"
+      ]
+    },
+    {
+      "id": "p33-frase-2",
+      "template": "この レストランは{0}おいしいです。",
+      "furigana": "この レストランは{0}おいしいです。",
+      "resposta": "やすくて",
+      "opcoes": [
+        "やすくて",
+        "やすい",
+        "やすく",
+        "やすかった"
+      ],
+      "leituras": {},
+      "pt": "Este restaurante é barato e gostoso.",
+      "nivel": "N5",
+      "usa": [
+        "p33-yasukute"
+      ]
+    },
+    {
+      "id": "p33-frase-3",
+      "template": "あさ{0}おきます。",
+      "furigana": "あさ{0}おきます。",
+      "resposta": "はやく",
+      "opcoes": [
+        "はやくて",
+        "はやい",
+        "はやかった",
+        "はやく"
+      ],
+      "leituras": {},
+      "pt": "Acordo cedo de manhã.",
+      "nivel": "N5",
+      "usa": [
+        "p33-hayaku"
+      ]
+    },
+    {
+      "id": "p33-frase-4",
+      "template": "ふゆは{0}。",
+      "furigana": "ふゆは{0}。",
+      "resposta": "さむくなる",
+      "opcoes": [
+        "さむかった",
+        "さむくなる",
+        "さむくて",
+        "さむい"
+      ],
+      "leituras": {},
+      "pt": "No inverno esfria.",
+      "nivel": "N5",
+      "usa": [
+        "p33-samukunaru"
+      ]
+    },
+    {
+      "id": "p33-frase-5",
+      "template": "この へやは しずか{0}きれいです。",
+      "furigana": "この へやは しずか{0}きれいです。",
+      "resposta": "で",
+      "opcoes": [
+        "くて",
+        "かった",
+        "に",
+        "で"
+      ],
+      "leituras": {},
+      "pt": "Este quarto é silencioso e bonito.",
+      "nivel": "N5",
+      "usa": []
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você descreve como as coisas eram e como elas ficaram com o tempo.",
+  "gramatica": {
+    "titulo": "Adjetivos — passado, ligação e advérbio",
+    "explicacao_pt": "Adjetivo-い no passado vira 〜かった: 楽（たの）しかった (foi divertido); negativo passado くなかった. Adjetivo-な no passado usa でした: 静（しず）かでした. Para ligar dois adjetivos, -い vira くて e -な vira で: 安（やす）くておいしい (barato e gostoso); 静（しず）かできれい (silencioso e bonito). Para virar advérbio, -い vira く e -な vira に: 早（はや）く起（お）きる (acordar cedo); 上手（じょうず）に話（はな）す (falar bem). Para \"tornar-se\", use くなる / になる: 寒（さむ）くなる (esfriar); 元気（げんき）になる (ficar bem).",
+    "exemplos": [
+      "p33-frase-1",
+      "p33-frase-2",
+      "p33-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

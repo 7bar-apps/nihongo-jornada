@@ -1,0 +1,37 @@
+id: n5-23-permissao
+titulo: Pode e não pode
+tema: 〜てもいい e 〜てはいけません
+cenario: vila
+prefixo: p23
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você visita um templo e precisa aprender as regras do lugar.
+gramatica: Permissão e proibição | Para dar permissão, use a forma て + もいいです: 入（はい）ってもいいです (pode entrar). Para proibir, use て + はいけません: 写真（しゃしん）を撮（と）ってはいけません (não pode tirar fotos). Para pedir que NÃO se faça algo, use 〜ないでください: 電話（でんわ）を消（け）さないでください (não desligue o telefone, por favor).
+
+## No templo
+おてら|おてら|templo budista|🏯
+かみさま|かみさま|deus / espírito|⛩️
+のみもの|のみもの|bebida|🍵
+くつ|くつ|sapato|👟
+写真|しゃしん|foto|📷
+
+## O que se faz
+入ります|はいります|entrar|🚪
+すわります|すわります|sentar|🪑
+とります|とります|tirar (foto)|📸
+さわります|さわります|tocar|✋
+あらいます|あらいます|lavar|🧼
+
+## Pedidos
+ぬぎます|ぬぎます|tirar (calçado)|🧦
+けします|けします|desligar / apagar|🔌
+しずかに|しずかに|em silêncio|🤫
+だめ|だめ|não pode / proibido|🚫
+
+## frases
+おてらに{0}もいいです。|はいって|Pode entrar no templo.|はいっては,はいらない,はいりたく
+ここで しゃしんを{0}はいけません。|とって|Não pode tirar fotos aqui.|とっても,とりたい,とった
+くつを{0}ください。|ぬいで|Tire os sapatos, por favor.|ぬいでも,ぬがない,ぬぎたい
+かみさまに{0}はいけません。|さわって|Não pode tocar na imagem do deus.|さわっても,さわりたい,さわらない
+ここに{0}もいいですか。|すわって|Posso sentar aqui?|すわっては,すわらない,すわりたく
+でんわを{0}ください。|けさないで|Não desligue o telefone, por favor.|けして,けしても,けした

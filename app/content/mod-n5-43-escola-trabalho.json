@@ -1,0 +1,420 @@
+{
+  "id": "n5-43-escola-trabalho",
+  "licoes": [
+    {
+      "id": "n5-43-escola-trabalho-1",
+      "titulo": "Na sala",
+      "vocab": [
+        "p43-kyoushitsu",
+        "p43-kokuban",
+        "p43-shukudai",
+        "p43-tesuto",
+        "p43-shiken",
+        "p43-seito"
+      ],
+      "frases": [
+        "p43-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-43-escola-trabalho-2",
+      "titulo": "Estudar",
+      "vocab": [
+        "p43-mondai",
+        "p43-kotae",
+        "p43-imi",
+        "p43-setsumei",
+        "p43-renshuu",
+        "p43-shitsumon"
+      ],
+      "frases": [
+        "p43-frase-2",
+        "p43-frase-3"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-43-escola-trabalho-3",
+      "titulo": "No trabalho",
+      "vocab": [
+        "p43-kaisha",
+        "p43-kaigi",
+        "p43-meishi",
+        "p43-kyuuryou",
+        "p43-shucchou",
+        "p43-zangyou"
+      ],
+      "frases": [
+        "p43-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-43-escola-trabalho-4",
+      "titulo": "Pessoas e papéis",
+      "vocab": [
+        "p43-shachou",
+        "p43-douryou",
+        "p43-kyaku",
+        "p43-arubaito",
+        "p43-mensetsu",
+        "p43-soudan"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p43-kyoushitsu",
+      "kana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "pt": "sala de aula",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🏫"
+    },
+    {
+      "id": "p43-kokuban",
+      "kana": "こくばん",
+      "romaji": "kokuban",
+      "pt": "lousa",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "📋"
+    },
+    {
+      "id": "p43-shukudai",
+      "kana": "しゅくだい",
+      "romaji": "shukudai",
+      "pt": "lição de casa",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "📝"
+    },
+    {
+      "id": "p43-tesuto",
+      "kana": "テスト",
+      "romaji": "tesuto",
+      "pt": "teste",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "p43-shiken",
+      "kana": "しけん",
+      "romaji": "shiken",
+      "pt": "prova / exame",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "p43-seito",
+      "kana": "せいと",
+      "romaji": "seito",
+      "pt": "aluno",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "id": "p43-mondai",
+      "kana": "もんだい",
+      "romaji": "mondai",
+      "pt": "problema / questão",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p43-kotae",
+      "kana": "こたえ",
+      "romaji": "kotae",
+      "pt": "resposta",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p43-imi",
+      "kana": "いみ",
+      "romaji": "imi",
+      "pt": "significado",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "p43-setsumei",
+      "kana": "せつめい",
+      "romaji": "setsumei",
+      "pt": "explicação",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p43-renshuu",
+      "kana": "れんしゅう",
+      "romaji": "renshuu",
+      "pt": "prática",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "p43-shitsumon",
+      "kana": "しつもん",
+      "romaji": "shitsumon",
+      "pt": "pergunta",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "p43-kaisha",
+      "kana": "かいしゃ",
+      "romaji": "kaisha",
+      "pt": "empresa",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🏢"
+    },
+    {
+      "id": "p43-kaigi",
+      "kana": "かいぎ",
+      "romaji": "kaigi",
+      "pt": "reunião",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "p43-meishi",
+      "kana": "めいし",
+      "romaji": "meishi",
+      "pt": "cartão de visita",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "📇"
+    },
+    {
+      "id": "p43-kyuuryou",
+      "kana": "きゅうりょう",
+      "romaji": "kyuuryou",
+      "pt": "salário",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "p43-shucchou",
+      "kana": "しゅっちょう",
+      "romaji": "shucchou",
+      "pt": "viagem de negócios",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "p43-zangyou",
+      "kana": "ざんぎょう",
+      "romaji": "zangyou",
+      "pt": "hora extra",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "id": "p43-shachou",
+      "kana": "しゃちょう",
+      "romaji": "shachou",
+      "pt": "presidente da empresa",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p43-douryou",
+      "kana": "どうりょう",
+      "romaji": "douryou",
+      "pt": "colega de trabalho",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p43-kyaku",
+      "kana": "きゃく",
+      "romaji": "kyaku",
+      "pt": "cliente",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🙇"
+    },
+    {
+      "id": "p43-arubaito",
+      "kana": "アルバイト",
+      "romaji": "arubaito",
+      "pt": "trabalho de meio período",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🕐"
+    },
+    {
+      "id": "p43-mensetsu",
+      "kana": "めんせつ",
+      "romaji": "mensetsu",
+      "pt": "entrevista",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "id": "p43-soudan",
+      "kana": "そうだん",
+      "romaji": "soudan",
+      "pt": "consulta / conversa",
+      "nivel": "N5",
+      "tags": [
+        "n5-43-escola-trabalho"
+      ],
+      "emoji": "💬"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p43-frase-1",
+      "template": "あしたは すうがくの{0}が あります。",
+      "furigana": "あしたは すうがくの{0}が あります。",
+      "resposta": "テスト",
+      "opcoes": [
+        "かいぎ",
+        "しゅくだい",
+        "めいし",
+        "テスト"
+      ],
+      "leituras": {},
+      "pt": "Amanhã tenho prova de matemática.",
+      "nivel": "N5",
+      "usa": [
+        "p43-tesuto"
+      ]
+    },
+    {
+      "id": "p43-frase-2",
+      "template": "せんせいに{0}を します。",
+      "furigana": "せんせいに{0}を します。",
+      "resposta": "しつもん",
+      "opcoes": [
+        "しつもん",
+        "れんしゅう",
+        "かいぎ",
+        "こたえ"
+      ],
+      "leituras": {},
+      "pt": "Faço uma pergunta ao professor.",
+      "nivel": "N5",
+      "usa": [
+        "p43-shitsumon"
+      ]
+    },
+    {
+      "id": "p43-frase-3",
+      "template": "まいにち かんじを{0}します。",
+      "furigana": "まいにち かんじを{0}します。",
+      "resposta": "れんしゅう",
+      "opcoes": [
+        "しつもん",
+        "せつめい",
+        "かいぎ",
+        "れんしゅう"
+      ],
+      "leituras": {},
+      "pt": "Pratico kanji todo dia.",
+      "nivel": "N5",
+      "usa": [
+        "p43-renshuu"
+      ]
+    },
+    {
+      "id": "p43-frase-4",
+      "template": "かいしゃで{0}が あります。",
+      "furigana": "かいしゃで{0}が あります。",
+      "resposta": "かいぎ",
+      "opcoes": [
+        "めいし",
+        "テスト",
+        "かいぎ",
+        "しゅくだい"
+      ],
+      "leituras": {},
+      "pt": "Tenho uma reunião na empresa.",
+      "nivel": "N5",
+      "usa": [
+        "p43-kaigi"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Entre a escola e o primeiro emprego, você aprende as palavras do dia.",
+  "gramatica": {
+    "titulo": "Na escola e no trabalho",
+    "explicacao_pt": "で marca o lugar da ação: きょうしつでべんきょうします (estudo na sala). を marca o objeto: しゅくだいをします (faço a lição).",
+    "exemplos": [
+      "p43-frase-1",
+      "p43-frase-2",
+      "p43-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,33 @@
+id: n4-24-dever-conselho
+titulo: Dever e conselho
+tema: 〜なければ・なくてもいい・ほうがいい
+cenario: cidade
+prefixo: q24
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Entre regras e conselhos, você aprende o que deve e o que não deve fazer.
+gramatica: Dever e conselho | 〜なければならない (ou 〜なきゃ) = ter de: 薬（くすり）を飲（の）まなければならない (tenho de tomar o remédio). 〜なくてもいい = não precisa: 来（こ）なくてもいい (não precisa vir). 〜ほうがいい = é melhor fazer: 早（はや）く寝（ね）たほうがいい (é melhor dormir cedo). 〜ないほうがいい = é melhor não: たばこは吸（す）わないほうがいい (é melhor não fumar).
+
+## Deveres
+ていしゅつ|ていしゅつ|entrega (de trabalho)|📤
+きそく|きそく|regra / norma|📏
+ぎむ|ぎむ|dever / obrigação|⚖️
+けいやく|けいやく|contrato|📄
+
+## Conselhos
+ちゅうい|ちゅうい|atenção / cuidado|⚠️
+きけん|きけん|perigo|☠️
+あんぜん|あんぜん|segurança|🦺
+きゅうけい|きゅうけい|pausa / descanso|☕
+
+## Saúde
+たばこ|たばこ|cigarro|🚬
+おさけ|おさけ|bebida alcoólica|🍶
+ねぶそく|ねぶそく|falta de sono|😴
+えいよう|えいよう|nutrição|🥗
+
+## frases
+あした テストだから、べんきょうし{0}。|なければならない|Como amanhã tem prova, tenho de estudar.|なくてもいい,たほうがいい,ないほうがいい
+にちようびだから、はやく{0}。|こなくてもいい|Como é domingo, não precisa vir cedo.|こなければならない,きたほうがいい,くるようだ
+かぜのときは、はやく{0}。|ねたほうがいい|Quando se está resfriado, é melhor dormir cedo.|ねなければならない,ねなくてもいい,ねるらしい
+うんてんするなら、おさけは{0}。|のまないほうがいい|Se vai dirigir, é melhor não beber.|のまなければならない,のまなくてもいい,のむはずだ

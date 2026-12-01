@@ -1,0 +1,47 @@
+id: n5-37-comida-mais
+titulo: Na cozinha
+tema: vocabulário — comida, temperos
+cenario: arrozal
+prefixo: p37
+nivel: N5
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você ajuda a preparar o jantar e aprende os ingredientes.
+gramatica: Na mesa | を marca o que se come ou bebe: ごはんをたべます. Para pedir, 〜をください: みずをください (água, por favor). が marca gosto: やさいがすきです (gosto de verdura).
+
+## Carnes e proteína
+にく|にく|carne|🥩
+ぶたにく|ぶたにく|carne de porco|🐖
+とりにく|とりにく|frango|🐔
+ぎゅうにく|ぎゅうにく|carne bovina|🐄
+えび|えび|camarão|🦐
+とうふ|とうふ|tofu|🥡
+
+## Bebidas e temperos
+ぎゅうにゅう|ぎゅうにゅう|leite|🥛
+こうちゃ|こうちゃ|chá preto|🍵
+しお|しお|sal|🧂
+さとう|さとう|açúcar|🍬
+しょうゆ|しょうゆ|shoyu|🍶
+バター|バター|manteiga|🧈
+
+## Frutas e doces
+バナナ|バナナ|banana|🍌
+いちご|いちご|morango|🍓
+すいか|すいか|melancia|🍉
+ケーキ|ケーキ|bolo|🍰
+チョコレート|チョコレート|chocolate|🍫
+おかし|おかし|doce / guloseima|🍘
+
+## Legumes
+たまねぎ|たまねぎ|cebola|🧅
+にんじん|にんじん|cenoura|🥕
+じゃがいも|じゃがいも|batata|🥔
+トマト|トマト|tomate|🍅
+キャベツ|キャベツ|repolho|🥬
+きゅうり|きゅうり|pepino|🥒
+
+## frases
+ばんごはんに{0}を たべました。|にく|Comi carne no jantar.|しお,さとう,バター
+コーヒーに{0}を いれます。|さとう|Ponho açúcar no café.|しお,しょうゆ,バター
+あさ{0}を のみます。|ぎゅうにゅう|De manhã bebo leite.|こうちゃ,しお,バター
+サラダに{0}を いれます。|トマト|Ponho tomate na salada.|ケーキ,チョコレート,バナナ

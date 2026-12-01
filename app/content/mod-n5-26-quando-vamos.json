@@ -1,0 +1,295 @@
+{
+  "id": "n5-26-quando-vamos",
+  "licoes": [
+    {
+      "id": "n5-26-quando-vamos-1",
+      "titulo": "Planos",
+      "vocab": [
+        "p26-eiga",
+        "p26-kouen",
+        "p26-umi",
+        "p26-matsuri",
+        "p26-isshoni"
+      ],
+      "frases": [
+        "p26-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-26-quando-vamos-2",
+      "titulo": "Vamos!",
+      "vocab": [
+        "p26-ikimashou",
+        "p26-tabemashou",
+        "p26-mimashou",
+        "p26-yasumimashou"
+      ],
+      "frases": [
+        "p26-frase-1",
+        "p26-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-26-quando-vamos-3",
+      "titulo": "Convites",
+      "vocab": [
+        "p26-ikimasenka",
+        "p26-nomimasenka",
+        "p26-asobimasenka",
+        "p26-mini"
+      ],
+      "frases": [
+        "p26-frase-3",
+        "p26-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p26-eiga",
+      "kana": "えいが",
+      "romaji": "eiga",
+      "pt": "filme",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🎬"
+    },
+    {
+      "id": "p26-kouen",
+      "kana": "こうえん",
+      "romaji": "kouen",
+      "pt": "parque",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "id": "p26-umi",
+      "kana": "うみ",
+      "romaji": "umi",
+      "pt": "mar / praia",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🌊"
+    },
+    {
+      "id": "p26-matsuri",
+      "kana": "まつり",
+      "romaji": "matsuri",
+      "pt": "festival",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🎆"
+    },
+    {
+      "id": "p26-isshoni",
+      "kana": "いっしょに",
+      "romaji": "isshoni",
+      "pt": "juntos",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "p26-ikimashou",
+      "kana": "いきましょう",
+      "romaji": "ikimashou",
+      "pt": "vamos (ir)",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p26-tabemashou",
+      "kana": "たべましょう",
+      "romaji": "tabemashou",
+      "pt": "vamos comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p26-mimashou",
+      "kana": "みましょう",
+      "romaji": "mimashou",
+      "pt": "vamos ver",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "👀"
+    },
+    {
+      "id": "p26-yasumimashou",
+      "kana": "やすみましょう",
+      "romaji": "yasumimashou",
+      "pt": "vamos descansar",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "😌"
+    },
+    {
+      "id": "p26-ikimasenka",
+      "kana": "いきませんか",
+      "romaji": "ikimasenka",
+      "pt": "não quer ir?",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "p26-nomimasenka",
+      "kana": "のみませんか",
+      "romaji": "nomimasenka",
+      "pt": "não quer beber?",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🍶"
+    },
+    {
+      "id": "p26-asobimasenka",
+      "kana": "あそびませんか",
+      "romaji": "asobimasenka",
+      "pt": "não quer sair/brincar?",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🎲"
+    },
+    {
+      "id": "p26-mini",
+      "kana": "みに",
+      "romaji": "mini",
+      "pt": "para ver (propósito)",
+      "nivel": "N5",
+      "tags": [
+        "n5-26-quando-vamos"
+      ],
+      "emoji": "🎯"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p26-frase-1",
+      "template": "あした こうえんへ{0}。",
+      "furigana": "あした こうえんへ{0}。",
+      "resposta": "いきましょう",
+      "opcoes": [
+        "いきませんか",
+        "いきます",
+        "いきましょう",
+        "いきたい"
+      ],
+      "leituras": {},
+      "pt": "Vamos ao parque amanhã.",
+      "nivel": "N5",
+      "usa": [
+        "p26-ikimashou"
+      ]
+    },
+    {
+      "id": "p26-frase-2",
+      "template": "いっしょに ひるごはんを{0}。",
+      "furigana": "いっしょに ひるごはんを{0}。",
+      "resposta": "たべませんか",
+      "opcoes": [
+        "たべませんか",
+        "たべます",
+        "たべたい",
+        "たべましょう"
+      ],
+      "leituras": {},
+      "pt": "Não quer almoçar comigo?",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p26-frase-3",
+      "template": "えいがを{0}いきます。",
+      "furigana": "えいがを{0}いきます。",
+      "resposta": "みに",
+      "opcoes": [
+        "みに",
+        "みる",
+        "みて",
+        "みた"
+      ],
+      "leituras": {},
+      "pt": "Vou ao cinema ver um filme.",
+      "nivel": "N5",
+      "usa": [
+        "p26-mini"
+      ]
+    },
+    {
+      "id": "p26-frase-4",
+      "template": "うみで{0}。",
+      "furigana": "うみで{0}。",
+      "resposta": "およぎましょう",
+      "opcoes": [
+        "およぎます",
+        "およぎたい",
+        "およぎましょう",
+        "およぎませんか"
+      ],
+      "leituras": {},
+      "pt": "Vamos nadar no mar.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p26-frase-5",
+      "template": "まつりを{0}いきませんか。",
+      "furigana": "まつりを{0}いきませんか。",
+      "resposta": "みに",
+      "opcoes": [
+        "みて",
+        "みた",
+        "みに",
+        "みる"
+      ],
+      "leituras": {},
+      "pt": "Não quer ir ver o festival?",
+      "nivel": "N5",
+      "usa": [
+        "p26-mini"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você quer combinar um passeio com os amigos da vila.",
+  "gramatica": {
+    "titulo": "Convites e propósito",
+    "explicacao_pt": "Para sugerir \"vamos fazer\", troque ます por ましょう: 行（い）きましょう (vamos). Para convidar com delicadeza, use ませんか: 一緒（いっしょ）に食（た）べませんか (não quer comer comigo?). Para dizer o propósito de ir, use a base do verbo + に + 行（い）きます: 映画（えいが）を見（み）に行（い）きます (vou ao cinema ver um filme).",
+    "exemplos": [
+      "p26-frase-1",
+      "p26-frase-2",
+      "p26-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

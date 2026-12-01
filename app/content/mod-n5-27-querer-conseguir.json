@@ -1,0 +1,296 @@
+{
+  "id": "n5-27-querer-conseguir",
+  "licoes": [
+    {
+      "id": "n5-27-querer-conseguir-1",
+      "titulo": "Desejos",
+      "vocab": [
+        "p27-okane",
+        "p27-jikan",
+        "p27-kuruma",
+        "p27-jitensha",
+        "p27-hoshii"
+      ],
+      "frases": [
+        "p27-frase-1",
+        "p27-frase-5"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-27-querer-conseguir-2",
+      "titulo": "Conseguir",
+      "vocab": [
+        "p27-kotogadekiru",
+        "p27-dekimasu",
+        "p27-wakarimasu",
+        "p27-oyogemasu"
+      ],
+      "frases": [
+        "p27-frase-2",
+        "p27-frase-3",
+        "p27-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-27-querer-conseguir-3",
+      "titulo": "Habilidades",
+      "vocab": [
+        "p27-piano",
+        "p27-unten",
+        "p27-ryouri",
+        "p27-kotoba"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p27-okane",
+      "kana": "おかね",
+      "romaji": "okane",
+      "pt": "dinheiro",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "p27-jikan",
+      "kana": "じかん",
+      "romaji": "jikan",
+      "pt": "tempo",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "p27-kuruma",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "id": "p27-jitensha",
+      "kana": "じてんしゃ",
+      "romaji": "jitensha",
+      "pt": "bicicleta",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🚲"
+    },
+    {
+      "id": "p27-hoshii",
+      "kana": "ほしい",
+      "romaji": "hoshii",
+      "pt": "querer (ter)",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "✨"
+    },
+    {
+      "id": "p27-kotogadekiru",
+      "kana": "ことができる",
+      "romaji": "kotogadekiru",
+      "pt": "conseguir fazer",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p27-dekimasu",
+      "kana": "できます",
+      "romaji": "dekimasu",
+      "pt": "poder / conseguir",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "⭕"
+    },
+    {
+      "id": "p27-wakarimasu",
+      "kana": "わかります",
+      "romaji": "wakarimasu",
+      "pt": "entender",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "p27-oyogemasu",
+      "kana": "およげます",
+      "romaji": "oyogemasu",
+      "pt": "conseguir nadar",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "id": "p27-piano",
+      "kana": "ピアノ",
+      "romaji": "piano",
+      "pt": "piano",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🎹"
+    },
+    {
+      "id": "p27-unten",
+      "kana": "うんてん",
+      "romaji": "unten",
+      "pt": "dirigir",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🚘"
+    },
+    {
+      "id": "p27-ryouri",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "p27-kotoba",
+      "kana": "ことば",
+      "romaji": "kotoba",
+      "pt": "palavra / língua",
+      "nivel": "N5",
+      "tags": [
+        "n5-27-querer-conseguir"
+      ],
+      "emoji": "💬"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p27-frase-1",
+      "template": "あたらしい じてんしゃが{0}です。",
+      "furigana": "あたらしい じてんしゃが{0}です。",
+      "resposta": "ほしい",
+      "opcoes": [
+        "だめ",
+        "すき",
+        "じょうず",
+        "ほしい"
+      ],
+      "leituras": {},
+      "pt": "Quero uma bicicleta nova.",
+      "nivel": "N5",
+      "usa": [
+        "p27-hoshii"
+      ]
+    },
+    {
+      "id": "p27-frase-2",
+      "template": "にほんごを はなす{0}。",
+      "furigana": "にほんごを はなす{0}。",
+      "resposta": "ことができます",
+      "opcoes": [
+        "ましょう",
+        "ことがすき",
+        "ことができます",
+        "ています"
+      ],
+      "leituras": {},
+      "pt": "Consigo falar japonês.",
+      "nivel": "N5",
+      "usa": []
+    },
+    {
+      "id": "p27-frase-3",
+      "template": "わたしは ピアノが{0}。",
+      "furigana": "わたしは ピアノが{0}。",
+      "resposta": "できます",
+      "opcoes": [
+        "ませんか",
+        "ほしい",
+        "できます",
+        "でしょう"
+      ],
+      "leituras": {},
+      "pt": "Eu sei tocar piano.",
+      "nivel": "N5",
+      "usa": [
+        "p27-dekimasu"
+      ]
+    },
+    {
+      "id": "p27-frase-4",
+      "template": "この かんじが{0}。",
+      "furigana": "この かんじが{0}。",
+      "resposta": "わかります",
+      "opcoes": [
+        "ほしい",
+        "できません",
+        "わかります",
+        "たべます"
+      ],
+      "leituras": {},
+      "pt": "Entendo este kanji.",
+      "nivel": "N5",
+      "usa": [
+        "p27-wakarimasu"
+      ]
+    },
+    {
+      "id": "p27-frase-5",
+      "template": "おかねと じかんが{0}です。",
+      "furigana": "おかねと じかんが{0}です。",
+      "resposta": "ほしい",
+      "opcoes": [
+        "ほしい",
+        "じょうず",
+        "すき",
+        "だめ"
+      ],
+      "leituras": {},
+      "pt": "Quero dinheiro e tempo.",
+      "nivel": "N5",
+      "usa": [
+        "p27-hoshii"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Na escola da vila, você fala do que quer e do que já consegue fazer.",
+  "gramatica": {
+    "titulo": "Querer e conseguir",
+    "explicacao_pt": "Para \"quero (um objeto)\", use が + ほしい: 新（あたら）しい車（くるま）がほしいです (quero um carro novo). Para \"conseguir fazer\", use o dicionário + ことができます: 日本語（にほんご）を話（はな）すことができます (consigo falar japonês). Os verbos できます (poder) e わかります (entender) pedem が: ピアノができます (sei tocar piano); この漢字（かんじ）がわかります (entendo este kanji).",
+    "exemplos": [
+      "p27-frase-1",
+      "p27-frase-2",
+      "p27-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

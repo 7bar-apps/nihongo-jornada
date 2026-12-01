@@ -1,0 +1,260 @@
+{
+  "id": "n4-24-dever-conselho",
+  "licoes": [
+    {
+      "id": "n4-24-dever-conselho-1",
+      "titulo": "Deveres",
+      "vocab": [
+        "q24-teishutsu",
+        "q24-kisoku",
+        "q24-gimu",
+        "q24-keiyaku"
+      ],
+      "frases": [
+        "q24-frase-1",
+        "q24-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-24-dever-conselho-2",
+      "titulo": "Conselhos",
+      "vocab": [
+        "q24-chuui",
+        "q24-kiken",
+        "q24-anzen",
+        "q24-kyuukei"
+      ],
+      "frases": [
+        "q24-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-24-dever-conselho-3",
+      "titulo": "Saúde",
+      "vocab": [
+        "q24-tabako",
+        "q24-osake",
+        "q24-nebusoku",
+        "q24-eiyou"
+      ],
+      "frases": [
+        "q24-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q24-teishutsu",
+      "kana": "ていしゅつ",
+      "romaji": "teishutsu",
+      "pt": "entrega (de trabalho)",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "📤"
+    },
+    {
+      "id": "q24-kisoku",
+      "kana": "きそく",
+      "romaji": "kisoku",
+      "pt": "regra / norma",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "q24-gimu",
+      "kana": "ぎむ",
+      "romaji": "gimu",
+      "pt": "dever / obrigação",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "q24-keiyaku",
+      "kana": "けいやく",
+      "romaji": "keiyaku",
+      "pt": "contrato",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "📄"
+    },
+    {
+      "id": "q24-chuui",
+      "kana": "ちゅうい",
+      "romaji": "chuui",
+      "pt": "atenção / cuidado",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "q24-kiken",
+      "kana": "きけん",
+      "romaji": "kiken",
+      "pt": "perigo",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "☠️"
+    },
+    {
+      "id": "q24-anzen",
+      "kana": "あんぜん",
+      "romaji": "anzen",
+      "pt": "segurança",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "🦺"
+    },
+    {
+      "id": "q24-kyuukei",
+      "kana": "きゅうけい",
+      "romaji": "kyuukei",
+      "pt": "pausa / descanso",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "☕"
+    },
+    {
+      "id": "q24-tabako",
+      "kana": "たばこ",
+      "romaji": "tabako",
+      "pt": "cigarro",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "🚬"
+    },
+    {
+      "id": "q24-osake",
+      "kana": "おさけ",
+      "romaji": "osake",
+      "pt": "bebida alcoólica",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "🍶"
+    },
+    {
+      "id": "q24-nebusoku",
+      "kana": "ねぶそく",
+      "romaji": "nebusoku",
+      "pt": "falta de sono",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "q24-eiyou",
+      "kana": "えいよう",
+      "romaji": "eiyou",
+      "pt": "nutrição",
+      "nivel": "N4",
+      "tags": [
+        "n4-24-dever-conselho"
+      ],
+      "emoji": "🥗"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q24-frase-1",
+      "template": "あした テストだから、べんきょうし{0}。",
+      "furigana": "あした テストだから、べんきょうし{0}。",
+      "resposta": "なければならない",
+      "opcoes": [
+        "なければならない",
+        "ないほうがいい",
+        "なくてもいい",
+        "たほうがいい"
+      ],
+      "leituras": {},
+      "pt": "Como amanhã tem prova, tenho de estudar.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q24-frase-2",
+      "template": "にちようびだから、はやく{0}。",
+      "furigana": "にちようびだから、はやく{0}。",
+      "resposta": "こなくてもいい",
+      "opcoes": [
+        "くるようだ",
+        "きたほうがいい",
+        "こなくてもいい",
+        "こなければならない"
+      ],
+      "leituras": {},
+      "pt": "Como é domingo, não precisa vir cedo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q24-frase-3",
+      "template": "かぜのときは、はやく{0}。",
+      "furigana": "かぜのときは、はやく{0}。",
+      "resposta": "ねたほうがいい",
+      "opcoes": [
+        "ねなくてもいい",
+        "ねるらしい",
+        "ねなければならない",
+        "ねたほうがいい"
+      ],
+      "leituras": {},
+      "pt": "Quando se está resfriado, é melhor dormir cedo.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q24-frase-4",
+      "template": "うんてんするなら、おさけは{0}。",
+      "furigana": "うんてんするなら、おさけは{0}。",
+      "resposta": "のまないほうがいい",
+      "opcoes": [
+        "のまなければならない",
+        "のまなくてもいい",
+        "のまないほうがいい",
+        "のむはずだ"
+      ],
+      "leituras": {},
+      "pt": "Se vai dirigir, é melhor não beber.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Entre regras e conselhos, você aprende o que deve e o que não deve fazer.",
+  "gramatica": {
+    "titulo": "Dever e conselho",
+    "explicacao_pt": "〜なければならない (ou 〜なきゃ) = ter de: 薬（くすり）を飲（の）まなければならない (tenho de tomar o remédio). 〜なくてもいい = não precisa: 来（こ）なくてもいい (não precisa vir). 〜ほうがいい = é melhor fazer: 早（はや）く寝（ね）たほうがいい (é melhor dormir cedo). 〜ないほうがいい = é melhor não: たばこは吸（す）わないほうがいい (é melhor não fumar).",
+    "exemplos": [
+      "q24-frase-1",
+      "q24-frase-2",
+      "q24-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

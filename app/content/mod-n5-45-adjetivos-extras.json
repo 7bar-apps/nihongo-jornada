@@ -1,0 +1,444 @@
+{
+  "id": "n5-45-adjetivos-extras",
+  "licoes": [
+    {
+      "id": "n5-45-adjetivos-extras-1",
+      "titulo": "Tamanho e peso",
+      "vocab": [
+        "p45-mijikai",
+        "p45-omoi",
+        "p45-karui",
+        "p45-hiroi",
+        "p45-semai",
+        "p45-futoi",
+        "p45-katai",
+        "p45-yawarakai"
+      ],
+      "frases": [
+        "p45-frase-1"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-45-adjetivos-extras-2",
+      "titulo": "Força e luz",
+      "vocab": [
+        "p45-tsuyoi",
+        "p45-yowai",
+        "p45-akarui",
+        "p45-kurai",
+        "p45-hayai",
+        "p45-osoi"
+      ],
+      "frases": [
+        "p45-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-45-adjetivos-extras-3",
+      "titulo": "Sabor e estado",
+      "vocab": [
+        "p45-amai",
+        "p45-karai",
+        "p45-nigai",
+        "p45-suppai",
+        "p45-kitanai",
+        "p45-urusai"
+      ],
+      "frases": [
+        "p45-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-45-adjetivos-extras-4",
+      "titulo": "Sentimentos",
+      "vocab": [
+        "p45-ureshii",
+        "p45-kanashii",
+        "p45-sabishii",
+        "p45-kowai",
+        "p45-abunai",
+        "p45-wakai"
+      ],
+      "frases": [
+        "p45-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p45-mijikai",
+      "kana": "みじかい",
+      "romaji": "mijikai",
+      "pt": "curto",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "p45-omoi",
+      "kana": "おもい",
+      "romaji": "omoi",
+      "pt": "pesado",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🏋️"
+    },
+    {
+      "id": "p45-karui",
+      "kana": "かるい",
+      "romaji": "karui",
+      "pt": "leve",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🎈"
+    },
+    {
+      "id": "p45-hiroi",
+      "kana": "ひろい",
+      "romaji": "hiroi",
+      "pt": "amplo",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "↔️"
+    },
+    {
+      "id": "p45-semai",
+      "kana": "せまい",
+      "romaji": "semai",
+      "pt": "estreito",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "↕️"
+    },
+    {
+      "id": "p45-futoi",
+      "kana": "ふとい",
+      "romaji": "futoi",
+      "pt": "grosso",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ]
+    },
+    {
+      "id": "p45-katai",
+      "kana": "かたい",
+      "romaji": "katai",
+      "pt": "duro",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🗿"
+    },
+    {
+      "id": "p45-yawarakai",
+      "kana": "やわらかい",
+      "romaji": "yawarakai",
+      "pt": "macio",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "☁️"
+    },
+    {
+      "id": "p45-tsuyoi",
+      "kana": "つよい",
+      "romaji": "tsuyoi",
+      "pt": "forte",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "p45-yowai",
+      "kana": "よわい",
+      "romaji": "yowai",
+      "pt": "fraco",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🥀"
+    },
+    {
+      "id": "p45-akarui",
+      "kana": "あかるい",
+      "romaji": "akarui",
+      "pt": "claro / alegre",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🔆"
+    },
+    {
+      "id": "p45-kurai",
+      "kana": "くらい",
+      "romaji": "kurai",
+      "pt": "escuro",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🌑"
+    },
+    {
+      "id": "p45-hayai",
+      "kana": "はやい",
+      "romaji": "hayai",
+      "pt": "rápido",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "id": "p45-osoi",
+      "kana": "おそい",
+      "romaji": "osoi",
+      "pt": "lento / tarde",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🐌"
+    },
+    {
+      "id": "p45-amai",
+      "kana": "あまい",
+      "romaji": "amai",
+      "pt": "doce",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "p45-karai",
+      "kana": "からい",
+      "romaji": "karai",
+      "pt": "picante",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "p45-nigai",
+      "kana": "にがい",
+      "romaji": "nigai",
+      "pt": "amargo",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "☕"
+    },
+    {
+      "id": "p45-suppai",
+      "kana": "すっぱい",
+      "romaji": "suppai",
+      "pt": "azedo",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🍋"
+    },
+    {
+      "id": "p45-kitanai",
+      "kana": "きたない",
+      "romaji": "kitanai",
+      "pt": "sujo",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🧹"
+    },
+    {
+      "id": "p45-urusai",
+      "kana": "うるさい",
+      "romaji": "urusai",
+      "pt": "barulhento",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🔊"
+    },
+    {
+      "id": "p45-ureshii",
+      "kana": "うれしい",
+      "romaji": "ureshii",
+      "pt": "feliz",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "😊"
+    },
+    {
+      "id": "p45-kanashii",
+      "kana": "かなしい",
+      "romaji": "kanashii",
+      "pt": "triste",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "😢"
+    },
+    {
+      "id": "p45-sabishii",
+      "kana": "さびしい",
+      "romaji": "sabishii",
+      "pt": "solitário",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "😔"
+    },
+    {
+      "id": "p45-kowai",
+      "kana": "こわい",
+      "romaji": "kowai",
+      "pt": "assustador",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "😱"
+    },
+    {
+      "id": "p45-abunai",
+      "kana": "あぶない",
+      "romaji": "abunai",
+      "pt": "perigoso",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "p45-wakai",
+      "kana": "わかい",
+      "romaji": "wakai",
+      "pt": "jovem",
+      "nivel": "N5",
+      "tags": [
+        "n5-45-adjetivos-extras"
+      ],
+      "emoji": "🧒"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p45-frase-1",
+      "template": "この かばんは{0}です。",
+      "furigana": "この かばんは{0}です。",
+      "resposta": "おもい",
+      "opcoes": [
+        "かるい",
+        "みじかい",
+        "ひろい",
+        "おもい"
+      ],
+      "leituras": {},
+      "pt": "Esta bolsa é pesada.",
+      "nivel": "N5",
+      "usa": [
+        "p45-omoi"
+      ]
+    },
+    {
+      "id": "p45-frase-2",
+      "template": "この コーヒーは{0}です。",
+      "furigana": "この コーヒーは{0}です。",
+      "resposta": "にがい",
+      "opcoes": [
+        "からい",
+        "すっぱい",
+        "にがい",
+        "あまい"
+      ],
+      "leituras": {},
+      "pt": "Este café é amargo.",
+      "nivel": "N5",
+      "usa": [
+        "p45-nigai"
+      ]
+    },
+    {
+      "id": "p45-frase-3",
+      "template": "プレゼントを もらって{0}です。",
+      "furigana": "プレゼントを もらって{0}です。",
+      "resposta": "うれしい",
+      "opcoes": [
+        "こわい",
+        "さびしい",
+        "うれしい",
+        "かなしい"
+      ],
+      "leituras": {},
+      "pt": "Fiquei feliz ao ganhar o presente.",
+      "nivel": "N5",
+      "usa": [
+        "p45-ureshii"
+      ]
+    },
+    {
+      "id": "p45-frase-4",
+      "template": "よるの みちは{0}です。",
+      "furigana": "よるの みちは{0}です。",
+      "resposta": "くらい",
+      "opcoes": [
+        "くらい",
+        "あかるい",
+        "おそい",
+        "はやい"
+      ],
+      "leituras": {},
+      "pt": "A rua à noite é escura.",
+      "nivel": "N5",
+      "usa": [
+        "p45-kurai"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você descreve tudo à sua volta com mais detalhes.",
+  "gramatica": {
+    "titulo": "Descrever com adjetivos",
+    "explicacao_pt": "Adjetivos-い vêm antes do substantivo (おもいかばん) ou no fim com です (かばんはおもいです). Muitos vêm em pares: おもい / かるい (pesado / leve), つよい / よわい (forte / fraco).",
+    "exemplos": [
+      "p45-frase-1",
+      "p45-frase-2",
+      "p45-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

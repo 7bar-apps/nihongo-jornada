@@ -1,0 +1,298 @@
+{
+  "id": "n5-24-antes-depois",
+  "licoes": [
+    {
+      "id": "n5-24-antes-depois-1",
+      "titulo": "A rotina",
+      "vocab": [
+        "p24-shigoto",
+        "p24-benkyou",
+        "p24-undou",
+        "p24-kaimono",
+        "p24-souji"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n5-24-antes-depois-2",
+      "titulo": "Depois de...",
+      "vocab": [
+        "p24-okitekara",
+        "p24-tabetekara",
+        "p24-kaettekara",
+        "p24-owattekara"
+      ],
+      "frases": [
+        "p24-frase-1",
+        "p24-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n5-24-antes-depois-3",
+      "titulo": "Antes de...",
+      "vocab": [
+        "p24-nerumaeni",
+        "p24-taberumaeni",
+        "p24-ikumaeni",
+        "p24-atode"
+      ],
+      "frases": [
+        "p24-frase-2",
+        "p24-frase-3",
+        "p24-frase-5"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "p24-shigoto",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "pt": "trabalho",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "💼"
+    },
+    {
+      "id": "p24-benkyou",
+      "kana": "べんきょう",
+      "romaji": "benkyou",
+      "pt": "estudo",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "p24-undou",
+      "kana": "うんどう",
+      "romaji": "undou",
+      "pt": "exercício",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "p24-kaimono",
+      "kana": "かいもの",
+      "romaji": "kaimono",
+      "pt": "compras",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🛒"
+    },
+    {
+      "id": "p24-souji",
+      "kana": "そうじ",
+      "romaji": "souji",
+      "pt": "limpeza",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🧹"
+    },
+    {
+      "id": "p24-okitekara",
+      "kana": "おきてから",
+      "romaji": "okitekara",
+      "pt": "depois de acordar",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "id": "p24-tabetekara",
+      "kana": "たべてから",
+      "romaji": "tabetekara",
+      "pt": "depois de comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "p24-kaettekara",
+      "kana": "かえってから",
+      "romaji": "kaettekara",
+      "pt": "depois de voltar",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🏠"
+    },
+    {
+      "id": "p24-owattekara",
+      "kana": "おわってから",
+      "romaji": "owattekara",
+      "pt": "depois de terminar",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "✅"
+    },
+    {
+      "id": "p24-nerumaeni",
+      "kana": "ねるまえに",
+      "romaji": "nerumaeni",
+      "pt": "antes de dormir",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "😴"
+    },
+    {
+      "id": "p24-taberumaeni",
+      "kana": "たべるまえに",
+      "romaji": "taberumaeni",
+      "pt": "antes de comer",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p24-ikumaeni",
+      "kana": "いくまえに",
+      "romaji": "ikumaeni",
+      "pt": "antes de ir",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "id": "p24-atode",
+      "kana": "あとで",
+      "romaji": "atode",
+      "pt": "depois (disso)",
+      "nivel": "N5",
+      "tags": [
+        "n5-24-antes-depois"
+      ],
+      "emoji": "➡️"
+    }
+  ],
+  "frases": [
+    {
+      "id": "p24-frase-1",
+      "template": "あさごはんを{0}、がっこうへ いきます。",
+      "furigana": "あさごはんを{0}、がっこうへ いきます。",
+      "resposta": "たべてから",
+      "opcoes": [
+        "たべたい",
+        "たべて",
+        "たべるまえに",
+        "たべてから"
+      ],
+      "leituras": {},
+      "pt": "Depois de comer, vou à escola.",
+      "nivel": "N5",
+      "usa": [
+        "p24-tabetekara"
+      ]
+    },
+    {
+      "id": "p24-frase-2",
+      "template": "{0}、はを みがきます。",
+      "furigana": "{0}、はを みがきます。",
+      "resposta": "ねるまえに",
+      "opcoes": [
+        "ねたい",
+        "ねてから",
+        "ねたあとで",
+        "ねるまえに"
+      ],
+      "leituras": {},
+      "pt": "Antes de dormir, escovo os dentes.",
+      "nivel": "N5",
+      "usa": [
+        "p24-nerumaeni"
+      ]
+    },
+    {
+      "id": "p24-frase-3",
+      "template": "しごとの{0}、ビールを のみます。",
+      "furigana": "しごとの{0}、ビールを のみます。",
+      "resposta": "あとで",
+      "opcoes": [
+        "から",
+        "ながら",
+        "あとで",
+        "まえに"
+      ],
+      "leituras": {},
+      "pt": "Depois do trabalho, tomo cerveja.",
+      "nivel": "N5",
+      "usa": [
+        "p24-atode"
+      ]
+    },
+    {
+      "id": "p24-frase-4",
+      "template": "うちへ{0}、テレビを みます。",
+      "furigana": "うちへ{0}、テレビを みます。",
+      "resposta": "かえってから",
+      "opcoes": [
+        "かえってから",
+        "かえって",
+        "かえるまえに",
+        "かえりたい"
+      ],
+      "leituras": {},
+      "pt": "Depois de voltar pra casa, vejo TV.",
+      "nivel": "N5",
+      "usa": [
+        "p24-kaettekara"
+      ]
+    },
+    {
+      "id": "p24-frase-5",
+      "template": "ごはんを{0}、てを あらいます。",
+      "furigana": "ごはんを{0}、てを あらいます。",
+      "resposta": "たべるまえに",
+      "opcoes": [
+        "たべたい",
+        "たべて",
+        "たべてから",
+        "たべるまえに"
+      ],
+      "leituras": {},
+      "pt": "Antes de comer, lavo as mãos.",
+      "nivel": "N5",
+      "usa": [
+        "p24-taberumaeni"
+      ]
+    }
+  ],
+  "nivel": "N5",
+  "cena": "Você organiza a rotina do dia na fazenda: o que vem antes e o que vem depois.",
+  "gramatica": {
+    "titulo": "A ordem das ações",
+    "explicacao_pt": "Para \"depois de fazer A, faça B\", use a forma て + から: 朝（あさ）ごはんを食（た）べてから、学校（がっこう）へ行（い）きます (depois de tomar café, vou à escola). Para \"antes de A\", use o verbo no dicionário + まえに: 寝（ね）るまえに、歯（は）をみがきます (antes de dormir, escovo os dentes). Para \"depois de A\", use 〜のあとで (com substantivo) ou o verbo-た + あとで: 仕事（しごと）のあとで、ビールを飲（の）みます (depois do trabalho, tomo cerveja).",
+    "exemplos": [
+      "p24-frase-1",
+      "p24-frase-2",
+      "p24-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

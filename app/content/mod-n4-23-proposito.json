@@ -1,0 +1,260 @@
+{
+  "id": "n4-23-proposito",
+  "licoes": [
+    {
+      "id": "n4-23-proposito-1",
+      "titulo": "Metas",
+      "vocab": [
+        "q23-kenkou",
+        "q23-mokuhyou",
+        "q23-riyuu",
+        "q23-keiken"
+      ],
+      "frases": [
+        "q23-frase-1",
+        "q23-frase-4"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-23-proposito-2",
+      "titulo": "Esforço",
+      "vocab": [
+        "q23-doryoku",
+        "q23-shuukan",
+        "q23-seikou",
+        "q23-chousen"
+      ],
+      "frases": [
+        "q23-frase-2"
+      ],
+      "kanji": []
+    },
+    {
+      "id": "n4-23-proposito-3",
+      "titulo": "Progresso",
+      "vocab": [
+        "q23-joutatsu",
+        "q23-seichou",
+        "q23-nouryoku",
+        "q23-kiroku"
+      ],
+      "frases": [
+        "q23-frase-3"
+      ],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "q23-kenkou",
+      "kana": "けんこう",
+      "romaji": "kenkou",
+      "pt": "saúde",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "💪"
+    },
+    {
+      "id": "q23-mokuhyou",
+      "kana": "もくひょう",
+      "romaji": "mokuhyou",
+      "pt": "meta / objetivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "q23-riyuu",
+      "kana": "りゆう",
+      "romaji": "riyuu",
+      "pt": "motivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "q23-keiken",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "pt": "experiência",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🧗"
+    },
+    {
+      "id": "q23-doryoku",
+      "kana": "どりょく",
+      "romaji": "doryoku",
+      "pt": "esforço",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "q23-shuukan",
+      "kana": "しゅうかん",
+      "romaji": "shuukan",
+      "pt": "hábito",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "q23-seikou",
+      "kana": "せいこう",
+      "romaji": "seikou",
+      "pt": "sucesso",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": "q23-chousen",
+      "kana": "ちょうせん",
+      "romaji": "chousen",
+      "pt": "desafio",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "⚔️"
+    },
+    {
+      "id": "q23-joutatsu",
+      "kana": "じょうたつ",
+      "romaji": "joutatsu",
+      "pt": "progresso (habilidade)",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": "q23-seichou",
+      "kana": "せいちょう",
+      "romaji": "seichou",
+      "pt": "crescimento",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "id": "q23-nouryoku",
+      "kana": "のうりょく",
+      "romaji": "nouryoku",
+      "pt": "capacidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "q23-kiroku",
+      "kana": "きろく",
+      "romaji": "kiroku",
+      "pt": "recorde / registro",
+      "nivel": "N4",
+      "tags": [
+        "n4-23-proposito"
+      ],
+      "emoji": "📊"
+    }
+  ],
+  "frases": [
+    {
+      "id": "q23-frase-1",
+      "template": "{0}ために まいにち はしります。",
+      "furigana": "{0}ために まいにち はしります。",
+      "resposta": "けんこうの",
+      "opcoes": [
+        "けんこうの",
+        "けんこうように",
+        "けんこうから",
+        "けんこうので"
+      ],
+      "leituras": {},
+      "pt": "Corro todo dia pela saúde.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q23-frase-2",
+      "template": "みんなが きこえる{0}おおきい こえで はなします。",
+      "furigana": "みんなが きこえる{0}おおきい こえで はなします。",
+      "resposta": "ように",
+      "opcoes": [
+        "ので",
+        "ように",
+        "ために",
+        "けど"
+      ],
+      "leituras": {},
+      "pt": "Falo alto para que todos ouçam.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q23-frase-3",
+      "template": "まいにち やさいを たべる{0}。",
+      "furigana": "まいにち やさいを たべる{0}。",
+      "resposta": "ようにする",
+      "opcoes": [
+        "ようにする",
+        "ために",
+        "ようになる",
+        "はずだ"
+      ],
+      "leituras": {},
+      "pt": "Procuro comer verduras todo dia.",
+      "nivel": "N4",
+      "usa": []
+    },
+    {
+      "id": "q23-frase-4",
+      "template": "にほんごが はなせる{0}。",
+      "furigana": "にほんごが はなせる{0}。",
+      "resposta": "ようになった",
+      "opcoes": [
+        "ようになった",
+        "ようにした",
+        "ために",
+        "らしい"
+      ],
+      "leituras": {},
+      "pt": "Passei a conseguir falar japonês.",
+      "nivel": "N4",
+      "usa": []
+    }
+  ],
+  "nivel": "N4",
+  "cena": "Você define metas de estudo e saúde para o ano.",
+  "gramatica": {
+    "titulo": "Objetivo e mudança",
+    "explicacao_pt": "〜ために = para / por causa de (objetivo, com verbo volitivo ou substantivo): 健康（けんこう）のために歩（ある）く (ando pela saúde). 〜ように = para que (com potencial ou não-volitivo): 見（み）えるように大（おお）きく書（か）く (escrevo grande para que se veja). 〜ようにする = esforçar-se para: 毎日（まいにち）運動（うんどう）するようにする. 〜ようになる = passar a (mudança): 泳（およ）げるようになった (passei a conseguir nadar).",
+    "exemplos": [
+      "q23-frase-1",
+      "q23-frase-2",
+      "q23-frase-3"
+    ],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "nivel": "N4",
+  "fonte": "Consenso JLPT (JLPT Sensei) + Genki II + Tae Kim. Lista-padrao; granularidade pode variar.",
+  "metas_numericas": {
+    "vocabulario": 700,
+    "kanji": 159,
+    "gramatica": 82
+  },
+  "gramatica": [
+    {
+      "id": "nai",
+      "ponto": "forma nai (negativa simples)",
+      "modulo": "n4-01-nai"
+    },
+    {
+      "id": "ta",
+      "ponto": "forma ta (passado simples)",
+      "modulo": "n4-02-ta"
+    },
+    {
+      "id": "jisho",
+      "ponto": "forma de dicionario",
+      "modulo": "n4-03-jisho"
+    },
+    {
+      "id": "potencial",
+      "ponto": "forma potencial (conseguir / poder)",
+      "modulo": "n4-04-kanou"
+    },
+    {
+      "id": "volitiva",
+      "ponto": "forma volitiva (-you / vamos)",
+      "modulo": "n4-05-ikou"
+    },
+    {
+      "id": "ba",
+      "ponto": "condicional -ba",
+      "modulo": "n4-06-ba"
+    },
+    {
+      "id": "tara",
+      "ponto": "-tara (se / quando)",
+      "modulo": "n4-07-tara"
+    },
+    {
+      "id": "nara",
+      "ponto": "-nara (se for o caso)",
+      "modulo": "n4-07-tara"
+    },
+    {
+      "id": "passiva",
+      "ponto": "forma passiva (-rareru)",
+      "modulo": "n4-08-ukemi"
+    },
+    {
+      "id": "causativa",
+      "ponto": "forma causativa (-saseru)",
+      "modulo": "n4-09-shieki"
+    },
+    {
+      "id": "temiru",
+      "ponto": "-te miru (experimentar)",
+      "modulo": "n4-10-temiru"
+    },
+    {
+      "id": "teoku",
+      "ponto": "-te oku (deixar pronto)",
+      "modulo": "n4-10-temiru"
+    },
+    {
+      "id": "nagara",
+      "ponto": "-nagara (enquanto)",
+      "modulo": "n4-11-nagara"
+    },
+    {
+      "id": "souda-densetsu",
+      "ponto": "-sou da (dizem que)",
+      "modulo": "n4-12-sou"
+    },
+    {
+      "id": "souda-mitame",
+      "ponto": "-sou da (parece pela aparencia)",
+      "modulo": "n4-12-sou"
+    },
+    {
+      "id": "tsumori",
+      "ponto": "-tsumori (pretendo)",
+      "modulo": "n4-13-tsumori"
+    },
+    {
+      "id": "jujuhyougen",
+      "ponto": "ageru / kureru / morau (dar e receber)",
+      "modulo": "n4-14-ageru"
+    },
+    {
+      "id": "sugiru",
+      "ponto": "-sugiru (demais)",
+      "modulo": "n4-15-sugiru"
+    },
+    {
+      "id": "yasui-nikui",
+      "ponto": "-yasui / -nikui (facil / dificil de)",
+      "modulo": "n4-15-sugiru"
+    },
+    {
+      "id": "kamoshirenai",
+      "ponto": "-kamoshirenai (talvez)",
+      "modulo": "n4-16-kamo"
+    },
+    {
+      "id": "toki",
+      "ponto": "-toki (quando)",
+      "modulo": "n4-17-toki"
+    },
+    {
+      "id": "takotogaaru",
+      "ponto": "-ta koto ga aru (ja fez uma vez)",
+      "modulo": "n4-17-toki"
+    },
+    {
+      "id": "node",
+      "ponto": "-node (porque, suave)",
+      "modulo": "n4-18-node"
+    },
+    {
+      "id": "noni",
+      "ponto": "-noni (embora)",
+      "modulo": "n4-18-node"
+    },
+    {
+      "id": "kedo",
+      "ponto": "-kedo (mas)",
+      "modulo": "n4-18-node"
+    },
+    {
+      "id": "naru-adj",
+      "ponto": "-ku naru / -ni naru (tornar-se)",
+      "modulo": "n4-19-naru"
+    },
+    {
+      "id": "shi",
+      "ponto": "-shi (e ademais)",
+      "modulo": "n4-19-naru"
+    },
+    {
+      "id": "mou",
+      "ponto": "mou (ja)",
+      "modulo": "n4-20-mada"
+    },
+    {
+      "id": "mada",
+      "ponto": "mada (ainda)",
+      "modulo": "n4-20-mada"
+    },
+    {
+      "id": "te-juju",
+      "ponto": "-te ageru / -te kureru / -te morau (favores)",
+      "modulo": "n4-21-favores",
+      "marca": "てくれ"
+    },
+    {
+      "id": "teshimau",
+      "ponto": "-te shimau (concluir / sem querer)",
+      "modulo": "n4-21-favores",
+      "marca": "てしまっ"
+    },
+    {
+      "id": "tearu",
+      "ponto": "-te aru (estado preparado)",
+      "modulo": "n4-21-favores",
+      "marca": "てある"
+    },
+    {
+      "id": "teiku-tekuru",
+      "ponto": "-te iku / -te kuru (ir / vir fazendo)",
+      "modulo": "n4-21-favores",
+      "marca": "ていく"
+    },
+    {
+      "id": "saserareru",
+      "ponto": "causativa-passiva (-saserareru)",
+      "modulo": "n4-32-sem-fazer",
+      "marca": "させられ"
+    },
+    {
+      "id": "hazu",
+      "ponto": "-hazu da (deve ser)",
+      "modulo": "n4-22-parece",
+      "marca": "はず"
+    },
+    {
+      "id": "rashii",
+      "ponto": "-rashii (parece / dizem)",
+      "modulo": "n4-22-parece",
+      "marca": "らしい"
+    },
+    {
+      "id": "mitai",
+      "ponto": "-mitai da (parece)",
+      "modulo": "n4-22-parece",
+      "marca": "みたい"
+    },
+    {
+      "id": "youda",
+      "ponto": "-you da (parece, por evidencia)",
+      "modulo": "n4-22-parece",
+      "marca": "ようだ"
+    },
+    {
+      "id": "tameni",
+      "ponto": "-tame ni (para / por causa de)",
+      "modulo": "n4-23-proposito",
+      "marca": "ために"
+    },
+    {
+      "id": "youni-mokuteki",
+      "ponto": "-you ni (para que)",
+      "modulo": "n4-23-proposito",
+      "marca": "ように"
+    },
+    {
+      "id": "younisuru",
+      "ponto": "-you ni suru (procurar fazer)",
+      "modulo": "n4-23-proposito",
+      "marca": "ようにする"
+    },
+    {
+      "id": "younninaru",
+      "ponto": "-you ni naru (passar a)",
+      "modulo": "n4-23-proposito",
+      "marca": "ようにな"
+    },
+    {
+      "id": "nakereba",
+      "ponto": "-nakereba naranai (ter de)",
+      "modulo": "n4-24-dever-conselho",
+      "marca": "なければ"
+    },
+    {
+      "id": "nakutemoii",
+      "ponto": "-nakute mo ii (nao precisa)",
+      "modulo": "n4-24-dever-conselho",
+      "marca": "なくてもいい"
+    },
+    {
+      "id": "temo",
+      "ponto": "-te mo (mesmo que)",
+      "modulo": "n4-26-listar-condicao",
+      "marca": "ても"
+    },
+    {
+      "id": "to-shizen",
+      "ponto": "-to (condicional natural)",
+      "modulo": "n4-26-listar-condicao",
+      "marca": "と開"
+    },
+    {
+      "id": "aidani",
+      "ponto": "-aida ni (enquanto)",
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "あいだに"
+    },
+    {
+      "id": "uchini",
+      "ponto": "-uchi ni (enquanto ainda)",
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "うちに"
+    },
+    {
+      "id": "mama",
+      "ponto": "-mama (no estado de)",
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "まま"
+    },
+    {
+      "id": "tokoro",
+      "ponto": "-tokoro (prestes a / acabou de)",
+      "modulo": "n4-25-tempo-acoes",
+      "marca": "ところ"
+    },
+    {
+      "id": "tari",
+      "ponto": "-tari -tari (fazer coisas como)",
+      "modulo": "n4-26-listar-condicao",
+      "marca": "たり"
+    },
+    {
+      "id": "bahodo",
+      "ponto": "-ba -hodo (quanto mais)",
+      "modulo": "n4-26-listar-condicao",
+      "marca": "ほど"
+    },
+    {
+      "id": "hajimeru",
+      "ponto": "-hajimeru / -dasu / -owaru (comecar/terminar)",
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "はじめ"
+    },
+    {
+      "id": "kata",
+      "ponto": "-kata (maneira de fazer)",
+      "modulo": "n4-31-nominalizar",
+      "marca": "つかいかた"
+    },
+    {
+      "id": "sa",
+      "ponto": "-sa (nominalizar adjetivo)",
+      "modulo": "n4-31-nominalizar",
+      "marca": "たかさ"
+    },
+    {
+      "id": "hougaii",
+      "ponto": "-hou ga ii (e melhor fazer)",
+      "modulo": "n4-24-dever-conselho",
+      "marca": "ほうがいい"
+    },
+    {
+      "id": "naihougaii",
+      "ponto": "-nai hou ga ii (e melhor nao)",
+      "modulo": "n4-24-dever-conselho",
+      "marca": "ないほうがいい"
+    },
+    {
+      "id": "kotonisuru",
+      "ponto": "-koto ni suru (decidir)",
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "ことにし"
+    },
+    {
+      "id": "kotoninaru",
+      "ponto": "-koto ni naru (acabar sendo)",
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "ことにな"
+    },
+    {
+      "id": "sasete",
+      "ponto": "-sasete kudasai (deixe-me)",
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "させて"
+    },
+    {
+      "id": "yotei",
+      "ponto": "-yotei da (planejado)",
+      "modulo": "n4-27-decidir-planejar",
+      "marca": "よてい"
+    },
+    {
+      "id": "garu",
+      "ponto": "-garu / -tagaru (3a pessoa quer / sente)",
+      "modulo": "n4-32-sem-fazer",
+      "marca": "たがる"
+    },
+    {
+      "id": "kadouka",
+      "ponto": "-ka dou ka (se ou nao)",
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "かどうか"
+    },
+    {
+      "id": "nominal",
+      "ponto": "-no / -koto (nominalizador)",
+      "modulo": "n4-31-nominalizar",
+      "marca": "のが"
+    },
+    {
+      "id": "sonkei",
+      "ponto": "keigo respeitoso (o~ni naru / -rareru)",
+      "modulo": "n4-29-keigo",
+      "marca": "になる"
+    },
+    {
+      "id": "kenjou",
+      "ponto": "keigo humilde (o~suru / itasu)",
+      "modulo": "n4-29-keigo",
+      "marca": "いたし"
+    },
+    {
+      "id": "gozaimasu",
+      "ponto": "-de gozaimasu / gozaimasu (muito polido)",
+      "modulo": "n4-29-keigo",
+      "marca": "ございます"
+    },
+    {
+      "id": "jita",
+      "ponto": "verbos transitivos e intransitivos (jita)",
+      "modulo": "n4-31-nominalizar",
+      "marca": "あきません"
+    },
+    {
+      "id": "gasuru",
+      "ponto": "-ga suru (sentir cheiro / som)",
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "がする"
+    },
+    {
+      "id": "niyoruto",
+      "ponto": "-ni yoru to (segundo)",
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "によると"
+    },
+    {
+      "id": "sounisnai",
+      "ponto": "-sou ni nai (nao parece que)",
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "そうにない"
+    },
+    {
+      "id": "tsuzukeru",
+      "ponto": "-tsuzukeru (continuar fazendo)",
+      "modulo": "n4-28-comecar-continuar",
+      "marca": "つづけ"
+    },
+    {
+      "id": "bayokatta",
+      "ponto": "-ba yokatta (quem me dera ter)",
+      "modulo": "n4-33-desejo-caso",
+      "marca": "ばよかった"
+    },
+    {
+      "id": "toii",
+      "ponto": "-to ii / -tara ii (tomara / seria bom)",
+      "modulo": "n4-33-desejo-caso",
+      "marca": "といい"
+    },
+    {
+      "id": "zuni",
+      "ponto": "-zu ni (sem fazer)",
+      "modulo": "n4-32-sem-fazer",
+      "marca": "ずに"
+    },
+    {
+      "id": "naide",
+      "ponto": "-naide (sem fazer / em vez de)",
+      "modulo": "n4-32-sem-fazer",
+      "marca": "ないで"
+    },
+    {
+      "id": "tehoshii",
+      "ponto": "-te hoshii (quero que faca)",
+      "modulo": "n4-32-sem-fazer",
+      "marca": "てほしい"
+    },
+    {
+      "id": "nasai",
+      "ponto": "-nasai (ordem suave)",
+      "modulo": "n4-29-keigo",
+      "marca": "なさい"
+    },
+    {
+      "id": "baai",
+      "ponto": "-baai (no caso de)",
+      "modulo": "n4-33-desejo-caso",
+      "marca": "ばあい"
+    },
+    {
+      "id": "toiu",
+      "ponto": "-to iu (chamado de / que diz)",
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "という"
+    },
+    {
+      "id": "tte",
+      "ponto": "-tte (quotativo casual)",
+      "modulo": "n4-30-citar-ouvir",
+      "marca": "って"
+    },
+    {
+      "id": "noni-mokuteki",
+      "ponto": "-no ni (para o fim de)",
+      "modulo": "n4-33-desejo-caso",
+      "marca": "のに便"
+    }
+  ],
+  "kanji": [
+    "会",
+    "社",
+    "店",
+    "駅",
+    "道",
+    "町",
+    "村",
+    "屋",
+    "館",
+    "堂",
+    "院",
+    "場",
+    "所",
+    "室",
+    "方",
+    "地",
+    "図",
+    "世",
+    "界",
+    "私",
+    "自",
+    "主",
+    "者",
+    "員",
+    "親",
+    "兄",
+    "姉",
+    "弟",
+    "妹",
+    "夫",
+    "妻",
+    "家",
+    "族",
+    "医",
+    "様",
+    "士",
+    "仕",
+    "始",
+    "終",
+    "使",
+    "作",
+    "送",
+    "借",
+    "貸",
+    "待",
+    "持",
+    "乗",
+    "運",
+    "動",
+    "働",
+    "急",
+    "止",
+    "走",
+    "歩",
+    "着",
+    "起",
+    "春",
+    "夏",
+    "秋",
+    "冬",
+    "朝",
+    "昼",
+    "夕",
+    "夜",
+    "晩",
+    "週",
+    "曜",
+    "早",
+    "暑",
+    "寒",
+    "風",
+    "海",
+    "池",
+    "野",
+    "頭",
+    "顔",
+    "首",
+    "声",
+    "病",
+    "薬",
+    "肉",
+    "死",
+    "休",
+    "元",
+    "赤",
+    "黒",
+    "色",
+    "明",
+    "暗",
+    "強",
+    "弱",
+    "重",
+    "軽",
+    "多",
+    "少",
+    "広",
+    "低",
+    "近",
+    "遠",
+    "悪",
+    "便",
+    "利",
+    "文",
+    "字",
+    "漢",
+    "英",
+    "教",
+    "習",
+    "勉",
+    "研",
+    "究",
+    "問",
+    "題",
+    "答",
+    "試",
+    "験",
+    "質",
+    "説",
+    "意",
+    "味",
+    "考",
+    "知",
+    "思",
+    "計",
+    "画",
+    "写",
+    "真",
+    "映",
+    "音",
+    "楽",
+    "歌",
+    "料",
+    "理",
+    "代",
+    "業",
+    "品",
+    "物",
+    "産",
+    "工",
+    "都",
+    "開",
+    "閉",
+    "集",
+    "決",
+    "通",
+    "洗",
+    "帰",
+    "売",
+    "買",
+    "去",
+    "発",
+    "転",
+    "回",
+    "違",
+    "引",
+    "注",
+    "用",
+    "服",
+    "洋"
+  ],
+  "vocabulario": []
+}
