@@ -1,0 +1,31 @@
+id: n4-47-estudo-escola
+titulo: Estudo e escola
+tema: vocabulário N4 — estudo e escola
+cenario: kyoto
+prefixo: w47
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de estudo e escola.
+gramatica: No estudo | を marca o que se estuda: さくぶんを かきます (escrevo a redação). が marca o resultado: せいせきが よかったです (a nota foi boa). に marca a meta: ごうかくに むかって がんばります.
+
+## Parte 1
+こうぎ|こうぎ|aula / palestra|🎓
+きょうじゅ|きょうじゅ|professor universitário|📚
+がくひ|がくひ|mensalidade|💴
+しょうがくきん|しょうがくきん|bolsa de estudo|🎓
+
+## Parte 2
+せいせき|せいせき|nota / desempenho|📊
+ごうかく|ごうかく|aprovação|🎉
+しけんかん|しけんかん|examinador|🧐
+よしゅう|よしゅう|estudo prévio|📖
+
+## Parte 3
+ふくしゅう|ふくしゅう|revisão|🔁
+さくぶん|さくぶん|redação|✍️
+きそ|きそ|base / fundamento|🧱
+ちしき|ちしき|conhecimento|🧠
+
+## Parte 4
+せんもん|せんもん|especialidade|🔬
+そつぎょう|そつぎょう|formatura|🎓

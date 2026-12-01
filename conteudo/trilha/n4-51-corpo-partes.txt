@@ -1,0 +1,26 @@
+id: n4-51-corpo-partes
+titulo: Partes do corpo
+tema: vocabulário N4 — partes do corpo
+cenario: interior
+prefixo: w51
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de partes do corpo.
+gramatica: O corpo | が marca a parte que dói ou se move: かたが いたいです (o ombro dói). を marca o que se cuida: はを みがきます (escovo os dentes).
+
+## Parte 1
+かみのけ|かみのけ|cabelo|💇
+ひげ|ひげ|barba|🧔
+ひたい|ひたい|testa|😤
+ほお|ほお|bochecha|😊
+
+## Parte 2
+くちびる|くちびる|lábio|👄
+かた|かた|ombro|🤷
+ひじ|ひじ|cotovelo|💪
+ひざ|ひざ|joelho|🦵
+
+## Parte 3
+つめ|つめ|unha|💅
+いき|いき|respiração|💨
+なみだ|なみだ|lágrima|😢

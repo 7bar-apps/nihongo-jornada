@@ -1,0 +1,27 @@
+id: n4-50-mundo-trabalho
+titulo: Mundo do trabalho
+tema: vocabulário N4 — mundo do trabalho
+cenario: cidade
+prefixo: w50
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de mundo do trabalho.
+gramatica: No trabalho | を marca a tarefa: かいぎを します (faço a reunião). に marca o lugar/pessoa: しゅっちょうに いきます (vou em viagem de trabalho). の liga função: ぶかの やくわり.
+
+## Parte 1
+さぎょう|さぎょう|trabalho operacional|🦺
+りれきしょ|りれきしょ|currículo|📃
+きゅうじん|きゅうじん|vaga de emprego|📰
+てんしょく|てんしょく|troca de emprego|🔄
+
+## Parte 2
+たいしょく|たいしょく|aposentar-se / demitir-se|👋
+しかく|しかく|qualificação|🎖️
+せいひん|せいひん|produto|📦
+ひんしつ|ひんしつ|qualidade|🏅
+
+## Parte 3
+のうぎょう|のうぎょう|agricultura|🌾
+ぎょぎょう|ぎょぎょう|pesca (indústria)|🎣
+こうぎょう|こうぎょう|indústria|🏭
+しょうぎょう|しょうぎょう|comércio|🏪

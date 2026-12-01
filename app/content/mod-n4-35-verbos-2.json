@@ -1,0 +1,228 @@
+{
+  "id": "n4-35-verbos-2",
+  "licoes": [
+    {
+      "id": "n4-35-verbos-2-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w35-shiraseru",
+        "w35-susumu",
+        "w35-sodateru",
+        "w35-tazuneru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-35-verbos-2-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w35-tateru",
+        "w35-tariru",
+        "w35-tsutaeru",
+        "w35-tsutsumu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-35-verbos-2-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w35-tsuzukeru",
+        "w35-todokeru",
+        "w35-naosu",
+        "w35-naoru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-35-verbos-2-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w35-nageru",
+        "w35-nigeru",
+        "w35-nusumu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w35-shiraseru",
+      "kana": "しらせる",
+      "romaji": "shiraseru",
+      "pt": "avisar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "📢"
+    },
+    {
+      "id": "w35-susumu",
+      "kana": "すすむ",
+      "romaji": "susumu",
+      "pt": "avançar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "➡️"
+    },
+    {
+      "id": "w35-sodateru",
+      "kana": "そだてる",
+      "romaji": "sodateru",
+      "pt": "criar / cultivar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "id": "w35-tazuneru",
+      "kana": "たずねる",
+      "romaji": "tazuneru",
+      "pt": "perguntar / visitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "w35-tateru",
+      "kana": "たてる",
+      "romaji": "tateru",
+      "pt": "construir / erguer",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🏗️"
+    },
+    {
+      "id": "w35-tariru",
+      "kana": "たりる",
+      "romaji": "tariru",
+      "pt": "ser suficiente",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "👌"
+    },
+    {
+      "id": "w35-tsutaeru",
+      "kana": "つたえる",
+      "romaji": "tsutaeru",
+      "pt": "transmitir / avisar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "📩"
+    },
+    {
+      "id": "w35-tsutsumu",
+      "kana": "つつむ",
+      "romaji": "tsutsumu",
+      "pt": "embrulhar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "id": "w35-tsuzukeru",
+      "kana": "つづける",
+      "romaji": "tsuzukeru",
+      "pt": "continuar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "id": "w35-todokeru",
+      "kana": "とどける",
+      "romaji": "todokeru",
+      "pt": "entregar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "id": "w35-naosu",
+      "kana": "なおす",
+      "romaji": "naosu",
+      "pt": "consertar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🛠️"
+    },
+    {
+      "id": "w35-naoru",
+      "kana": "なおる",
+      "romaji": "naoru",
+      "pt": "ficar curado / consertado",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "💊"
+    },
+    {
+      "id": "w35-nageru",
+      "kana": "なげる",
+      "romaji": "nageru",
+      "pt": "arremessar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🥎"
+    },
+    {
+      "id": "w35-nigeru",
+      "kana": "にげる",
+      "romaji": "nigeru",
+      "pt": "fugir",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "id": "w35-nusumu",
+      "kana": "ぬすむ",
+      "romaji": "nusumu",
+      "pt": "roubar",
+      "nivel": "N4",
+      "tags": [
+        "n4-35-verbos-2"
+      ],
+      "emoji": "🦹"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 2.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": "n4-48-conceitos-1",
+  "licoes": [
+    {
+      "id": "n4-48-conceitos-1-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w48-kikan",
+        "w48-kigen",
+        "w48-shimekiri",
+        "w48-jikoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-48-conceitos-1-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w48-shurui",
+        "w48-houhou",
+        "w48-mokuteki",
+        "w48-kazu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-48-conceitos-1-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w48-hanbun",
+        "w48-bubun",
+        "w48-zenbu",
+        "w48-igai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-48-conceitos-1-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w48-hoka"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w48-kikan",
+      "kana": "きかん",
+      "romaji": "kikan",
+      "pt": "período",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "📆"
+    },
+    {
+      "id": "w48-kigen",
+      "kana": "きげん",
+      "romaji": "kigen",
+      "pt": "prazo",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "w48-shimekiri",
+      "kana": "しめきり",
+      "romaji": "shimekiri",
+      "pt": "data-limite",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "id": "w48-jikoku",
+      "kana": "じこく",
+      "romaji": "jikoku",
+      "pt": "horário exato",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🕰️"
+    },
+    {
+      "id": "w48-shurui",
+      "kana": "しゅるい",
+      "romaji": "shurui",
+      "pt": "tipo / espécie",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🗂️"
+    },
+    {
+      "id": "w48-houhou",
+      "kana": "ほうほう",
+      "romaji": "houhou",
+      "pt": "método",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "id": "w48-mokuteki",
+      "kana": "もくてき",
+      "romaji": "mokuteki",
+      "pt": "objetivo",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "w48-kazu",
+      "kana": "かず",
+      "romaji": "kazu",
+      "pt": "quantidade",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "w48-hanbun",
+      "kana": "はんぶん",
+      "romaji": "hanbun",
+      "pt": "metade",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "➗"
+    },
+    {
+      "id": "w48-bubun",
+      "kana": "ぶぶん",
+      "romaji": "bubun",
+      "pt": "parte",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "w48-zenbu",
+      "kana": "ぜんぶ",
+      "romaji": "zenbu",
+      "pt": "tudo",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "💠"
+    },
+    {
+      "id": "w48-igai",
+      "kana": "いがい",
+      "romaji": "igai",
+      "pt": "exceto / além de",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "w48-hoka",
+      "kana": "ほか",
+      "romaji": "hoka",
+      "pt": "outro",
+      "nivel": "N4",
+      "tags": [
+        "n4-48-conceitos-1"
+      ],
+      "emoji": "🔀"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de ideias e conceitos 1.",
+  "gramatica": {
+    "titulo": "Ideias",
+    "explicacao_pt": "Palavras abstratas aparecem com の e が: りゆうが あります (há um motivo), じかんの きかん (o período de tempo). について marca o assunto: けいかくについて はなします.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

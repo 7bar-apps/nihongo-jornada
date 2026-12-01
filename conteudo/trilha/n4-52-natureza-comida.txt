@@ -1,0 +1,33 @@
+id: n4-52-natureza-comida
+titulo: Natureza e comida
+tema: vocabulário N4 — natureza e comida
+cenario: montanha
+prefixo: w52
+nivel: N4
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia seu vocabulário com palavras novas de natureza e comida.
+gramatica: Natureza e comida | を marca o que se come/vê: ごはんを たべます. が marca o que aparece: むしが います (há um inseto). で marca o modo: あぶらで やきます (frito no óleo).
+
+## Parte 1
+ちょう|ちょう|borboleta|🦋
+へび|へび|cobra|🐍
+ねずみ|ねずみ|rato|🐭
+くま|くま|urso|🐻
+
+## Parte 2
+えだ|えだ|galho|🌿
+は|は|folha|🍃
+すな|すな|areia|🏖️
+しょくじ|しょくじ|refeição|🍽️
+
+## Parte 3
+こむぎ|こむぎ|trigo|🌾
+まめ|まめ|feijão / grão|🫘
+す|す|vinagre|🧴
+たべもの|たべもの|comida|🍱
+
+## Parte 4
+おかず|おかず|acompanhamento|🍛
+べんとう|べんとう|marmita|🍱
+れいとう|れいとう|congelado|🧊
+しんせん|しんせん|fresco|🥬

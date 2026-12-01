@@ -1,0 +1,228 @@
+{
+  "id": "n4-38-verbos-5",
+  "licoes": [
+    {
+      "id": "n4-38-verbos-5-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w38-kimaru",
+        "w38-kuwaeru",
+        "w38-kotaeru",
+        "w38-kotowaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-38-verbos-5-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w38-sakeru",
+        "w38-shiraberu",
+        "w38-suberu",
+        "w38-tashikameru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-38-verbos-5-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w38-tasukeru",
+        "w38-tameru",
+        "w38-tsukareru",
+        "w38-tsunagu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-38-verbos-5-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w38-dekiru",
+        "w38-nakusu",
+        "w38-narabu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w38-kimaru",
+      "kana": "きまる",
+      "romaji": "kimaru",
+      "pt": "ficar decidido",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "id": "w38-kuwaeru",
+      "kana": "くわえる",
+      "romaji": "kuwaeru",
+      "pt": "acrescentar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "➕"
+    },
+    {
+      "id": "w38-kotaeru",
+      "kana": "こたえる",
+      "romaji": "kotaeru",
+      "pt": "responder",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "w38-kotowaru",
+      "kana": "ことわる",
+      "romaji": "kotowaru",
+      "pt": "recusar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "id": "w38-sakeru",
+      "kana": "さける",
+      "romaji": "sakeru",
+      "pt": "evitar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "id": "w38-shiraberu",
+      "kana": "しらべる",
+      "romaji": "shiraberu",
+      "pt": "pesquisar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "id": "w38-suberu",
+      "kana": "すべる",
+      "romaji": "suberu",
+      "pt": "escorregar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "⛸️"
+    },
+    {
+      "id": "w38-tashikameru",
+      "kana": "たしかめる",
+      "romaji": "tashikameru",
+      "pt": "verificar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "id": "w38-tasukeru",
+      "kana": "たすける",
+      "romaji": "tasukeru",
+      "pt": "socorrer",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🆘"
+    },
+    {
+      "id": "w38-tameru",
+      "kana": "ためる",
+      "romaji": "tameru",
+      "pt": "juntar / poupar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "w38-tsukareru",
+      "kana": "つかれる",
+      "romaji": "tsukareru",
+      "pt": "cansar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "😩"
+    },
+    {
+      "id": "w38-tsunagu",
+      "kana": "つなぐ",
+      "romaji": "tsunagu",
+      "pt": "conectar",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "id": "w38-dekiru",
+      "kana": "できる",
+      "romaji": "dekiru",
+      "pt": "ficar pronto / poder",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🆗"
+    },
+    {
+      "id": "w38-nakusu",
+      "kana": "なくす",
+      "romaji": "nakusu",
+      "pt": "perder (algo)",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "id": "w38-narabu",
+      "kana": "ならぶ",
+      "romaji": "narabu",
+      "pt": "enfileirar-se",
+      "nivel": "N4",
+      "tags": [
+        "n4-38-verbos-5"
+      ],
+      "emoji": "🚶"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de verbos do dia a dia 5.",
+  "gramatica": {
+    "titulo": "Verbos novos",
+    "explicacao_pt": "Na forma de dicionário os verbos terminam em -u/-ru. Para o modo educado troque por -masu: はこぶ → はこびます. を marca o objeto: にもつを はこびます. 〜ことが できます = conseguir fazer: はしることが できます.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

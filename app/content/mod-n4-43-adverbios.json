@@ -1,0 +1,260 @@
+{
+  "id": "n4-43-adverbios",
+  "licoes": [
+    {
+      "id": "n4-43-adverbios-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w43-kitto",
+        "w43-kanarazu",
+        "w43-tatoeba",
+        "w43-yatto"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-43-adverbios-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w43-zutto",
+        "w43-moshi",
+        "w43-dandan",
+        "w43-narubeku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-43-adverbios-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w43-tokuni",
+        "w43-hotondo",
+        "w43-kesshite",
+        "w43-omoni"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-43-adverbios-4",
+      "titulo": "Parte 4",
+      "vocab": [
+        "w43-saikin",
+        "w43-konogoro",
+        "w43-itsuka",
+        "w43-shibaraku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-43-adverbios-5",
+      "titulo": "Parte 5",
+      "vocab": [
+        "w43-sukkari"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w43-kitto",
+      "kana": "きっと",
+      "romaji": "kitto",
+      "pt": "com certeza",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "💯"
+    },
+    {
+      "id": "w43-kanarazu",
+      "kana": "かならず",
+      "romaji": "kanarazu",
+      "pt": "sem falta",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "📌"
+    },
+    {
+      "id": "w43-tatoeba",
+      "kana": "たとえば",
+      "romaji": "tatoeba",
+      "pt": "por exemplo",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": "w43-yatto",
+      "kana": "やっと",
+      "romaji": "yatto",
+      "pt": "enfim",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🎊"
+    },
+    {
+      "id": "w43-zutto",
+      "kana": "ずっと",
+      "romaji": "zutto",
+      "pt": "o tempo todo",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "➖"
+    },
+    {
+      "id": "w43-moshi",
+      "kana": "もし",
+      "romaji": "moshi",
+      "pt": "se (por acaso)",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "w43-dandan",
+      "kana": "だんだん",
+      "romaji": "dandan",
+      "pt": "aos poucos",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "📶"
+    },
+    {
+      "id": "w43-narubeku",
+      "kana": "なるべく",
+      "romaji": "narubeku",
+      "pt": "na medida do possível",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "id": "w43-tokuni",
+      "kana": "とくに",
+      "romaji": "tokuni",
+      "pt": "especialmente",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "⭐"
+    },
+    {
+      "id": "w43-hotondo",
+      "kana": "ほとんど",
+      "romaji": "hotondo",
+      "pt": "quase tudo / quase nada",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🌗"
+    },
+    {
+      "id": "w43-kesshite",
+      "kana": "けっして",
+      "romaji": "kesshite",
+      "pt": "de jeito nenhum",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🚷"
+    },
+    {
+      "id": "w43-omoni",
+      "kana": "おもに",
+      "romaji": "omoni",
+      "pt": "principalmente",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "id": "w43-saikin",
+      "kana": "さいきん",
+      "romaji": "saikin",
+      "pt": "recentemente",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🆕"
+    },
+    {
+      "id": "w43-konogoro",
+      "kana": "このごろ",
+      "romaji": "konogoro",
+      "pt": "ultimamente",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "id": "w43-itsuka",
+      "kana": "いつか",
+      "romaji": "itsuka",
+      "pt": "algum dia",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🌠"
+    },
+    {
+      "id": "w43-shibaraku",
+      "kana": "しばらく",
+      "romaji": "shibaraku",
+      "pt": "por um tempo",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "id": "w43-sukkari",
+      "kana": "すっかり",
+      "romaji": "sukkari",
+      "pt": "completamente",
+      "nivel": "N4",
+      "tags": [
+        "n4-43-adverbios"
+      ],
+      "emoji": "🧼"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de advérbios.",
+  "gramatica": {
+    "titulo": "Advérbios",
+    "explicacao_pt": "Advérbios vêm antes do verbo e dizem como/quanto: きっと きます (com certeza vem), だんだん さむく なります (vai esfriando aos poucos), ほとんど わかりません (quase não entendo).",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

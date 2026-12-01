@@ -1,0 +1,172 @@
+{
+  "id": "n4-42-adjetivos-2",
+  "licoes": [
+    {
+      "id": "n4-42-adjetivos-2-1",
+      "titulo": "Parte 1",
+      "vocab": [
+        "w42-kikenna",
+        "w42-fukuzatsuna",
+        "w42-kantanna",
+        "w42-taisetsuna"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-42-adjetivos-2-2",
+      "titulo": "Parte 2",
+      "vocab": [
+        "w42-teineina",
+        "w42-rakuna",
+        "w42-henna",
+        "w42-murina"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n4-42-adjetivos-2-3",
+      "titulo": "Parte 3",
+      "vocab": [
+        "w42-jiyuuna",
+        "w42-zannenna",
+        "w42-tekitouna"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w42-kikenna",
+      "kana": "きけんな",
+      "romaji": "kikenna",
+      "pt": "perigoso",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "id": "w42-fukuzatsuna",
+      "kana": "ふくざつな",
+      "romaji": "fukuzatsuna",
+      "pt": "complicado",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": "w42-kantanna",
+      "kana": "かんたんな",
+      "romaji": "kantanna",
+      "pt": "simples",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🟢"
+    },
+    {
+      "id": "w42-taisetsuna",
+      "kana": "たいせつな",
+      "romaji": "taisetsuna",
+      "pt": "precioso",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "💝"
+    },
+    {
+      "id": "w42-teineina",
+      "kana": "ていねいな",
+      "romaji": "teineina",
+      "pt": "educado / caprichado",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🎀"
+    },
+    {
+      "id": "w42-rakuna",
+      "kana": "らくな",
+      "romaji": "rakuna",
+      "pt": "confortável / fácil",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🛋️"
+    },
+    {
+      "id": "w42-henna",
+      "kana": "へんな",
+      "romaji": "henna",
+      "pt": "esquisito",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "❔"
+    },
+    {
+      "id": "w42-murina",
+      "kana": "むりな",
+      "romaji": "murina",
+      "pt": "impossível / forçado",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "id": "w42-jiyuuna",
+      "kana": "じゆうな",
+      "romaji": "jiyuuna",
+      "pt": "livre",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🕊️"
+    },
+    {
+      "id": "w42-zannenna",
+      "kana": "ざんねんな",
+      "romaji": "zannenna",
+      "pt": "lamentável",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "😔"
+    },
+    {
+      "id": "w42-tekitouna",
+      "kana": "てきとうな",
+      "romaji": "tekitouna",
+      "pt": "adequado / qualquer",
+      "nivel": "N4",
+      "tags": [
+        "n4-42-adjetivos-2"
+      ],
+      "emoji": "🤏"
+    }
+  ],
+  "frases": [],
+  "nivel": "N4",
+  "cena": "Você amplia seu vocabulário com palavras novas de adjetivos úteis 2.",
+  "gramatica": {
+    "titulo": "Adjetivos",
+    "explicacao_pt": "I-adjetivos terminam em い e vêm antes do nome: かたい いし (pedra dura). Na-adjetivos levam な: あんぜんな みち (caminho seguro). No passado i-adjetivo vira 〜かった: うれしかった.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
