@@ -1,0 +1,49 @@
+id: n3-v29
+titulo: Vocabulário N3 · grupo 29
+tema: vocabulário N3
+cenario: costa
+prefixo: w329
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 29) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 29.1
+達する|たっする|Para alcançar, Para chegar a, Para atingir
+唯|たった|Ordinário, Comum, Normal
+だって|だって|Afinal de contas, Afinal
+たっぷり|たっぷり|Não mais do que, No máximo
+谷|たに|Vale
+種|たね|Semente
+
+## Grupo 29.2
+束|たば|Pacote
+足袋|たび|Tabi
+玉|たま|Bola, Baile
+騙す|だます|Para enganar, Enganar
+偶々|たまたま|Casualmente
+溜まる|たまる|Para coletar
+
+## Grupo 29.3
+黙る|だまる|Para ficar em silêncio, Para ficar calado
+試し|ためし|Julgamento, Teste
+試す|ためす|Para tentar, De tentar
+便り|たより|Notícias, Novidades
+頼る|たよる|Para contar com
+段|だん|Etapa, Passo
+
+## Grupo 29.4
+単位|たんい|Unidade
+単語|たんご|Palavra
+男子|だんし|Juventude, Jovens
+単純|たんじゅん|Simples
+誕生|たんじょう|Nascimento
+ダンス|ダンス|Dança
+
+## Grupo 29.5
+団体|だんたい|Organização
+単に|たんに|Simplesmente
+地|ち|Terra
+地位|ちい|Posição
+地域|ちいき|Área
+知恵|ちえ|Sabedoria

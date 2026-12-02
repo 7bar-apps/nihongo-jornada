@@ -1,0 +1,413 @@
+{
+  "id": "n3-v19",
+  "licoes": [
+    {
+      "id": "n3-v19-1",
+      "titulo": "Grupo 19.1",
+      "vocab": [
+        "w319-kousoku",
+        "w319-goutou",
+        "w319-koufuku",
+        "w319-kouhei",
+        "w319-kouho",
+        "w319-kouryo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v19-2",
+      "titulo": "Grupo 19.2",
+      "vocab": [
+        "w319-koeru",
+        "w319-koochi",
+        "w319-koodo",
+        "w319-kooru",
+        "w319-gooru",
+        "w319-gogaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v19-3",
+      "titulo": "Grupo 19.3",
+      "vocab": [
+        "w319-kokyuu",
+        "w319-kokyou",
+        "w319-goku",
+        "w319-kokugo",
+        "w319-kokuseki",
+        "w319-kokufuku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v19-4",
+      "titulo": "Grupo 19.4",
+      "vocab": [
+        "w319-kokumin",
+        "w319-kokumotsu",
+        "w319-koshi",
+        "w319-kojin",
+        "w319-kosu",
+        "w319-kokka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v19-5",
+      "titulo": "Grupo 19.5",
+      "vocab": [
+        "w319-kokkai",
+        "w319-kokkyou",
+        "w319-kossetsu",
+        "w319-kozutsumi",
+        "w319-koto",
+        "w319-kotonaru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w319-kousoku",
+      "kanji": "高速",
+      "kana": "こうそく",
+      "romaji": "kousoku",
+      "pt": "Alta velocidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-goutou",
+      "kanji": "強盗",
+      "kana": "ごうとう",
+      "romaji": "goutou",
+      "pt": "Ladrão, Assaltante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koufuku",
+      "kanji": "幸福",
+      "kana": "こうふく",
+      "romaji": "koufuku",
+      "pt": "Felicidade, Alegria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kouhei",
+      "kanji": "公平",
+      "kana": "こうへい",
+      "romaji": "kouhei",
+      "pt": "Justiça, Equidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kouho",
+      "kanji": "候補",
+      "kana": "こうほ",
+      "romaji": "kouho",
+      "pt": "Candidato",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kouryo",
+      "kanji": "考慮",
+      "kana": "こうりょ",
+      "romaji": "kouryo",
+      "pt": "Consideração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koeru",
+      "kanji": "越える",
+      "kana": "こえる",
+      "romaji": "koeru",
+      "pt": "Para atravessar, Para cruzar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koochi",
+      "kana": "コーチ",
+      "romaji": "koochi",
+      "pt": "Treinador, Técnico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koodo",
+      "kana": "コード",
+      "romaji": "koodo",
+      "pt": "Código",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kooru",
+      "kanji": "凍る",
+      "kana": "こおる",
+      "romaji": "kooru",
+      "pt": "Para congelar, Congelar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-gooru",
+      "kana": "ゴール",
+      "romaji": "gooru",
+      "pt": "Bode",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-gogaku",
+      "kanji": "語学",
+      "kana": "ごがく",
+      "romaji": "gogaku",
+      "pt": "Estudo de idiomas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokyuu",
+      "kanji": "呼吸",
+      "kana": "こきゅう",
+      "romaji": "kokyuu",
+      "pt": "Respiração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokyou",
+      "kanji": "故郷",
+      "kana": "こきょう",
+      "romaji": "kokyou",
+      "pt": "Cidade natal, Cidade de origem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-goku",
+      "kanji": "極",
+      "kana": "ごく",
+      "romaji": "goku",
+      "pt": "Bastante, Muito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokugo",
+      "kanji": "国語",
+      "kana": "こくご",
+      "romaji": "kokugo",
+      "pt": "Língua nacional",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokuseki",
+      "kanji": "国籍",
+      "kana": "こくせき",
+      "romaji": "kokuseki",
+      "pt": "Nacionalidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokufuku",
+      "kanji": "克服",
+      "kana": "こくふく",
+      "romaji": "kokufuku",
+      "pt": "Conquista",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokumin",
+      "kanji": "国民",
+      "kana": "こくみん",
+      "romaji": "kokumin",
+      "pt": "Nação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokumotsu",
+      "kanji": "穀物",
+      "kana": "こくもつ",
+      "romaji": "kokumotsu",
+      "pt": "Grãos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koshi",
+      "kanji": "腰",
+      "kana": "こし",
+      "romaji": "koshi",
+      "pt": "Voltar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kojin",
+      "kanji": "個人",
+      "kana": "こじん",
+      "romaji": "kojin",
+      "pt": "Indivíduo, Pessoa fisica, Pessoa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kosu",
+      "kanji": "越す",
+      "kana": "こす",
+      "romaji": "kosu",
+      "pt": "Para atravessar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokka",
+      "kanji": "国家",
+      "kana": "こっか",
+      "romaji": "kokka",
+      "pt": "Estado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokkai",
+      "kanji": "国会",
+      "kana": "こっかい",
+      "romaji": "kokkai",
+      "pt": "Dieta nacional",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kokkyou",
+      "kanji": "国境",
+      "kana": "こっきょう",
+      "romaji": "kokkyou",
+      "pt": "Fronteira nacional",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kossetsu",
+      "kanji": "骨折",
+      "kana": "こっせつ",
+      "romaji": "kossetsu",
+      "pt": "Fratura óssea",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kozutsumi",
+      "kanji": "小包",
+      "kana": "こづつみ",
+      "romaji": "kozutsumi",
+      "pt": "Pacote, Encomenda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-koto",
+      "kanji": "琴",
+      "kana": "こと",
+      "romaji": "koto",
+      "pt": "Koto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    },
+    {
+      "id": "w319-kotonaru",
+      "kanji": "異なる",
+      "kana": "ことなる",
+      "romaji": "kotonaru",
+      "pt": "Um amigo estimado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v19"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 19)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

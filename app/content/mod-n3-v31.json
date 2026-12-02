@@ -1,0 +1,416 @@
+{
+  "id": "n3-v31",
+  "licoes": [
+    {
+      "id": "n3-v31-1",
+      "titulo": "Grupo 31.1",
+      "vocab": [
+        "w331-tsuuyaku",
+        "w331-tsukamaru",
+        "w331-tsukare",
+        "w331-tsukiai",
+        "w331-tsukiau",
+        "w331-tsugitsugi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v31-2",
+      "titulo": "Grupo 31.2",
+      "vocab": [
+        "w331-tsuku",
+        "w331-tsugu",
+        "w331-tsutawaru",
+        "w331-tsuchi",
+        "w331-tsuzuki",
+        "w331-tsutsumi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v31-3",
+      "titulo": "Grupo 31.3",
+      "vocab": [
+        "w331-tsutome",
+        "w331-tsunagaru",
+        "w331-tsunageru",
+        "w331-tsuneni",
+        "w331-tsubasa",
+        "w331-tsumi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v31-4",
+      "titulo": "Grupo 31.4",
+      "vocab": [
+        "w331-tsumu",
+        "w331-tsumeru",
+        "w331-tsumoru",
+        "w331-tsuyu",
+        "w331-tsure",
+        "w331-deai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v31-5",
+      "titulo": "Grupo 31.5",
+      "vocab": [
+        "w331-deau",
+        "w331-teian",
+        "w331-teiki",
+        "w331-teikou",
+        "w331-teiden",
+        "w331-teiryuujo"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w331-tsuuyaku",
+      "kanji": "通訳",
+      "kana": "つうやく",
+      "romaji": "tsuuyaku",
+      "pt": "Interpretação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsukamaru",
+      "kanji": "捕まる",
+      "kana": "つかまる",
+      "romaji": "tsukamaru",
+      "pt": "Para ser pego, A ser capturado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsukare",
+      "kanji": "疲れ",
+      "kana": "つかれ",
+      "romaji": "tsukare",
+      "pt": "Cansaço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsukiai",
+      "kanji": "付き合い",
+      "kana": "つきあい",
+      "romaji": "tsukiai",
+      "pt": "Associação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsukiau",
+      "kanji": "付合う",
+      "kana": "つきあう",
+      "romaji": "tsukiau",
+      "pt": "Para se associar com",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsugitsugi",
+      "kanji": "次々",
+      "kana": "つぎつぎ",
+      "romaji": "tsugitsugi",
+      "pt": "Em sucessão, Sucessivamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsuku",
+      "kanji": "付く",
+      "kana": "つく",
+      "romaji": "tsuku",
+      "pt": "A ser anexado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsugu",
+      "kanji": "次ぐ",
+      "kana": "つぐ",
+      "romaji": "tsugu",
+      "pt": "Para se posicionar ao lado de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsutawaru",
+      "kanji": "伝わる",
+      "kana": "つたわる",
+      "romaji": "tsutawaru",
+      "pt": "A ser entregue, A ser transmitida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsuchi",
+      "kanji": "土",
+      "kana": "つち",
+      "romaji": "tsuchi",
+      "pt": "Terra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsuzuki",
+      "kanji": "続き",
+      "kana": "つづき",
+      "romaji": "tsuzuki",
+      "pt": "Sequela, Continuacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsutsumi",
+      "kanji": "包み",
+      "kana": "つつみ",
+      "romaji": "tsutsumi",
+      "pt": "Pacote",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsutome",
+      "kanji": "勤め",
+      "kana": "つとめ",
+      "romaji": "tsutome",
+      "pt": "Serviço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsunagaru",
+      "kanji": "繋がる",
+      "kana": "つながる",
+      "romaji": "tsunagaru",
+      "pt": "Para serem amarrados juntos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsunageru",
+      "kanji": "繋げる",
+      "kana": "つなげる",
+      "romaji": "tsunageru",
+      "pt": "Para amarrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsuneni",
+      "kanji": "常に",
+      "kana": "つねに",
+      "romaji": "tsuneni",
+      "pt": "Sempre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsubasa",
+      "kanji": "翼",
+      "kana": "つばさ",
+      "romaji": "tsubasa",
+      "pt": "Ala",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsumi",
+      "kanji": "罪",
+      "kana": "つみ",
+      "romaji": "tsumi",
+      "pt": "Crime, Criminalidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsumu",
+      "kanji": "積む",
+      "kana": "つむ",
+      "romaji": "tsumu",
+      "pt": "Para empilhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsumeru",
+      "kanji": "詰める",
+      "kana": "つめる",
+      "romaji": "tsumeru",
+      "pt": "Para rechear em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsumoru",
+      "kanji": "積もる",
+      "kana": "つもる",
+      "romaji": "tsumoru",
+      "pt": "Para empilhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsuyu",
+      "kanji": "梅雨",
+      "kana": "つゆ",
+      "romaji": "tsuyu",
+      "pt": "Temporada de chuvas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-tsure",
+      "kanji": "連れ",
+      "kana": "つれ",
+      "romaji": "tsure",
+      "pt": "Companheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-deai",
+      "kanji": "出会い",
+      "kana": "であい",
+      "romaji": "deai",
+      "pt": "Reunião, Encontro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-deau",
+      "kanji": "出会う",
+      "kana": "であう",
+      "romaji": "deau",
+      "pt": "Para conhecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-teian",
+      "kanji": "提案",
+      "kana": "ていあん",
+      "romaji": "teian",
+      "pt": "Proposta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-teiki",
+      "kanji": "定期",
+      "kana": "ていき",
+      "romaji": "teiki",
+      "pt": "Período fixo, Periodo determinado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-teikou",
+      "kanji": "抵抗",
+      "kana": "ていこう",
+      "romaji": "teikou",
+      "pt": "Resistência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-teiden",
+      "kanji": "停電",
+      "kana": "ていでん",
+      "romaji": "teiden",
+      "pt": "Queda de energia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    },
+    {
+      "id": "w331-teiryuujo",
+      "kanji": "停留所",
+      "kana": "ていりゅうじょ",
+      "romaji": "teiryuujo",
+      "pt": "Parada do ônibus",
+      "nivel": "N3",
+      "tags": [
+        "n3-v31"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 31)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

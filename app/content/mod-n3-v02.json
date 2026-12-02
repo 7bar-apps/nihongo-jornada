@@ -1,0 +1,415 @@
+{
+  "id": "n3-v02",
+  "licoes": [
+    {
+      "id": "n3-v02-1",
+      "titulo": "Grupo 2.1",
+      "vocab": [
+        "w302-shidou",
+        "w302-jidou",
+        "w302-shina",
+        "w302-shihai",
+        "w302-shibai",
+        "w302-shibashiba"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v02-2",
+      "titulo": "Grupo 2.2",
+      "vocab": [
+        "w302-shibafu",
+        "w302-shiharai",
+        "w302-shiharau",
+        "w302-shibou",
+        "w302-shihon",
+        "w302-shimai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v02-3",
+      "titulo": "Grupo 2.3",
+      "vocab": [
+        "w302-jiman",
+        "w302-jimi",
+        "w302-shimesu",
+        "w302-shimo",
+        "w302-shakkin",
+        "w302-shuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v02-4",
+      "titulo": "Grupo 2.4",
+      "vocab": [
+        "w302-shuui",
+        "w302-shuukaku",
+        "w302-shuukyou",
+        "w302-juushi",
+        "w302-shuusei",
+        "w302-juutai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v02-5",
+      "titulo": "Grupo 2.5",
+      "vocab": [
+        "w302-juudai",
+        "w302-juutaku",
+        "w302-shuudan",
+        "w302-shuunyuu",
+        "w302-juumin",
+        "w302-juuyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w302-shidou",
+      "kanji": "指導",
+      "kana": "しどう",
+      "romaji": "shidou",
+      "pt": "Orientação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-jidou",
+      "kanji": "自動",
+      "kana": "じどう",
+      "romaji": "jidou",
+      "pt": "Automático",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shina",
+      "kanji": "品",
+      "kana": "しな",
+      "romaji": "shina",
+      "pt": "Artigo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shihai",
+      "kanji": "支配",
+      "kana": "しはい",
+      "romaji": "shihai",
+      "pt": "Dominação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shibai",
+      "kanji": "芝居",
+      "kana": "しばい",
+      "romaji": "shibai",
+      "pt": "Shibai, Play",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shibashiba",
+      "kana": "しばしば",
+      "romaji": "shibashiba",
+      "pt": "repetidamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shibafu",
+      "kanji": "芝生",
+      "kana": "しばふ",
+      "romaji": "shibafu",
+      "pt": "Gramado, Relvado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shiharai",
+      "kanji": "支払",
+      "kana": "しはらい",
+      "romaji": "shiharai",
+      "pt": "Pagamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shiharau",
+      "kanji": "支払う",
+      "kana": "しはらう",
+      "romaji": "shiharau",
+      "pt": "Para pagar, Pagar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shibou",
+      "kanji": "死亡",
+      "kana": "しぼう",
+      "romaji": "shibou",
+      "pt": "Morte, Falecimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shihon",
+      "kanji": "資本",
+      "kana": "しほん",
+      "romaji": "shihon",
+      "pt": "Fundos, Recursos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shimai",
+      "kanji": "姉妹",
+      "kana": "しまい",
+      "romaji": "shimai",
+      "pt": "Irmãs",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-jiman",
+      "kanji": "自慢",
+      "kana": "じまん",
+      "romaji": "jiman",
+      "pt": "Orgulho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-jimi",
+      "kanji": "地味",
+      "kana": "じみ",
+      "romaji": "jimi",
+      "pt": "Simples",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shimesu",
+      "kanji": "示す",
+      "kana": "しめす",
+      "romaji": "shimesu",
+      "pt": "Para mostrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shimo",
+      "kanji": "下",
+      "kana": "しも",
+      "romaji": "shimo",
+      "pt": "Alcances inferiores",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shakkin",
+      "kanji": "借金",
+      "kana": "しゃっきん",
+      "romaji": "shakkin",
+      "pt": "Dívida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuu",
+      "kanji": "週",
+      "kana": "しゅう",
+      "romaji": "shuu",
+      "pt": "Semana",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuui",
+      "kanji": "周囲",
+      "kana": "しゅうい",
+      "romaji": "shuui",
+      "pt": "Arredores, Ambiente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuukaku",
+      "kanji": "収穫",
+      "kana": "しゅうかく",
+      "romaji": "shuukaku",
+      "pt": "Colheita, Safra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuukyou",
+      "kanji": "宗教",
+      "kana": "しゅうきょう",
+      "romaji": "shuukyou",
+      "pt": "Religião",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juushi",
+      "kanji": "重視",
+      "kana": "じゅうし",
+      "romaji": "juushi",
+      "pt": "Considerando como importante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuusei",
+      "kanji": "修正",
+      "kana": "しゅうせい",
+      "romaji": "shuusei",
+      "pt": "Emenda, Alteração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juutai",
+      "kanji": "重体",
+      "kana": "じゅうたい",
+      "romaji": "juutai",
+      "pt": "Gravemente doente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juudai",
+      "kanji": "重大",
+      "kana": "じゅうだい",
+      "romaji": "juudai",
+      "pt": "Sério, Grave",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juutaku",
+      "kanji": "住宅",
+      "kana": "じゅうたく",
+      "romaji": "juutaku",
+      "pt": "Residência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuudan",
+      "kanji": "集団",
+      "kana": "しゅうだん",
+      "romaji": "shuudan",
+      "pt": "Grupo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-shuunyuu",
+      "kanji": "収入",
+      "kana": "しゅうにゅう",
+      "romaji": "shuunyuu",
+      "pt": "Renda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juumin",
+      "kanji": "住民",
+      "kana": "じゅうみん",
+      "romaji": "juumin",
+      "pt": "Habitante, Morador",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    },
+    {
+      "id": "w302-juuyou",
+      "kanji": "重要",
+      "kana": "じゅうよう",
+      "romaji": "juuyou",
+      "pt": "Importante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v02"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 2)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,49 @@
+id: n3-v06
+titulo: Vocabulário N3 · grupo 6
+tema: vocabulário N3
+cenario: vila
+prefixo: w306
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 6) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 6.1
+澄む|すむ|Para se tornar claro
+刷る|する|Para imprimir, Para impressao
+鋭い|するどい|Poema de calado
+すれ違う|すれちがう|Para passar uns pelos outros
+税|ぜい|Imposto
+世紀|せいき|Século
+
+## Grupo 6.2
+請求|せいきゅう|Reivindicação, Reclamacao
+清潔|せいけつ|Limpo, Clean
+制限|せいげん|Restrição
+性質|せいしつ|Natureza
+精神|せいしん|Mente, Atenção
+成人|せいじん|Adulto
+
+## Grupo 6.3
+精々|せいぜい|No máximo
+製造|せいぞう|Fabricação
+贅沢|ぜいたく|Luxo
+制度|せいど|Sistema
+青年|せいねん|Juventude, Jovens
+生年月日|せいねんがっぴ|Data de nascimento
+
+## Grupo 6.4
+政府|せいふ|Governo
+生物|せいぶつ|Ser vivo, Coisa viva
+生命|せいめい|Vida
+整理|せいり|Classificação
+石炭|せきたん|Carvão
+石油|せきゆ|Petróleo, Óleo
+
+## Grupo 6.5
+説|せつ|Teoria
+積極的|せっきょくてき|Positivo
+設計|せっけい|Plano
+セット|セット|Conjunto, Set
+相変わらず|あいかわらず|Como sempre
+アイスクリーム|アイスクリーム|Sorvete, Gelado

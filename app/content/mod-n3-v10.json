@@ -1,0 +1,413 @@
+{
+  "id": "n3-v10",
+  "licoes": [
+    {
+      "id": "n3-v10-1",
+      "titulo": "Grupo 10.1",
+      "vocab": [
+        "w310-uchuu",
+        "w310-utsu",
+        "w310-ukkari",
+        "w310-utsusu",
+        "w310-uttaeru",
+        "w310-ubau"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v10-2",
+      "titulo": "Grupo 10.2",
+      "vocab": [
+        "w310-uma",
+        "w310-umare",
+        "w310-umu",
+        "w310-ume",
+        "w310-umeru",
+        "w310-uragiru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v10-3",
+      "titulo": "Grupo 10.3",
+      "vocab": [
+        "w310-urayamashii",
+        "w310-ureru",
+        "w310-un",
+        "w310-eien",
+        "w310-eikyuu",
+        "w310-eigyou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v10-4",
+      "titulo": "Grupo 10.4",
+      "vocab": [
+        "w310-eisei",
+        "w310-egao",
+        "w310-egaku",
+        "w310-esa",
+        "w310-enerugii",
+        "w310-eru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v10-5",
+      "titulo": "Grupo 10.5",
+      "vocab": [
+        "w310-uru",
+        "w310-engi",
+        "w310-enjo",
+        "w310-enjin",
+        "w310-enzetsu",
+        "w310-oi"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w310-uchuu",
+      "kanji": "宇宙",
+      "kana": "うちゅう",
+      "romaji": "uchuu",
+      "pt": "Arremessador destro, Lancador destro, Jarro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-utsu",
+      "kanji": "討つ",
+      "kana": "うつ",
+      "romaji": "utsu",
+      "pt": "Para atirar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-ukkari",
+      "kana": "うっかり",
+      "romaji": "ukkari",
+      "pt": "Descuidadamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-utsusu",
+      "kanji": "映す",
+      "kana": "うつす",
+      "romaji": "utsusu",
+      "pt": "Para projetar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-uttaeru",
+      "kanji": "訴える",
+      "kana": "うったえる",
+      "romaji": "uttaeru",
+      "pt": "Para levantar, Para criar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-ubau",
+      "kanji": "奪う",
+      "kana": "うばう",
+      "romaji": "ubau",
+      "pt": "Para se afastar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-uma",
+      "kanji": "馬",
+      "kana": "うま",
+      "romaji": "uma",
+      "pt": "Cavalo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-umare",
+      "kanji": "生まれ",
+      "kana": "うまれ",
+      "romaji": "umare",
+      "pt": "Nascimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-umu",
+      "kanji": "有無",
+      "kana": "うむ",
+      "romaji": "umu",
+      "pt": "Existência ou não existência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-ume",
+      "kanji": "梅",
+      "kana": "うめ",
+      "romaji": "ume",
+      "pt": "Damasco japonês",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-umeru",
+      "kanji": "埋める",
+      "kana": "うめる",
+      "romaji": "umeru",
+      "pt": "Para enterrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-uragiru",
+      "kanji": "裏切る",
+      "kana": "うらぎる",
+      "romaji": "uragiru",
+      "pt": "Para trair, Trair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-urayamashii",
+      "kanji": "羨ましい",
+      "kana": "うらやましい",
+      "romaji": "urayamashii",
+      "pt": "Invejoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-ureru",
+      "kanji": "売れる",
+      "kana": "うれる",
+      "romaji": "ureru",
+      "pt": "Para vender",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-un",
+      "kanji": "運",
+      "kana": "うん",
+      "romaji": "un",
+      "pt": "Fortuna, Sorte",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-eien",
+      "kanji": "永遠",
+      "kana": "えいえん",
+      "romaji": "eien",
+      "pt": "Eternidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-eikyuu",
+      "kanji": "永久",
+      "kana": "えいきゅう",
+      "romaji": "eikyuu",
+      "pt": "Eternidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-eigyou",
+      "kanji": "営業",
+      "kana": "えいぎょう",
+      "romaji": "eigyou",
+      "pt": "Profissão, Ocupação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-eisei",
+      "kanji": "衛星",
+      "kana": "えいせい",
+      "romaji": "eisei",
+      "pt": "Sala de torpedos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-egao",
+      "kanji": "笑顔",
+      "kana": "えがお",
+      "romaji": "egao",
+      "pt": "Cara sorridente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-egaku",
+      "kanji": "描く",
+      "kana": "えがく",
+      "romaji": "egaku",
+      "pt": "Para desenhar, Para sacar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-esa",
+      "kanji": "餌",
+      "kana": "えさ",
+      "romaji": "esa",
+      "pt": "Ração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-enerugii",
+      "kana": "エネルギー",
+      "romaji": "enerugii",
+      "pt": "Um pouco, Um tanto, De alguma forma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-eru",
+      "kanji": "得る",
+      "kana": "える",
+      "romaji": "eru",
+      "pt": "Para conseguir, Para obter",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-uru",
+      "kanji": "得る",
+      "kana": "うる",
+      "romaji": "uru",
+      "pt": "Para poder ..., Poder ...",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-engi",
+      "kanji": "演技",
+      "kana": "えんぎ",
+      "romaji": "engi",
+      "pt": "Atuando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-enjo",
+      "kanji": "援助",
+      "kana": "えんじょ",
+      "romaji": "enjo",
+      "pt": "Assistência, Atendimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-enjin",
+      "kana": "エンジン",
+      "romaji": "enjin",
+      "pt": "Aproveite, Desfrute",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-enzetsu",
+      "kanji": "演説",
+      "kana": "えんぜつ",
+      "romaji": "enzetsu",
+      "pt": "Direção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    },
+    {
+      "id": "w310-oi",
+      "kanji": "老い",
+      "kana": "おい",
+      "romaji": "oi",
+      "pt": "Velhice, Idade avancada, Idade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v10"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 10)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

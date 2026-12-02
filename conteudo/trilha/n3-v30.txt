@@ -1,0 +1,49 @@
+id: n3-v30
+titulo: Vocabulário N3 · grupo 30
+tema: vocabulário N3
+cenario: vila
+prefixo: w330
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 30) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 30.1
+地下|ちか|Porão, Subsolo, Cave
+近頃|ちかごろ|Ultimamente
+地球|ちきゅう|A terra
+地区|ちく|Distrito
+知事|ちじ|Governador da prefeitura
+父親|ちちおや|Pai
+
+## Grupo 30.2
+知能|ちのう|Inteligência
+地平線|ちへいせん|Horizonte
+茶|ちゃ|Chá
+中|ちゅう|Médio
+中央|ちゅうおう|Centro
+中学|ちゅうがく|Ensino médio, Ensino fundamental
+
+## Grupo 30.3
+中古|ちゅうこ|Usado, Utilizado
+昼食|ちゅうしょく|Almoço
+注目|ちゅうもく|Aviso
+注文|ちゅうもん|Encomenda
+長期|ちょうき|Longo prazo
+調子|ちょうし|Música, Melodia, Faixa, Sintonizar
+
+## Grupo 30.4
+頂上|ちょうじょう|Topo, Início
+直接|ちょくせつ|Direto
+著者|ちょしゃ|Autor
+散らす|ちらす|Para dispersar, Para espalhar
+散る|ちる|Para cair
+遂に|ついに|Finalmente, Por fim
+
+## Grupo 30.5
+通過|つうか|Passagem através
+通学|つうがく|Deslocamento para a escola
+通勤|つうきん|Deslocamento para o trabalho
+通行|つうこう|Passagem
+通じる|つうじる|A ser aberto
+通信|つうしん|Correspondência

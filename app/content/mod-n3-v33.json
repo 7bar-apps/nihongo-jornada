@@ -1,0 +1,409 @@
+{
+  "id": "n3-v33",
+  "licoes": [
+    {
+      "id": "n3-v33-1",
+      "titulo": "Grupo 33.1",
+      "vocab": [
+        "w333-douyou",
+        "w333-douro",
+        "w333-toosu",
+        "w333-toorisugiru",
+        "w333-tokai",
+        "w333-toku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v33-2",
+      "titulo": "Grupo 33.2",
+      "vocab": [
+        "w333-doku",
+        "w333-dokushin",
+        "w333-dokutoku",
+        "w333-dokuritsu",
+        "w333-tokeru",
+        "w333-toshitsuki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v33-3",
+      "titulo": "Grupo 33.3",
+      "vocab": [
+        "w333-tosho",
+        "w333-toshiyori",
+        "w333-tojiru",
+        "w333-tochi",
+        "w333-totsuzen",
+        "w333-toppu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v33-4",
+      "titulo": "Grupo 33.4",
+      "vocab": [
+        "w333-tobasu",
+        "w333-tomo",
+        "w333-tomoni",
+        "w333-tora",
+        "w333-doraibu",
+        "w333-dorama"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v33-5",
+      "titulo": "Grupo 33.5",
+      "vocab": [
+        "w333-toranpu",
+        "w333-toriageru",
+        "w333-toreeningu",
+        "w333-doresu",
+        "w333-toreru",
+        "w333-ton"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w333-douyou",
+      "kanji": "同様",
+      "kana": "どうよう",
+      "romaji": "douyou",
+      "pt": "Idêntico, Igual",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-douro",
+      "kanji": "道路",
+      "kana": "どうろ",
+      "romaji": "douro",
+      "pt": "Estrada",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toosu",
+      "kanji": "通す",
+      "kana": "とおす",
+      "romaji": "toosu",
+      "pt": "Para ficar por aqui, Para ficar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toorisugiru",
+      "kanji": "通り過ぎる",
+      "kana": "とおりすぎる",
+      "romaji": "toorisugiru",
+      "pt": "Para passar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tokai",
+      "kanji": "都会",
+      "kana": "とかい",
+      "romaji": "tokai",
+      "pt": "Cidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toku",
+      "kanji": "溶く",
+      "kana": "とく",
+      "romaji": "toku",
+      "pt": "Para dissolver",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-doku",
+      "kanji": "退く",
+      "kana": "どく",
+      "romaji": "doku",
+      "pt": "Para se afastar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-dokushin",
+      "kanji": "独身",
+      "kana": "どくしん",
+      "romaji": "dokushin",
+      "pt": "Bacharelado, Celibato, Solteiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-dokutoku",
+      "kanji": "独特",
+      "kana": "どくとく",
+      "romaji": "dokutoku",
+      "pt": "Peculiaridade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-dokuritsu",
+      "kanji": "独立",
+      "kana": "どくりつ",
+      "romaji": "dokuritsu",
+      "pt": "Independência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tokeru",
+      "kanji": "溶ける",
+      "kana": "とける",
+      "romaji": "tokeru",
+      "pt": "Para derreter, Para fundir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toshitsuki",
+      "kanji": "年月",
+      "kana": "としつき",
+      "romaji": "toshitsuki",
+      "pt": "Meses e anos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tosho",
+      "kanji": "図書",
+      "kana": "としょ",
+      "romaji": "tosho",
+      "pt": "Livros",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toshiyori",
+      "kanji": "年寄",
+      "kana": "としより",
+      "romaji": "toshiyori",
+      "pt": "Pessoa idosa, Idoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tojiru",
+      "kanji": "閉じる",
+      "kana": "とじる",
+      "romaji": "tojiru",
+      "pt": "Para fechar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tochi",
+      "kanji": "土地",
+      "kana": "とち",
+      "romaji": "tochi",
+      "pt": "Lote de terra, Terreno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-totsuzen",
+      "kanji": "突然",
+      "kana": "とつぜん",
+      "romaji": "totsuzen",
+      "pt": "Abrupto, Brusco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toppu",
+      "kana": "トップ",
+      "romaji": "toppu",
+      "pt": "Toffy",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tobasu",
+      "kanji": "飛ばす",
+      "kana": "とばす",
+      "romaji": "tobasu",
+      "pt": "Para voar, Voar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tomo",
+      "kanji": "友",
+      "kana": "とも",
+      "romaji": "tomo",
+      "pt": "Amigo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tomoni",
+      "kanji": "共に",
+      "kana": "ともに",
+      "romaji": "tomoni",
+      "pt": "Juntos, Em conjunto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-tora",
+      "kanji": "虎",
+      "kana": "とら",
+      "romaji": "tora",
+      "pt": "Tigre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-doraibu",
+      "kana": "ドライブ",
+      "romaji": "doraibu",
+      "pt": "Dirija, Dirigir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-dorama",
+      "kana": "ドラマ",
+      "romaji": "dorama",
+      "pt": "Dhrama , Drama",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toranpu",
+      "kana": "トランプ",
+      "romaji": "toranpu",
+      "pt": "Cartas de baralho, Baralhos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toriageru",
+      "kanji": "取り上げる",
+      "kana": "とりあげる",
+      "romaji": "toriageru",
+      "pt": "Para pegar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toreeningu",
+      "kana": "トレーニング",
+      "romaji": "toreeningu",
+      "pt": "Blusa de moletom, Camisola, Moletom",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-doresu",
+      "kana": "ドレス",
+      "romaji": "doresu",
+      "pt": "Vestido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-toreru",
+      "kanji": "取れる",
+      "kana": "とれる",
+      "romaji": "toreru",
+      "pt": "Para sair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    },
+    {
+      "id": "w333-ton",
+      "kana": "トン",
+      "romaji": "ton",
+      "pt": "Ponto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v33"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 33)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

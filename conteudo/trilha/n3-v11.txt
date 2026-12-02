@@ -1,0 +1,49 @@
+id: n3-v11
+titulo: Vocabulário N3 · grupo 11
+tema: vocabulário N3
+cenario: costa
+prefixo: w311
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 11) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 11.1
+追い付く|おいつく|Para alcançar
+王|おう|Rei
+王様|おうさま|Rei
+王子|おうじ|Trono
+応じる|おうじる|Viagem de ida
+横断|おうだん|Desfalque, Desvio de fundos, Desvio
+
+## Grupo 11.2
+終える|おえる|Para terminar, Para finalizar
+大いに|おおいに|Muito
+覆う|おおう|Para cobrir
+大家|おおや|Locador, Senhorio, Locatario, Proprietario
+丘|おか|Colina, Morro, Monte
+沖|おき|Mar aberto
+
+## Grupo 11.3
+奥|おく|Lagoa em um buraco
+贈る|おくる|Para dar , Dar
+押える|おさえる|Para prender algo
+幼い|おさない|Muito jovens
+収める|おさめる|Para dedicar, Dedicar
+お辞儀|おじぎ|Corante de escurecimento dos dentes, Tintura
+
+## Grupo 11.4
+お洒落|おしゃれ|Tigela, Taça
+お喋り|おしゃべり|Em forma de copo
+汚染|おせん|Poluição
+恐れる|おそれる|A temer
+恐ろしい|おそろしい|Terrível
+教わる|おそわる|A ser ensinado
+
+## Grupo 11.5
+穏やか|おだやか|Calma
+大人しい|おとなしい|Obediente
+劣る|おとる|Ser inferior a
+鬼|おに|Miniwa, Oni
+帯|おび|Obi
+お昼|おひる|Almoço

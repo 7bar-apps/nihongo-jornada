@@ -1,0 +1,49 @@
+id: n3-v04
+titulo: Vocabulário N3 · grupo 4
+tema: vocabulário N3
+cenario: montanha
+prefixo: w304
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 4) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 4.1
+消費|しょうひ|Consumo
+商品|しょうひん|Commodity, Mercadoria, Produto
+消防|しょうぼう|Combate a incêndios, Combate ao fogo
+証明|しょうめい|Prova, Comprovante
+女王|じょおう|Rainha
+職|しょく|Emprego, Trabalho
+
+## Grupo 4.2
+職業|しょくぎょう|Profissão, Ocupação
+食卓|しょくたく|Mesa de jantar, Mesa
+食品|しょくひん|Alimentação
+植物|しょくぶつ|Fábrica, Planta
+食物|しょくもつ|Alimentação
+食欲|しょくよく|Apetite
+
+## Grupo 4.3
+食料|しょくりょう|Alimentação
+書斎|しょさい|Estudo
+女子|じょし|Mulher
+助手|じょしゅ|Tasuku, Helper
+署名|しょめい|Assinatura
+書物|しょもつ|Livros
+
+## Grupo 4.4
+女優|じょゆう|Atriz
+処理|しょり|Processamento
+尻|しり|Nádegas, Glúteos
+印|しるし|Marca
+進学|しんがく|Entrar em uma escola de nível superior, esp.
+神経|しんけい|Nervo, Coragem
+
+## Grupo 4.5
+真剣|しんけん|Sério, Grave
+信仰|しんこう|Fé
+深刻|しんこく|Sério, Grave
+診察|しんさつ|Exame médico
+人種|じんしゅ|Raça
+心臓|しんぞう|Coração

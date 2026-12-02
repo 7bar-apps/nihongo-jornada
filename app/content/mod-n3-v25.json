@@ -1,0 +1,412 @@
+{
+  "id": "n3-v25",
+  "licoes": [
+    {
+      "id": "n3-v25-1",
+      "titulo": "Grupo 25.1",
+      "vocab": [
+        "w325-rei",
+        "w325-reigai",
+        "w325-reisei",
+        "w325-retsu",
+        "w325-ressha",
+        "w325-reberu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v25-2",
+      "titulo": "Grupo 25.2",
+      "vocab": [
+        "w325-rensou",
+        "w325-renzoku",
+        "w325-roujin",
+        "w325-roudou",
+        "w325-roketto",
+        "w325-ronjiru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v25-3",
+      "titulo": "Grupo 25.3",
+      "vocab": [
+        "w325-ronsou",
+        "w325-ronbun",
+        "w325-wa",
+        "w325-wakare",
+        "w325-wakareru",
+        "w325-waki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v25-4",
+      "titulo": "Grupo 25.4",
+      "vocab": [
+        "w325-wata",
+        "w325-wadai",
+        "w325-warai",
+        "w325-waru",
+        "w325-warukuchi",
+        "w325-wareware"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v25-5",
+      "titulo": "Grupo 25.5",
+      "vocab": [
+        "w325-wan",
+        "w325-aku",
+        "w325-appu",
+        "w325-ankeeto",
+        "w325-ikari",
+        "w325-itameru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w325-rei",
+      "kanji": "例",
+      "kana": "れい",
+      "romaji": "rei",
+      "pt": "Personalizado, Costume, Customizado, Custom",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-reigai",
+      "kanji": "例外",
+      "kana": "れいがい",
+      "romaji": "reigai",
+      "pt": "Exceção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-reisei",
+      "kanji": "冷静",
+      "kana": "れいせい",
+      "romaji": "reisei",
+      "pt": "Tranqüilidade, Calma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-retsu",
+      "kanji": "列",
+      "kana": "れつ",
+      "romaji": "retsu",
+      "pt": "Fila, Bicha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ressha",
+      "kanji": "列車",
+      "kana": "れっしゃ",
+      "romaji": "ressha",
+      "pt": "Trem , Trem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-reberu",
+      "kana": "レベル",
+      "romaji": "reberu",
+      "pt": "Nível",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-rensou",
+      "kanji": "連想",
+      "kana": "れんそう",
+      "romaji": "rensou",
+      "pt": "Associação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-renzoku",
+      "kanji": "連続",
+      "kana": "れんぞく",
+      "romaji": "renzoku",
+      "pt": "Em série, Serial",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-roujin",
+      "kanji": "老人",
+      "kana": "ろうじん",
+      "romaji": "roujin",
+      "pt": "Os idosos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-roudou",
+      "kanji": "労働",
+      "kana": "ろうどう",
+      "romaji": "roudou",
+      "pt": "Trabalho manual",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-roketto",
+      "kana": "ロケット",
+      "romaji": "roketto",
+      "pt": "Foguete, Missil",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ronjiru",
+      "kanji": "論じる",
+      "kana": "ろんじる",
+      "romaji": "ronjiru",
+      "pt": "Para discutir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ronsou",
+      "kanji": "論争",
+      "kana": "ろんそう",
+      "romaji": "ronsou",
+      "pt": "Disputa, Controvérsia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ronbun",
+      "kanji": "論文",
+      "kana": "ろんぶん",
+      "romaji": "ronbun",
+      "pt": "Tese",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wa",
+      "kanji": "輪",
+      "kana": "わ",
+      "romaji": "wa",
+      "pt": "Toque, Anel",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wakare",
+      "kanji": "別れ",
+      "kana": "わかれ",
+      "romaji": "wakare",
+      "pt": "Despedida, Separação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wakareru",
+      "kanji": "分かれる",
+      "kana": "わかれる",
+      "romaji": "wakareru",
+      "pt": "Para ramificar, Para a filial, Para a sucurs",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-waki",
+      "kanji": "脇",
+      "kana": "わき",
+      "romaji": "waki",
+      "pt": "Axila, Sovaco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wata",
+      "kanji": "綿",
+      "kana": "わた",
+      "romaji": "wata",
+      "pt": "Planta do algodão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wadai",
+      "kanji": "話題",
+      "kana": "わだい",
+      "romaji": "wadai",
+      "pt": "Tópico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-warai",
+      "kanji": "笑い",
+      "kana": "わらい",
+      "romaji": "warai",
+      "pt": "Risos, Ria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-waru",
+      "kanji": "割る",
+      "kana": "わる",
+      "romaji": "waru",
+      "pt": "Para dividir, Dividir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-warukuchi",
+      "kanji": "悪口",
+      "kana": "わるくち",
+      "romaji": "warukuchi",
+      "pt": "Abuso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wareware",
+      "kanji": "我々",
+      "kana": "われわれ",
+      "romaji": "wareware",
+      "pt": "Nós",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-wan",
+      "kanji": "湾",
+      "kana": "わん",
+      "romaji": "wan",
+      "pt": "Baía",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-aku",
+      "kanji": "悪",
+      "kana": "あく",
+      "romaji": "aku",
+      "pt": "Vermelho mais louco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-appu",
+      "kana": "アップ",
+      "romaji": "appu",
+      "pt": "Aumentando, Crescente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ankeeto",
+      "kana": "アンケート",
+      "romaji": "ankeeto",
+      "pt": "Questionário",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-ikari",
+      "kanji": "怒り",
+      "kana": "いかり",
+      "romaji": "ikari",
+      "pt": "Raiva, Ira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    },
+    {
+      "id": "w325-itameru",
+      "kanji": "傷める",
+      "kana": "いためる",
+      "romaji": "itameru",
+      "pt": "Para machucar, Para doer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v25"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 25)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

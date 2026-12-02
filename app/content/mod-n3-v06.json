@@ -1,0 +1,414 @@
+{
+  "id": "n3-v06",
+  "licoes": [
+    {
+      "id": "n3-v06-1",
+      "titulo": "Grupo 6.1",
+      "vocab": [
+        "w306-sumu",
+        "w306-suru",
+        "w306-surudoi",
+        "w306-surechigau",
+        "w306-zei",
+        "w306-seiki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v06-2",
+      "titulo": "Grupo 6.2",
+      "vocab": [
+        "w306-seikyuu",
+        "w306-seiketsu",
+        "w306-seigen",
+        "w306-seishitsu",
+        "w306-seishin",
+        "w306-seijin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v06-3",
+      "titulo": "Grupo 6.3",
+      "vocab": [
+        "w306-seizei",
+        "w306-seizou",
+        "w306-zeitaku",
+        "w306-seido",
+        "w306-seinen",
+        "w306-seinengappi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v06-4",
+      "titulo": "Grupo 6.4",
+      "vocab": [
+        "w306-seifu",
+        "w306-seibutsu",
+        "w306-seimei",
+        "w306-seiri",
+        "w306-sekitan",
+        "w306-sekiyu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v06-5",
+      "titulo": "Grupo 6.5",
+      "vocab": [
+        "w306-setsu",
+        "w306-sekkyokuteki",
+        "w306-sekkei",
+        "w306-setto",
+        "w306-aikawarazu",
+        "w306-aisukuriimu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w306-sumu",
+      "kanji": "澄む",
+      "kana": "すむ",
+      "romaji": "sumu",
+      "pt": "Para se tornar claro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-suru",
+      "kanji": "刷る",
+      "kana": "する",
+      "romaji": "suru",
+      "pt": "Para imprimir, Para impressao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-surudoi",
+      "kanji": "鋭い",
+      "kana": "するどい",
+      "romaji": "surudoi",
+      "pt": "Poema de calado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-surechigau",
+      "kanji": "すれ違う",
+      "kana": "すれちがう",
+      "romaji": "surechigau",
+      "pt": "Para passar uns pelos outros",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-zei",
+      "kanji": "税",
+      "kana": "ぜい",
+      "romaji": "zei",
+      "pt": "Imposto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seiki",
+      "kanji": "世紀",
+      "kana": "せいき",
+      "romaji": "seiki",
+      "pt": "Século",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seikyuu",
+      "kanji": "請求",
+      "kana": "せいきゅう",
+      "romaji": "seikyuu",
+      "pt": "Reivindicação, Reclamacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seiketsu",
+      "kanji": "清潔",
+      "kana": "せいけつ",
+      "romaji": "seiketsu",
+      "pt": "Limpo, Clean",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seigen",
+      "kanji": "制限",
+      "kana": "せいげん",
+      "romaji": "seigen",
+      "pt": "Restrição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seishitsu",
+      "kanji": "性質",
+      "kana": "せいしつ",
+      "romaji": "seishitsu",
+      "pt": "Natureza",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seishin",
+      "kanji": "精神",
+      "kana": "せいしん",
+      "romaji": "seishin",
+      "pt": "Mente, Atenção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seijin",
+      "kanji": "成人",
+      "kana": "せいじん",
+      "romaji": "seijin",
+      "pt": "Adulto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seizei",
+      "kanji": "精々",
+      "kana": "せいぜい",
+      "romaji": "seizei",
+      "pt": "No máximo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seizou",
+      "kanji": "製造",
+      "kana": "せいぞう",
+      "romaji": "seizou",
+      "pt": "Fabricação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-zeitaku",
+      "kanji": "贅沢",
+      "kana": "ぜいたく",
+      "romaji": "zeitaku",
+      "pt": "Luxo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seido",
+      "kanji": "制度",
+      "kana": "せいど",
+      "romaji": "seido",
+      "pt": "Sistema",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seinen",
+      "kanji": "青年",
+      "kana": "せいねん",
+      "romaji": "seinen",
+      "pt": "Juventude, Jovens",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seinengappi",
+      "kanji": "生年月日",
+      "kana": "せいねんがっぴ",
+      "romaji": "seinengappi",
+      "pt": "Data de nascimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seifu",
+      "kanji": "政府",
+      "kana": "せいふ",
+      "romaji": "seifu",
+      "pt": "Governo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seibutsu",
+      "kanji": "生物",
+      "kana": "せいぶつ",
+      "romaji": "seibutsu",
+      "pt": "Ser vivo, Coisa viva",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seimei",
+      "kanji": "生命",
+      "kana": "せいめい",
+      "romaji": "seimei",
+      "pt": "Vida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-seiri",
+      "kanji": "整理",
+      "kana": "せいり",
+      "romaji": "seiri",
+      "pt": "Classificação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-sekitan",
+      "kanji": "石炭",
+      "kana": "せきたん",
+      "romaji": "sekitan",
+      "pt": "Carvão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-sekiyu",
+      "kanji": "石油",
+      "kana": "せきゆ",
+      "romaji": "sekiyu",
+      "pt": "Petróleo, Óleo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-setsu",
+      "kanji": "説",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "Teoria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-sekkyokuteki",
+      "kanji": "積極的",
+      "kana": "せっきょくてき",
+      "romaji": "sekkyokuteki",
+      "pt": "Positivo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-sekkei",
+      "kanji": "設計",
+      "kana": "せっけい",
+      "romaji": "sekkei",
+      "pt": "Plano",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-setto",
+      "kana": "セット",
+      "romaji": "setto",
+      "pt": "Conjunto, Set",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-aikawarazu",
+      "kanji": "相変わらず",
+      "kana": "あいかわらず",
+      "romaji": "aikawarazu",
+      "pt": "Como sempre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    },
+    {
+      "id": "w306-aisukuriimu",
+      "kana": "アイスクリーム",
+      "romaji": "aisukuriimu",
+      "pt": "Sorvete, Gelado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v06"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 6)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

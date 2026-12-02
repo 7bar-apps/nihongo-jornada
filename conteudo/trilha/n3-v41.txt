@@ -1,0 +1,49 @@
+id: n3-v41
+titulo: Vocabulário N3 · grupo 41
+tema: vocabulário N3
+cenario: costa
+prefixo: w341
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 41) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 41.1
+迷子|まいご|Criança perdida, Filho perdido
+マイナス|マイナス|Nível menor
+任せる|まかせる|Para confiar a outro
+巻く|まく|Ao vento, Para serpentear
+負け|まけ|Derrota
+混ざる|まざる|A ser misturado
+
+## Grupo 41.2
+混じる|まじる|A ser misturado
+増す|ます|Para aumentar, Aumentar
+マスター|マスター|Vendas em massa
+松|まつ|Pinheiro
+真っ赤|まっか|Vermelho vivo, Vermelho brilhante
+全く|まったく|Realmente
+
+## Grupo 41.3
+学ぶ|まなぶ|Para estudar
+真似|まね|Imitando
+招く|まねく|Para convidar
+字体|じたい|Tipo, Digite
+上司|じょうし|Autoridades superiores
+ショック|ショック|Chocante
+
+## Grupo 41.4
+ストレス|ストレス|Soco reto, Murro reto, Golpe reto
+精算|せいさん|Cálculo exato
+選挙|せんきょ|Eleição
+相|そう|Aparição, Apresentacao, Comparecimento
+操縦|そうじゅう|Direção
+退学|たいがく|Abandono da escola
+
+## Grupo 41.5
+タイトル|タイトル|Título em vídeo
+ダウン|ダウン|Você está mentindo
+高まる|たかまる|Para subir, Para se levantar, Para se erguer
+盾|たて|Escudo
+例え|たとえ|Exemplo
+チャイム|チャイム|Chime

@@ -1,0 +1,49 @@
+id: n3-v28
+titulo: Vocabulário N3 · grupo 28
+tema: vocabulário N3
+cenario: montanha
+prefixo: w328
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 28) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 28.1
+滞在|たいざい|Ficar, Fique
+大使|たいし|Embaixador
+大した|たいした|Considerável
+体重|たいじゅう|Peso corporal
+対象|たいしょう|Alvo, Meta
+大臣|だいじん|Ministro de gabinete
+
+## Grupo 28.2
+対する|たいする|Para enfrentar
+大戦|たいせん|Grande guerra
+大統領|だいとうりょう|Presidente
+大半|たいはん|Maioria
+大部分|だいぶぶん|A maior parte, Na sua maioria
+タイプライター|タイプライター|Máquina de escrever
+
+## Grupo 28.3
+逮捕|たいほ|Prisão, Detenção
+ダイヤ|ダイヤ|Mergulhando
+平ら|たいら|Planeza, Planicidade
+大陸|たいりく|Continente
+倒す|たおす|Para jogar para baixo, Para derrubar
+だが|だが|Mas
+
+## Grupo 28.4
+互い|たがい|Mútuo
+高める|たかめる|Para levantar, Para criar
+宝|たから|Tesouro
+宅|たく|Casa
+抱く|だく|Para abraçar
+だけど|だけど|Mas
+
+## Grupo 28.5
+多少|たしょう|Mais ou menos
+戦い|たたかい|Batalha
+戦う|たたかう|Para fazer a guerra
+直ちに|ただちに|Imediatamente, De uma so vez
+畳む|たたむ|Para dobrar
+建つ|たつ|A ser erguido

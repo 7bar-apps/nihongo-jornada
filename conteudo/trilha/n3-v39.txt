@@ -1,0 +1,49 @@
+id: n3-v39
+titulo: Vocabulário N3 · grupo 39
+tema: vocabulário N3
+cenario: interior
+prefixo: w339
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 39) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 39.1
+無事|ぶじ|Segurança
+不自由|ふじゆう|Desconforto
+夫人|ふじん|Esposa, Mulher
+不正|ふせい|Injustiça
+不足|ふそく|Insuficiência
+舞台|ぶたい|Palco
+
+## Grupo 39.2
+双子|ふたご|Gêmeos
+再び|ふたたび|Novamente, De novo
+普段|ふだん|Habitual, Usual, De sempre, De costume
+縁|ふち|Aro, Borda
+打つ|ぶつ|Para bater
+不通|ふつう|Suspensão
+
+## Grupo 39.3
+物価|ぶっか|Preços das commodities
+物質|ぶっしつ|Material
+物理|ぶつり|Física
+筆|ふで|Escova de escrever, Pincel para escrever
+不平|ふへい|Reclamação, Queixa, Denuncia
+プラス|プラス|Mais
+
+## Grupo 39.4
+プラスチック|プラスチック|Placa de gesso cartonado, Placa de gesso
+プラン|プラン|Ameixa
+不利|ふり|Desvantagem
+震える|ふるえる|Para tremer, Tremer
+ブレーキ|ブレーキ|disjuntor
+触れる|ふれる|Para tocar
+
+## Grupo 39.5
+プロ|プロ|Pré-divulgação, Pre-lancamento, Pre-liberaca
+分|ぶん|Parte
+雰囲気|ふんいき|Humor
+文明|ぶんめい|Civilização
+塀|へい|Parede, Muro, Mural
+平和|へいわ|Paz

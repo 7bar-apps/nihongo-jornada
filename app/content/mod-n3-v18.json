@@ -1,0 +1,415 @@
+{
+  "id": "n3-v18",
+  "licoes": [
+    {
+      "id": "n3-v18-1",
+      "titulo": "Grupo 18.1",
+      "vocab": [
+        "w318-geki",
+        "w318-gekijou",
+        "w318-kechi",
+        "w318-ketsueki",
+        "w318-kekkan",
+        "w318-kesseki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v18-2",
+      "titulo": "Grupo 18.2",
+      "vocab": [
+        "w318-keru",
+        "w318-ken",
+        "w318-kenkai",
+        "w318-gengo",
+        "w318-kensa",
+        "w318-genzai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v18-3",
+      "titulo": "Grupo 18.3",
+      "vocab": [
+        "w318-genjou",
+        "w318-kensetsu",
+        "w318-gendai",
+        "w318-kenchiku",
+        "w318-kentou",
+        "w318-genba"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v18-4",
+      "titulo": "Grupo 18.4",
+      "vocab": [
+        "w318-kenpou",
+        "w318-kouka",
+        "w318-gouka",
+        "w318-koukuu",
+        "w318-koukei",
+        "w318-goukei"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v18-5",
+      "titulo": "Grupo 18.5",
+      "vocab": [
+        "w318-kougeki",
+        "w318-kouken",
+        "w318-kousai",
+        "w318-kousha",
+        "w318-kouba",
+        "w318-kousei"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w318-geki",
+      "kanji": "劇",
+      "kana": "げき",
+      "romaji": "geki",
+      "pt": "Drama, Teatro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-gekijou",
+      "kanji": "劇場",
+      "kana": "げきじょう",
+      "romaji": "gekijou",
+      "pt": "Teatro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kechi",
+      "kana": "けち",
+      "romaji": "kechi",
+      "pt": "Mesquinhez",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-ketsueki",
+      "kanji": "血液",
+      "kana": "けつえき",
+      "romaji": "ketsueki",
+      "pt": "Sangue",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kekkan",
+      "kanji": "欠陥",
+      "kana": "けっかん",
+      "romaji": "kekkan",
+      "pt": "Defeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kesseki",
+      "kanji": "欠席",
+      "kana": "けっせき",
+      "romaji": "kesseki",
+      "pt": "Ausência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-keru",
+      "kanji": "蹴る",
+      "kana": "ける",
+      "romaji": "keru",
+      "pt": "Para chutar, Para dar pontapés",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-ken",
+      "kanji": "券",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "Ingresso, Bilhete, Passagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kenkai",
+      "kanji": "見解",
+      "kana": "けんかい",
+      "romaji": "kenkai",
+      "pt": "Opinião, Parecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-gengo",
+      "kanji": "言語",
+      "kana": "げんご",
+      "romaji": "gengo",
+      "pt": "Idioma, Língua",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kensa",
+      "kanji": "検査",
+      "kana": "けんさ",
+      "romaji": "kensa",
+      "pt": "Inspeção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-genzai",
+      "kanji": "現在",
+      "kana": "げんざい",
+      "romaji": "genzai",
+      "pt": "Agora",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-genjou",
+      "kanji": "現状",
+      "kana": "げんじょう",
+      "romaji": "genjou",
+      "pt": "Condição atual, Condicao presente, Estado at",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kensetsu",
+      "kanji": "建設",
+      "kana": "けんせつ",
+      "romaji": "kensetsu",
+      "pt": "Construção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-gendai",
+      "kanji": "現代",
+      "kana": "げんだい",
+      "romaji": "gendai",
+      "pt": "Hoje, Atualmente, Nos dias de hoje, Hoje em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kenchiku",
+      "kanji": "建築",
+      "kana": "けんちく",
+      "romaji": "kenchiku",
+      "pt": "Construção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kentou",
+      "kanji": "見当",
+      "kana": "けんとう",
+      "romaji": "kentou",
+      "pt": "Estimativa, Orçamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-genba",
+      "kanji": "現場",
+      "kana": "げんば",
+      "romaji": "genba",
+      "pt": "Ponto real",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kenpou",
+      "kanji": "憲法",
+      "kana": "けんぽう",
+      "romaji": "kenpou",
+      "pt": "Constituição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kouka",
+      "kanji": "効果",
+      "kana": "こうか",
+      "romaji": "kouka",
+      "pt": "Efeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-gouka",
+      "kanji": "豪華",
+      "kana": "ごうか",
+      "romaji": "gouka",
+      "pt": "Maravilhoso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-koukuu",
+      "kanji": "航空",
+      "kana": "こうくう",
+      "romaji": "koukuu",
+      "pt": "Aviação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-koukei",
+      "kanji": "光景",
+      "kana": "こうけい",
+      "romaji": "koukei",
+      "pt": "Cena, Cenário",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-goukei",
+      "kanji": "合計",
+      "kana": "ごうけい",
+      "romaji": "goukei",
+      "pt": "Total da soma, Total",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kougeki",
+      "kanji": "攻撃",
+      "kana": "こうげき",
+      "romaji": "kougeki",
+      "pt": "Ataque, Atacar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kouken",
+      "kanji": "貢献",
+      "kana": "こうけん",
+      "romaji": "kouken",
+      "pt": "Contribuição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kousai",
+      "kanji": "交際",
+      "kana": "こうさい",
+      "romaji": "kousai",
+      "pt": "Empresa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kousha",
+      "kanji": "校舎",
+      "kana": "こうしゃ",
+      "romaji": "kousha",
+      "pt": "Prédio da escola",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kouba",
+      "kanji": "工場",
+      "kana": "こうば",
+      "romaji": "kouba",
+      "pt": "Fábrica",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    },
+    {
+      "id": "w318-kousei",
+      "kanji": "公正",
+      "kana": "こうせい",
+      "romaji": "kousei",
+      "pt": "Justiça",
+      "nivel": "N3",
+      "tags": [
+        "n3-v18"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 18)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

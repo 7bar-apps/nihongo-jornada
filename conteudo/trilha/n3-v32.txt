@@ -1,0 +1,49 @@
+id: n3-v32
+titulo: Vocabulário N3 · grupo 32
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w332
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 32) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 32.1
+デート|デート|Comunicação de dados
+敵|てき|Oponente, Adversário
+適する|てきする|Para caber
+適切|てきせつ|Pertinente
+適度|てきど|Moderado
+適用|てきよう|Aplicação , Aplicação
+
+## Grupo 32.2
+手品|てじな|Mágica
+ですから|ですから|Tal
+鉄|てつ|Ferro , Ferro de passar
+哲学|てつがく|Filosofia
+徹底|てってい|Meticulosidade, Minucia, Rigor
+鉄道|てつどう|Ferrovia, Estrada de ferro
+
+## Grupo 32.3
+徹夜|てつや|A noite toda
+手間|てま|Hora, Tempo
+デモ|デモ|Demérito
+典型|てんけい|Tipo, Digite
+天候|てんこう|Tempo, Clima
+電子|でんし|Elétron
+
+## Grupo 32.4
+天然|てんねん|Natureza
+問い|とい|Pergunta, Questão
+党|とう|Partido
+答案|とうあん|Prova, Exame, Teste
+同一|どういつ|Idêntico, Igual
+銅貨|どうか|Moeda de cobre
+
+## Grupo 32.5
+当時|とうじ|Naquela época
+動詞|どうし|Verbo
+到着|とうちゃく|Chegada
+道徳|どうとく|Moral
+投票|とうひょう|Votação
+東洋|とうよう|Oriente

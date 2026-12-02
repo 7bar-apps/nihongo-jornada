@@ -1,0 +1,49 @@
+id: n3-v27
+titulo: Vocabulário N3 · grupo 27
+tema: vocabulário N3
+cenario: interior
+prefixo: w327
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 27) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 27.1
+全身|ぜんしん|Inteiro
+センター|センター|Centro
+全体|ぜんたい|Todo, Inteiro
+宣伝|せんでん|Publicidade, Divulgação
+騒音|そうおん|Ruído
+想像|そうぞう|Imaginação
+
+## Grupo 27.2
+相続|そうぞく|Sucessão
+装置|そうち|Equipamentos
+相当|そうとう|Correspondente a
+組織|そしき|Organização
+注ぐ|そそぐ|Para despejar
+育つ|そだつ|A ser criado
+
+## Grupo 27.3
+そっと|そっと|Suavemente
+袖|そで|Manga
+備える|そなえる|Para mobiliar, Para fornecer
+蕎麦|そば|Trigo sarraceno
+ソファー|ソファー|Sofá
+粗末|そまつ|Bruto, Em bruto
+
+## Grupo 27.4
+揃う|そろう|Para se tornar completo
+揃える|そろえる|Para coletar
+損|そん|Perda, Prejuizo
+尊敬|そんけい|Respeito
+存在|そんざい|Existência
+尊重|そんちょう|Respeito
+
+## Grupo 27.5
+田|た|Arrozal, Campo de arroz
+大|だい|A grande parte de
+体育|たいいく|Educação física
+体温|たいおん|Temperatura
+大気|たいき|Atmosfera, Ambiente
+代金|だいきん|Preço

@@ -1,0 +1,49 @@
+id: n3-v38
+titulo: Vocabulário N3 · grupo 38
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w338
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 38) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 38.1
+人込み|ひとごみ|Multidão de pessoas, Multidao
+等しい|ひとしい|Igual
+一人一人|ひとりひとり|Um a um
+批評|ひひょう|Críticas
+秘密|ひみつ|Segredo
+微妙|びみょう|Delicado
+
+## Grupo 38.2
+紐|ひも|Corda
+表|ひょう|Tabela
+秒|びょう|Segundo
+評価|ひょうか|Avaliação
+平等|びょうどう|Igualdade
+評判|ひょうばん|Fama
+
+## Grupo 38.3
+表面|ひょうめん|Superfície
+広がる|ひろがる|Para se espalhar
+広げる|ひろげる|Para divulgar, Para espalhar
+広める|ひろめる|Para divulgar, Para espalhar
+品|ひん|Elegância
+瓶|びん|Garrafa, Frasco
+
+## Grupo 38.4
+ピン|ピン|Edifício elevado sobre colunas
+不|ふ|Un-
+不|ぶ|Non, Un-
+不安|ふあん|Ansiedade
+風景|ふうけい|Cenário
+笛|ふえ|Flauta
+
+## Grupo 38.5
+不可|ふか|Errado, Erradamente
+深まる|ふかまる|Para aprofundar
+武器|ぶき|Arma
+含める|ふくめる|Para incluir
+不幸|ふこう|Infelicidade
+節|ふし|Conjunto

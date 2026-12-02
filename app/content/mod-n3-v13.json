@@ -1,0 +1,416 @@
+{
+  "id": "n3-v13",
+  "licoes": [
+    {
+      "id": "n3-v13-1",
+      "titulo": "Grupo 13.1",
+      "vocab": [
+        "w313-kagayaku",
+        "w313-kakari",
+        "w313-kakaru",
+        "w313-kagiru",
+        "w313-gaku",
+        "w313-kakujitsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v13-2",
+      "titulo": "Grupo 13.2",
+      "vocab": [
+        "w313-gakusha",
+        "w313-gakushuu",
+        "w313-kakudai",
+        "w313-gakumon",
+        "w313-kakureru",
+        "w313-kage"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v13-3",
+      "titulo": "Grupo 13.3",
+      "vocab": [
+        "w313-kagen",
+        "w313-kako",
+        "w313-kago",
+        "w313-kakomu",
+        "w313-kasai",
+        "w313-kasanaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v13-4",
+      "titulo": "Grupo 13.4",
+      "vocab": [
+        "w313-kasaneru",
+        "w313-kazari",
+        "w313-kashi",
+        "w313-kashikoi",
+        "w313-kasegu",
+        "w313-katagata"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v13-5",
+      "titulo": "Grupo 13.5",
+      "vocab": [
+        "w313-katazuku",
+        "w313-kataru",
+        "w313-kakki",
+        "w313-gakki",
+        "w313-katsuyaku",
+        "w313-katsuyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w313-kagayaku",
+      "kanji": "輝く",
+      "kana": "かがやく",
+      "romaji": "kagayaku",
+      "pt": "Para brilhar, Brilhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakari",
+      "kanji": "係",
+      "kana": "かかり",
+      "romaji": "kakari",
+      "pt": "Taxa, Cobrança",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakaru",
+      "kanji": "罹る",
+      "kana": "かかる",
+      "romaji": "kakaru",
+      "pt": "Para contratar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kagiru",
+      "kanji": "限る",
+      "kana": "かぎる",
+      "romaji": "kagiru",
+      "pt": "Para restringir, Para limitar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-gaku",
+      "kanji": "学",
+      "kana": "がく",
+      "romaji": "gaku",
+      "pt": "Aprendizado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakujitsu",
+      "kanji": "確実",
+      "kana": "かくじつ",
+      "romaji": "kakujitsu",
+      "pt": "Certeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-gakusha",
+      "kanji": "学者",
+      "kana": "がくしゃ",
+      "romaji": "gakusha",
+      "pt": "Estudioso, Bolsista, Academico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-gakushuu",
+      "kanji": "学習",
+      "kana": "がくしゅう",
+      "romaji": "gakushuu",
+      "pt": "Estudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakudai",
+      "kanji": "拡大",
+      "kana": "かくだい",
+      "romaji": "kakudai",
+      "pt": "Ampliação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-gakumon",
+      "kanji": "学問",
+      "kana": "がくもん",
+      "romaji": "gakumon",
+      "pt": "Bolsa de estudos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakureru",
+      "kanji": "隠れる",
+      "kana": "かくれる",
+      "romaji": "kakureru",
+      "pt": "Para esconder, Para ocultar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kage",
+      "kanji": "影",
+      "kana": "かげ",
+      "romaji": "kage",
+      "pt": "Sombra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kagen",
+      "kanji": "加減",
+      "kana": "かげん",
+      "romaji": "kagen",
+      "pt": "Grau, Diploma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kako",
+      "kanji": "過去",
+      "kana": "かこ",
+      "romaji": "kako",
+      "pt": "O passado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kago",
+      "kanji": "籠",
+      "kana": "かご",
+      "romaji": "kago",
+      "pt": "Cesta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakomu",
+      "kanji": "囲む",
+      "kana": "かこむ",
+      "romaji": "kakomu",
+      "pt": "Para cercar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kasai",
+      "kanji": "火災",
+      "kana": "かさい",
+      "romaji": "kasai",
+      "pt": "Conflagração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kasanaru",
+      "kanji": "重なる",
+      "kana": "かさなる",
+      "romaji": "kasanaru",
+      "pt": "A serem empilhados",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kasaneru",
+      "kanji": "重ねる",
+      "kana": "かさねる",
+      "romaji": "kasaneru",
+      "pt": "Para empilhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kazari",
+      "kanji": "飾り",
+      "kana": "かざり",
+      "romaji": "kazari",
+      "pt": "Decoração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kashi",
+      "kanji": "貸し",
+      "kana": "かし",
+      "romaji": "kashi",
+      "pt": "Empréstimo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kashikoi",
+      "kanji": "賢い",
+      "kana": "かしこい",
+      "romaji": "kashikoi",
+      "pt": "Sábio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kasegu",
+      "kanji": "稼ぐ",
+      "kana": "かせぐ",
+      "romaji": "kasegu",
+      "pt": "Para ganhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-katagata",
+      "kanji": "方々",
+      "kana": "かたがた",
+      "romaji": "katagata",
+      "pt": "Eles",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-katazuku",
+      "kanji": "片付く",
+      "kana": "かたづく",
+      "romaji": "katazuku",
+      "pt": "A ser colocado em ordem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kataru",
+      "kanji": "語る",
+      "kana": "かたる",
+      "romaji": "kataru",
+      "pt": "Para falar sobre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-kakki",
+      "kanji": "活気",
+      "kana": "かっき",
+      "romaji": "kakki",
+      "pt": "Energia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-gakki",
+      "kanji": "楽器",
+      "kana": "がっき",
+      "romaji": "gakki",
+      "pt": "Instrumento musical",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-katsuyaku",
+      "kanji": "活躍",
+      "kana": "かつやく",
+      "romaji": "katsuyaku",
+      "pt": "Atividade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    },
+    {
+      "id": "w313-katsuyou",
+      "kanji": "活用",
+      "kana": "かつよう",
+      "romaji": "katsuyou",
+      "pt": "Uso prático, Utilização prática",
+      "nivel": "N3",
+      "tags": [
+        "n3-v13"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 13)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

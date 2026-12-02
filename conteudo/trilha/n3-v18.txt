@@ -1,0 +1,49 @@
+id: n3-v18
+titulo: Vocabulário N3 · grupo 18
+tema: vocabulário N3
+cenario: vila
+prefixo: w318
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 18) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 18.1
+劇|げき|Drama, Teatro
+劇場|げきじょう|Teatro
+けち|けち|Mesquinhez
+血液|けつえき|Sangue
+欠陥|けっかん|Defeito
+欠席|けっせき|Ausência
+
+## Grupo 18.2
+蹴る|ける|Para chutar, Para dar pontapés
+券|けん|Ingresso, Bilhete, Passagem
+見解|けんかい|Opinião, Parecer
+言語|げんご|Idioma, Língua
+検査|けんさ|Inspeção
+現在|げんざい|Agora
+
+## Grupo 18.3
+現状|げんじょう|Condição atual, Condicao presente, Estado at
+建設|けんせつ|Construção
+現代|げんだい|Hoje, Atualmente, Nos dias de hoje, Hoje em 
+建築|けんちく|Construção
+見当|けんとう|Estimativa, Orçamento
+現場|げんば|Ponto real
+
+## Grupo 18.4
+憲法|けんぽう|Constituição
+効果|こうか|Efeito
+豪華|ごうか|Maravilhoso
+航空|こうくう|Aviação
+光景|こうけい|Cena, Cenário
+合計|ごうけい|Total da soma, Total
+
+## Grupo 18.5
+攻撃|こうげき|Ataque, Atacar
+貢献|こうけん|Contribuição
+交際|こうさい|Empresa
+校舎|こうしゃ|Prédio da escola
+工場|こうば|Fábrica
+公正|こうせい|Justiça

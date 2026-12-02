@@ -1,0 +1,413 @@
+{
+  "id": "n3-v27",
+  "licoes": [
+    {
+      "id": "n3-v27-1",
+      "titulo": "Grupo 27.1",
+      "vocab": [
+        "w327-zenshin",
+        "w327-sentaa",
+        "w327-zentai",
+        "w327-senden",
+        "w327-souon",
+        "w327-souzou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v27-2",
+      "titulo": "Grupo 27.2",
+      "vocab": [
+        "w327-souzoku",
+        "w327-souchi",
+        "w327-soutou",
+        "w327-soshiki",
+        "w327-sosogu",
+        "w327-sodatsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v27-3",
+      "titulo": "Grupo 27.3",
+      "vocab": [
+        "w327-sotto",
+        "w327-sode",
+        "w327-sonaeru",
+        "w327-soba",
+        "w327-sofu",
+        "w327-somatsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v27-4",
+      "titulo": "Grupo 27.4",
+      "vocab": [
+        "w327-sorou",
+        "w327-soroeru",
+        "w327-son",
+        "w327-sonkei",
+        "w327-sonzai",
+        "w327-sonchou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v27-5",
+      "titulo": "Grupo 27.5",
+      "vocab": [
+        "w327-ta",
+        "w327-dai",
+        "w327-taiiku",
+        "w327-taion",
+        "w327-taiki",
+        "w327-daikin"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w327-zenshin",
+      "kanji": "全身",
+      "kana": "ぜんしん",
+      "romaji": "zenshin",
+      "pt": "Inteiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sentaa",
+      "kana": "センター",
+      "romaji": "sentaa",
+      "pt": "Centro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-zentai",
+      "kanji": "全体",
+      "kana": "ぜんたい",
+      "romaji": "zentai",
+      "pt": "Todo, Inteiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-senden",
+      "kanji": "宣伝",
+      "kana": "せんでん",
+      "romaji": "senden",
+      "pt": "Publicidade, Divulgação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-souon",
+      "kanji": "騒音",
+      "kana": "そうおん",
+      "romaji": "souon",
+      "pt": "Ruído",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-souzou",
+      "kanji": "想像",
+      "kana": "そうぞう",
+      "romaji": "souzou",
+      "pt": "Imaginação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-souzoku",
+      "kanji": "相続",
+      "kana": "そうぞく",
+      "romaji": "souzoku",
+      "pt": "Sucessão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-souchi",
+      "kanji": "装置",
+      "kana": "そうち",
+      "romaji": "souchi",
+      "pt": "Equipamentos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-soutou",
+      "kanji": "相当",
+      "kana": "そうとう",
+      "romaji": "soutou",
+      "pt": "Correspondente a",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-soshiki",
+      "kanji": "組織",
+      "kana": "そしき",
+      "romaji": "soshiki",
+      "pt": "Organização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sosogu",
+      "kanji": "注ぐ",
+      "kana": "そそぐ",
+      "romaji": "sosogu",
+      "pt": "Para despejar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sodatsu",
+      "kanji": "育つ",
+      "kana": "そだつ",
+      "romaji": "sodatsu",
+      "pt": "A ser criado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sotto",
+      "kana": "そっと",
+      "romaji": "sotto",
+      "pt": "Suavemente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sode",
+      "kanji": "袖",
+      "kana": "そで",
+      "romaji": "sode",
+      "pt": "Manga",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sonaeru",
+      "kanji": "備える",
+      "kana": "そなえる",
+      "romaji": "sonaeru",
+      "pt": "Para mobiliar, Para fornecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-soba",
+      "kanji": "蕎麦",
+      "kana": "そば",
+      "romaji": "soba",
+      "pt": "Trigo sarraceno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sofu",
+      "kana": "ソファー",
+      "romaji": "sofuぁ",
+      "pt": "Sofá",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-somatsu",
+      "kanji": "粗末",
+      "kana": "そまつ",
+      "romaji": "somatsu",
+      "pt": "Bruto, Em bruto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sorou",
+      "kanji": "揃う",
+      "kana": "そろう",
+      "romaji": "sorou",
+      "pt": "Para se tornar completo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-soroeru",
+      "kanji": "揃える",
+      "kana": "そろえる",
+      "romaji": "soroeru",
+      "pt": "Para coletar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-son",
+      "kanji": "損",
+      "kana": "そん",
+      "romaji": "son",
+      "pt": "Perda, Prejuizo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sonkei",
+      "kanji": "尊敬",
+      "kana": "そんけい",
+      "romaji": "sonkei",
+      "pt": "Respeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sonzai",
+      "kanji": "存在",
+      "kana": "そんざい",
+      "romaji": "sonzai",
+      "pt": "Existência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-sonchou",
+      "kanji": "尊重",
+      "kana": "そんちょう",
+      "romaji": "sonchou",
+      "pt": "Respeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-ta",
+      "kanji": "田",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "Arrozal, Campo de arroz",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-dai",
+      "kanji": "大",
+      "kana": "だい",
+      "romaji": "dai",
+      "pt": "A grande parte de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-taiiku",
+      "kanji": "体育",
+      "kana": "たいいく",
+      "romaji": "taiiku",
+      "pt": "Educação física",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-taion",
+      "kanji": "体温",
+      "kana": "たいおん",
+      "romaji": "taion",
+      "pt": "Temperatura",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-taiki",
+      "kanji": "大気",
+      "kana": "たいき",
+      "romaji": "taiki",
+      "pt": "Atmosfera, Ambiente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    },
+    {
+      "id": "w327-daikin",
+      "kanji": "代金",
+      "kana": "だいきん",
+      "romaji": "daikin",
+      "pt": "Preço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v27"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 27)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

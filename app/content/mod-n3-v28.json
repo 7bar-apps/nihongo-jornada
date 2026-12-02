@@ -1,0 +1,412 @@
+{
+  "id": "n3-v28",
+  "licoes": [
+    {
+      "id": "n3-v28-1",
+      "titulo": "Grupo 28.1",
+      "vocab": [
+        "w328-taizai",
+        "w328-taishi",
+        "w328-taishita",
+        "w328-taijuu",
+        "w328-taishou",
+        "w328-daijin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v28-2",
+      "titulo": "Grupo 28.2",
+      "vocab": [
+        "w328-taisuru",
+        "w328-taisen",
+        "w328-daitouryou",
+        "w328-taihan",
+        "w328-daibubun",
+        "w328-taipuraitaa"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v28-3",
+      "titulo": "Grupo 28.3",
+      "vocab": [
+        "w328-taiho",
+        "w328-daiya",
+        "w328-taira",
+        "w328-tairiku",
+        "w328-taosu",
+        "w328-daga"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v28-4",
+      "titulo": "Grupo 28.4",
+      "vocab": [
+        "w328-tagai",
+        "w328-takameru",
+        "w328-takara",
+        "w328-taku",
+        "w328-daku",
+        "w328-dakedo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v28-5",
+      "titulo": "Grupo 28.5",
+      "vocab": [
+        "w328-tashou",
+        "w328-tatakai",
+        "w328-tatakau",
+        "w328-tadachini",
+        "w328-tatamu",
+        "w328-tatsu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w328-taizai",
+      "kanji": "滞在",
+      "kana": "たいざい",
+      "romaji": "taizai",
+      "pt": "Ficar, Fique",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taishi",
+      "kanji": "大使",
+      "kana": "たいし",
+      "romaji": "taishi",
+      "pt": "Embaixador",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taishita",
+      "kanji": "大した",
+      "kana": "たいした",
+      "romaji": "taishita",
+      "pt": "Considerável",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taijuu",
+      "kanji": "体重",
+      "kana": "たいじゅう",
+      "romaji": "taijuu",
+      "pt": "Peso corporal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taishou",
+      "kanji": "対象",
+      "kana": "たいしょう",
+      "romaji": "taishou",
+      "pt": "Alvo, Meta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daijin",
+      "kanji": "大臣",
+      "kana": "だいじん",
+      "romaji": "daijin",
+      "pt": "Ministro de gabinete",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taisuru",
+      "kanji": "対する",
+      "kana": "たいする",
+      "romaji": "taisuru",
+      "pt": "Para enfrentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taisen",
+      "kanji": "大戦",
+      "kana": "たいせん",
+      "romaji": "taisen",
+      "pt": "Grande guerra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daitouryou",
+      "kanji": "大統領",
+      "kana": "だいとうりょう",
+      "romaji": "daitouryou",
+      "pt": "Presidente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taihan",
+      "kanji": "大半",
+      "kana": "たいはん",
+      "romaji": "taihan",
+      "pt": "Maioria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daibubun",
+      "kanji": "大部分",
+      "kana": "だいぶぶん",
+      "romaji": "daibubun",
+      "pt": "A maior parte, Na sua maioria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taipuraitaa",
+      "kana": "タイプライター",
+      "romaji": "taipuraitaa",
+      "pt": "Máquina de escrever",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taiho",
+      "kanji": "逮捕",
+      "kana": "たいほ",
+      "romaji": "taiho",
+      "pt": "Prisão, Detenção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daiya",
+      "kana": "ダイヤ",
+      "romaji": "daiya",
+      "pt": "Mergulhando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taira",
+      "kanji": "平ら",
+      "kana": "たいら",
+      "romaji": "taira",
+      "pt": "Planeza, Planicidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tairiku",
+      "kanji": "大陸",
+      "kana": "たいりく",
+      "romaji": "tairiku",
+      "pt": "Continente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taosu",
+      "kanji": "倒す",
+      "kana": "たおす",
+      "romaji": "taosu",
+      "pt": "Para jogar para baixo, Para derrubar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daga",
+      "kana": "だが",
+      "romaji": "daga",
+      "pt": "Mas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tagai",
+      "kanji": "互い",
+      "kana": "たがい",
+      "romaji": "tagai",
+      "pt": "Mútuo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-takameru",
+      "kanji": "高める",
+      "kana": "たかめる",
+      "romaji": "takameru",
+      "pt": "Para levantar, Para criar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-takara",
+      "kanji": "宝",
+      "kana": "たから",
+      "romaji": "takara",
+      "pt": "Tesouro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-taku",
+      "kanji": "宅",
+      "kana": "たく",
+      "romaji": "taku",
+      "pt": "Casa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-daku",
+      "kanji": "抱く",
+      "kana": "だく",
+      "romaji": "daku",
+      "pt": "Para abraçar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-dakedo",
+      "kana": "だけど",
+      "romaji": "dakedo",
+      "pt": "Mas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tashou",
+      "kanji": "多少",
+      "kana": "たしょう",
+      "romaji": "tashou",
+      "pt": "Mais ou menos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tatakai",
+      "kanji": "戦い",
+      "kana": "たたかい",
+      "romaji": "tatakai",
+      "pt": "Batalha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tatakau",
+      "kanji": "戦う",
+      "kana": "たたかう",
+      "romaji": "tatakau",
+      "pt": "Para fazer a guerra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tadachini",
+      "kanji": "直ちに",
+      "kana": "ただちに",
+      "romaji": "tadachini",
+      "pt": "Imediatamente, De uma so vez",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tatamu",
+      "kanji": "畳む",
+      "kana": "たたむ",
+      "romaji": "tatamu",
+      "pt": "Para dobrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    },
+    {
+      "id": "w328-tatsu",
+      "kanji": "建つ",
+      "kana": "たつ",
+      "romaji": "tatsu",
+      "pt": "A ser erguido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v28"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 28)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

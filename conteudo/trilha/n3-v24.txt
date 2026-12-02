@@ -1,0 +1,49 @@
+id: n3-v24
+titulo: Vocabulário N3 · grupo 24
+tema: vocabulário N3
+cenario: vila
+prefixo: w324
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 24) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 24.1
+用心|ようじん|Cuidados, Atendimento
+要するに|ようするに|Em uma palavra
+要素|ようそ|Componente
+要点|ようてん|Resumo
+曜日|ようび|Dia da semana
+予期|よき|Expectativa
+
+## Grupo 24.2
+横切る|よこぎる|Para atravessar
+汚す|よごす|Para poluir, Poluir
+止す|よす|Para cessar
+寄せる|よせる|Para se aproximar, Para chegar perto
+ヨット|ヨット|Yachtel
+夜中|よなか|No meio da noite
+
+## Grupo 24.3
+世の中|よのなか|Sociedade
+予報|よほう|Previsão
+予防|よぼう|Prevenção
+読み|よみ|Lendo
+嫁|よめ|Esposa, Mulher
+余裕|よゆう|Excedente, Superavit
+
+## Grupo 24.4
+ライター|ライター|Licença
+楽|らく|Conforto, Comodidade
+ラケット|ラケット|Raglan
+利益|りえき|Lucro
+理解|りかい|Entendimento, Compreensao
+陸|りく|Terra, Terreno
+
+## Grupo 24.5
+利口|りこう|Esperto, Inteligente
+離婚|りこん|Divórcio
+率|りつ|Tarifa, Taxa
+留学|りゅうがく|Estudando no exterior
+流行|りゅうこう|Moda
+量|りょう|Quantidade

@@ -1,0 +1,49 @@
+id: n3-v25
+titulo: Vocabulário N3 · grupo 25
+tema: vocabulário N3
+cenario: cidade
+prefixo: w325
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 25) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 25.1
+例|れい|Personalizado, Costume, Customizado, Custom
+例外|れいがい|Exceção
+冷静|れいせい|Tranqüilidade, Calma
+列|れつ|Fila, Bicha
+列車|れっしゃ|Trem , Trem
+レベル|レベル|Nível
+
+## Grupo 25.2
+連想|れんそう|Associação
+連続|れんぞく|Em série, Serial
+老人|ろうじん|Os idosos
+労働|ろうどう|Trabalho manual
+ロケット|ロケット|Foguete, Missil
+論じる|ろんじる|Para discutir
+
+## Grupo 25.3
+論争|ろんそう|Disputa, Controvérsia
+論文|ろんぶん|Tese
+輪|わ|Toque, Anel
+別れ|わかれ|Despedida, Separação
+分かれる|わかれる|Para ramificar, Para a filial, Para a sucurs
+脇|わき|Axila, Sovaco
+
+## Grupo 25.4
+綿|わた|Planta do algodão
+話題|わだい|Tópico
+笑い|わらい|Risos, Ria
+割る|わる|Para dividir, Dividir
+悪口|わるくち|Abuso
+我々|われわれ|Nós
+
+## Grupo 25.5
+湾|わん|Baía
+悪|あく|Vermelho mais louco
+アップ|アップ|Aumentando, Crescente
+アンケート|アンケート|Questionário
+怒り|いかり|Raiva, Ira
+傷める|いためる|Para machucar, Para doer
