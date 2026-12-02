@@ -81,7 +81,7 @@ export function montarLaterais(deps) {
     </section>
     <section class="lat-bloco">
       <h3>♡ Apoie o projeto</h3>
-      <p>O Nihongo no tabi é feito por uma pessoa só. Doações ajudam a manter o site no ar.</p>
+      <p>O Nihongo no tabi é um app gratuito da 7bar. Doações ajudam a manter o site no ar e a criar novas lições.</p>
       <div class="doar-valores">
         <button class="btn secundario" data-doar="500">R$ 5</button>
         <button class="btn secundario" data-doar="1000">R$ 10</button>

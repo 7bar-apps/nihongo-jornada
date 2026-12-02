@@ -47,13 +47,13 @@ Deno.serve(async (req) => {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          items: [{ id: 'doacao', title: 'Doação — Nihongo no tabi', quantity: 1, unit_price: centavos / 100, currency_id: 'BRL' }],
+          items: [{ id: 'doacao', title: 'Doação à 7bar — Nihongo no tabi', quantity: 1, unit_price: centavos / 100, currency_id: 'BRL' }],
           external_reference: ped.id,
           notification_url: `${base}/functions/v1/webhook-mercadopago`,
           back_urls: { success: `${voltar}/#/obrigado`, pending: `${voltar}/#/obrigado`, failure: `${voltar}/#/` },
           ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
           ...(user?.email ? { payer: { email: user.email } } : {}),
-          statement_descriptor: 'NIHONGO NO TABI',
+          statement_descriptor: '7BAR NIHONGO',
         }),
       });
       const prefD = await rd.json();
@@ -81,7 +81,7 @@ Deno.serve(async (req) => {
           back_urls: { success: `${voltar}/#/premium`, pending: `${voltar}/#/premium`, failure: `${voltar}/#/premium` },
           ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
           payer: { email: user.email },
-          statement_descriptor: 'NIHONGO NO TABI',
+          statement_descriptor: '7BAR NIHONGO',
         }),
       });
       const prefP = await rp.json();
@@ -111,7 +111,7 @@ Deno.serve(async (req) => {
         // o checkout mostra o botão "voltar ao site").
         ...(voltar.startsWith('https://') ? { auto_return: 'approved' } : {}),
         payer: { email: user.email },
-        statement_descriptor: 'NIHONGO NO TABI',
+        statement_descriptor: '7BAR NIHONGO',
       }),
     });
     const pref = await r.json();
