@@ -33,7 +33,8 @@ Deno.serve(async (req) => {
   const p = await r.json();
   if (p.status !== 'approved' || p.currency_id !== 'BRL' || !p.external_reference) return ok(`status ${p.status}`);
 
-  const sb = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
+  const sb = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!,
+    { db: { schema: 'nihongo' } }); // projeto compartilhado 7bar.apps: tabelas no esquema nihongo
   const { data, error } = await sb.rpc('liberar_pedido', {
     p_pedido: p.external_reference,
     p_pagamento: String(p.id),

@@ -26,7 +26,8 @@ Deno.serve(async (req) => {
     const token = Deno.env.get('MP_ACCESS_TOKEN');
     if (!token) return resposta({ erro: 'pagamentos ainda não configurados' }, 503);
     const base = Deno.env.get('SUPABASE_URL')!;
-    const sb = createClient(base, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
+    const sb = createClient(base, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!,
+    { db: { schema: 'nihongo' } }); // projeto compartilhado 7bar.apps: tabelas no esquema nihongo
 
     // Quem está comprando (pelo token de login enviado pelo app; visitante = null).
     const jwt = (req.headers.get('Authorization') ?? '').replace(/^Bearer /, '');
