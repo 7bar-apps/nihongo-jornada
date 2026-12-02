@@ -1,0 +1,30 @@
+id: n3-k17
+titulo: Kanji N3 · grupo 17
+tema: kanji N3 — leitura e sentido
+cenario: costa
+prefixo: k317
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 17) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 17.1
+冷|れい|fresco / frio (cerveja|レイ|つめたい,ひえる
+適|てき|raro / ocasional|テキ|かなう
+婦|ふ|dama / mulher|フ|よめ
+寄|き|aproximar / juntar|キ|よる,より
+込|こむ|apinhado / misturar|コム|こむ,こみ
+
+## Grupo 17.2
+顔|がん|rosto / expressão|ガン|かお
+類|るい|espécie / tipo|ルイ|たぐい
+余|よ|demais / eu mesmo|ヨ|あまる,あまり
+王|おう|rei / regra|オウ|
+返|へん|retornar / responder|ヘン|かえす,かえる
+
+## Grupo 17.3
+妻|さい|esposa / cônjuge|サイ|つま
+背|はい|estatura / altura|ハイ|せ,せい
+熱|ねつ|calor / temperatura|ネツ|あつい
+宿|しゅく|pousada / alojamento|シュク|やど,やどる
+薬|やく|remédio / produto químico|ヤク|くすり

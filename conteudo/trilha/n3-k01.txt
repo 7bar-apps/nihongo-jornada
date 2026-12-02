@@ -1,0 +1,30 @@
+id: n3-k01
+titulo: Kanji N3 · grupo 1
+tema: kanji N3 — leitura e sentido
+cenario: cidade
+prefixo: k301
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 1) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 1.1
+政|せい|política / governo|セイ,ショウ|まつりごと,まん
+議|ぎ|deliberação / consulta|ギ|
+民|みん|pessoas / nação|ミン|たみ
+連|れん|Levar pelo caminho / primazia|レン|つらなる,つらねる
+対|たい|vis-um-vis / contrário|タイ,ツイ|あいて,こたえる
+
+## Grupo 1.2
+部|ぶ|seção / biro|ブ|べ
+合|ごう|encaixe / unir|ゴウ,ガッ|あう,あい
+市|し|mercado / cidade|シ|いち
+内|ない|interior / dentro|ナイ,ダイ|うち
+相|そう|inter- / mútuo|ソウ,ショウ|あい
+
+## Grupo 1.3
+定|てい|determinar / fixar|テイ,ジョウ|さだめる,さだまる
+回|かい|-vêzes / redondo|カイ,エ|まわる,まわり
+選|せん|eleger / selecionar|セン|えらぶ,える
+米|べい|arroz / EUA|ベイ,マイ|こめ,よね
+実|じつ|realidade / verdade|ジツ,シツ|み,みのる

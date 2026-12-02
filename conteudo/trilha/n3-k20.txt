@@ -1,0 +1,30 @@
+id: n3-k20
+titulo: Kanji N3 · grupo 20
+tema: kanji N3 — leitura e sentido
+cenario: kyoto
+prefixo: k320
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 20) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 20.1
+雑|ざつ|misto|ザツ,ゾウ|まじえる,まじる
+招|しょう|aceno / convidar|ショウ|まねく
+困|こん|dúvida / torna-se angustiado|コン|こまる
+欠|けつ|falta / intervalo|ケツ,ケン|かける,かく
+更|こう|ficar atrasado / horário noturno|コウ|さら,さらに
+
+## Grupo 20.2
+刻|こく|escultura / picar|コク|きざむ,きざみ
+賛|さん|aprovar / elogiar|サン|たすける,たたえる
+抱|ほう|abraço / abraçar|ホウ|だく,いだく
+犯|はん|crime / pecado|ハン,ボン|おかす
+恐|きょう|medo / temer|キョウ|おそれる,おそる
+
+## Grupo 20.3
+息|そく|hálito / respiração|ソク|いき
+遠|えん|distante / longe|エン,オン|とおい
+戻|れい|re- / volta|レイ|もどす,もどる
+願|がん|petição / solicitação|ガン|ねがう,ねがい
+絵|かい|gravura / desenho|カイ,エ|

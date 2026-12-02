@@ -1,0 +1,30 @@
+id: n3-k24
+titulo: Kanji N3 · grupo 24
+tema: kanji N3 — leitura e sentido
+cenario: vila
+prefixo: k324
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 24) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 24.1
+杯|はい|Copo cheio / garrafa de vinho|ハイ|さかずき
+疲|ひ|exaurido / exausto|ヒ|つかれる,づかれ
+皆|かい|todo / tudo|カイ|みな,みんな
+鳴|めい|gorjeio / choro|メイ|なく,なる
+腹|ふく|abdômen / estômago|フク|はら
+
+## Grupo 24.2
+煙|えん|fumaça|エン|けむる,けむり
+眠|みん|sono / morrer|ミン|ねむる,ねむい
+怖|ふ|terrível / assustar-se|フ,ホ|こわい,こわがる
+耳|じ|ouvido|ジ|みみ
+頂|ちょう|colocar na cabeça / receber|チョウ|いただく,いただき
+
+## Grupo 24.3
+箱|そう|caixa / tórax|ソウ|はこ
+晩|ばん|Cair da noite / anoitecer|バン|
+寒|かん|Frio|カン|さむい
+髪|はつ|cabelo da cabeça|ハツ|かみ
+忙|ぼう|ocupado / incansável|ボウ,モウ|いそがしい,せわしい

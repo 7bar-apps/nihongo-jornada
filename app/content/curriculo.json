@@ -1419,6 +1419,256 @@
       "requer": "n3-39-detanto"
     },
     {
+      "id": "n3-k01",
+      "titulo": "Kanji N3 · grupo 1",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-k01.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-40-dizem"
+    },
+    {
+      "id": "n3-k02",
+      "titulo": "Kanji N3 · grupo 2",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-k02.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k01"
+    },
+    {
+      "id": "n3-k03",
+      "titulo": "Kanji N3 · grupo 3",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-k03.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k02"
+    },
+    {
+      "id": "n3-k04",
+      "titulo": "Kanji N3 · grupo 4",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-k04.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k03"
+    },
+    {
+      "id": "n3-k05",
+      "titulo": "Kanji N3 · grupo 5",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-k05.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k04"
+    },
+    {
+      "id": "n3-k06",
+      "titulo": "Kanji N3 · grupo 6",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-k06.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k05"
+    },
+    {
+      "id": "n3-k07",
+      "titulo": "Kanji N3 · grupo 7",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-k07.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k06"
+    },
+    {
+      "id": "n3-k08",
+      "titulo": "Kanji N3 · grupo 8",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-k08.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k07"
+    },
+    {
+      "id": "n3-k09",
+      "titulo": "Kanji N3 · grupo 9",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-k09.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k08"
+    },
+    {
+      "id": "n3-k10",
+      "titulo": "Kanji N3 · grupo 10",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-k10.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k09"
+    },
+    {
+      "id": "n3-k11",
+      "titulo": "Kanji N3 · grupo 11",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-k11.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k10"
+    },
+    {
+      "id": "n3-k12",
+      "titulo": "Kanji N3 · grupo 12",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-k12.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k11"
+    },
+    {
+      "id": "n3-k13",
+      "titulo": "Kanji N3 · grupo 13",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-k13.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k12"
+    },
+    {
+      "id": "n3-k14",
+      "titulo": "Kanji N3 · grupo 14",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-k14.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k13"
+    },
+    {
+      "id": "n3-k15",
+      "titulo": "Kanji N3 · grupo 15",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-k15.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k14"
+    },
+    {
+      "id": "n3-k16",
+      "titulo": "Kanji N3 · grupo 16",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-k16.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k15"
+    },
+    {
+      "id": "n3-k17",
+      "titulo": "Kanji N3 · grupo 17",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-k17.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k16"
+    },
+    {
+      "id": "n3-k18",
+      "titulo": "Kanji N3 · grupo 18",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-k18.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k17"
+    },
+    {
+      "id": "n3-k19",
+      "titulo": "Kanji N3 · grupo 19",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-k19.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k18"
+    },
+    {
+      "id": "n3-k20",
+      "titulo": "Kanji N3 · grupo 20",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-k20.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k19"
+    },
+    {
+      "id": "n3-k21",
+      "titulo": "Kanji N3 · grupo 21",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-k21.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k20"
+    },
+    {
+      "id": "n3-k22",
+      "titulo": "Kanji N3 · grupo 22",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-k22.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k21"
+    },
+    {
+      "id": "n3-k23",
+      "titulo": "Kanji N3 · grupo 23",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-k23.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k22"
+    },
+    {
+      "id": "n3-k24",
+      "titulo": "Kanji N3 · grupo 24",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-k24.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k23"
+    },
+    {
+      "id": "n3-k25",
+      "titulo": "Kanji N3 · grupo 25",
+      "tema": "kanji N3 — leitura e sentido",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-k25.json",
+      "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+      "requer": "n3-k24"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1426,7 +1676,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-40-dizem"
+      "requer": "n3-k25"
     },
     {
       "id": "n2-02-nitaishite",

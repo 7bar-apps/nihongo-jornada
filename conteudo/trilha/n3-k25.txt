@@ -1,0 +1,22 @@
+id: n3-k25
+titulo: Kanji N3 · grupo 25
+tema: kanji N3 — leitura e sentido
+cenario: cidade
+prefixo: k325
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 25) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 25.1
+才|さい|gênio / anos antigos|サイ|
+靴|か|sapatos|カ|くつ
+恥|ち|vergonha / desonra|チ|はじる,はじ
+
+## Grupo 25.2
+偶|ぐう|acidentalmente / número par|グウ|たま
+偉|い|admirável / grandeza|イ|えらい
+猫|びょう|Gato|ビョウ|ねこ
+
+## Grupo 25.3
+幾|き|quantos / quanto|キ|いく,いくつ

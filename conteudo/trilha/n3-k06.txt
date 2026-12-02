@@ -1,0 +1,30 @@
+id: n3-k06
+titulo: Kanji N3 · grupo 6
+tema: kanji N3 — leitura e sentido
+cenario: vila
+prefixo: k306
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 6) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 6.1
+在|ざい|existir / arredores|ザイ|ある
+件|けん|romance / caso|ケン|くだん
+側|そく|lado / inclinação|ソク|かわ,がわ
+任|にん|responsabilidade / dever|ニン|まかせる,まかす
+引|いん|puxar / rebocar|イン|ひく,ひける
+
+## Grupo 6.2
+求|きゅう|solicitação / desejar|キュウ,グ|もとめる
+所|しょ|Lugar|ショ|ところ,どころ
+次|じ|próximo / pedido|ジ,シ|つぐ,つぎ
+昨|さく|ontem / prévio|サク|
+論|ろん|argumento / discurso|ロン|あげつらう
+
+## Grupo 6.3
+官|かん|burocracia / o governo|カン|
+増|ぞう|aumentar / somar|ゾウ|ます,まし
+係|けい|pessoa em carga / conexão|ケイ|かかる,かかり
+感|かん|emoção / sentimento|カン|
+情|じょう|sentimentos / emoção|ジョウ,セイ|なさけ

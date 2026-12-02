@@ -1,0 +1,30 @@
+id: n3-k22
+titulo: Kanji N3 · grupo 22
+tema: kanji N3 — leitura e sentido
+cenario: montanha
+prefixo: k322
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 22) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 22.1
+緒|しょ|faixa / começo|ショ,チョ|お,いとぐち
+折|せつ|dobrar / quebrar|セツ,シャク|おる,おり
+草|そう|grama / erva daninha|ソウ|くさ,ぐさ
+暮|ぼ|meio de vida / ganhar a vida|ボ|くれる,くらす
+酒|しゅ|sake / álcool|シュ|さけ,さか
+
+## Grupo 22.2
+悲|ひ|célula de cadeia / enlutar|ヒ|かなしい,かなしむ
+晴|せい|Limpar o tempo|セイ|はれる,はれ
+掛|かい|pendurar / suspender|カイ,ケイ|かける,かけ
+到|とう|chegar / continuar|トウ|いたる
+寝|しん|sono / descanso|シン|ねる,ねかす
+
+## Grupo 22.3
+暗|あん|escuridão / desaparecer|アン|くらい,くらむ
+盗|とう|roubar / roubo|トウ|ぬすむ,ぬすみ
+吸|きゅう|chupar / inalar|キュウ|すう
+陽|よう|brilho do sol / princípio do yang|ヨウ|ひ
+御|ぎょ|honrado / manipular|ギョ,ゴ|おん,お

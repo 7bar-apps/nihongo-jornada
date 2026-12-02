@@ -1,0 +1,30 @@
+id: n3-k16
+titulo: Kanji N3 · grupo 16
+tema: kanji N3 — leitura e sentido
+cenario: montanha
+prefixo: k316
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 16) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 16.1
+危|き|perigoso / medo|キ|あぶない,あやうい
+給|きゅう|salário / pagamento|キュウ|たまう,たもう
+苦|く|sofrimento / experiência|ク|くるしい,ぐるしい
+迎|げい|receber bem / reunião|ゲイ|むかえる
+園|えん|parque / jardim|エン|その
+
+## Grupo 16.2
+具|ぐ|ferramenta / utensílio|グ|そなえる,つぶさに
+辞|じ|pedir demissão / palavra|ジ|やめる,いなむ
+因|いん|causa / fator|イン|よる,ちなむ
+馬|ば|Cavalo|バ,メ|うま,ま
+愛|あい|amor / afeição|アイ|いとしい,かなしい
+
+## Grupo 16.3
+富|ふ|riqueza / enriquecer|フ,フウ|とむ,とみ
+彼|ひ|ele / que|ヒ|かれ,かの
+未|み|já- / não ainda|ミ,ビ|いまだ,まだ
+舞|ぶ|dançar / fugir|ブ|まう,まい
+亡|ぼう|falecido / agonizante|ボウ,モウ|ない,なき

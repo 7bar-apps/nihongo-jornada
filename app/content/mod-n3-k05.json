@@ -1,0 +1,338 @@
+{
+  "id": "n3-k05",
+  "licoes": [
+    {
+      "id": "n3-k05-1",
+      "titulo": "Grupo 5.1",
+      "vocab": [
+        "k305-kou",
+        "k305-shi",
+        "k305-yo",
+        "k305-kou2",
+        "k305-sai"
+      ],
+      "frases": [],
+      "kanji": [
+        "交",
+        "資",
+        "予",
+        "向",
+        "際"
+      ]
+    },
+    {
+      "id": "n3-k05-2",
+      "titulo": "Grupo 5.2",
+      "vocab": [
+        "k305-shou",
+        "k305-men",
+        "k305-koku",
+        "k305-han",
+        "k305-han2"
+      ],
+      "frases": [],
+      "kanji": [
+        "勝",
+        "面",
+        "告",
+        "反",
+        "判"
+      ]
+    },
+    {
+      "id": "n3-k05-3",
+      "titulo": "Grupo 5.3",
+      "vocab": [
+        "k305-nin",
+        "k305-san",
+        "k305-ri",
+        "k305-so",
+        "k305-shin"
+      ],
+      "frases": [],
+      "kanji": [
+        "認",
+        "参",
+        "利",
+        "組",
+        "信"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k305-kou",
+      "kanji": "交",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "Misturar-se / misturando",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "まじわる",
+        "まじえる"
+      ]
+    },
+    {
+      "id": "k305-shi",
+      "kanji": "資",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "bens / recursos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k305-yo",
+      "kanji": "予",
+      "kana": "よ",
+      "romaji": "yo",
+      "pt": "de antemão / prévio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ヨ",
+        "シャ"
+      ],
+      "kunyomi": [
+        "あらかじめ"
+      ]
+    },
+    {
+      "id": "k305-kou2",
+      "kanji": "向",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "Aquele lá / em frente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "むく",
+        "むい"
+      ]
+    },
+    {
+      "id": "k305-sai",
+      "kanji": "際",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "ocasião / lado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "きわ",
+        "ぎわ"
+      ]
+    },
+    {
+      "id": "k305-shou",
+      "kanji": "勝",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "vitória / vencer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "かつ",
+        "がち"
+      ]
+    },
+    {
+      "id": "k305-men",
+      "kanji": "面",
+      "kana": "めん",
+      "romaji": "men",
+      "pt": "máscara / rosto",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "メン",
+        "ベン"
+      ],
+      "kunyomi": [
+        "おも",
+        "おもて"
+      ]
+    },
+    {
+      "id": "k305-koku",
+      "kanji": "告",
+      "kana": "こく",
+      "romaji": "koku",
+      "pt": "revelação / contar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "つげる"
+      ]
+    },
+    {
+      "id": "k305-han",
+      "kanji": "反",
+      "kana": "はん",
+      "romaji": "han",
+      "pt": "anti-",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ハン",
+        "ホン"
+      ],
+      "kunyomi": [
+        "そる",
+        "そらす"
+      ]
+    },
+    {
+      "id": "k305-han2",
+      "kanji": "判",
+      "kana": "はん",
+      "romaji": "han",
+      "pt": "julgamento / assinatura",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ハン",
+        "バン"
+      ],
+      "kunyomi": [
+        "わかる"
+      ]
+    },
+    {
+      "id": "k305-nin",
+      "kanji": "認",
+      "kana": "にん",
+      "romaji": "nin",
+      "pt": "reconhecer / testemunhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ニン"
+      ],
+      "kunyomi": [
+        "みとめる",
+        "したためる"
+      ]
+    },
+    {
+      "id": "k305-san",
+      "kanji": "参",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "confuso / visitando",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "サン",
+        "シン"
+      ],
+      "kunyomi": [
+        "まいる",
+        "まい"
+      ]
+    },
+    {
+      "id": "k305-ri",
+      "kanji": "利",
+      "kana": "り",
+      "romaji": "ri",
+      "pt": "lucro / vantagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "きく"
+      ]
+    },
+    {
+      "id": "k305-so",
+      "kanji": "組",
+      "kana": "そ",
+      "romaji": "so",
+      "pt": "associação / trança",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "ソ"
+      ],
+      "kunyomi": [
+        "くむ",
+        "くみ"
+      ]
+    },
+    {
+      "id": "k305-shin",
+      "kanji": "信",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "fé / verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k05"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 5)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

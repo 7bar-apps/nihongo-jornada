@@ -1,0 +1,337 @@
+{
+  "id": "n3-k14",
+  "licoes": [
+    {
+      "id": "n3-k14-1",
+      "titulo": "Grupo 14.1",
+      "vocab": [
+        "k314-tei",
+        "k314-man",
+        "k314-hai",
+        "k314-chi",
+        "k314-totsu"
+      ],
+      "frases": [],
+      "kanji": [
+        "程",
+        "満",
+        "敗",
+        "値",
+        "突"
+      ]
+    },
+    {
+      "id": "n3-k14-2",
+      "titulo": "Grupo 14.2",
+      "vocab": [
+        "k314-kou",
+        "k314-ro",
+        "k314-ka",
+        "k314-seki",
+        "k314-ta"
+      ],
+      "frases": [],
+      "kanji": [
+        "光",
+        "路",
+        "科",
+        "積",
+        "他"
+      ]
+    },
+    {
+      "id": "n3-k14-3",
+      "titulo": "Grupo 14.3",
+      "vocab": [
+        "k314-sho",
+        "k314-tai",
+        "k314-kyaku",
+        "k314-hi",
+        "k314-shi"
+      ],
+      "frases": [],
+      "kanji": [
+        "処",
+        "太",
+        "客",
+        "否",
+        "師"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k314-tei",
+      "kanji": "程",
+      "kana": "てい",
+      "romaji": "tei",
+      "pt": "extensão / grau",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "ほど"
+      ]
+    },
+    {
+      "id": "k314-man",
+      "kanji": "満",
+      "kana": "まん",
+      "romaji": "man",
+      "pt": "cheio / bastante",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "マン",
+        "バン"
+      ],
+      "kunyomi": [
+        "みちる",
+        "みつ"
+      ]
+    },
+    {
+      "id": "k314-hai",
+      "kanji": "敗",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "falha / derrota",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "やぶれる"
+      ]
+    },
+    {
+      "id": "k314-chi",
+      "kanji": "値",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "preço / custo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "ね",
+        "あたい"
+      ]
+    },
+    {
+      "id": "k314-totsu",
+      "kanji": "突",
+      "kana": "とつ",
+      "romaji": "totsu",
+      "pt": "apunhalar / perfurar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "トツ",
+        "カ"
+      ],
+      "kunyomi": [
+        "つく"
+      ]
+    },
+    {
+      "id": "k314-kou",
+      "kanji": "光",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "raio / luz",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひかる",
+        "ひかり"
+      ]
+    },
+    {
+      "id": "k314-ro",
+      "kanji": "路",
+      "kana": "ろ",
+      "romaji": "ro",
+      "pt": "caminho / rota",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "ロ",
+        "ル"
+      ],
+      "kunyomi": [
+        "じ",
+        "みち"
+      ]
+    },
+    {
+      "id": "k314-ka",
+      "kanji": "科",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "departamento / curso",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k314-seki",
+      "kanji": "積",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "volume / produto (x*y)",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "つむ",
+        "づみ"
+      ]
+    },
+    {
+      "id": "k314-ta",
+      "kanji": "他",
+      "kana": "た",
+      "romaji": "ta",
+      "pt": "outro / outrem",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "ほか"
+      ]
+    },
+    {
+      "id": "k314-sho",
+      "kanji": "処",
+      "kana": "しょ",
+      "romaji": "sho",
+      "pt": "dispor / administrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ",
+        "こ"
+      ]
+    },
+    {
+      "id": "k314-tai",
+      "kanji": "太",
+      "kana": "たい",
+      "romaji": "tai",
+      "pt": "gordo / grande",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "タイ",
+        "タ"
+      ],
+      "kunyomi": [
+        "ふとい",
+        "ふとる"
+      ]
+    },
+    {
+      "id": "k314-kyaku",
+      "kanji": "客",
+      "kana": "きゃく",
+      "romaji": "kyaku",
+      "pt": "convidado / visitante",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "キャク",
+        "カク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k314-hi",
+      "kanji": "否",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "negue / não",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "いな",
+        "いや"
+      ]
+    },
+    {
+      "id": "k314-shi",
+      "kanji": "師",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "perito / professor",
+      "nivel": "N3",
+      "tags": [
+        "n3-k14"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いくさ"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 14)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

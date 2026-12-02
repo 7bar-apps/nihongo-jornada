@@ -1,0 +1,30 @@
+id: n3-k21
+titulo: Kanji N3 · grupo 21
+tema: kanji N3 — leitura e sentido
+cenario: interior
+prefixo: k321
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 21) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 21.1
+越|えつ|superar / exceder|エツ,オツ|こす,ごし
+欲|よく|ambicionar / cobiça|ヨク|ほっする,ほしい
+痛|つう|dor / ferida|ツウ|いたい,いたむ
+笑|しょう|risada|ショウ|わらう,えむ
+互|ご|mutuamente / reciprocamente|ゴ|たがい,かたみに
+
+## Grupo 21.2
+束|そく|pacote / molho|ソク|たば,たばねる
+似|じ|formação / lembra|ジ|にる,ひる
+列|れつ|arquivo / fila|レツ,レ|
+探|たん|tatear / pesquisar|タン|さぐる,さがす
+逃|とう|escapar / fugir|トウ|にげる,にがす
+
+## Grupo 21.3
+遊|ゆう|Jogo / jogar|ユウ,ユ|あそぶ,あそばす
+迷|めい|desviado / estar perplexo|メイ|まよう
+夢|む|sonho / visão|ム,ボウ|ゆめ,ゆめみる
+君|くん|rapaz / sufixo p/ nome|クン|きみ,ぎみ
+閉|へい|fechado / fechar|ヘイ|とじる,とざす

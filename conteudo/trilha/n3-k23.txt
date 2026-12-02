@@ -1,0 +1,30 @@
+id: n3-k23
+titulo: Kanji N3 · grupo 23
+tema: kanji N3 — leitura e sentido
+cenario: costa
+prefixo: k323
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 23) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 23.1
+歯|し|dentes / dentes de engrenagens|シ|よわい,は
+忘|ぼう|Esquecer|ボウ|わすれる
+雪|せつ|neve|セツ|ゆき
+吹|すい|sopro / respirar|スイ|ふく
+娘|じょう|filha / moça|ジョウ|むすめ,こ
+
+## Grupo 23.2
+誤|ご|erro / errar|ゴ|あやまる
+洗|せん|lavar / indagar|セン|あらう
+慣|かん|acostumado / acostuma-se a|カン|なれる,ならす
+礼|れい|saudação / reverência|レイ,ライ|
+窓|そう|janela / vidraça|ソウ,ス|まど,てんまど
+
+## Grupo 23.3
+昔|せき|Era uma vez / antiquidade|セキ,シャク|むかし
+貧|ひん|pobreza / pobre|ヒン,ビン|まずしい
+怒|ど|Zangado / ofender-se|ド,ヌ|いかる,おこる
+泳|えい|nadar|エイ|およぐ
+祖|そ|antecessor / pioneiro|ソ|

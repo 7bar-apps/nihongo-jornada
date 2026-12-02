@@ -1,0 +1,176 @@
+{
+  "id": "n3-k25",
+  "licoes": [
+    {
+      "id": "n3-k25-1",
+      "titulo": "Grupo 25.1",
+      "vocab": [
+        "k325-sai",
+        "k325-ka",
+        "k325-chi"
+      ],
+      "frases": [],
+      "kanji": [
+        "才",
+        "靴",
+        "恥"
+      ]
+    },
+    {
+      "id": "n3-k25-2",
+      "titulo": "Grupo 25.2",
+      "vocab": [
+        "k325-guu",
+        "k325-i",
+        "k325-byou"
+      ],
+      "frases": [],
+      "kanji": [
+        "偶",
+        "偉",
+        "猫"
+      ]
+    },
+    {
+      "id": "n3-k25-3",
+      "titulo": "Grupo 25.3",
+      "vocab": [
+        "k325-ki"
+      ],
+      "frases": [],
+      "kanji": [
+        "幾"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k325-sai",
+      "kanji": "才",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "gênio / anos antigos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k325-ka",
+      "kanji": "靴",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "sapatos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "くつ"
+      ]
+    },
+    {
+      "id": "k325-chi",
+      "kanji": "恥",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "vergonha / desonra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "はじる",
+        "はじ"
+      ]
+    },
+    {
+      "id": "k325-guu",
+      "kanji": "偶",
+      "kana": "ぐう",
+      "romaji": "guu",
+      "pt": "acidentalmente / número par",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "グウ"
+      ],
+      "kunyomi": [
+        "たま"
+      ]
+    },
+    {
+      "id": "k325-i",
+      "kanji": "偉",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "admirável / grandeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "えらい"
+      ]
+    },
+    {
+      "id": "k325-byou",
+      "kanji": "猫",
+      "kana": "びょう",
+      "romaji": "byou",
+      "pt": "Gato",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "ビョウ"
+      ],
+      "kunyomi": [
+        "ねこ"
+      ]
+    },
+    {
+      "id": "k325-ki",
+      "kanji": "幾",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "quantos / quanto",
+      "nivel": "N3",
+      "tags": [
+        "n3-k25"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "いく",
+        "いくつ"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 25)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

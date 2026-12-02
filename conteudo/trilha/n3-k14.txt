@@ -1,0 +1,30 @@
+id: n3-k14
+titulo: Kanji N3 · grupo 14
+tema: kanji N3 — leitura e sentido
+cenario: kyoto
+prefixo: k314
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 14) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 14.1
+程|てい|extensão / grau|テイ|ほど
+満|まん|cheio / bastante|マン,バン|みちる,みつ
+敗|はい|falha / derrota|ハイ|やぶれる
+値|ち|preço / custo|チ|ね,あたい
+突|とつ|apunhalar / perfurar|トツ,カ|つく
+
+## Grupo 14.2
+光|こう|raio / luz|コウ|ひかる,ひかり
+路|ろ|caminho / rota|ロ,ル|じ,みち
+科|か|departamento / curso|カ|
+積|せき|volume / produto (x*y)|セキ|つむ,づみ
+他|た|outro / outrem|タ|ほか
+
+## Grupo 14.3
+処|しょ|dispor / administrar|ショ|ところ,こ
+太|たい|gordo / grande|タイ,タ|ふとい,ふとる
+客|きゃく|convidado / visitante|キャク,カク|
+否|ひ|negue / não|ヒ|いな,いや
+師|し|perito / professor|シ|いくさ

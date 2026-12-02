@@ -1,0 +1,334 @@
+{
+  "id": "n3-k13",
+  "licoes": [
+    {
+      "id": "n3-k13-1",
+      "titulo": "Grupo 13.1",
+      "vocab": [
+        "k313-hi",
+        "k313-kan",
+        "k313-satsu",
+        "k313-dan",
+        "k313-ou"
+      ],
+      "frases": [],
+      "kanji": [
+        "非",
+        "観",
+        "察",
+        "段",
+        "横"
+      ]
+    },
+    {
+      "id": "n3-k13-2",
+      "titulo": "Grupo 13.2",
+      "vocab": [
+        "k313-shin",
+        "k313-shin2",
+        "k313-you",
+        "k313-zai",
+        "k313-kou"
+      ],
+      "frases": [],
+      "kanji": [
+        "深",
+        "申",
+        "様",
+        "財",
+        "港"
+      ]
+    },
+    {
+      "id": "n3-k13-3",
+      "titulo": "Grupo 13.3",
+      "vocab": [
+        "k313-shiki",
+        "k313-ko",
+        "k313-tatsu",
+        "k313-ryou",
+        "k313-kou2"
+      ],
+      "frases": [],
+      "kanji": [
+        "識",
+        "呼",
+        "達",
+        "良",
+        "候"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k313-hi",
+      "kanji": "非",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "Prefixo negativo in- / erro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "あらず"
+      ]
+    },
+    {
+      "id": "k313-kan",
+      "kanji": "観",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "perspectiva / olhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "みる",
+        "しめす"
+      ]
+    },
+    {
+      "id": "k313-satsu",
+      "kanji": "察",
+      "kana": "さつ",
+      "romaji": "satsu",
+      "pt": "convidado / presumir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "サツ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k313-dan",
+      "kanji": "段",
+      "kana": "だん",
+      "romaji": "dan",
+      "pt": "grau / passos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "ダン",
+        "タン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k313-ou",
+      "kanji": "横",
+      "kana": "おう",
+      "romaji": "ou",
+      "pt": "De lado / lado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "よこ"
+      ]
+    },
+    {
+      "id": "k313-shin",
+      "kanji": "深",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "fundo / aumentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ふかい",
+        "ぶかい"
+      ]
+    },
+    {
+      "id": "k313-shin2",
+      "kanji": "申",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "tem a honra para",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "もうす",
+        "もうし"
+      ]
+    },
+    {
+      "id": "k313-you",
+      "kanji": "様",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "Senhor / estilo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "ヨウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "さま",
+        "さん"
+      ]
+    },
+    {
+      "id": "k313-zai",
+      "kanji": "財",
+      "kana": "ざい",
+      "romaji": "zai",
+      "pt": "propriedade / dinheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "ザイ",
+        "サイ"
+      ],
+      "kunyomi": [
+        "たから"
+      ]
+    },
+    {
+      "id": "k313-kou",
+      "kanji": "港",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "Porto (navios)",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "みなと"
+      ]
+    },
+    {
+      "id": "k313-shiki",
+      "kanji": "識",
+      "kana": "しき",
+      "romaji": "shiki",
+      "pt": "discriminação / saber",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "シキ"
+      ],
+      "kunyomi": [
+        "しる",
+        "しるす"
+      ]
+    },
+    {
+      "id": "k313-ko",
+      "kanji": "呼",
+      "kana": "こ",
+      "romaji": "ko",
+      "pt": "chamada / chamar para",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "よぶ"
+      ]
+    },
+    {
+      "id": "k313-tatsu",
+      "kanji": "達",
+      "kana": "たつ",
+      "romaji": "tatsu",
+      "pt": "efetuar / alcançar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "タツ",
+        "ダ"
+      ],
+      "kunyomi": [
+        "たち"
+      ]
+    },
+    {
+      "id": "k313-ryou",
+      "kanji": "良",
+      "kana": "りょう",
+      "romaji": "ryou",
+      "pt": "bom / agradável",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [
+        "よい",
+        "いい"
+      ]
+    },
+    {
+      "id": "k313-kou2",
+      "kanji": "候",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "clima / estação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k13"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "そうろう"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 13)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

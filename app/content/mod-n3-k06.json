@@ -1,0 +1,332 @@
+{
+  "id": "n3-k06",
+  "licoes": [
+    {
+      "id": "n3-k06-1",
+      "titulo": "Grupo 6.1",
+      "vocab": [
+        "k306-zai",
+        "k306-ken",
+        "k306-soku",
+        "k306-nin",
+        "k306-in"
+      ],
+      "frases": [],
+      "kanji": [
+        "在",
+        "件",
+        "側",
+        "任",
+        "引"
+      ]
+    },
+    {
+      "id": "n3-k06-2",
+      "titulo": "Grupo 6.2",
+      "vocab": [
+        "k306-kyuu",
+        "k306-sho",
+        "k306-ji",
+        "k306-saku",
+        "k306-ron"
+      ],
+      "frases": [],
+      "kanji": [
+        "求",
+        "所",
+        "次",
+        "昨",
+        "論"
+      ]
+    },
+    {
+      "id": "n3-k06-3",
+      "titulo": "Grupo 6.3",
+      "vocab": [
+        "k306-kan",
+        "k306-zou",
+        "k306-kei",
+        "k306-kan2",
+        "k306-jou"
+      ],
+      "frases": [],
+      "kanji": [
+        "官",
+        "増",
+        "係",
+        "感",
+        "情"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k306-zai",
+      "kanji": "在",
+      "kana": "ざい",
+      "romaji": "zai",
+      "pt": "existir / arredores",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ザイ"
+      ],
+      "kunyomi": [
+        "ある"
+      ]
+    },
+    {
+      "id": "k306-ken",
+      "kanji": "件",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "romance / caso",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "くだん"
+      ]
+    },
+    {
+      "id": "k306-soku",
+      "kanji": "側",
+      "kana": "そく",
+      "romaji": "soku",
+      "pt": "lado / inclinação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "かわ",
+        "がわ"
+      ]
+    },
+    {
+      "id": "k306-nin",
+      "kanji": "任",
+      "kana": "にん",
+      "romaji": "nin",
+      "pt": "responsabilidade / dever",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ニン"
+      ],
+      "kunyomi": [
+        "まかせる",
+        "まかす"
+      ]
+    },
+    {
+      "id": "k306-in",
+      "kanji": "引",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "puxar / rebocar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "ひく",
+        "ひける"
+      ]
+    },
+    {
+      "id": "k306-kyuu",
+      "kanji": "求",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "solicitação / desejar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "キュウ",
+        "グ"
+      ],
+      "kunyomi": [
+        "もとめる"
+      ]
+    },
+    {
+      "id": "k306-sho",
+      "kanji": "所",
+      "kana": "しょ",
+      "romaji": "sho",
+      "pt": "Lugar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ",
+        "どころ"
+      ]
+    },
+    {
+      "id": "k306-ji",
+      "kanji": "次",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "próximo / pedido",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "つぐ",
+        "つぎ"
+      ]
+    },
+    {
+      "id": "k306-saku",
+      "kanji": "昨",
+      "kana": "さく",
+      "romaji": "saku",
+      "pt": "ontem / prévio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "サク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k306-ron",
+      "kanji": "論",
+      "kana": "ろん",
+      "romaji": "ron",
+      "pt": "argumento / discurso",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ロン"
+      ],
+      "kunyomi": [
+        "あげつらう"
+      ]
+    },
+    {
+      "id": "k306-kan",
+      "kanji": "官",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "burocracia / o governo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k306-zou",
+      "kanji": "増",
+      "kana": "ぞう",
+      "romaji": "zou",
+      "pt": "aumentar / somar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "ます",
+        "まし"
+      ]
+    },
+    {
+      "id": "k306-kei",
+      "kanji": "係",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "pessoa em carga / conexão",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かかる",
+        "かかり"
+      ]
+    },
+    {
+      "id": "k306-kan2",
+      "kanji": "感",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "emoção / sentimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k306-jou",
+      "kanji": "情",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "sentimentos / emoção",
+      "nivel": "N3",
+      "tags": [
+        "n3-k06"
+      ],
+      "onyomi": [
+        "ジョウ",
+        "セイ"
+      ],
+      "kunyomi": [
+        "なさけ"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 6)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
