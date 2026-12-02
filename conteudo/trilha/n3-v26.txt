@@ -1,0 +1,49 @@
+id: n3-v26
+titulo: Vocabulário N3 · grupo 26
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w326
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 26) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 26.1
+渦|うず|Hidromassagem, Banheira de hidromassagem, Re
+埋まる|うまる|A ser enterrado
+尾|お|Cauda
+遅れ|おくれ|Atraso, Adiamento
+教え|おしえ|Ensino
+驚き|おどろき|Surpresa
+
+## Grupo 26.2
+織る|おる|Para tecer
+学歴|がくれき|Formação acadêmica
+課題|かだい|Assunto
+片付け|かたづけ|Arrumação
+借り|かり|Empréstimo
+癌|がん|Câncer
+
+## Grupo 26.3
+築く|きずく|Para construir
+規制|きせい|Regulamento
+携帯|けいたい|Algo carregado
+決行|けっこう|Fazendo
+興奮|こうふん|Empolgação, Excitacao, Excitamento
+小銭|こぜに|Moedas
+
+## Grupo 26.4
+コンテスト|コンテスト|Concurso, Concorrência, Competição
+設備|せつび|Equipamentos
+絶滅|ぜつめつ|Extinção
+節約|せつやく|Economizando
+攻める|せめる|Para atacar, Atacar
+善|ぜん|Bom
+
+## Grupo 26.5
+全員|ぜんいん|Todos os membros
+専攻|せんこう|Principal assunto
+全国|ぜんこく|Em todo o país
+洗剤|せんざい|Detergente
+先日|せんじつ|No outro dia
+前者|ぜんしゃ|A primeira

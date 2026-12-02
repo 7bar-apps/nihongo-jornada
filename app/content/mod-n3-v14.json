@@ -1,0 +1,416 @@
+{
+  "id": "n3-v14",
+  "licoes": [
+    {
+      "id": "n3-v14-1",
+      "titulo": "Grupo 14.1",
+      "vocab": [
+        "w314-kanashimu",
+        "w314-kanarazushimo",
+        "w314-kane",
+        "w314-kanou",
+        "w314-kabu",
+        "w314-kaburu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v14-2",
+      "titulo": "Grupo 14.2",
+      "vocab": [
+        "w314-kamoku",
+        "w314-gara",
+        "w314-karu",
+        "w314-kawairashii",
+        "w314-kawakasu",
+        "w314-kan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v14-3",
+      "titulo": "Grupo 14.3",
+      "vocab": [
+        "w314-kangae",
+        "w314-kankaku",
+        "w314-kankyaku",
+        "w314-kankyou",
+        "w314-kangei",
+        "w314-kansatsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v14-4",
+      "titulo": "Grupo 14.4",
+      "vocab": [
+        "w314-kanja",
+        "w314-kanjou",
+        "w314-kanjiru",
+        "w314-kansuru",
+        "w314-kanzen",
+        "w314-kansou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v14-5",
+      "titulo": "Grupo 14.5",
+      "vocab": [
+        "w314-kantoku",
+        "w314-kanri",
+        "w314-kanryou",
+        "w314-kanren",
+        "w314-giin",
+        "w314-gikai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w314-kanashimu",
+      "kanji": "悲しむ",
+      "kana": "かなしむ",
+      "romaji": "kanashimu",
+      "pt": "Para ficar triste",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanarazushimo",
+      "kanji": "必ずしも",
+      "kana": "かならずしも",
+      "romaji": "kanarazushimo",
+      "pt": "Nem sempre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kane",
+      "kanji": "金",
+      "kana": "かね",
+      "romaji": "kane",
+      "pt": "Dinheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanou",
+      "kanji": "可能",
+      "kana": "かのう",
+      "romaji": "kanou",
+      "pt": "Potencial",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kabu",
+      "kanji": "株",
+      "kana": "かぶ",
+      "romaji": "kabu",
+      "pt": "Estoque, Ações",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kaburu",
+      "kanji": "被る",
+      "kana": "かぶる",
+      "romaji": "kaburu",
+      "pt": "Para colocar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kamoku",
+      "kanji": "科目",
+      "kana": "かもく",
+      "romaji": "kamoku",
+      "pt": "disciplina, materia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-gara",
+      "kanji": "柄",
+      "kana": "がら",
+      "romaji": "gara",
+      "pt": "Padrão, Modelo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-karu",
+      "kanji": "刈る",
+      "kana": "かる",
+      "romaji": "karu",
+      "pt": "Para cortar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kawairashii",
+      "kanji": "可愛らしい",
+      "kana": "かわいらしい",
+      "romaji": "kawairashii",
+      "pt": "Adorável, Linda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kawakasu",
+      "kanji": "乾かす",
+      "kana": "かわかす",
+      "romaji": "kawakasu",
+      "pt": "Para secar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kan",
+      "kanji": "缶",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "Pode",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kangae",
+      "kanji": "考え",
+      "kana": "かんがえ",
+      "romaji": "kangae",
+      "pt": "Pensando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kankaku",
+      "kanji": "感覚",
+      "kana": "かんかく",
+      "romaji": "kankaku",
+      "pt": "Sentido, Senso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kankyaku",
+      "kanji": "観客",
+      "kana": "かんきゃく",
+      "romaji": "kankyaku",
+      "pt": "Público, Audiencia, Plateia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kankyou",
+      "kanji": "環境",
+      "kana": "かんきょう",
+      "romaji": "kankyou",
+      "pt": "Meio ambiente, Ambiente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kangei",
+      "kanji": "歓迎",
+      "kana": "かんげい",
+      "romaji": "kangei",
+      "pt": "Bem-vindo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kansatsu",
+      "kanji": "観察",
+      "kana": "かんさつ",
+      "romaji": "kansatsu",
+      "pt": "Observação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanja",
+      "kanji": "患者",
+      "kana": "かんじゃ",
+      "romaji": "kanja",
+      "pt": "A) paciente, A) doente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanjou",
+      "kanji": "勘定",
+      "kana": "かんじょう",
+      "romaji": "kanjou",
+      "pt": "Cálculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanjiru",
+      "kanji": "感じる",
+      "kana": "かんじる",
+      "romaji": "kanjiru",
+      "pt": "Para sentir, Sentir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kansuru",
+      "kanji": "関する",
+      "kana": "かんする",
+      "romaji": "kansuru",
+      "pt": "Para se preocupar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanzen",
+      "kanji": "完全",
+      "kana": "かんぜん",
+      "romaji": "kanzen",
+      "pt": "Perfeição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kansou",
+      "kanji": "乾燥",
+      "kana": "かんそう",
+      "romaji": "kansou",
+      "pt": "Secura, Aridez",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kantoku",
+      "kanji": "監督",
+      "kana": "かんとく",
+      "romaji": "kantoku",
+      "pt": "Supervisão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanri",
+      "kanji": "管理",
+      "kana": "かんり",
+      "romaji": "kanri",
+      "pt": "Controle",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanryou",
+      "kanji": "完了",
+      "kana": "かんりょう",
+      "romaji": "kanryou",
+      "pt": "Conclusão, Finalização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-kanren",
+      "kanji": "関連",
+      "kana": "かんれん",
+      "romaji": "kanren",
+      "pt": "Relação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-giin",
+      "kanji": "議員",
+      "kana": "ぎいん",
+      "romaji": "giin",
+      "pt": "Membro da dieta, congresso ou parlamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    },
+    {
+      "id": "w314-gikai",
+      "kanji": "議会",
+      "kana": "ぎかい",
+      "romaji": "gikai",
+      "pt": "Congresso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v14"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 14)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

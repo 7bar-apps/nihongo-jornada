@@ -1,0 +1,49 @@
+id: n3-v09
+titulo: Vocabulário N3 · grupo 9
+tema: vocabulário N3
+cenario: interior
+prefixo: w309
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 9) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 9.1
+一体|いったい|...o diabo
+一致|いっち|Meio conhecimento
+一般|いっぱん|Geral
+移動|いどう|Falecimento, Desaparicao, Fim
+稲|いね|Planta do arroz
+居眠り|いねむり|Cochilando
+
+## Grupo 9.2
+命|いのち|Vida
+違反|いはん|Quebra de etiqueta
+衣服|いふく|Decadência, Decaimento
+今に|いまに|Em breve, Em pouco tempo
+イメージ|イメージ|imagem
+否|いや|Não
+
+## Grupo 9.3
+以来|いらい|A partir de
+いらっしゃい|いらっしゃい|Terrivelmente
+医療|いりょう|Uso médico
+岩|いわ|Yan, Rock
+祝い|いわい|Parabéns
+祝う|いわう|Para parabenizar, Para felicitar
+
+## Grupo 9.4
+言わば|いわば|Por assim dizer
+インク|インク|Tinta
+印刷|いんさつ|Impressão, Estampagem
+引退|いんたい|Assumir a responsabilidade sobre si mesmo
+インタビュー|インタビュー|Entrevista
+引用|いんよう|Cotação, Orçamento
+
+## Grupo 9.5
+ウイスキー|ウイスキー|Uísque, Whisky
+上|うわ|Superior
+魚|うお|Peixes
+兎|うさぎ|Coelho
+失う|うしなう|A perder
+疑う|うたがう|Para duvidar, Duvidar

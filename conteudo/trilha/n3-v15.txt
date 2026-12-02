@@ -1,0 +1,49 @@
+id: n3-v15
+titulo: Vocabulário N3 · grupo 15
+tema: vocabulário N3
+cenario: interior
+prefixo: w315
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 15) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 15.1
+企業|きぎょう|Empresa
+気候|きこう|Clima
+岸|きし|Banco
+技師|ぎし|Engenheiro
+記者|きしゃ|Repórter, Jornalista, Relator
+帰宅|きたく|Voltando para casa
+
+## Grupo 15.2
+貴重|きちょう|Precioso
+議長|ぎちょう|Presidente
+きつい|きつい|Intenso
+記入|きにゅう|Entrada
+気の毒|きのどく|Lamentável, Deploravel
+寄付|きふ|Contribuição
+
+## Grupo 15.3
+気味|きみ|Sensação
+奇妙|きみょう|Estranho
+逆|ぎゃく|Reverso
+キャプテン|キャプテン|Repórter de topo no escritório local de um j
+休暇|きゅうか|Férias
+急激|きゅうげき|De repente, Repentino
+
+## Grupo 15.4
+吸収|きゅうしゅう|Absorção
+救助|きゅうじょ|Alívio
+急速|きゅうそく|Rápido
+器用|きよう|Habilidoso, Habil
+競技|きょうぎ|Jogo
+行儀|ぎょうぎ|Boas maneiras
+
+## Grupo 15.5
+供給|きょうきゅう|Fornecimento, Suprimento
+強調|きょうちょう|Ênfase, Destaque
+共通|きょうつう|Comum
+共同|きょうどう|Fazendo juntos
+恐怖|きょうふ|Medo
+許可|きょか|Permissão, Autorização

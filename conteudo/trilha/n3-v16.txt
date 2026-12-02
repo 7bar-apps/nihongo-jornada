@@ -1,0 +1,49 @@
+id: n3-v16
+titulo: Vocabulário N3 · grupo 16
+tema: vocabulário N3
+cenario: montanha
+prefixo: w316
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 16) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 16.1
+局|きょく|Tsubone, Bureau
+巨大|きょだい|Enorme, Imenso, Gigantesco
+嫌う|きらう|Para odiar, Odiar
+霧|きり|Nevoeiro, Neblina, Nevoa
+切れ|きれ|Peça
+切れる|きれる|Para quebrar, Para romper
+
+## Grupo 16.2
+金|きん|Ouro
+銀|ぎん|Prata
+禁煙|きんえん|Abster-se de fumar
+金額|きんがく|Quantia de dinheiro
+金庫|きんこ|Cofre, Seguro
+金銭|きんせん|Dinheiro
+
+## Grupo 16.3
+金属|きんぞく|Kimu, Metal
+近代|きんだい|Dias de hoje, Dias atuais
+筋肉|きんにく|Músculo
+金融|きんゆう|Financiamento
+句|く|Seção
+食う|くう|Para comer
+
+## Grupo 16.4
+臭い|くさい|Fedorento, Mal cheiroso
+鎖|くさり|Cadeia, Corrente
+腐る|くさる|Para apodrecer, Apodrecer
+管|くだ|Tubo, Cachimbo, Tubulacao
+具体|ぐたい|Concreto
+下り|くだり|Down-train
+
+## Grupo 16.5
+下る|くだる|Para descer
+苦痛|くつう|Dor, Dores
+ぐっすり|ぐっすり|Descuidado
+区別|くべつ|Distinção, Destaque
+組|くみ|Conjunto
+組合|くみあい|Associação

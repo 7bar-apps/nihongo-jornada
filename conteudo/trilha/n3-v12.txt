@@ -1,0 +1,49 @@
+id: n3-v12
+titulo: Vocabulário N3 · grupo 12
+tema: vocabulário N3
+cenario: vila
+prefixo: w312
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 12) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 12.1
+オフィス|オフィス|Registro oficial
+溺れる|おぼれる|Para se afogar
+お前|おまえ|Você
+お目に掛かる|おめにかかる|A conhecer
+思い付く|おもいつく|Para pensar em
+泳ぎ|およぎ|Natação
+
+## Grupo 12.2
+及ぼす|およぼす|Para exercer, Exercer
+下す|おろす|Para derrubar
+音|おん|Som
+温暖|おんだん|Quente, Calor, Caloroso
+カー|カー|Ovação, Aclamação, Ovacionismo
+貝|かい|Marisco, Moluscos
+
+## Grupo 12.3
+害|がい|Lesões, Ferimentos
+会員|かいいん|Membro, Sócio
+絵画|かいが|Pintura, Quadro
+海外|かいがい|Estrangeiro
+会計|かいけい|Conta
+会合|かいごう|Reunião, Encontro
+
+## Grupo 12.4
+外交|がいこう|Diplomacia
+解釈|かいしゃく|Explicação, Esclarecimento
+外出|がいしゅつ|Sair
+改善|かいぜん|Melhoria, Melhoramento
+快適|かいてき|Agradável
+回復|かいふく|Restauração
+
+## Grupo 12.5
+飼う|かう|Para manter
+帰す|かえす|Para enviar de volta
+香り|かおり|Kaori , Aroma
+画家|がか|Pintor
+抱える|かかえる|Para segurar ou carregar por baixo ou nos br
+価格|かかく|Preço

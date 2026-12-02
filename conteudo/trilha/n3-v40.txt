@@ -1,0 +1,49 @@
+id: n3-v40
+titulo: Vocabulário N3 · grupo 40
+tema: vocabulário N3
+cenario: montanha
+prefixo: w340
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 40) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 40.1
+別に|べつに|particularmente
+減らす|へらす|Para abater, Para reduzir
+ペンキ|ペンキ|Clínica da dor
+ベンチ|ベンチ|Comercialização, Venda
+方|ほう|Direção
+棒|ぼう|Pólo
+
+## Grupo 40.2
+冒険|ぼうけん|Risco
+方向|ほうこう|Direção
+宝石|ほうせき|Gema, Jóia
+豊富|ほうふ|Abundância
+方々|ほうぼう|Aqui e ali
+訪問|ほうもん|Ligue para, Ligue
+
+## Grupo 40.3
+吠える|ほえる|Para latir, Ladrar, Latir
+ボーイ|ボーイ|Baud
+ボート|ボート|Linha de fronteira, Fronteira
+ホーム|ホーム|Homing, Home
+ボール|ボール|Perfuração
+仏|ほとけ|Buda
+
+## Grupo 40.4
+炎|ほのお|Chama
+頬|ほほ|Bochecha
+微笑む|ほほえむ|Para sorrir, Sorrir
+堀|ほり|Fosso
+本当|ほんと|Verdade
+本人|ほんにん|A própria pessoa, A pessoa em si
+
+## Grupo 40.5
+本物|ほんもの|Artigo genuíno
+ぼんやり|ぼんやり|Dimly, Dificilmente
+間|ま|Hora, Tempo
+まあ|まあ|Apenas , Apenas
+マーケット|マーケット|Leitor de marcas
+マイク|マイク|Carro particular, Carro privado

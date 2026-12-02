@@ -1,0 +1,49 @@
+id: n3-v10
+titulo: Vocabulário N3 · grupo 10
+tema: vocabulário N3
+cenario: montanha
+prefixo: w310
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 10) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 10.1
+宇宙|うちゅう|Arremessador destro, Lancador destro, Jarro 
+討つ|うつ|Para atirar
+うっかり|うっかり|Descuidadamente
+映す|うつす|Para projetar
+訴える|うったえる|Para levantar, Para criar
+奪う|うばう|Para se afastar
+
+## Grupo 10.2
+馬|うま|Cavalo
+生まれ|うまれ|Nascimento
+有無|うむ|Existência ou não existência
+梅|うめ|Damasco japonês
+埋める|うめる|Para enterrar
+裏切る|うらぎる|Para trair, Trair
+
+## Grupo 10.3
+羨ましい|うらやましい|Invejoso
+売れる|うれる|Para vender
+運|うん|Fortuna, Sorte
+永遠|えいえん|Eternidade
+永久|えいきゅう|Eternidade
+営業|えいぎょう|Profissão, Ocupação
+
+## Grupo 10.4
+衛星|えいせい|Sala de torpedos
+笑顔|えがお|Cara sorridente
+描く|えがく|Para desenhar, Para sacar
+餌|えさ|Ração
+エネルギー|エネルギー|Um pouco, Um tanto, De alguma forma
+得る|える|Para conseguir, Para obter
+
+## Grupo 10.5
+得る|うる|Para poder ..., Poder ...
+演技|えんぎ|Atuando
+援助|えんじょ|Assistência, Atendimento
+エンジン|エンジン|Aproveite, Desfrute
+演説|えんぜつ|Direção
+老い|おい|Velhice, Idade avancada, Idade

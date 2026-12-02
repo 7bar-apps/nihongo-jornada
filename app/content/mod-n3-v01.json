@@ -1,0 +1,415 @@
+{
+  "id": "n3-v01",
+  "licoes": [
+    {
+      "id": "n3-v01-1",
+      "titulo": "Grupo 1.1",
+      "vocab": [
+        "w301-sahou",
+        "w301-samazama",
+        "w301-samasu",
+        "w301-sayuu",
+        "w301-sawagi",
+        "w301-sankou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v01-2",
+      "titulo": "Grupo 1.2",
+      "vocab": [
+        "w301-sanso",
+        "w301-jiinzu",
+        "w301-jittoki",
+        "w301-jikani",
+        "w301-jiki",
+        "w301-shikyuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v01-3",
+      "titulo": "Grupo 1.3",
+      "vocab": [
+        "w301-shigeki",
+        "w301-shigen",
+        "w301-jisatsu",
+        "w301-shishutsu",
+        "w301-shijin",
+        "w301-shizumu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v01-4",
+      "titulo": "Grupo 1.4",
+      "vocab": [
+        "w301-shisou",
+        "w301-shitashii",
+        "w301-shitsu",
+        "w301-shitsugyou",
+        "w301-jikken",
+        "w301-jikkou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v01-5",
+      "titulo": "Grupo 1.5",
+      "vocab": [
+        "w301-jisshi",
+        "w301-shitsudo",
+        "w301-jitsuni",
+        "w301-jitsuwa",
+        "w301-shitsubou",
+        "w301-shiten"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w301-sahou",
+      "kanji": "作法",
+      "kana": "さほう",
+      "romaji": "sahou",
+      "pt": "Boas maneiras",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-samazama",
+      "kanji": "様々",
+      "kana": "さまざま",
+      "romaji": "samazama",
+      "pt": "Variado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-samasu",
+      "kanji": "冷ます",
+      "kana": "さます",
+      "romaji": "samasu",
+      "pt": "Para resfriar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-sayuu",
+      "kanji": "左右",
+      "kana": "さゆう",
+      "romaji": "sayuu",
+      "pt": "Esquerda e direita",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-sawagi",
+      "kanji": "騒ぎ",
+      "kana": "さわぎ",
+      "romaji": "sawagi",
+      "pt": "Tumulto, Agitação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-sankou",
+      "kanji": "参考",
+      "kana": "さんこう",
+      "romaji": "sankou",
+      "pt": "Referência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-sanso",
+      "kanji": "酸素",
+      "kana": "さんそ",
+      "romaji": "sanso",
+      "pt": "Oxigênio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jiinzu",
+      "kana": "ジーンズ",
+      "romaji": "jiinzu",
+      "pt": "Gênio, Genialidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jittoki",
+      "kanji": "ジェット機",
+      "kana": "ジェットき",
+      "romaji": "jiぇttoki",
+      "pt": "Jet-lag",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jikani",
+      "kanji": "直に",
+      "kana": "じかに",
+      "romaji": "jikani",
+      "pt": "Diretamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jiki",
+      "kanji": "直",
+      "kana": "じき",
+      "romaji": "jiki",
+      "pt": "Em breve",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shikyuu",
+      "kanji": "支給",
+      "kana": "しきゅう",
+      "romaji": "shikyuu",
+      "pt": "Provisão, Disposição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shigeki",
+      "kanji": "刺激",
+      "kana": "しげき",
+      "romaji": "shigeki",
+      "pt": "Estímulo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shigen",
+      "kanji": "資源",
+      "kana": "しげん",
+      "romaji": "shigen",
+      "pt": "Recursos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jisatsu",
+      "kanji": "自殺",
+      "kana": "じさつ",
+      "romaji": "jisatsu",
+      "pt": "Suicídio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shishutsu",
+      "kanji": "支出",
+      "kana": "ししゅつ",
+      "romaji": "shishutsu",
+      "pt": "Despesas, Gastos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shijin",
+      "kanji": "詩人",
+      "kana": "しじん",
+      "romaji": "shijin",
+      "pt": "Poeta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shizumu",
+      "kanji": "沈む",
+      "kana": "しずむ",
+      "romaji": "shizumu",
+      "pt": "Para afundar, Afundar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shisou",
+      "kanji": "思想",
+      "kana": "しそう",
+      "romaji": "shisou",
+      "pt": "Pensamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shitashii",
+      "kanji": "親しい",
+      "kana": "したしい",
+      "romaji": "shitashii",
+      "pt": "Íntimo, Intimista",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shitsu",
+      "kanji": "質",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "Qualidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shitsugyou",
+      "kanji": "失業",
+      "kana": "しつぎょう",
+      "romaji": "shitsugyou",
+      "pt": "Desemprego",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jikken",
+      "kanji": "実験",
+      "kana": "じっけん",
+      "romaji": "jikken",
+      "pt": "Experiência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jikkou",
+      "kanji": "実行",
+      "kana": "じっこう",
+      "romaji": "jikkou",
+      "pt": "Prática",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jisshi",
+      "kanji": "実施",
+      "kana": "じっし",
+      "romaji": "jisshi",
+      "pt": "Aplicação, Aplicação da lei",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shitsudo",
+      "kanji": "湿度",
+      "kana": "しつど",
+      "romaji": "shitsudo",
+      "pt": "Nível de umidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jitsuni",
+      "kanji": "実に",
+      "kana": "じつに",
+      "romaji": "jitsuni",
+      "pt": "De fato",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-jitsuwa",
+      "kanji": "実は",
+      "kana": "じつは",
+      "romaji": "jitsuwa",
+      "pt": "De fato, Na verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shitsubou",
+      "kanji": "失望",
+      "kana": "しつぼう",
+      "romaji": "shitsubou",
+      "pt": "Decepção, Desapontamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    },
+    {
+      "id": "w301-shiten",
+      "kanji": "支店",
+      "kana": "してん",
+      "romaji": "shiten",
+      "pt": "Filial, Sucursal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v01"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 1)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

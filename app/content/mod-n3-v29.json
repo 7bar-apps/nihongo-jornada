@@ -1,0 +1,413 @@
+{
+  "id": "n3-v29",
+  "licoes": [
+    {
+      "id": "n3-v29-1",
+      "titulo": "Grupo 29.1",
+      "vocab": [
+        "w329-tassuru",
+        "w329-tatta",
+        "w329-datte",
+        "w329-tappuri",
+        "w329-tani",
+        "w329-tane"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v29-2",
+      "titulo": "Grupo 29.2",
+      "vocab": [
+        "w329-taba",
+        "w329-tabi",
+        "w329-tama",
+        "w329-damasu",
+        "w329-tamatama",
+        "w329-tamaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v29-3",
+      "titulo": "Grupo 29.3",
+      "vocab": [
+        "w329-damaru",
+        "w329-tameshi",
+        "w329-tamesu",
+        "w329-tayori",
+        "w329-tayoru",
+        "w329-dan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v29-4",
+      "titulo": "Grupo 29.4",
+      "vocab": [
+        "w329-tani2",
+        "w329-tango",
+        "w329-danshi",
+        "w329-tanjun",
+        "w329-tanjou",
+        "w329-dansu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v29-5",
+      "titulo": "Grupo 29.5",
+      "vocab": [
+        "w329-dantai",
+        "w329-tanni",
+        "w329-chi",
+        "w329-chii",
+        "w329-chiiki",
+        "w329-chie"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w329-tassuru",
+      "kanji": "達する",
+      "kana": "たっする",
+      "romaji": "tassuru",
+      "pt": "Para alcançar, Para chegar a, Para atingir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tatta",
+      "kanji": "唯",
+      "kana": "たった",
+      "romaji": "tatta",
+      "pt": "Ordinário, Comum, Normal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-datte",
+      "kana": "だって",
+      "romaji": "datte",
+      "pt": "Afinal de contas, Afinal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tappuri",
+      "kana": "たっぷり",
+      "romaji": "tappuri",
+      "pt": "Não mais do que, No máximo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tani",
+      "kanji": "谷",
+      "kana": "たに",
+      "romaji": "tani",
+      "pt": "Vale",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tane",
+      "kanji": "種",
+      "kana": "たね",
+      "romaji": "tane",
+      "pt": "Semente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-taba",
+      "kanji": "束",
+      "kana": "たば",
+      "romaji": "taba",
+      "pt": "Pacote",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tabi",
+      "kanji": "足袋",
+      "kana": "たび",
+      "romaji": "tabi",
+      "pt": "Tabi",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tama",
+      "kanji": "玉",
+      "kana": "たま",
+      "romaji": "tama",
+      "pt": "Bola, Baile",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-damasu",
+      "kanji": "騙す",
+      "kana": "だます",
+      "romaji": "damasu",
+      "pt": "Para enganar, Enganar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tamatama",
+      "kanji": "偶々",
+      "kana": "たまたま",
+      "romaji": "tamatama",
+      "pt": "Casualmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tamaru",
+      "kanji": "溜まる",
+      "kana": "たまる",
+      "romaji": "tamaru",
+      "pt": "Para coletar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-damaru",
+      "kanji": "黙る",
+      "kana": "だまる",
+      "romaji": "damaru",
+      "pt": "Para ficar em silêncio, Para ficar calado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tameshi",
+      "kanji": "試し",
+      "kana": "ためし",
+      "romaji": "tameshi",
+      "pt": "Julgamento, Teste",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tamesu",
+      "kanji": "試す",
+      "kana": "ためす",
+      "romaji": "tamesu",
+      "pt": "Para tentar, De tentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tayori",
+      "kanji": "便り",
+      "kana": "たより",
+      "romaji": "tayori",
+      "pt": "Notícias, Novidades",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tayoru",
+      "kanji": "頼る",
+      "kana": "たよる",
+      "romaji": "tayoru",
+      "pt": "Para contar com",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-dan",
+      "kanji": "段",
+      "kana": "だん",
+      "romaji": "dan",
+      "pt": "Etapa, Passo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tani2",
+      "kanji": "単位",
+      "kana": "たんい",
+      "romaji": "tani",
+      "pt": "Unidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tango",
+      "kanji": "単語",
+      "kana": "たんご",
+      "romaji": "tango",
+      "pt": "Palavra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-danshi",
+      "kanji": "男子",
+      "kana": "だんし",
+      "romaji": "danshi",
+      "pt": "Juventude, Jovens",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tanjun",
+      "kanji": "単純",
+      "kana": "たんじゅん",
+      "romaji": "tanjun",
+      "pt": "Simples",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tanjou",
+      "kanji": "誕生",
+      "kana": "たんじょう",
+      "romaji": "tanjou",
+      "pt": "Nascimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-dansu",
+      "kana": "ダンス",
+      "romaji": "dansu",
+      "pt": "Dança",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-dantai",
+      "kanji": "団体",
+      "kana": "だんたい",
+      "romaji": "dantai",
+      "pt": "Organização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-tanni",
+      "kanji": "単に",
+      "kana": "たんに",
+      "romaji": "tanni",
+      "pt": "Simplesmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-chi",
+      "kanji": "地",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "Terra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-chii",
+      "kanji": "地位",
+      "kana": "ちい",
+      "romaji": "chii",
+      "pt": "Posição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-chiiki",
+      "kanji": "地域",
+      "kana": "ちいき",
+      "romaji": "chiiki",
+      "pt": "Área",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    },
+    {
+      "id": "w329-chie",
+      "kanji": "知恵",
+      "kana": "ちえ",
+      "romaji": "chie",
+      "pt": "Sabedoria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v29"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 29)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "id": "n3-v26",
+  "licoes": [
+    {
+      "id": "n3-v26-1",
+      "titulo": "Grupo 26.1",
+      "vocab": [
+        "w326-uzu",
+        "w326-umaru",
+        "w326-o",
+        "w326-okure",
+        "w326-oshie",
+        "w326-odoroki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v26-2",
+      "titulo": "Grupo 26.2",
+      "vocab": [
+        "w326-oru",
+        "w326-gakureki",
+        "w326-kadai",
+        "w326-katazuke",
+        "w326-kari",
+        "w326-gan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v26-3",
+      "titulo": "Grupo 26.3",
+      "vocab": [
+        "w326-kizuku",
+        "w326-kisei",
+        "w326-keitai",
+        "w326-kekkou",
+        "w326-koufun",
+        "w326-kozeni"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v26-4",
+      "titulo": "Grupo 26.4",
+      "vocab": [
+        "w326-kontesuto",
+        "w326-setsubi",
+        "w326-zetsumetsu",
+        "w326-setsuyaku",
+        "w326-semeru",
+        "w326-zen"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v26-5",
+      "titulo": "Grupo 26.5",
+      "vocab": [
+        "w326-zenin",
+        "w326-senkou",
+        "w326-zenkoku",
+        "w326-senzai",
+        "w326-senjitsu",
+        "w326-zensha"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w326-uzu",
+      "kanji": "渦",
+      "kana": "うず",
+      "romaji": "uzu",
+      "pt": "Hidromassagem, Banheira de hidromassagem, Re",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-umaru",
+      "kanji": "埋まる",
+      "kana": "うまる",
+      "romaji": "umaru",
+      "pt": "A ser enterrado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-o",
+      "kanji": "尾",
+      "kana": "お",
+      "romaji": "o",
+      "pt": "Cauda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-okure",
+      "kanji": "遅れ",
+      "kana": "おくれ",
+      "romaji": "okure",
+      "pt": "Atraso, Adiamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-oshie",
+      "kanji": "教え",
+      "kana": "おしえ",
+      "romaji": "oshie",
+      "pt": "Ensino",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-odoroki",
+      "kanji": "驚き",
+      "kana": "おどろき",
+      "romaji": "odoroki",
+      "pt": "Surpresa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-oru",
+      "kanji": "織る",
+      "kana": "おる",
+      "romaji": "oru",
+      "pt": "Para tecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-gakureki",
+      "kanji": "学歴",
+      "kana": "がくれき",
+      "romaji": "gakureki",
+      "pt": "Formação acadêmica",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kadai",
+      "kanji": "課題",
+      "kana": "かだい",
+      "romaji": "kadai",
+      "pt": "Assunto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-katazuke",
+      "kanji": "片付け",
+      "kana": "かたづけ",
+      "romaji": "katazuke",
+      "pt": "Arrumação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kari",
+      "kanji": "借り",
+      "kana": "かり",
+      "romaji": "kari",
+      "pt": "Empréstimo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-gan",
+      "kanji": "癌",
+      "kana": "がん",
+      "romaji": "gan",
+      "pt": "Câncer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kizuku",
+      "kanji": "築く",
+      "kana": "きずく",
+      "romaji": "kizuku",
+      "pt": "Para construir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kisei",
+      "kanji": "規制",
+      "kana": "きせい",
+      "romaji": "kisei",
+      "pt": "Regulamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-keitai",
+      "kanji": "携帯",
+      "kana": "けいたい",
+      "romaji": "keitai",
+      "pt": "Algo carregado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kekkou",
+      "kanji": "決行",
+      "kana": "けっこう",
+      "romaji": "kekkou",
+      "pt": "Fazendo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-koufun",
+      "kanji": "興奮",
+      "kana": "こうふん",
+      "romaji": "koufun",
+      "pt": "Empolgação, Excitacao, Excitamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kozeni",
+      "kanji": "小銭",
+      "kana": "こぜに",
+      "romaji": "kozeni",
+      "pt": "Moedas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-kontesuto",
+      "kana": "コンテスト",
+      "romaji": "kontesuto",
+      "pt": "Concurso, Concorrência, Competição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-setsubi",
+      "kanji": "設備",
+      "kana": "せつび",
+      "romaji": "setsubi",
+      "pt": "Equipamentos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-zetsumetsu",
+      "kanji": "絶滅",
+      "kana": "ぜつめつ",
+      "romaji": "zetsumetsu",
+      "pt": "Extinção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-setsuyaku",
+      "kanji": "節約",
+      "kana": "せつやく",
+      "romaji": "setsuyaku",
+      "pt": "Economizando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-semeru",
+      "kanji": "攻める",
+      "kana": "せめる",
+      "romaji": "semeru",
+      "pt": "Para atacar, Atacar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-zen",
+      "kanji": "善",
+      "kana": "ぜん",
+      "romaji": "zen",
+      "pt": "Bom",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-zenin",
+      "kanji": "全員",
+      "kana": "ぜんいん",
+      "romaji": "zenin",
+      "pt": "Todos os membros",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-senkou",
+      "kanji": "専攻",
+      "kana": "せんこう",
+      "romaji": "senkou",
+      "pt": "Principal assunto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-zenkoku",
+      "kanji": "全国",
+      "kana": "ぜんこく",
+      "romaji": "zenkoku",
+      "pt": "Em todo o país",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-senzai",
+      "kanji": "洗剤",
+      "kana": "せんざい",
+      "romaji": "senzai",
+      "pt": "Detergente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-senjitsu",
+      "kanji": "先日",
+      "kana": "せんじつ",
+      "romaji": "senjitsu",
+      "pt": "No outro dia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    },
+    {
+      "id": "w326-zensha",
+      "kanji": "前者",
+      "kana": "ぜんしゃ",
+      "romaji": "zensha",
+      "pt": "A primeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v26"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 26)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

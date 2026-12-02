@@ -1,0 +1,414 @@
+{
+  "id": "n3-v07",
+  "licoes": [
+    {
+      "id": "n3-v07-1",
+      "titulo": "Grupo 7.1",
+      "vocab": [
+        "w307-aisuru",
+        "w307-auto",
+        "w307-akari",
+        "w307-akiraka",
+        "w307-akiru",
+        "w307-akushu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v07-2",
+      "titulo": "Grupo 7.2",
+      "vocab": [
+        "w307-akuma",
+        "w307-ageru",
+        "w307-azukaru",
+        "w307-azukeru",
+        "w307-ase",
+        "w307-ataeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v07-3",
+      "titulo": "Grupo 7.3",
+      "vocab": [
+        "w307-atatamaru",
+        "w307-atatameru",
+        "w307-atari",
+        "w307-ataru",
+        "w307-atsukau",
+        "w307-atsumari"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v07-4",
+      "titulo": "Grupo 7.4",
+      "vocab": [
+        "w307-ateru",
+        "w307-ana",
+        "w307-ayamari",
+        "w307-ara",
+        "w307-arashi",
+        "w307-arawasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v07-5",
+      "titulo": "Grupo 7.5",
+      "vocab": [
+        "w307-araware",
+        "w307-arawareru",
+        "w307-aru",
+        "w307-arubamu",
+        "w307-awa",
+        "w307-awaseru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w307-aisuru",
+      "kanji": "愛する",
+      "kana": "あいする",
+      "romaji": "aisuru",
+      "pt": "Adorável, Amável",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-auto",
+      "kana": "アウト",
+      "romaji": "auto",
+      "pt": "Sair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-akari",
+      "kanji": "明かり",
+      "kana": "あかり",
+      "romaji": "akari",
+      "pt": "Luz",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-akiraka",
+      "kanji": "明らか",
+      "kana": "あきらか",
+      "romaji": "akiraka",
+      "pt": "Óbvio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-akiru",
+      "kanji": "飽きる",
+      "kana": "あきる",
+      "romaji": "akiru",
+      "pt": "Para se cansar de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-akushu",
+      "kanji": "握手",
+      "kana": "あくしゅ",
+      "romaji": "akushu",
+      "pt": "Aperto de mão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-akuma",
+      "kanji": "悪魔",
+      "kana": "あくま",
+      "romaji": "akuma",
+      "pt": "Diabo, Demônio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ageru",
+      "kanji": "揚げる",
+      "kana": "あげる",
+      "romaji": "ageru",
+      "pt": "Para levantar, Para criar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-azukaru",
+      "kanji": "預かる",
+      "kana": "あずかる",
+      "romaji": "azukaru",
+      "pt": "Para cuidar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-azukeru",
+      "kanji": "預ける",
+      "kana": "あずける",
+      "romaji": "azukeru",
+      "pt": "Para ceder em custódia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ase",
+      "kanji": "汗",
+      "kana": "あせ",
+      "romaji": "ase",
+      "pt": "Suor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ataeru",
+      "kanji": "与える",
+      "kana": "あたえる",
+      "romaji": "ataeru",
+      "pt": "Para dar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-atatamaru",
+      "kanji": "暖まる",
+      "kana": "あたたまる",
+      "romaji": "atatamaru",
+      "pt": "Para se aquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-atatameru",
+      "kanji": "暖める",
+      "kana": "あたためる",
+      "romaji": "atatameru",
+      "pt": "Para aquecer, Para esquentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-atari",
+      "kanji": "辺り",
+      "kana": "あたり",
+      "romaji": "atari",
+      "pt": "No banco de, A beira de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ataru",
+      "kanji": "当たる",
+      "kana": "あたる",
+      "romaji": "ataru",
+      "pt": "A ser atingido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-atsukau",
+      "kanji": "扱う",
+      "kana": "あつかう",
+      "romaji": "atsukau",
+      "pt": "Para lidar com",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-atsumari",
+      "kanji": "集まり",
+      "kana": "あつまり",
+      "romaji": "atsumari",
+      "pt": "Encontro, Reunião",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ateru",
+      "kanji": "当てる",
+      "kana": "あてる",
+      "romaji": "ateru",
+      "pt": "Para acertar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ana",
+      "kanji": "穴",
+      "kana": "あな",
+      "romaji": "ana",
+      "pt": "Buraco, Furo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ayamari",
+      "kanji": "誤り",
+      "kana": "あやまり",
+      "romaji": "ayamari",
+      "pt": "Erro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-ara",
+      "kanji": "粗",
+      "kana": "あら",
+      "romaji": "ara",
+      "pt": "Sobras",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-arashi",
+      "kanji": "嵐",
+      "kana": "あらし",
+      "romaji": "arashi",
+      "pt": "Tempestade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-arawasu",
+      "kanji": "表す",
+      "kana": "あらわす",
+      "romaji": "arawasu",
+      "pt": "Para representar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-araware",
+      "kanji": "現れ",
+      "kana": "あらわれ",
+      "romaji": "araware",
+      "pt": "Encarnação, Personificacao, Incorporacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-arawareru",
+      "kanji": "現れる",
+      "kana": "あらわれる",
+      "romaji": "arawareru",
+      "pt": "Para aparecer, Aparecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-aru",
+      "kanji": "或",
+      "kana": "ある",
+      "romaji": "aru",
+      "pt": "Um certo ...",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-arubamu",
+      "kana": "アルバム",
+      "romaji": "arubamu",
+      "pt": "Álbum",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-awa",
+      "kanji": "泡",
+      "kana": "あわ",
+      "romaji": "awa",
+      "pt": "Bolha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    },
+    {
+      "id": "w307-awaseru",
+      "kanji": "合わせる",
+      "kana": "あわせる",
+      "romaji": "awaseru",
+      "pt": "Para combinar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v07"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 7)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

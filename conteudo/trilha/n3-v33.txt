@@ -1,0 +1,49 @@
+id: n3-v33
+titulo: Vocabulário N3 · grupo 33
+tema: vocabulário N3
+cenario: interior
+prefixo: w333
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 33) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 33.1
+同様|どうよう|Idêntico, Igual
+道路|どうろ|Estrada
+通す|とおす|Para ficar por aqui, Para ficar
+通り過ぎる|とおりすぎる|Para passar
+都会|とかい|Cidade
+溶く|とく|Para dissolver
+
+## Grupo 33.2
+退く|どく|Para se afastar
+独身|どくしん|Bacharelado, Celibato, Solteiro
+独特|どくとく|Peculiaridade
+独立|どくりつ|Independência
+溶ける|とける|Para derreter, Para fundir
+年月|としつき|Meses e anos
+
+## Grupo 33.3
+図書|としょ|Livros
+年寄|としより|Pessoa idosa, Idoso
+閉じる|とじる|Para fechar
+土地|とち|Lote de terra, Terreno
+突然|とつぜん|Abrupto, Brusco
+トップ|トップ|Toffy
+
+## Grupo 33.4
+飛ばす|とばす|Para voar, Voar
+友|とも|Amigo
+共に|ともに|Juntos, Em conjunto
+虎|とら|Tigre
+ドライブ|ドライブ|Dirija, Dirigir
+ドラマ|ドラマ|Dhrama , Drama
+
+## Grupo 33.5
+トランプ|トランプ|Cartas de baralho, Baralhos
+取り上げる|とりあげる|Para pegar
+トレーニング|トレーニング|Blusa de moletom, Camisola, Moletom
+ドレス|ドレス|Vestido
+取れる|とれる|Para sair
+トン|トン|Ponto

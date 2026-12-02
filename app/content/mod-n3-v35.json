@@ -1,0 +1,413 @@
+{
+  "id": "n3-v35",
+  "licoes": [
+    {
+      "id": "n3-v35-1",
+      "titulo": "Grupo 35.1",
+      "vocab": [
+        "w335-ningen",
+        "w335-nuku",
+        "w335-nukeru",
+        "w335-nuno",
+        "w335-nurasu",
+        "w335-negau"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v35-2",
+      "titulo": "Grupo 35.2",
+      "vocab": [
+        "w335-nettai",
+        "w335-necchuu",
+        "w335-nenkan",
+        "w335-nengetsu",
+        "w335-nenjuu",
+        "w335-nendai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v35-3",
+      "titulo": "Grupo 35.3",
+      "vocab": [
+        "w335-nou",
+        "w335-noumin",
+        "w335-noo",
+        "w335-noki",
+        "w335-nokosu",
+        "w335-noseru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v35-4",
+      "titulo": "Grupo 35.4",
+      "vocab": [
+        "w335-nozoku",
+        "w335-nozomi",
+        "w335-nozomu",
+        "w335-nochi",
+        "w335-nokku",
+        "w335-nobiru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v35-5",
+      "titulo": "Grupo 35.5",
+      "vocab": [
+        "w335-noberu",
+        "w335-noboru",
+        "w335-noru",
+        "w335-ba",
+        "w335-paasento",
+        "w335-baiu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w335-ningen",
+      "kanji": "人間",
+      "kana": "にんげん",
+      "romaji": "ningen",
+      "pt": "Ser humano",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nuku",
+      "kanji": "抜く",
+      "kana": "ぬく",
+      "romaji": "nuku",
+      "pt": "Para extrair, Extrair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nukeru",
+      "kanji": "抜ける",
+      "kana": "ぬける",
+      "romaji": "nukeru",
+      "pt": "Para sair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nuno",
+      "kanji": "布",
+      "kana": "ぬの",
+      "romaji": "nuno",
+      "pt": "Pano, Tecido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nurasu",
+      "kanji": "濡らす",
+      "kana": "ぬらす",
+      "romaji": "nurasu",
+      "pt": "Para molhar, Molhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-negau",
+      "kanji": "願う",
+      "kana": "ねがう",
+      "romaji": "negau",
+      "pt": "Desejar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nettai",
+      "kanji": "熱帯",
+      "kana": "ねったい",
+      "romaji": "nettai",
+      "pt": "Trópicos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-necchuu",
+      "kanji": "熱中",
+      "kana": "ねっちゅう",
+      "romaji": "necchuu",
+      "pt": "Enlouquecendo , Ficando louco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nenkan",
+      "kanji": "年間",
+      "kana": "ねんかん",
+      "romaji": "nenkan",
+      "pt": "Anos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nengetsu",
+      "kanji": "年月",
+      "kana": "ねんげつ",
+      "romaji": "nengetsu",
+      "pt": "Meses e anos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nenjuu",
+      "kanji": "年中",
+      "kana": "ねんじゅう",
+      "romaji": "nenjuu",
+      "pt": "Ano todo, Ano inteiro, Ano completo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nendai",
+      "kanji": "年代",
+      "kana": "ねんだい",
+      "romaji": "nendai",
+      "pt": "Idade, Era",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nou",
+      "kanji": "能",
+      "kana": "のう",
+      "romaji": "nou",
+      "pt": "Talento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noumin",
+      "kanji": "農民",
+      "kana": "のうみん",
+      "romaji": "noumin",
+      "pt": "Fazendeiro, Agricultor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noo",
+      "kana": "ノー",
+      "romaji": "noo",
+      "pt": "Não",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noki",
+      "kanji": "軒",
+      "kana": "のき",
+      "romaji": "noki",
+      "pt": "Beiral",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nokosu",
+      "kanji": "残す",
+      "kana": "のこす",
+      "romaji": "nokosu",
+      "pt": "Para deixar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noseru",
+      "kanji": "乗せる",
+      "kana": "のせる",
+      "romaji": "noseru",
+      "pt": "Para colocar em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nozoku",
+      "kanji": "覗く",
+      "kana": "のぞく",
+      "romaji": "nozoku",
+      "pt": "Para espreitar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nozomi",
+      "kanji": "望み",
+      "kana": "のぞみ",
+      "romaji": "nozomi",
+      "pt": "Desejo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nozomu",
+      "kanji": "望む",
+      "kana": "のぞむ",
+      "romaji": "nozomu",
+      "pt": "Desejar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nochi",
+      "kanji": "後",
+      "kana": "のち",
+      "romaji": "nochi",
+      "pt": "Depois, Mais tarde",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nokku",
+      "kana": "ノック",
+      "romaji": "nokku",
+      "pt": "Bata, Bater",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-nobiru",
+      "kanji": "伸びる",
+      "kana": "のびる",
+      "romaji": "nobiru",
+      "pt": "Para esticar, Para alongar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noberu",
+      "kanji": "述べる",
+      "kana": "のべる",
+      "romaji": "noberu",
+      "pt": "Para afirmar, Para dizer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noboru",
+      "kanji": "上る",
+      "kana": "のぼる",
+      "romaji": "noboru",
+      "pt": "Para ascender, Para subir, Subir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-noru",
+      "kanji": "載る",
+      "kana": "のる",
+      "romaji": "noru",
+      "pt": "A ser colocado em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-ba",
+      "kanji": "場",
+      "kana": "ば",
+      "romaji": "ba",
+      "pt": "Local, Lugar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-paasento",
+      "kana": "パーセント",
+      "romaji": "paasento",
+      "pt": "Por cento, Percentual",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    },
+    {
+      "id": "w335-baiu",
+      "kanji": "梅雨",
+      "kana": "ばいう",
+      "romaji": "baiu",
+      "pt": "Temporada de chuvas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v35"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 35)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

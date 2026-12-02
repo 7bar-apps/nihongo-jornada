@@ -1,0 +1,49 @@
+id: n3-v22
+titulo: Vocabulário N3 · grupo 22
+tema: vocabulário N3
+cenario: montanha
+prefixo: w322
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 22) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 22.1
+ミルク|ミルク|Milky hat
+無|む|Nada
+迎え|むかえ|Reunião, Encontro
+向く|むく|Para se voltar para, Para se virar em direçã
+向ける|むける|Para se voltar para
+蒸し暑い|むしあつい|Úmido
+
+## Grupo 22.2
+虫歯|むしば|Cavidade
+結ぶ|むすぶ|Para amarrar
+明確|めいかく|Claro
+命じる|めいじる|Para encomendar, Para pedir
+名人|めいじん|Mestre
+迷惑|めいわく|Problemas
+
+## Grupo 22.3
+飯|めし|Arroz cozido
+滅多に|めったに|Raramente
+面|めん|Hootsuki, Face
+免許|めんきょ|Licença
+メンバー|メンバー|Mendelevium
+申し訳|もうしわけ|Pedido de desculpas, Desculpas
+
+## Grupo 22.4
+毛布|もうふ|Manta, Cobertor
+燃える|もえる|Para queimar, Queimar
+文字|もんじ|Letra
+持ち上げる|もちあげる|Para elevar
+用いる|もちいる|Para usar
+尤も|もっとも|Mais, Maioria
+
+## Grupo 22.5
+元|もと|Origem
+戻す|もどす|Para colocar de volta
+求める|もとめる|Querer
+者|もの|Pessoa
+物音|ものおと|Sons
+物語|ものがたり|Conto, Relato

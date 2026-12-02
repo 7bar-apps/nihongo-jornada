@@ -1,0 +1,413 @@
+{
+  "id": "n3-v34",
+  "licoes": [
+    {
+      "id": "n3-v34-1",
+      "titulo": "Grupo 34.1",
+      "vocab": [
+        "w334-donnani",
+        "w334-tonneru",
+        "w334-nagasu",
+        "w334-nakaba",
+        "w334-nakami",
+        "w334-nagame"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v34-2",
+      "titulo": "Grupo 34.2",
+      "vocab": [
+        "w334-nagameru",
+        "w334-nagare",
+        "w334-nagareru",
+        "w334-naguru",
+        "w334-nashi",
+        "w334-nama"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v34-3",
+      "titulo": "Grupo 34.3",
+      "vocab": [
+        "w334-nami",
+        "w334-nayamu",
+        "w334-narasu",
+        "w334-naru",
+        "w334-nawa",
+        "w334-nande"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v34-4",
+      "titulo": "Grupo 34.4",
+      "vocab": [
+        "w334-nandemo",
+        "w334-nantoka",
+        "w334-niau",
+        "w334-nieru",
+        "w334-nigiru",
+        "w334-nichi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v34-5",
+      "titulo": "Grupo 34.5",
+      "vocab": [
+        "w334-nichijou",
+        "w334-nikkou",
+        "w334-nicchuu",
+        "w334-nikkori",
+        "w334-nippon",
+        "w334-nyuujou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w334-donnani",
+      "kana": "どんなに",
+      "romaji": "donnani",
+      "pt": "Como",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-tonneru",
+      "kana": "トンネル",
+      "romaji": "tonneru",
+      "pt": "Túnel",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nagasu",
+      "kanji": "流す",
+      "kana": "ながす",
+      "romaji": "nagasu",
+      "pt": "Para drenar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nakaba",
+      "kanji": "半ば",
+      "kana": "なかば",
+      "romaji": "nakaba",
+      "pt": "Meio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nakami",
+      "kanji": "中身",
+      "kana": "なかみ",
+      "romaji": "nakami",
+      "pt": "Conteúdo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nagame",
+      "kanji": "眺め",
+      "kana": "ながめ",
+      "romaji": "nagame",
+      "pt": "Cena, Cenário",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nagameru",
+      "kanji": "眺める",
+      "kana": "ながめる",
+      "romaji": "nagameru",
+      "pt": "Para ver, Para olhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nagare",
+      "kanji": "流れ",
+      "kana": "ながれ",
+      "romaji": "nagare",
+      "pt": "Riacho, Córrego",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nagareru",
+      "kanji": "流れる",
+      "kana": "ながれる",
+      "romaji": "nagareru",
+      "pt": "Para fluir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-naguru",
+      "kanji": "殴る",
+      "kana": "なぐる",
+      "romaji": "naguru",
+      "pt": "Para atacar, Para golpear",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nashi",
+      "kanji": "無し",
+      "kana": "なし",
+      "romaji": "nashi",
+      "pt": "Sem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nama",
+      "kanji": "生",
+      "kana": "なま",
+      "romaji": "nama",
+      "pt": "Bruto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nami",
+      "kanji": "波",
+      "kana": "なみ",
+      "romaji": "nami",
+      "pt": "Onda, Aceno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nayamu",
+      "kanji": "悩む",
+      "kana": "なやむ",
+      "romaji": "nayamu",
+      "pt": "Para se preocupar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-narasu",
+      "kanji": "鳴らす",
+      "kana": "ならす",
+      "romaji": "narasu",
+      "pt": "Para tocar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-naru",
+      "kanji": "為る",
+      "kana": "なる",
+      "romaji": "naru",
+      "pt": "Para se tornar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nawa",
+      "kanji": "縄",
+      "kana": "なわ",
+      "romaji": "nawa",
+      "pt": "Corda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nande",
+      "kanji": "何で",
+      "kana": "なんで",
+      "romaji": "nande",
+      "pt": "Por quê?",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nandemo",
+      "kanji": "何でも",
+      "kana": "なんでも",
+      "romaji": "nandemo",
+      "pt": "Qualquer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nantoka",
+      "kanji": "何とか",
+      "kana": "なんとか",
+      "romaji": "nantoka",
+      "pt": "Algo, Alguma coisa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-niau",
+      "kanji": "似合う",
+      "kana": "にあう",
+      "romaji": "niau",
+      "pt": "Para atender, Para se adaptar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nieru",
+      "kanji": "煮える",
+      "kana": "にえる",
+      "romaji": "nieru",
+      "pt": "A ser fervido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nigiru",
+      "kanji": "握る",
+      "kana": "にぎる",
+      "romaji": "nigiru",
+      "pt": "Para abraçar, Para colchete",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nichi",
+      "kanji": "日",
+      "kana": "にち",
+      "romaji": "nichi",
+      "pt": "Domingo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nichijou",
+      "kanji": "日常",
+      "kana": "にちじょう",
+      "romaji": "nichijou",
+      "pt": "Ordinário, Comum, Normal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nikkou",
+      "kanji": "日光",
+      "kana": "にっこう",
+      "romaji": "nikkou",
+      "pt": "Luz do sol",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nicchuu",
+      "kanji": "日中",
+      "kana": "にっちゅう",
+      "romaji": "nicchuu",
+      "pt": "Durante o dia, Diurno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nikkori",
+      "kana": "にっこり",
+      "romaji": "nikkori",
+      "pt": "Sorria docemente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nippon",
+      "kanji": "日本",
+      "kana": "にっぽん",
+      "romaji": "nippon",
+      "pt": "Japão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    },
+    {
+      "id": "w334-nyuujou",
+      "kanji": "入場",
+      "kana": "にゅうじょう",
+      "romaji": "nyuujou",
+      "pt": "Entrada, Ingresso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v34"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 34)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

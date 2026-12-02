@@ -1,0 +1,413 @@
+{
+  "id": "n3-v32",
+  "licoes": [
+    {
+      "id": "n3-v32-1",
+      "titulo": "Grupo 32.1",
+      "vocab": [
+        "w332-deeto",
+        "w332-teki",
+        "w332-tekisuru",
+        "w332-tekisetsu",
+        "w332-tekido",
+        "w332-tekiyou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v32-2",
+      "titulo": "Grupo 32.2",
+      "vocab": [
+        "w332-tejina",
+        "w332-desukara",
+        "w332-tetsu",
+        "w332-tetsugaku",
+        "w332-tettei",
+        "w332-tetsudou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v32-3",
+      "titulo": "Grupo 32.3",
+      "vocab": [
+        "w332-tetsuya",
+        "w332-tema",
+        "w332-demo",
+        "w332-tenkei",
+        "w332-tenkou",
+        "w332-denshi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v32-4",
+      "titulo": "Grupo 32.4",
+      "vocab": [
+        "w332-tennen",
+        "w332-toi",
+        "w332-tou",
+        "w332-touan",
+        "w332-douitsu",
+        "w332-douka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v32-5",
+      "titulo": "Grupo 32.5",
+      "vocab": [
+        "w332-touji",
+        "w332-doushi",
+        "w332-touchaku",
+        "w332-doutoku",
+        "w332-touhyou",
+        "w332-touyou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w332-deeto",
+      "kana": "デート",
+      "romaji": "deeto",
+      "pt": "Comunicação de dados",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-teki",
+      "kanji": "敵",
+      "kana": "てき",
+      "romaji": "teki",
+      "pt": "Oponente, Adversário",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tekisuru",
+      "kanji": "適する",
+      "kana": "てきする",
+      "romaji": "tekisuru",
+      "pt": "Para caber",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tekisetsu",
+      "kanji": "適切",
+      "kana": "てきせつ",
+      "romaji": "tekisetsu",
+      "pt": "Pertinente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tekido",
+      "kanji": "適度",
+      "kana": "てきど",
+      "romaji": "tekido",
+      "pt": "Moderado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tekiyou",
+      "kanji": "適用",
+      "kana": "てきよう",
+      "romaji": "tekiyou",
+      "pt": "Aplicação , Aplicação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tejina",
+      "kanji": "手品",
+      "kana": "てじな",
+      "romaji": "tejina",
+      "pt": "Mágica",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-desukara",
+      "kana": "ですから",
+      "romaji": "desukara",
+      "pt": "Tal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tetsu",
+      "kanji": "鉄",
+      "kana": "てつ",
+      "romaji": "tetsu",
+      "pt": "Ferro , Ferro de passar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tetsugaku",
+      "kanji": "哲学",
+      "kana": "てつがく",
+      "romaji": "tetsugaku",
+      "pt": "Filosofia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tettei",
+      "kanji": "徹底",
+      "kana": "てってい",
+      "romaji": "tettei",
+      "pt": "Meticulosidade, Minucia, Rigor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tetsudou",
+      "kanji": "鉄道",
+      "kana": "てつどう",
+      "romaji": "tetsudou",
+      "pt": "Ferrovia, Estrada de ferro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tetsuya",
+      "kanji": "徹夜",
+      "kana": "てつや",
+      "romaji": "tetsuya",
+      "pt": "A noite toda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tema",
+      "kanji": "手間",
+      "kana": "てま",
+      "romaji": "tema",
+      "pt": "Hora, Tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-demo",
+      "kana": "デモ",
+      "romaji": "demo",
+      "pt": "Demérito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tenkei",
+      "kanji": "典型",
+      "kana": "てんけい",
+      "romaji": "tenkei",
+      "pt": "Tipo, Digite",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tenkou",
+      "kanji": "天候",
+      "kana": "てんこう",
+      "romaji": "tenkou",
+      "pt": "Tempo, Clima",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-denshi",
+      "kanji": "電子",
+      "kana": "でんし",
+      "romaji": "denshi",
+      "pt": "Elétron",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tennen",
+      "kanji": "天然",
+      "kana": "てんねん",
+      "romaji": "tennen",
+      "pt": "Natureza",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-toi",
+      "kanji": "問い",
+      "kana": "とい",
+      "romaji": "toi",
+      "pt": "Pergunta, Questão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-tou",
+      "kanji": "党",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "Partido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-touan",
+      "kanji": "答案",
+      "kana": "とうあん",
+      "romaji": "touan",
+      "pt": "Prova, Exame, Teste",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-douitsu",
+      "kanji": "同一",
+      "kana": "どういつ",
+      "romaji": "douitsu",
+      "pt": "Idêntico, Igual",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-douka",
+      "kanji": "銅貨",
+      "kana": "どうか",
+      "romaji": "douka",
+      "pt": "Moeda de cobre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-touji",
+      "kanji": "当時",
+      "kana": "とうじ",
+      "romaji": "touji",
+      "pt": "Naquela época",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-doushi",
+      "kanji": "動詞",
+      "kana": "どうし",
+      "romaji": "doushi",
+      "pt": "Verbo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-touchaku",
+      "kanji": "到着",
+      "kana": "とうちゃく",
+      "romaji": "touchaku",
+      "pt": "Chegada",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-doutoku",
+      "kanji": "道徳",
+      "kana": "どうとく",
+      "romaji": "doutoku",
+      "pt": "Moral",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-touhyou",
+      "kanji": "投票",
+      "kana": "とうひょう",
+      "romaji": "touhyou",
+      "pt": "Votação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    },
+    {
+      "id": "w332-touyou",
+      "kanji": "東洋",
+      "kana": "とうよう",
+      "romaji": "touyou",
+      "pt": "Oriente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v32"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 32)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

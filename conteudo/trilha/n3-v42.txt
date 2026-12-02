@@ -1,0 +1,41 @@
+id: n3-v42
+titulo: Vocabulário N3 · grupo 42
+tema: vocabulário N3
+cenario: vila
+prefixo: w342
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 42) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 42.1
+治療|ちりょう|Tratamento médico
+対|つい|Par, Dupla, Casal
+強まる|つよまる|Para ficar forte, Para se fortalecer
+強める|つよめる|Para fortalecer
+デザイン|デザイン|Desenho, Design, Modelo
+
+## Grupo 42.2
+倒産|とうさん|Falência , falencia
+生やす|はやす|Para crescer, Crescer
+広まる|ひろまる|Para divulgar, Para espalhar
+深める|ふかめる|Para aprofundar
+保護|ほご|Proteção
+
+## Grupo 42.3
+ほっと|ほっと|Sentindo-se aliviado
+前もって|まえもって|Com antecedência, Antecipadamente
+マスコミ|マスコミ|Mascote
+マッサージ|マッサージ|Caneca
+見掛ける|みかける|Para ver
+
+## Grupo 42.4
+捲る|めくる|Para virar, Para entregar
+メッセージ|メッセージ|Mensageiro instantâneo
+優|ゆう|Gentil
+良い|よい|Bom
+弱まる|よわまる|Para abater, Para reduzir
+
+## Grupo 42.5
+弱める|よわめる|Para enfraquecer
+ラベル|ラベル|Etiquetagem, Rotulagem

@@ -1,0 +1,411 @@
+{
+  "id": "n3-v39",
+  "licoes": [
+    {
+      "id": "n3-v39-1",
+      "titulo": "Grupo 39.1",
+      "vocab": [
+        "w339-buji",
+        "w339-fujiyuu",
+        "w339-fujin",
+        "w339-fusei",
+        "w339-fusoku",
+        "w339-butai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v39-2",
+      "titulo": "Grupo 39.2",
+      "vocab": [
+        "w339-futago",
+        "w339-futatabi",
+        "w339-fudan",
+        "w339-fuchi",
+        "w339-butsu",
+        "w339-futsuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v39-3",
+      "titulo": "Grupo 39.3",
+      "vocab": [
+        "w339-bukka",
+        "w339-busshitsu",
+        "w339-butsuri",
+        "w339-fude",
+        "w339-fuhei",
+        "w339-purasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v39-4",
+      "titulo": "Grupo 39.4",
+      "vocab": [
+        "w339-purasuchikku",
+        "w339-puran",
+        "w339-furi",
+        "w339-furueru",
+        "w339-bureeki",
+        "w339-fureru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v39-5",
+      "titulo": "Grupo 39.5",
+      "vocab": [
+        "w339-puro",
+        "w339-bun",
+        "w339-funiki",
+        "w339-bunmei",
+        "w339-hei",
+        "w339-heiwa"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w339-buji",
+      "kanji": "無事",
+      "kana": "ぶじ",
+      "romaji": "buji",
+      "pt": "Segurança",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fujiyuu",
+      "kanji": "不自由",
+      "kana": "ふじゆう",
+      "romaji": "fujiyuu",
+      "pt": "Desconforto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fujin",
+      "kanji": "夫人",
+      "kana": "ふじん",
+      "romaji": "fujin",
+      "pt": "Esposa, Mulher",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fusei",
+      "kanji": "不正",
+      "kana": "ふせい",
+      "romaji": "fusei",
+      "pt": "Injustiça",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fusoku",
+      "kanji": "不足",
+      "kana": "ふそく",
+      "romaji": "fusoku",
+      "pt": "Insuficiência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-butai",
+      "kanji": "舞台",
+      "kana": "ぶたい",
+      "romaji": "butai",
+      "pt": "Palco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-futago",
+      "kanji": "双子",
+      "kana": "ふたご",
+      "romaji": "futago",
+      "pt": "Gêmeos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-futatabi",
+      "kanji": "再び",
+      "kana": "ふたたび",
+      "romaji": "futatabi",
+      "pt": "Novamente, De novo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fudan",
+      "kanji": "普段",
+      "kana": "ふだん",
+      "romaji": "fudan",
+      "pt": "Habitual, Usual, De sempre, De costume",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fuchi",
+      "kanji": "縁",
+      "kana": "ふち",
+      "romaji": "fuchi",
+      "pt": "Aro, Borda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-butsu",
+      "kanji": "打つ",
+      "kana": "ぶつ",
+      "romaji": "butsu",
+      "pt": "Para bater",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-futsuu",
+      "kanji": "不通",
+      "kana": "ふつう",
+      "romaji": "futsuu",
+      "pt": "Suspensão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-bukka",
+      "kanji": "物価",
+      "kana": "ぶっか",
+      "romaji": "bukka",
+      "pt": "Preços das commodities",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-busshitsu",
+      "kanji": "物質",
+      "kana": "ぶっしつ",
+      "romaji": "busshitsu",
+      "pt": "Material",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-butsuri",
+      "kanji": "物理",
+      "kana": "ぶつり",
+      "romaji": "butsuri",
+      "pt": "Física",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fude",
+      "kanji": "筆",
+      "kana": "ふで",
+      "romaji": "fude",
+      "pt": "Escova de escrever, Pincel para escrever",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fuhei",
+      "kanji": "不平",
+      "kana": "ふへい",
+      "romaji": "fuhei",
+      "pt": "Reclamação, Queixa, Denuncia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-purasu",
+      "kana": "プラス",
+      "romaji": "purasu",
+      "pt": "Mais",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-purasuchikku",
+      "kana": "プラスチック",
+      "romaji": "purasuchikku",
+      "pt": "Placa de gesso cartonado, Placa de gesso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-puran",
+      "kana": "プラン",
+      "romaji": "puran",
+      "pt": "Ameixa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-furi",
+      "kanji": "不利",
+      "kana": "ふり",
+      "romaji": "furi",
+      "pt": "Desvantagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-furueru",
+      "kanji": "震える",
+      "kana": "ふるえる",
+      "romaji": "furueru",
+      "pt": "Para tremer, Tremer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-bureeki",
+      "kana": "ブレーキ",
+      "romaji": "bureeki",
+      "pt": "disjuntor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-fureru",
+      "kanji": "触れる",
+      "kana": "ふれる",
+      "romaji": "fureru",
+      "pt": "Para tocar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-puro",
+      "kana": "プロ",
+      "romaji": "puro",
+      "pt": "Pré-divulgação, Pre-lancamento, Pre-liberaca",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-bun",
+      "kanji": "分",
+      "kana": "ぶん",
+      "romaji": "bun",
+      "pt": "Parte",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-funiki",
+      "kanji": "雰囲気",
+      "kana": "ふんいき",
+      "romaji": "funiki",
+      "pt": "Humor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-bunmei",
+      "kanji": "文明",
+      "kana": "ぶんめい",
+      "romaji": "bunmei",
+      "pt": "Civilização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-hei",
+      "kanji": "塀",
+      "kana": "へい",
+      "romaji": "hei",
+      "pt": "Parede, Muro, Mural",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    },
+    {
+      "id": "w339-heiwa",
+      "kanji": "平和",
+      "kana": "へいわ",
+      "romaji": "heiwa",
+      "pt": "Paz",
+      "nivel": "N3",
+      "tags": [
+        "n3-v39"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 39)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

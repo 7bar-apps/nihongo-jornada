@@ -1,0 +1,416 @@
+{
+  "id": "n3-v04",
+  "licoes": [
+    {
+      "id": "n3-v04-1",
+      "titulo": "Grupo 4.1",
+      "vocab": [
+        "w304-shouhi",
+        "w304-shouhin",
+        "w304-shoubou",
+        "w304-shoumei",
+        "w304-joou",
+        "w304-shoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v04-2",
+      "titulo": "Grupo 4.2",
+      "vocab": [
+        "w304-shokugyou",
+        "w304-shokutaku",
+        "w304-shokuhin",
+        "w304-shokubutsu",
+        "w304-shokumotsu",
+        "w304-shokuyoku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v04-3",
+      "titulo": "Grupo 4.3",
+      "vocab": [
+        "w304-shokuryou",
+        "w304-shosai",
+        "w304-joshi",
+        "w304-joshu",
+        "w304-shomei",
+        "w304-shomotsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v04-4",
+      "titulo": "Grupo 4.4",
+      "vocab": [
+        "w304-joyuu",
+        "w304-shori",
+        "w304-shiri",
+        "w304-shirushi",
+        "w304-shingaku",
+        "w304-shinkei"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v04-5",
+      "titulo": "Grupo 4.5",
+      "vocab": [
+        "w304-shinken",
+        "w304-shinkou",
+        "w304-shinkoku",
+        "w304-shinsatsu",
+        "w304-jinshu",
+        "w304-shinzou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w304-shouhi",
+      "kanji": "消費",
+      "kana": "しょうひ",
+      "romaji": "shouhi",
+      "pt": "Consumo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shouhin",
+      "kanji": "商品",
+      "kana": "しょうひん",
+      "romaji": "shouhin",
+      "pt": "Commodity, Mercadoria, Produto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shoubou",
+      "kanji": "消防",
+      "kana": "しょうぼう",
+      "romaji": "shoubou",
+      "pt": "Combate a incêndios, Combate ao fogo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shoumei",
+      "kanji": "証明",
+      "kana": "しょうめい",
+      "romaji": "shoumei",
+      "pt": "Prova, Comprovante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-joou",
+      "kanji": "女王",
+      "kana": "じょおう",
+      "romaji": "joou",
+      "pt": "Rainha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shoku",
+      "kanji": "職",
+      "kana": "しょく",
+      "romaji": "shoku",
+      "pt": "Emprego, Trabalho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokugyou",
+      "kanji": "職業",
+      "kana": "しょくぎょう",
+      "romaji": "shokugyou",
+      "pt": "Profissão, Ocupação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokutaku",
+      "kanji": "食卓",
+      "kana": "しょくたく",
+      "romaji": "shokutaku",
+      "pt": "Mesa de jantar, Mesa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokuhin",
+      "kanji": "食品",
+      "kana": "しょくひん",
+      "romaji": "shokuhin",
+      "pt": "Alimentação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokubutsu",
+      "kanji": "植物",
+      "kana": "しょくぶつ",
+      "romaji": "shokubutsu",
+      "pt": "Fábrica, Planta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokumotsu",
+      "kanji": "食物",
+      "kana": "しょくもつ",
+      "romaji": "shokumotsu",
+      "pt": "Alimentação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokuyoku",
+      "kanji": "食欲",
+      "kana": "しょくよく",
+      "romaji": "shokuyoku",
+      "pt": "Apetite",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shokuryou",
+      "kanji": "食料",
+      "kana": "しょくりょう",
+      "romaji": "shokuryou",
+      "pt": "Alimentação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shosai",
+      "kanji": "書斎",
+      "kana": "しょさい",
+      "romaji": "shosai",
+      "pt": "Estudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-joshi",
+      "kanji": "女子",
+      "kana": "じょし",
+      "romaji": "joshi",
+      "pt": "Mulher",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-joshu",
+      "kanji": "助手",
+      "kana": "じょしゅ",
+      "romaji": "joshu",
+      "pt": "Tasuku, Helper",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shomei",
+      "kanji": "署名",
+      "kana": "しょめい",
+      "romaji": "shomei",
+      "pt": "Assinatura",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shomotsu",
+      "kanji": "書物",
+      "kana": "しょもつ",
+      "romaji": "shomotsu",
+      "pt": "Livros",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-joyuu",
+      "kanji": "女優",
+      "kana": "じょゆう",
+      "romaji": "joyuu",
+      "pt": "Atriz",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shori",
+      "kanji": "処理",
+      "kana": "しょり",
+      "romaji": "shori",
+      "pt": "Processamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shiri",
+      "kanji": "尻",
+      "kana": "しり",
+      "romaji": "shiri",
+      "pt": "Nádegas, Glúteos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shirushi",
+      "kanji": "印",
+      "kana": "しるし",
+      "romaji": "shirushi",
+      "pt": "Marca",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shingaku",
+      "kanji": "進学",
+      "kana": "しんがく",
+      "romaji": "shingaku",
+      "pt": "Entrar em uma escola de nível superior, esp.",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinkei",
+      "kanji": "神経",
+      "kana": "しんけい",
+      "romaji": "shinkei",
+      "pt": "Nervo, Coragem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinken",
+      "kanji": "真剣",
+      "kana": "しんけん",
+      "romaji": "shinken",
+      "pt": "Sério, Grave",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinkou",
+      "kanji": "信仰",
+      "kana": "しんこう",
+      "romaji": "shinkou",
+      "pt": "Fé",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinkoku",
+      "kanji": "深刻",
+      "kana": "しんこく",
+      "romaji": "shinkoku",
+      "pt": "Sério, Grave",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinsatsu",
+      "kanji": "診察",
+      "kana": "しんさつ",
+      "romaji": "shinsatsu",
+      "pt": "Exame médico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-jinshu",
+      "kanji": "人種",
+      "kana": "じんしゅ",
+      "romaji": "jinshu",
+      "pt": "Raça",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    },
+    {
+      "id": "w304-shinzou",
+      "kanji": "心臓",
+      "kana": "しんぞう",
+      "romaji": "shinzou",
+      "pt": "Coração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v04"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 4)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

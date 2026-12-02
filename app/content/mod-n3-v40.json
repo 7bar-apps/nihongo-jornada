@@ -1,0 +1,406 @@
+{
+  "id": "n3-v40",
+  "licoes": [
+    {
+      "id": "n3-v40-1",
+      "titulo": "Grupo 40.1",
+      "vocab": [
+        "w340-betsuni",
+        "w340-herasu",
+        "w340-penki",
+        "w340-benchi",
+        "w340-hou",
+        "w340-bou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v40-2",
+      "titulo": "Grupo 40.2",
+      "vocab": [
+        "w340-bouken",
+        "w340-houkou",
+        "w340-houseki",
+        "w340-houfu",
+        "w340-houbou",
+        "w340-houmon"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v40-3",
+      "titulo": "Grupo 40.3",
+      "vocab": [
+        "w340-hoeru",
+        "w340-booi",
+        "w340-booto",
+        "w340-hoomu",
+        "w340-booru",
+        "w340-hotoke"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v40-4",
+      "titulo": "Grupo 40.4",
+      "vocab": [
+        "w340-honoo",
+        "w340-hoho",
+        "w340-hohoemu",
+        "w340-hori",
+        "w340-honto",
+        "w340-honnin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v40-5",
+      "titulo": "Grupo 40.5",
+      "vocab": [
+        "w340-honmono",
+        "w340-bonyari",
+        "w340-ma",
+        "w340-maa",
+        "w340-maaketto",
+        "w340-maiku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w340-betsuni",
+      "kanji": "別に",
+      "kana": "べつに",
+      "romaji": "betsuni",
+      "pt": "particularmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-herasu",
+      "kanji": "減らす",
+      "kana": "へらす",
+      "romaji": "herasu",
+      "pt": "Para abater, Para reduzir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-penki",
+      "kana": "ペンキ",
+      "romaji": "penki",
+      "pt": "Clínica da dor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-benchi",
+      "kana": "ベンチ",
+      "romaji": "benchi",
+      "pt": "Comercialização, Venda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hou",
+      "kanji": "方",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "Direção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-bou",
+      "kanji": "棒",
+      "kana": "ぼう",
+      "romaji": "bou",
+      "pt": "Pólo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-bouken",
+      "kanji": "冒険",
+      "kana": "ぼうけん",
+      "romaji": "bouken",
+      "pt": "Risco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-houkou",
+      "kanji": "方向",
+      "kana": "ほうこう",
+      "romaji": "houkou",
+      "pt": "Direção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-houseki",
+      "kanji": "宝石",
+      "kana": "ほうせき",
+      "romaji": "houseki",
+      "pt": "Gema, Jóia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-houfu",
+      "kanji": "豊富",
+      "kana": "ほうふ",
+      "romaji": "houfu",
+      "pt": "Abundância",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-houbou",
+      "kanji": "方々",
+      "kana": "ほうぼう",
+      "romaji": "houbou",
+      "pt": "Aqui e ali",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-houmon",
+      "kanji": "訪問",
+      "kana": "ほうもん",
+      "romaji": "houmon",
+      "pt": "Ligue para, Ligue",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hoeru",
+      "kanji": "吠える",
+      "kana": "ほえる",
+      "romaji": "hoeru",
+      "pt": "Para latir, Ladrar, Latir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-booi",
+      "kana": "ボーイ",
+      "romaji": "booi",
+      "pt": "Baud",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-booto",
+      "kana": "ボート",
+      "romaji": "booto",
+      "pt": "Linha de fronteira, Fronteira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hoomu",
+      "kana": "ホーム",
+      "romaji": "hoomu",
+      "pt": "Homing, Home",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-booru",
+      "kana": "ボール",
+      "romaji": "booru",
+      "pt": "Perfuração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hotoke",
+      "kanji": "仏",
+      "kana": "ほとけ",
+      "romaji": "hotoke",
+      "pt": "Buda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-honoo",
+      "kanji": "炎",
+      "kana": "ほのお",
+      "romaji": "honoo",
+      "pt": "Chama",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hoho",
+      "kanji": "頬",
+      "kana": "ほほ",
+      "romaji": "hoho",
+      "pt": "Bochecha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hohoemu",
+      "kanji": "微笑む",
+      "kana": "ほほえむ",
+      "romaji": "hohoemu",
+      "pt": "Para sorrir, Sorrir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-hori",
+      "kanji": "堀",
+      "kana": "ほり",
+      "romaji": "hori",
+      "pt": "Fosso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-honto",
+      "kanji": "本当",
+      "kana": "ほんと",
+      "romaji": "honto",
+      "pt": "Verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-honnin",
+      "kanji": "本人",
+      "kana": "ほんにん",
+      "romaji": "honnin",
+      "pt": "A própria pessoa, A pessoa em si",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-honmono",
+      "kanji": "本物",
+      "kana": "ほんもの",
+      "romaji": "honmono",
+      "pt": "Artigo genuíno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-bonyari",
+      "kana": "ぼんやり",
+      "romaji": "bonyari",
+      "pt": "Dimly, Dificilmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-ma",
+      "kanji": "間",
+      "kana": "ま",
+      "romaji": "ma",
+      "pt": "Hora, Tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-maa",
+      "kana": "まあ",
+      "romaji": "maa",
+      "pt": "Apenas , Apenas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-maaketto",
+      "kana": "マーケット",
+      "romaji": "maaketto",
+      "pt": "Leitor de marcas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    },
+    {
+      "id": "w340-maiku",
+      "kana": "マイク",
+      "romaji": "maiku",
+      "pt": "Carro particular, Carro privado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v40"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 40)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

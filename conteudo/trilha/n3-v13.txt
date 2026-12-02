@@ -1,0 +1,49 @@
+id: n3-v13
+titulo: Vocabulário N3 · grupo 13
+tema: vocabulário N3
+cenario: cidade
+prefixo: w313
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 13) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 13.1
+輝く|かがやく|Para brilhar, Brilhar
+係|かかり|Taxa, Cobrança
+罹る|かかる|Para contratar
+限る|かぎる|Para restringir, Para limitar
+学|がく|Aprendizado
+確実|かくじつ|Certeza
+
+## Grupo 13.2
+学者|がくしゃ|Estudioso, Bolsista, Academico
+学習|がくしゅう|Estudo
+拡大|かくだい|Ampliação
+学問|がくもん|Bolsa de estudos
+隠れる|かくれる|Para esconder, Para ocultar
+影|かげ|Sombra
+
+## Grupo 13.3
+加減|かげん|Grau, Diploma
+過去|かこ|O passado
+籠|かご|Cesta
+囲む|かこむ|Para cercar
+火災|かさい|Conflagração
+重なる|かさなる|A serem empilhados
+
+## Grupo 13.4
+重ねる|かさねる|Para empilhar
+飾り|かざり|Decoração
+貸し|かし|Empréstimo
+賢い|かしこい|Sábio
+稼ぐ|かせぐ|Para ganhar
+方々|かたがた|Eles
+
+## Grupo 13.5
+片付く|かたづく|A ser colocado em ordem
+語る|かたる|Para falar sobre
+活気|かっき|Energia
+楽器|がっき|Instrumento musical
+活躍|かつやく|Atividade
+活用|かつよう|Uso prático, Utilização prática

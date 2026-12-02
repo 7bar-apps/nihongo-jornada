@@ -1,0 +1,49 @@
+id: n3-v34
+titulo: Vocabulário N3 · grupo 34
+tema: vocabulário N3
+cenario: montanha
+prefixo: w334
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 34) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 34.1
+どんなに|どんなに|Como
+トンネル|トンネル|Túnel
+流す|ながす|Para drenar
+半ば|なかば|Meio
+中身|なかみ|Conteúdo
+眺め|ながめ|Cena, Cenário
+
+## Grupo 34.2
+眺める|ながめる|Para ver, Para olhar
+流れ|ながれ|Riacho, Córrego
+流れる|ながれる|Para fluir
+殴る|なぐる|Para atacar, Para golpear
+無し|なし|Sem
+生|なま|Bruto
+
+## Grupo 34.3
+波|なみ|Onda, Aceno
+悩む|なやむ|Para se preocupar
+鳴らす|ならす|Para tocar
+為る|なる|Para se tornar
+縄|なわ|Corda
+何で|なんで|Por quê?
+
+## Grupo 34.4
+何でも|なんでも|Qualquer
+何とか|なんとか|Algo, Alguma coisa
+似合う|にあう|Para atender, Para se adaptar
+煮える|にえる|A ser fervido
+握る|にぎる|Para abraçar, Para colchete
+日|にち|Domingo
+
+## Grupo 34.5
+日常|にちじょう|Ordinário, Comum, Normal
+日光|にっこう|Luz do sol
+日中|にっちゅう|Durante o dia, Diurno
+にっこり|にっこり|Sorria docemente
+日本|にっぽん|Japão
+入場|にゅうじょう|Entrada, Ingresso
