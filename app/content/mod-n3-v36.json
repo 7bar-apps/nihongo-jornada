@@ -1,0 +1,411 @@
+{
+  "id": "n3-v36",
+  "licoes": [
+    {
+      "id": "n3-v36-1",
+      "titulo": "Grupo 36.1",
+      "vocab": [
+        "w336-baiorin",
+        "w336-haitatsu",
+        "w336-paipu",
+        "w336-haiyuu",
+        "w336-pairotto",
+        "w336-haeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v36-2",
+      "titulo": "Grupo 36.2",
+      "vocab": [
+        "w336-haka",
+        "w336-baka",
+        "w336-hakase",
+        "w336-hakaru",
+        "w336-haku",
+        "w336-bakudai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v36-3",
+      "titulo": "Grupo 36.3",
+      "vocab": [
+        "w336-bakuhatsu",
+        "w336-hakubutsukan",
+        "w336-hageshii",
+        "w336-hasan",
+        "w336-hajimari",
+        "w336-pasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v36-4",
+      "titulo": "Grupo 36.4",
+      "vocab": [
+        "w336-hazusu",
+        "w336-hazureru",
+        "w336-hata",
+        "w336-hadaka",
+        "w336-hatake",
+        "w336-hataraki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v36-5",
+      "titulo": "Grupo 36.5",
+      "vocab": [
+        "w336-baggu",
+        "w336-hakken",
+        "w336-hakkou",
+        "w336-hassha",
+        "w336-bassuru",
+        "w336-hattatsu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w336-baiorin",
+      "kana": "バイオリン",
+      "romaji": "baiorin",
+      "pt": "Violino",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-haitatsu",
+      "kanji": "配達",
+      "kana": "はいたつ",
+      "romaji": "haitatsu",
+      "pt": "Entrega",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-paipu",
+      "kana": "パイプ",
+      "romaji": "paipu",
+      "pt": "Tubo, Cachimbo, Tubulacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-haiyuu",
+      "kanji": "俳優",
+      "kana": "はいゆう",
+      "romaji": "haiyuu",
+      "pt": "Ator",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-pairotto",
+      "kana": "パイロット",
+      "romaji": "pairotto",
+      "pt": "Pyroceram",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-haeru",
+      "kanji": "生える",
+      "kana": "はえる",
+      "romaji": "haeru",
+      "pt": "Para crescer, Crescer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-haka",
+      "kanji": "墓",
+      "kana": "はか",
+      "romaji": "haka",
+      "pt": "Gravete, Tumulo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-baka",
+      "kanji": "馬鹿",
+      "kana": "ばか",
+      "romaji": "baka",
+      "pt": "Tolo, Idiota, Bobo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hakase",
+      "kanji": "博士",
+      "kana": "はかせ",
+      "romaji": "hakase",
+      "pt": "Doutorado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hakaru",
+      "kanji": "計る",
+      "kana": "はかる",
+      "romaji": "hakaru",
+      "pt": "Para medir, À medida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-haku",
+      "kanji": "掃く",
+      "kana": "はく",
+      "romaji": "haku",
+      "pt": "Para varrer, Varrer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-bakudai",
+      "kanji": "莫大",
+      "kana": "ばくだい",
+      "romaji": "bakudai",
+      "pt": "Enorme, Imenso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-bakuhatsu",
+      "kanji": "爆発",
+      "kana": "ばくはつ",
+      "romaji": "bakuhatsu",
+      "pt": "Explosão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hakubutsukan",
+      "kanji": "博物館",
+      "kana": "はくぶつかん",
+      "romaji": "hakubutsukan",
+      "pt": "Museu",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hageshii",
+      "kanji": "激しい",
+      "kana": "はげしい",
+      "romaji": "hageshii",
+      "pt": "Violento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hasan",
+      "kanji": "破産",
+      "kana": "はさん",
+      "romaji": "hasan",
+      "pt": "Bancarrota, Falencia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hajimari",
+      "kanji": "始まり",
+      "kana": "はじまり",
+      "romaji": "hajimari",
+      "pt": "Origem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-pasu",
+      "kana": "パス",
+      "romaji": "pasu",
+      "pt": "Caminho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hazusu",
+      "kanji": "外す",
+      "kana": "はずす",
+      "romaji": "hazusu",
+      "pt": "Para remover",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hazureru",
+      "kanji": "外れる",
+      "kana": "はずれる",
+      "romaji": "hazureru",
+      "pt": "A ser desconectado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hata",
+      "kanji": "旗",
+      "kana": "はた",
+      "romaji": "hata",
+      "pt": "Bandeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hadaka",
+      "kanji": "裸",
+      "kana": "はだか",
+      "romaji": "hadaka",
+      "pt": "Pelado, Nu",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hatake",
+      "kanji": "畑",
+      "kana": "はたけ",
+      "romaji": "hatake",
+      "pt": "Campo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hataraki",
+      "kanji": "働き",
+      "kana": "はたらき",
+      "romaji": "hataraki",
+      "pt": "Trabalho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-baggu",
+      "kana": "バッグ",
+      "romaji": "baggu",
+      "pt": "Bolsa, Saco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hakken",
+      "kanji": "発見",
+      "kana": "はっけん",
+      "romaji": "hakken",
+      "pt": "Descoberta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hakkou",
+      "kanji": "発行",
+      "kana": "はっこう",
+      "romaji": "hakkou",
+      "pt": "Publicação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hassha",
+      "kanji": "発車",
+      "kana": "はっしゃ",
+      "romaji": "hassha",
+      "pt": "Partida de um veículo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-bassuru",
+      "kanji": "罰する",
+      "kana": "ばっする",
+      "romaji": "bassuru",
+      "pt": "Para punir, Para castigar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    },
+    {
+      "id": "w336-hattatsu",
+      "kanji": "発達",
+      "kana": "はったつ",
+      "romaji": "hattatsu",
+      "pt": "Desenvolvimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v36"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 36)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

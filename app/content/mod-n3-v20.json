@@ -1,0 +1,414 @@
+{
+  "id": "n3-v20",
+  "licoes": [
+    {
+      "id": "n3-v20-1",
+      "titulo": "Grupo 20.1",
+      "vocab": [
+        "w320-kotowaza",
+        "w320-kona",
+        "w320-konomi",
+        "w320-konomu",
+        "w320-gomi",
+        "w320-koya"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v20-2",
+      "titulo": "Grupo 20.2",
+      "vocab": [
+        "w320-korosu",
+        "w320-konkai",
+        "w320-kongo",
+        "w320-konzatsu",
+        "w320-konnani",
+        "w320-konnan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v20-3",
+      "titulo": "Grupo 20.3",
+      "vocab": [
+        "w320-konnichi",
+        "w320-konyaku",
+        "w320-konran",
+        "w320-saikou",
+        "w320-zaisan",
+        "w320-saishuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v20-4",
+      "titulo": "Grupo 20.4",
+      "vocab": [
+        "w320-saichuu",
+        "w320-saitei",
+        "w320-sainou",
+        "w320-saiban",
+        "w320-saiwai",
+        "w320-sain"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v20-5",
+      "titulo": "Grupo 20.5",
+      "vocab": [
+        "w320-sakai",
+        "w320-sakarau",
+        "w320-sakari",
+        "w320-saku",
+        "w320-sakumotsu",
+        "w320-sakura"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w320-kotowaza",
+      "kanji": "諺",
+      "kana": "ことわざ",
+      "romaji": "kotowaza",
+      "pt": "Provérbio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-kona",
+      "kanji": "粉",
+      "kana": "こな",
+      "romaji": "kona",
+      "pt": "Farinha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konomi",
+      "kanji": "好み",
+      "kana": "このみ",
+      "romaji": "konomi",
+      "pt": "Gostando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konomu",
+      "kanji": "好む",
+      "kana": "このむ",
+      "romaji": "konomu",
+      "pt": "Para gostar, Gostar de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-gomi",
+      "kanji": "塵",
+      "kana": "ごみ",
+      "romaji": "gomi",
+      "pt": "Lixo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-koya",
+      "kanji": "小屋",
+      "kana": "こや",
+      "romaji": "koya",
+      "pt": "Cabana, Barraca",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-korosu",
+      "kanji": "殺す",
+      "kana": "ころす",
+      "romaji": "korosu",
+      "pt": "Para matar, Matar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konkai",
+      "kanji": "今回",
+      "kana": "こんかい",
+      "romaji": "konkai",
+      "pt": "Agora",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-kongo",
+      "kanji": "今後",
+      "kana": "こんご",
+      "romaji": "kongo",
+      "pt": "A partir de agora, De agora em diante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konzatsu",
+      "kanji": "混雑",
+      "kana": "こんざつ",
+      "romaji": "konzatsu",
+      "pt": "Congestionamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konnani",
+      "kana": "こんなに",
+      "romaji": "konnani",
+      "pt": "Tal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konnan",
+      "kanji": "困難",
+      "kana": "こんなん",
+      "romaji": "konnan",
+      "pt": "Dificuldade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konnichi",
+      "kanji": "今日",
+      "kana": "こんにち",
+      "romaji": "konnichi",
+      "pt": "Hoje",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konyaku",
+      "kanji": "婚約",
+      "kana": "こんやく",
+      "romaji": "konyaku",
+      "pt": "Noivado, Engajamento, Compromisso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-konran",
+      "kanji": "混乱",
+      "kana": "こんらん",
+      "romaji": "konran",
+      "pt": "Desordem, Transtorno, Disturbio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saikou",
+      "kanji": "最高",
+      "kana": "さいこう",
+      "romaji": "saikou",
+      "pt": "Mais, Maioria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-zaisan",
+      "kanji": "財産",
+      "kana": "ざいさん",
+      "romaji": "zaisan",
+      "pt": "Propriedade, Imóvel",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saishuu",
+      "kanji": "最終",
+      "kana": "さいしゅう",
+      "romaji": "saishuu",
+      "pt": "Último",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saichuu",
+      "kanji": "最中",
+      "kana": "さいちゅう",
+      "romaji": "saichuu",
+      "pt": "No meio de, Em meio a",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saitei",
+      "kanji": "最低",
+      "kana": "さいてい",
+      "romaji": "saitei",
+      "pt": "Menos, Pelo menos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sainou",
+      "kanji": "才能",
+      "kana": "さいのう",
+      "romaji": "sainou",
+      "pt": "Talento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saiban",
+      "kanji": "裁判",
+      "kana": "さいばん",
+      "romaji": "saiban",
+      "pt": "Julgamento, Teste",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saiwai",
+      "kanji": "幸い",
+      "kana": "さいわい",
+      "romaji": "saiwai",
+      "pt": "Felicidade, Alegria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sain",
+      "kana": "サイン",
+      "romaji": "sain",
+      "pt": "Autógrafo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sakai",
+      "kanji": "境",
+      "kana": "さかい",
+      "romaji": "sakai",
+      "pt": "Fronteira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sakarau",
+      "kanji": "逆らう",
+      "kana": "さからう",
+      "romaji": "sakarau",
+      "pt": "Para ir contra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sakari",
+      "kanji": "盛り",
+      "kana": "さかり",
+      "romaji": "sakari",
+      "pt": "Pico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-saku",
+      "kanji": "裂く",
+      "kana": "さく",
+      "romaji": "saku",
+      "pt": "Para rasgar, Rasgar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sakumotsu",
+      "kanji": "作物",
+      "kana": "さくもつ",
+      "romaji": "sakumotsu",
+      "pt": "Produtos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    },
+    {
+      "id": "w320-sakura",
+      "kanji": "桜",
+      "kana": "さくら",
+      "romaji": "sakura",
+      "pt": "Cerejeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v20"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 20)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

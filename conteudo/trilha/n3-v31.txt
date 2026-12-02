@@ -1,0 +1,49 @@
+id: n3-v31
+titulo: Vocabulário N3 · grupo 31
+tema: vocabulário N3
+cenario: cidade
+prefixo: w331
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 31) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 31.1
+通訳|つうやく|Interpretação
+捕まる|つかまる|Para ser pego, A ser capturado
+疲れ|つかれ|Cansaço
+付き合い|つきあい|Associação
+付合う|つきあう|Para se associar com
+次々|つぎつぎ|Em sucessão, Sucessivamente
+
+## Grupo 31.2
+付く|つく|A ser anexado
+次ぐ|つぐ|Para se posicionar ao lado de
+伝わる|つたわる|A ser entregue, A ser transmitida
+土|つち|Terra
+続き|つづき|Sequela, Continuacao
+包み|つつみ|Pacote
+
+## Grupo 31.3
+勤め|つとめ|Serviço
+繋がる|つながる|Para serem amarrados juntos
+繋げる|つなげる|Para amarrar
+常に|つねに|Sempre
+翼|つばさ|Ala
+罪|つみ|Crime, Criminalidade
+
+## Grupo 31.4
+積む|つむ|Para empilhar
+詰める|つめる|Para rechear em
+積もる|つもる|Para empilhar
+梅雨|つゆ|Temporada de chuvas
+連れ|つれ|Companheiro
+出会い|であい|Reunião, Encontro
+
+## Grupo 31.5
+出会う|であう|Para conhecer
+提案|ていあん|Proposta
+定期|ていき|Período fixo, Periodo determinado
+抵抗|ていこう|Resistência
+停電|ていでん|Queda de energia
+停留所|ていりゅうじょ|Parada do ônibus

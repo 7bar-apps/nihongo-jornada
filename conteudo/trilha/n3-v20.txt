@@ -1,0 +1,49 @@
+id: n3-v20
+titulo: Vocabulário N3 · grupo 20
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w320
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 20) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 20.1
+諺|ことわざ|Provérbio
+粉|こな|Farinha
+好み|このみ|Gostando
+好む|このむ|Para gostar, Gostar de
+塵|ごみ|Lixo
+小屋|こや|Cabana, Barraca
+
+## Grupo 20.2
+殺す|ころす|Para matar, Matar
+今回|こんかい|Agora
+今後|こんご|A partir de agora, De agora em diante
+混雑|こんざつ|Congestionamento
+こんなに|こんなに|Tal
+困難|こんなん|Dificuldade
+
+## Grupo 20.3
+今日|こんにち|Hoje
+婚約|こんやく|Noivado, Engajamento, Compromisso
+混乱|こんらん|Desordem, Transtorno, Disturbio
+最高|さいこう|Mais, Maioria
+財産|ざいさん|Propriedade, Imóvel
+最終|さいしゅう|Último
+
+## Grupo 20.4
+最中|さいちゅう|No meio de, Em meio a
+最低|さいてい|Menos, Pelo menos
+才能|さいのう|Talento
+裁判|さいばん|Julgamento, Teste
+幸い|さいわい|Felicidade, Alegria
+サイン|サイン|Autógrafo
+
+## Grupo 20.5
+境|さかい|Fronteira
+逆らう|さからう|Para ir contra
+盛り|さかり|Pico
+裂く|さく|Para rasgar, Rasgar
+作物|さくもつ|Produtos
+桜|さくら|Cerejeira

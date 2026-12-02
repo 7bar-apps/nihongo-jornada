@@ -1,0 +1,49 @@
+id: n3-v23
+titulo: Vocabulário N3 · grupo 23
+tema: vocabulário N3
+cenario: costa
+prefixo: w323
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 23) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 23.1
+物事|ものごと|Coisas
+燃やす|もやす|Para queimar, Queimar
+文句|もんく|Reclamação, Queixa, Denuncia
+役|やく|Mamoru, Use
+家賃|やちん|Aluguel, Locação
+厄介|やっかい|Problemas
+
+## Grupo 23.2
+宿|やど|Hospedagem, Alojamento
+雇う|やとう|Para empregar, Para contratar
+破る|やぶる|Para rasgar, Rasgar
+破れる|やぶれる|Para se rasgar
+やや|やや|Yaya, Oh!
+唯一|ゆいいつ|Somente, Apenas
+
+## Grupo 23.3
+勇気|ゆうき|Coragem
+友好|ゆうこう|Amizade
+優秀|ゆうしゅう|Superioridade
+友情|ゆうじょう|Amizade
+有能|ゆうのう|Capaz, Disponivel em
+郵便|ゆうびん|Serviço de correio, Serviço postal
+
+## Grupo 23.4
+ユーモア|ユーモア|Submarino
+有利|ゆうり|Vantajoso, Vantagem
+床|ゆか|Andar, Piso
+愉快|ゆかい|Agradável
+譲る|ゆずる|Para virar, Para entregar
+豊か|ゆたか|Abundante, Em abundância
+
+## Grupo 23.5
+茹でる|ゆでる|Para ferver
+夜明け|よあけ|Madrugada, Amanhecer, Alvorada, Alvorecer
+酔う|よう|Para ficar bêbado, Para se embebedar
+容易|ようい|Fácil
+容器|ようき|Contêiner, Recipiente
+要求|ようきゅう|Demanda

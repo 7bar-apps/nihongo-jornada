@@ -1,0 +1,409 @@
+{
+  "id": "n3-v17",
+  "licoes": [
+    {
+      "id": "n3-v17-1",
+      "titulo": "Grupo 17.1",
+      "vocab": [
+        "w317-kumu",
+        "w317-kuyashii",
+        "w317-kurashi",
+        "w317-kurashikku",
+        "w317-kurasu",
+        "w317-gurasu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v17-2",
+      "titulo": "Grupo 17.2",
+      "vocab": [
+        "w317-gurando",
+        "w317-kuriimu",
+        "w317-kurikaesu",
+        "w317-kurisumasu",
+        "w317-kuruu",
+        "w317-guruupu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v17-3",
+      "titulo": "Grupo 17.3",
+      "vocab": [
+        "w317-kurushii",
+        "w317-kurushimu",
+        "w317-kure",
+        "w317-kuwashii",
+        "w317-kuwawaru",
+        "w317-kun"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v17-4",
+      "titulo": "Grupo 17.4",
+      "vocab": [
+        "w317-gun",
+        "w317-guntai",
+        "w317-ge",
+        "w317-kei",
+        "w317-keii",
+        "w317-keiei"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v17-5",
+      "titulo": "Grupo 17.5",
+      "vocab": [
+        "w317-keiki",
+        "w317-keikoku",
+        "w317-keisan",
+        "w317-keiji",
+        "w317-keiyu",
+        "w317-keesu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w317-kumu",
+      "kanji": "組む",
+      "kana": "くむ",
+      "romaji": "kumu",
+      "pt": "Para cruzar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kuyashii",
+      "kanji": "悔しい",
+      "kana": "くやしい",
+      "romaji": "kuyashii",
+      "pt": "Vexing, Vexando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurashi",
+      "kanji": "暮らし",
+      "kana": "くらし",
+      "romaji": "kurashi",
+      "pt": "Vida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurashikku",
+      "kana": "クラシック",
+      "romaji": "kurashikku",
+      "pt": "Classicismo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurasu",
+      "kanji": "暮らす",
+      "kana": "くらす",
+      "romaji": "kurasu",
+      "pt": "Para viver, Para morar, Viver",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-gurasu",
+      "kana": "グラス",
+      "romaji": "gurasu",
+      "pt": "Gladíolo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-gurando",
+      "kana": "グランド",
+      "romaji": "gurando",
+      "pt": "Grande",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kuriimu",
+      "kana": "クリーム",
+      "romaji": "kuriimu",
+      "pt": "Creap",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurikaesu",
+      "kanji": "繰り返す",
+      "kana": "くりかえす",
+      "romaji": "kurikaesu",
+      "pt": "Para repetir, Repetir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurisumasu",
+      "kana": "クリスマス",
+      "romaji": "kurisumasu",
+      "pt": "Nome de batismo, Nome cristão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kuruu",
+      "kanji": "狂う",
+      "kana": "くるう",
+      "romaji": "kuruu",
+      "pt": "Para ficar louco, Para enlouquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-guruupu",
+      "kana": "グループ",
+      "romaji": "guruupu",
+      "pt": "Efeito de grupo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurushii",
+      "kanji": "苦しい",
+      "kana": "くるしい",
+      "romaji": "kurushii",
+      "pt": "Doloroso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kurushimu",
+      "kanji": "苦しむ",
+      "kana": "くるしむ",
+      "romaji": "kurushimu",
+      "pt": "Sofrer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kure",
+      "kanji": "暮れ",
+      "kana": "くれ",
+      "romaji": "kure",
+      "pt": "Pôr-do-sol",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kuwashii",
+      "kanji": "詳しい",
+      "kana": "くわしい",
+      "romaji": "kuwashii",
+      "pt": "Detalhado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kuwawaru",
+      "kanji": "加わる",
+      "kana": "くわわる",
+      "romaji": "kuwawaru",
+      "pt": "A ser adicionado a",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kun",
+      "kanji": "訓",
+      "kana": "くん",
+      "romaji": "kun",
+      "pt": "Leitura nativa japonesa de um caracter chinê",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-gun",
+      "kanji": "軍",
+      "kana": "ぐん",
+      "romaji": "gun",
+      "pt": "Exército",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-guntai",
+      "kanji": "軍隊",
+      "kana": "ぐんたい",
+      "romaji": "guntai",
+      "pt": "Forças armadas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-ge",
+      "kanji": "下",
+      "kana": "げ",
+      "romaji": "ge",
+      "pt": "Baixeza",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-kei",
+      "kanji": "計",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "Plano",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keii",
+      "kanji": "敬意",
+      "kana": "けいい",
+      "romaji": "keii",
+      "pt": "Respeito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keiei",
+      "kanji": "経営",
+      "kana": "けいえい",
+      "romaji": "keiei",
+      "pt": "Gerência, Administração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keiki",
+      "kanji": "景気",
+      "kana": "けいき",
+      "romaji": "keiki",
+      "pt": "Condições comerciais",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keikoku",
+      "kanji": "警告",
+      "kana": "けいこく",
+      "romaji": "keikoku",
+      "pt": "Aviso, Advertencia, Alerta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keisan",
+      "kanji": "計算",
+      "kana": "けいさん",
+      "romaji": "keisan",
+      "pt": "Cálculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keiji",
+      "kanji": "掲示",
+      "kana": "けいじ",
+      "romaji": "keiji",
+      "pt": "Aviso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keiyu",
+      "kanji": "経由",
+      "kana": "けいゆ",
+      "romaji": "keiyu",
+      "pt": "Através de, Por, Ate",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    },
+    {
+      "id": "w317-keesu",
+      "kana": "ケース",
+      "romaji": "keesu",
+      "pt": "Gaiola, Jaula",
+      "nivel": "N3",
+      "tags": [
+        "n3-v17"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 17)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

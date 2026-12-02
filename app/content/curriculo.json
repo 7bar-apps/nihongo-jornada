@@ -1669,6 +1669,426 @@
       "requer": "n3-k24"
     },
     {
+      "id": "n3-v01",
+      "titulo": "Vocabulário N3 · grupo 1",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v01.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-k25"
+    },
+    {
+      "id": "n3-v02",
+      "titulo": "Vocabulário N3 · grupo 2",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v02.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v01"
+    },
+    {
+      "id": "n3-v03",
+      "titulo": "Vocabulário N3 · grupo 3",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v03.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v02"
+    },
+    {
+      "id": "n3-v04",
+      "titulo": "Vocabulário N3 · grupo 4",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v04.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v03"
+    },
+    {
+      "id": "n3-v05",
+      "titulo": "Vocabulário N3 · grupo 5",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v05.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v04"
+    },
+    {
+      "id": "n3-v06",
+      "titulo": "Vocabulário N3 · grupo 6",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v06.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v05"
+    },
+    {
+      "id": "n3-v07",
+      "titulo": "Vocabulário N3 · grupo 7",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v07.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v06"
+    },
+    {
+      "id": "n3-v08",
+      "titulo": "Vocabulário N3 · grupo 8",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v08.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v07"
+    },
+    {
+      "id": "n3-v09",
+      "titulo": "Vocabulário N3 · grupo 9",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v09.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v08"
+    },
+    {
+      "id": "n3-v10",
+      "titulo": "Vocabulário N3 · grupo 10",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v10.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v09"
+    },
+    {
+      "id": "n3-v11",
+      "titulo": "Vocabulário N3 · grupo 11",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v11.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v10"
+    },
+    {
+      "id": "n3-v12",
+      "titulo": "Vocabulário N3 · grupo 12",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v12.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v11"
+    },
+    {
+      "id": "n3-v13",
+      "titulo": "Vocabulário N3 · grupo 13",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v13.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v12"
+    },
+    {
+      "id": "n3-v14",
+      "titulo": "Vocabulário N3 · grupo 14",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v14.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v13"
+    },
+    {
+      "id": "n3-v15",
+      "titulo": "Vocabulário N3 · grupo 15",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v15.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v14"
+    },
+    {
+      "id": "n3-v16",
+      "titulo": "Vocabulário N3 · grupo 16",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v16.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v15"
+    },
+    {
+      "id": "n3-v17",
+      "titulo": "Vocabulário N3 · grupo 17",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v17.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v16"
+    },
+    {
+      "id": "n3-v18",
+      "titulo": "Vocabulário N3 · grupo 18",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v18.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v17"
+    },
+    {
+      "id": "n3-v19",
+      "titulo": "Vocabulário N3 · grupo 19",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v19.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v18"
+    },
+    {
+      "id": "n3-v20",
+      "titulo": "Vocabulário N3 · grupo 20",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v20.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v19"
+    },
+    {
+      "id": "n3-v21",
+      "titulo": "Vocabulário N3 · grupo 21",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v21.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v20"
+    },
+    {
+      "id": "n3-v22",
+      "titulo": "Vocabulário N3 · grupo 22",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v22.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v21"
+    },
+    {
+      "id": "n3-v23",
+      "titulo": "Vocabulário N3 · grupo 23",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v23.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v22"
+    },
+    {
+      "id": "n3-v24",
+      "titulo": "Vocabulário N3 · grupo 24",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v24.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v23"
+    },
+    {
+      "id": "n3-v25",
+      "titulo": "Vocabulário N3 · grupo 25",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v25.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v24"
+    },
+    {
+      "id": "n3-v26",
+      "titulo": "Vocabulário N3 · grupo 26",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v26.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v25"
+    },
+    {
+      "id": "n3-v27",
+      "titulo": "Vocabulário N3 · grupo 27",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v27.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v26"
+    },
+    {
+      "id": "n3-v28",
+      "titulo": "Vocabulário N3 · grupo 28",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v28.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v27"
+    },
+    {
+      "id": "n3-v29",
+      "titulo": "Vocabulário N3 · grupo 29",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v29.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v28"
+    },
+    {
+      "id": "n3-v30",
+      "titulo": "Vocabulário N3 · grupo 30",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v30.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v29"
+    },
+    {
+      "id": "n3-v31",
+      "titulo": "Vocabulário N3 · grupo 31",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v31.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v30"
+    },
+    {
+      "id": "n3-v32",
+      "titulo": "Vocabulário N3 · grupo 32",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v32.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v31"
+    },
+    {
+      "id": "n3-v33",
+      "titulo": "Vocabulário N3 · grupo 33",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v33.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v32"
+    },
+    {
+      "id": "n3-v34",
+      "titulo": "Vocabulário N3 · grupo 34",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v34.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v33"
+    },
+    {
+      "id": "n3-v35",
+      "titulo": "Vocabulário N3 · grupo 35",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v35.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v34"
+    },
+    {
+      "id": "n3-v36",
+      "titulo": "Vocabulário N3 · grupo 36",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v36.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v35"
+    },
+    {
+      "id": "n3-v37",
+      "titulo": "Vocabulário N3 · grupo 37",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "cidade",
+      "arquivo": "mod-n3-v37.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v36"
+    },
+    {
+      "id": "n3-v38",
+      "titulo": "Vocabulário N3 · grupo 38",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "kyoto",
+      "arquivo": "mod-n3-v38.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v37"
+    },
+    {
+      "id": "n3-v39",
+      "titulo": "Vocabulário N3 · grupo 39",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "interior",
+      "arquivo": "mod-n3-v39.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v38"
+    },
+    {
+      "id": "n3-v40",
+      "titulo": "Vocabulário N3 · grupo 40",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "montanha",
+      "arquivo": "mod-n3-v40.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v39"
+    },
+    {
+      "id": "n3-v41",
+      "titulo": "Vocabulário N3 · grupo 41",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "costa",
+      "arquivo": "mod-n3-v41.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v40"
+    },
+    {
+      "id": "n3-v42",
+      "titulo": "Vocabulário N3 · grupo 42",
+      "tema": "vocabulário N3",
+      "tipo": "tronco",
+      "cenario": "vila",
+      "arquivo": "mod-n3-v42.json",
+      "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+      "requer": "n3-v41"
+    },
+    {
       "id": "n2-01-okagede",
       "titulo": "Graças a (おかげで)",
       "tema": "おかげで・せいで — causa",
@@ -1676,7 +2096,7 @@
       "cenario": "costa",
       "arquivo": "mod-n2-01-okagede.json",
       "cena": "Na costa, você agradece (e reclama) pelos resultados do dia.",
-      "requer": "n3-k25"
+      "requer": "n3-v42"
     },
     {
       "id": "n2-02-nitaishite",

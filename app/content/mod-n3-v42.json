@@ -1,0 +1,314 @@
+{
+  "id": "n3-v42",
+  "licoes": [
+    {
+      "id": "n3-v42-1",
+      "titulo": "Grupo 42.1",
+      "vocab": [
+        "w342-chiryou",
+        "w342-tsui",
+        "w342-tsuyomaru",
+        "w342-tsuyomeru",
+        "w342-dezain"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v42-2",
+      "titulo": "Grupo 42.2",
+      "vocab": [
+        "w342-tousan",
+        "w342-hayasu",
+        "w342-hiromaru",
+        "w342-fukameru",
+        "w342-hogo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v42-3",
+      "titulo": "Grupo 42.3",
+      "vocab": [
+        "w342-hotto",
+        "w342-maemotte",
+        "w342-masukomi",
+        "w342-massaaji",
+        "w342-mikakeru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v42-4",
+      "titulo": "Grupo 42.4",
+      "vocab": [
+        "w342-mekuru",
+        "w342-messeeji",
+        "w342-yuu",
+        "w342-yoi",
+        "w342-yowamaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v42-5",
+      "titulo": "Grupo 42.5",
+      "vocab": [
+        "w342-yowameru",
+        "w342-raberu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w342-chiryou",
+      "kanji": "治療",
+      "kana": "ちりょう",
+      "romaji": "chiryou",
+      "pt": "Tratamento médico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-tsui",
+      "kanji": "対",
+      "kana": "つい",
+      "romaji": "tsui",
+      "pt": "Par, Dupla, Casal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-tsuyomaru",
+      "kanji": "強まる",
+      "kana": "つよまる",
+      "romaji": "tsuyomaru",
+      "pt": "Para ficar forte, Para se fortalecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-tsuyomeru",
+      "kanji": "強める",
+      "kana": "つよめる",
+      "romaji": "tsuyomeru",
+      "pt": "Para fortalecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-dezain",
+      "kana": "デザイン",
+      "romaji": "dezain",
+      "pt": "Desenho, Design, Modelo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-tousan",
+      "kanji": "倒産",
+      "kana": "とうさん",
+      "romaji": "tousan",
+      "pt": "Falência , falencia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-hayasu",
+      "kanji": "生やす",
+      "kana": "はやす",
+      "romaji": "hayasu",
+      "pt": "Para crescer, Crescer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-hiromaru",
+      "kanji": "広まる",
+      "kana": "ひろまる",
+      "romaji": "hiromaru",
+      "pt": "Para divulgar, Para espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-fukameru",
+      "kanji": "深める",
+      "kana": "ふかめる",
+      "romaji": "fukameru",
+      "pt": "Para aprofundar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-hogo",
+      "kanji": "保護",
+      "kana": "ほご",
+      "romaji": "hogo",
+      "pt": "Proteção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-hotto",
+      "kana": "ほっと",
+      "romaji": "hotto",
+      "pt": "Sentindo-se aliviado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-maemotte",
+      "kanji": "前もって",
+      "kana": "まえもって",
+      "romaji": "maemotte",
+      "pt": "Com antecedência, Antecipadamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-masukomi",
+      "kana": "マスコミ",
+      "romaji": "masukomi",
+      "pt": "Mascote",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-massaaji",
+      "kana": "マッサージ",
+      "romaji": "massaaji",
+      "pt": "Caneca",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-mikakeru",
+      "kanji": "見掛ける",
+      "kana": "みかける",
+      "romaji": "mikakeru",
+      "pt": "Para ver",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-mekuru",
+      "kanji": "捲る",
+      "kana": "めくる",
+      "romaji": "mekuru",
+      "pt": "Para virar, Para entregar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-messeeji",
+      "kana": "メッセージ",
+      "romaji": "messeeji",
+      "pt": "Mensageiro instantâneo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-yuu",
+      "kanji": "優",
+      "kana": "ゆう",
+      "romaji": "yuu",
+      "pt": "Gentil",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-yoi",
+      "kanji": "良い",
+      "kana": "よい",
+      "romaji": "yoi",
+      "pt": "Bom",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-yowamaru",
+      "kanji": "弱まる",
+      "kana": "よわまる",
+      "romaji": "yowamaru",
+      "pt": "Para abater, Para reduzir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-yowameru",
+      "kanji": "弱める",
+      "kana": "よわめる",
+      "romaji": "yowameru",
+      "pt": "Para enfraquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    },
+    {
+      "id": "w342-raberu",
+      "kana": "ラベル",
+      "romaji": "raberu",
+      "pt": "Etiquetagem, Rotulagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v42"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 42)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

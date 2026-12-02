@@ -1,0 +1,414 @@
+{
+  "id": "n3-v15",
+  "licoes": [
+    {
+      "id": "n3-v15-1",
+      "titulo": "Grupo 15.1",
+      "vocab": [
+        "w315-kigyou",
+        "w315-kikou",
+        "w315-kishi",
+        "w315-gishi",
+        "w315-kisha",
+        "w315-kitaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v15-2",
+      "titulo": "Grupo 15.2",
+      "vocab": [
+        "w315-kichou",
+        "w315-gichou",
+        "w315-kitsui",
+        "w315-kinyuu",
+        "w315-kinodoku",
+        "w315-kifu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v15-3",
+      "titulo": "Grupo 15.3",
+      "vocab": [
+        "w315-kimi",
+        "w315-kimyou",
+        "w315-gyaku",
+        "w315-kyaputen",
+        "w315-kyuuka",
+        "w315-kyuugeki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v15-4",
+      "titulo": "Grupo 15.4",
+      "vocab": [
+        "w315-kyuushuu",
+        "w315-kyuujo",
+        "w315-kyuusoku",
+        "w315-kiyou",
+        "w315-kyougi",
+        "w315-gyougi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v15-5",
+      "titulo": "Grupo 15.5",
+      "vocab": [
+        "w315-kyoukyuu",
+        "w315-kyouchou",
+        "w315-kyoutsuu",
+        "w315-kyoudou",
+        "w315-kyoufu",
+        "w315-kyoka"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w315-kigyou",
+      "kanji": "企業",
+      "kana": "きぎょう",
+      "romaji": "kigyou",
+      "pt": "Empresa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kikou",
+      "kanji": "気候",
+      "kana": "きこう",
+      "romaji": "kikou",
+      "pt": "Clima",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kishi",
+      "kanji": "岸",
+      "kana": "きし",
+      "romaji": "kishi",
+      "pt": "Banco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-gishi",
+      "kanji": "技師",
+      "kana": "ぎし",
+      "romaji": "gishi",
+      "pt": "Engenheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kisha",
+      "kanji": "記者",
+      "kana": "きしゃ",
+      "romaji": "kisha",
+      "pt": "Repórter, Jornalista, Relator",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kitaku",
+      "kanji": "帰宅",
+      "kana": "きたく",
+      "romaji": "kitaku",
+      "pt": "Voltando para casa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kichou",
+      "kanji": "貴重",
+      "kana": "きちょう",
+      "romaji": "kichou",
+      "pt": "Precioso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-gichou",
+      "kanji": "議長",
+      "kana": "ぎちょう",
+      "romaji": "gichou",
+      "pt": "Presidente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kitsui",
+      "kana": "きつい",
+      "romaji": "kitsui",
+      "pt": "Intenso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kinyuu",
+      "kanji": "記入",
+      "kana": "きにゅう",
+      "romaji": "kinyuu",
+      "pt": "Entrada",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kinodoku",
+      "kanji": "気の毒",
+      "kana": "きのどく",
+      "romaji": "kinodoku",
+      "pt": "Lamentável, Deploravel",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kifu",
+      "kanji": "寄付",
+      "kana": "きふ",
+      "romaji": "kifu",
+      "pt": "Contribuição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kimi",
+      "kanji": "気味",
+      "kana": "きみ",
+      "romaji": "kimi",
+      "pt": "Sensação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kimyou",
+      "kanji": "奇妙",
+      "kana": "きみょう",
+      "romaji": "kimyou",
+      "pt": "Estranho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-gyaku",
+      "kanji": "逆",
+      "kana": "ぎゃく",
+      "romaji": "gyaku",
+      "pt": "Reverso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyaputen",
+      "kana": "キャプテン",
+      "romaji": "kyaputen",
+      "pt": "Repórter de topo no escritório local de um j",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyuuka",
+      "kanji": "休暇",
+      "kana": "きゅうか",
+      "romaji": "kyuuka",
+      "pt": "Férias",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyuugeki",
+      "kanji": "急激",
+      "kana": "きゅうげき",
+      "romaji": "kyuugeki",
+      "pt": "De repente, Repentino",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyuushuu",
+      "kanji": "吸収",
+      "kana": "きゅうしゅう",
+      "romaji": "kyuushuu",
+      "pt": "Absorção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyuujo",
+      "kanji": "救助",
+      "kana": "きゅうじょ",
+      "romaji": "kyuujo",
+      "pt": "Alívio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyuusoku",
+      "kanji": "急速",
+      "kana": "きゅうそく",
+      "romaji": "kyuusoku",
+      "pt": "Rápido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kiyou",
+      "kanji": "器用",
+      "kana": "きよう",
+      "romaji": "kiyou",
+      "pt": "Habilidoso, Habil",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyougi",
+      "kanji": "競技",
+      "kana": "きょうぎ",
+      "romaji": "kyougi",
+      "pt": "Jogo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-gyougi",
+      "kanji": "行儀",
+      "kana": "ぎょうぎ",
+      "romaji": "gyougi",
+      "pt": "Boas maneiras",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyoukyuu",
+      "kanji": "供給",
+      "kana": "きょうきゅう",
+      "romaji": "kyoukyuu",
+      "pt": "Fornecimento, Suprimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyouchou",
+      "kanji": "強調",
+      "kana": "きょうちょう",
+      "romaji": "kyouchou",
+      "pt": "Ênfase, Destaque",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyoutsuu",
+      "kanji": "共通",
+      "kana": "きょうつう",
+      "romaji": "kyoutsuu",
+      "pt": "Comum",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyoudou",
+      "kanji": "共同",
+      "kana": "きょうどう",
+      "romaji": "kyoudou",
+      "pt": "Fazendo juntos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyoufu",
+      "kanji": "恐怖",
+      "kana": "きょうふ",
+      "romaji": "kyoufu",
+      "pt": "Medo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    },
+    {
+      "id": "w315-kyoka",
+      "kanji": "許可",
+      "kana": "きょか",
+      "romaji": "kyoka",
+      "pt": "Permissão, Autorização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v15"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 15)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

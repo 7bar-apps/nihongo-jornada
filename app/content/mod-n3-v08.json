@@ -1,0 +1,415 @@
+{
+  "id": "n3-v08",
+  "licoes": [
+    {
+      "id": "n3-v08-1",
+      "titulo": "Grupo 8.1",
+      "vocab": [
+        "w308-awateru",
+        "w308-aware",
+        "w308-an",
+        "w308-angai",
+        "w308-anki",
+        "w308-antei"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v08-2",
+      "titulo": "Grupo 8.2",
+      "vocab": [
+        "w308-annani",
+        "w308-i",
+        "w308-iin",
+        "w308-ikioi",
+        "w308-ikimono",
+        "w308-ishi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v08-3",
+      "titulo": "Grupo 8.3",
+      "vocab": [
+        "w308-iji",
+        "w308-ishiki",
+        "w308-ijou",
+        "w308-ijiwaru",
+        "w308-izumi",
+        "w308-izen"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v08-4",
+      "titulo": "Grupo 8.4",
+      "vocab": [
+        "w308-ita",
+        "w308-idai",
+        "w308-idaku",
+        "w308-itaru",
+        "w308-ichiji",
+        "w308-ichidoni"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v08-5",
+      "titulo": "Grupo 8.5",
+      "vocab": [
+        "w308-ichiba",
+        "w308-ikka",
+        "w308-isshu",
+        "w308-isshun",
+        "w308-isshou",
+        "w308-issou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w308-awateru",
+      "kanji": "慌てる",
+      "kana": "あわてる",
+      "romaji": "awateru",
+      "pt": "Ficar confuso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-aware",
+      "kanji": "哀れ",
+      "kana": "あわれ",
+      "romaji": "aware",
+      "pt": "Adulação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-an",
+      "kanji": "案",
+      "kana": "あん",
+      "romaji": "an",
+      "pt": "Metáfora",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-angai",
+      "kanji": "案外",
+      "kana": "あんがい",
+      "romaji": "angai",
+      "pt": "Palavra de respeito adicionada ao nome do de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-anki",
+      "kanji": "暗記",
+      "kana": "あんき",
+      "romaji": "anki",
+      "pt": "Memorização",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-antei",
+      "kanji": "安定",
+      "kana": "あんてい",
+      "romaji": "antei",
+      "pt": "Chegada em segurança",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-annani",
+      "kana": "あんなに",
+      "romaji": "annani",
+      "pt": "Nessa medida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-i",
+      "kanji": "胃",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "Estômago",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-iin",
+      "kanji": "委員",
+      "kana": "いいん",
+      "romaji": "iin",
+      "pt": "Membro do comitê",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ikioi",
+      "kanji": "勢い",
+      "kana": "いきおい",
+      "romaji": "ikioi",
+      "pt": "Força",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ikimono",
+      "kanji": "生き物",
+      "kana": "いきもの",
+      "romaji": "ikimono",
+      "pt": "Ser vivo, Coisa viva",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ishi",
+      "kanji": "医師",
+      "kana": "いし",
+      "romaji": "ishi",
+      "pt": "Médico, Doutor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-iji",
+      "kanji": "維持",
+      "kana": "いじ",
+      "romaji": "iji",
+      "pt": "Manutenção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ishiki",
+      "kanji": "意識",
+      "kana": "いしき",
+      "romaji": "ishiki",
+      "pt": "Manifestação de intenção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ijou",
+      "kanji": "異常",
+      "kana": "いじょう",
+      "romaji": "ijou",
+      "pt": "Fenômeno estranho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ijiwaru",
+      "kanji": "意地悪",
+      "kana": "いじわる",
+      "romaji": "ijiwaru",
+      "pt": "Pessoa obstinada",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-izumi",
+      "kanji": "泉",
+      "kana": "いずみ",
+      "romaji": "izumi",
+      "pt": "Primavera, Mola",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-izen",
+      "kanji": "以前",
+      "kana": "いぜん",
+      "romaji": "izen",
+      "pt": "Atrás, Ha, Ha pouco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ita",
+      "kanji": "板",
+      "kana": "いた",
+      "romaji": "ita",
+      "pt": "Quadro, Conselho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-idai",
+      "kanji": "偉大",
+      "kana": "いだい",
+      "romaji": "idai",
+      "pt": "Viés",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-idaku",
+      "kanji": "抱く",
+      "kana": "いだく",
+      "romaji": "idaku",
+      "pt": "Para abraçar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-itaru",
+      "kanji": "至る",
+      "kana": "いたる",
+      "romaji": "itaru",
+      "pt": "Para chegar a",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ichiji",
+      "kanji": "一時",
+      "kana": "いちじ",
+      "romaji": "ichiji",
+      "pt": "Uma hora, Uma hora da tarde",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ichidoni",
+      "kanji": "一度に",
+      "kana": "いちどに",
+      "romaji": "ichidoni",
+      "pt": "Tudo de uma vez",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ichiba",
+      "kanji": "市場",
+      "kana": "いちば",
+      "romaji": "ichiba",
+      "pt": "mercado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-ikka",
+      "kanji": "一家",
+      "kana": "いっか",
+      "romaji": "ikka",
+      "pt": "Uma família",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-isshu",
+      "kanji": "一種",
+      "kana": "いっしゅ",
+      "romaji": "isshu",
+      "pt": "Espécies",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-isshun",
+      "kanji": "一瞬",
+      "kana": "いっしゅん",
+      "romaji": "isshun",
+      "pt": "Instantâneo, Imediato",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-isshou",
+      "kanji": "一生",
+      "kana": "いっしょう",
+      "romaji": "isshou",
+      "pt": "Toda a vida, Vida inteira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    },
+    {
+      "id": "w308-issou",
+      "kanji": "一層",
+      "kana": "いっそう",
+      "romaji": "issou",
+      "pt": "Copse, Copa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v08"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 8)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

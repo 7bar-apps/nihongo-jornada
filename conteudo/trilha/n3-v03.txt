@@ -1,0 +1,49 @@
+id: n3-v03
+titulo: Vocabulário N3 · grupo 3
+tema: vocabulário N3
+cenario: interior
+prefixo: w303
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 3) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 3.1
+修理|しゅうり|Consertando, Reparando
+主義|しゅぎ|Doutrina
+宿泊|しゅくはく|Hospedagem, Alojamento
+手術|しゅじゅつ|Cirurgia
+首相|しゅしょう|Primeiro-ministro
+手段|しゅだん|Significa
+
+## Grupo 3.2
+主張|しゅちょう|Reivindicação, Reclamacao
+出場|しゅつじょう|aparência
+出版|しゅっぱん|Publicação
+首都|しゅと|Cidade capital, Capital
+主婦|しゅふ|Dona-de-casa
+主要|しゅよう|Chefe
+
+## Grupo 3.3
+需要|じゅよう|Demanda
+順|じゅん|Encomenda
+使用|しよう|Use, Usar, Utilizar
+小|しょう|Pequenez, Pequena dimensão
+上|じょう|Do ponto de vista de
+障害|しょうがい|Obstáculo, Entrave
+
+## Grupo 3.4
+乗客|じょうきゃく|Passageiro
+上京|じょうきょう|Procedendo para a capital
+正午|しょうご|Meio-dia
+少女|しょうじょ|Garotinha, Menininha
+少々|しょうしょう|Apenas um minuto
+症状|しょうじょう|Sintomas
+
+## Grupo 3.5
+生じる|しょうじる|Para produzir, Produzir
+上等|じょうとう|Uera, Superior
+衝突|しょうとつ|Colisão
+商人|しょうにん|Comerciante, Negociante
+少年|しょうねん|Menino
+商売|しょうばい|Comércio

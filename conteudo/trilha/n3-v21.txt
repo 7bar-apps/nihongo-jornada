@@ -1,0 +1,49 @@
+id: n3-v21
+titulo: Vocabulário N3 · grupo 21
+tema: vocabulário N3
+cenario: interior
+prefixo: w321
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 21) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 21.1
+酒|さけ|Álcool
+支える|ささえる|Para apoiar
+刺さる|ささる|Para se colar
+刺す|さす|Para trespassar, Para furar
+座席|ざせき|Assento, Sede, Cadeira
+札|さつ|Nota
+
+## Grupo 21.2
+作家|さっか|Autor
+作曲|さっきょく|Composição
+ざっと|ざっと|Aproximadamente, Mais ou menos
+さっぱり|さっぱり|Sentindo-se refrescado
+砂漠|さばく|Deserto
+差別|さべつ|Discriminação
+
+## Grupo 21.3
+ママ|ママ|Mogno
+丸|まる|Círculo
+万一|まんいち|Emergência
+身|み|Corpo
+見送り|みおくり|Ver um fora
+味方|みかた|Amigo
+
+## Grupo 21.4
+見事|みごと|Esplêndido
+ミス|ミス|Máquina de costura
+満ちる|みちる|Para estar cheio, Para ser plena
+密|みつ|Densidade
+見舞い|みまい|Visitando pessoas doentes ou angustiadas
+土産|みやげ|Presente
+
+## Grupo 21.5
+都|みやこ|Miyabi, Capital
+妙|みょう|Estranho
+明後日|みょうごにち|Depois de amanhã
+未来|みらい|O futuro
+魅力|みりょく|Charme, Encanto
+診る|みる|Para examinar

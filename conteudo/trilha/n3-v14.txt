@@ -1,0 +1,49 @@
+id: n3-v14
+titulo: Vocabulário N3 · grupo 14
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w314
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 14) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 14.1
+悲しむ|かなしむ|Para ficar triste
+必ずしも|かならずしも|Nem sempre
+金|かね|Dinheiro
+可能|かのう|Potencial
+株|かぶ|Estoque, Ações
+被る|かぶる|Para colocar
+
+## Grupo 14.2
+科目|かもく|disciplina, materia
+柄|がら|Padrão, Modelo
+刈る|かる|Para cortar
+可愛らしい|かわいらしい|Adorável, Linda
+乾かす|かわかす|Para secar
+缶|かん|Pode
+
+## Grupo 14.3
+考え|かんがえ|Pensando
+感覚|かんかく|Sentido, Senso
+観客|かんきゃく|Público, Audiencia, Plateia
+環境|かんきょう|Meio ambiente, Ambiente
+歓迎|かんげい|Bem-vindo
+観察|かんさつ|Observação
+
+## Grupo 14.4
+患者|かんじゃ|A) paciente, A) doente
+勘定|かんじょう|Cálculo
+感じる|かんじる|Para sentir, Sentir
+関する|かんする|Para se preocupar
+完全|かんぜん|Perfeição
+乾燥|かんそう|Secura, Aridez
+
+## Grupo 14.5
+監督|かんとく|Supervisão
+管理|かんり|Controle
+完了|かんりょう|Conclusão, Finalização
+関連|かんれん|Relação
+議員|ぎいん|Membro da dieta, congresso ou parlamento
+議会|ぎかい|Congresso

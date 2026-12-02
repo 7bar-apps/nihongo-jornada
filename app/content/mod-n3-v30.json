@@ -1,0 +1,416 @@
+{
+  "id": "n3-v30",
+  "licoes": [
+    {
+      "id": "n3-v30-1",
+      "titulo": "Grupo 30.1",
+      "vocab": [
+        "w330-chika",
+        "w330-chikagoro",
+        "w330-chikyuu",
+        "w330-chiku",
+        "w330-chiji",
+        "w330-chichioya"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v30-2",
+      "titulo": "Grupo 30.2",
+      "vocab": [
+        "w330-chinou",
+        "w330-chiheisen",
+        "w330-cha",
+        "w330-chuu",
+        "w330-chuuou",
+        "w330-chuugaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v30-3",
+      "titulo": "Grupo 30.3",
+      "vocab": [
+        "w330-chuuko",
+        "w330-chuushoku",
+        "w330-chuumoku",
+        "w330-chuumon",
+        "w330-chouki",
+        "w330-choushi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v30-4",
+      "titulo": "Grupo 30.4",
+      "vocab": [
+        "w330-choujou",
+        "w330-chokusetsu",
+        "w330-chosha",
+        "w330-chirasu",
+        "w330-chiru",
+        "w330-tsuini"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v30-5",
+      "titulo": "Grupo 30.5",
+      "vocab": [
+        "w330-tsuuka",
+        "w330-tsuugaku",
+        "w330-tsuukin",
+        "w330-tsuukou",
+        "w330-tsuujiru",
+        "w330-tsuushin"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w330-chika",
+      "kanji": "地下",
+      "kana": "ちか",
+      "romaji": "chika",
+      "pt": "Porão, Subsolo, Cave",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chikagoro",
+      "kanji": "近頃",
+      "kana": "ちかごろ",
+      "romaji": "chikagoro",
+      "pt": "Ultimamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chikyuu",
+      "kanji": "地球",
+      "kana": "ちきゅう",
+      "romaji": "chikyuu",
+      "pt": "A terra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chiku",
+      "kanji": "地区",
+      "kana": "ちく",
+      "romaji": "chiku",
+      "pt": "Distrito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chiji",
+      "kanji": "知事",
+      "kana": "ちじ",
+      "romaji": "chiji",
+      "pt": "Governador da prefeitura",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chichioya",
+      "kanji": "父親",
+      "kana": "ちちおや",
+      "romaji": "chichioya",
+      "pt": "Pai",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chinou",
+      "kanji": "知能",
+      "kana": "ちのう",
+      "romaji": "chinou",
+      "pt": "Inteligência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chiheisen",
+      "kanji": "地平線",
+      "kana": "ちへいせん",
+      "romaji": "chiheisen",
+      "pt": "Horizonte",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-cha",
+      "kanji": "茶",
+      "kana": "ちゃ",
+      "romaji": "cha",
+      "pt": "Chá",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuu",
+      "kanji": "中",
+      "kana": "ちゅう",
+      "romaji": "chuu",
+      "pt": "Médio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuuou",
+      "kanji": "中央",
+      "kana": "ちゅうおう",
+      "romaji": "chuuou",
+      "pt": "Centro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuugaku",
+      "kanji": "中学",
+      "kana": "ちゅうがく",
+      "romaji": "chuugaku",
+      "pt": "Ensino médio, Ensino fundamental",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuuko",
+      "kanji": "中古",
+      "kana": "ちゅうこ",
+      "romaji": "chuuko",
+      "pt": "Usado, Utilizado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuushoku",
+      "kanji": "昼食",
+      "kana": "ちゅうしょく",
+      "romaji": "chuushoku",
+      "pt": "Almoço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuumoku",
+      "kanji": "注目",
+      "kana": "ちゅうもく",
+      "romaji": "chuumoku",
+      "pt": "Aviso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chuumon",
+      "kanji": "注文",
+      "kana": "ちゅうもん",
+      "romaji": "chuumon",
+      "pt": "Encomenda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chouki",
+      "kanji": "長期",
+      "kana": "ちょうき",
+      "romaji": "chouki",
+      "pt": "Longo prazo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-choushi",
+      "kanji": "調子",
+      "kana": "ちょうし",
+      "romaji": "choushi",
+      "pt": "Música, Melodia, Faixa, Sintonizar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-choujou",
+      "kanji": "頂上",
+      "kana": "ちょうじょう",
+      "romaji": "choujou",
+      "pt": "Topo, Início",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chokusetsu",
+      "kanji": "直接",
+      "kana": "ちょくせつ",
+      "romaji": "chokusetsu",
+      "pt": "Direto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chosha",
+      "kanji": "著者",
+      "kana": "ちょしゃ",
+      "romaji": "chosha",
+      "pt": "Autor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chirasu",
+      "kanji": "散らす",
+      "kana": "ちらす",
+      "romaji": "chirasu",
+      "pt": "Para dispersar, Para espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-chiru",
+      "kanji": "散る",
+      "kana": "ちる",
+      "romaji": "chiru",
+      "pt": "Para cair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuini",
+      "kanji": "遂に",
+      "kana": "ついに",
+      "romaji": "tsuini",
+      "pt": "Finalmente, Por fim",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuuka",
+      "kanji": "通過",
+      "kana": "つうか",
+      "romaji": "tsuuka",
+      "pt": "Passagem através",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuugaku",
+      "kanji": "通学",
+      "kana": "つうがく",
+      "romaji": "tsuugaku",
+      "pt": "Deslocamento para a escola",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuukin",
+      "kanji": "通勤",
+      "kana": "つうきん",
+      "romaji": "tsuukin",
+      "pt": "Deslocamento para o trabalho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuukou",
+      "kanji": "通行",
+      "kana": "つうこう",
+      "romaji": "tsuukou",
+      "pt": "Passagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuujiru",
+      "kanji": "通じる",
+      "kana": "つうじる",
+      "romaji": "tsuujiru",
+      "pt": "A ser aberto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    },
+    {
+      "id": "w330-tsuushin",
+      "kanji": "通信",
+      "kana": "つうしん",
+      "romaji": "tsuushin",
+      "pt": "Correspondência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v30"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 30)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

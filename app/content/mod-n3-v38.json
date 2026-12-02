@@ -1,0 +1,415 @@
+{
+  "id": "n3-v38",
+  "licoes": [
+    {
+      "id": "n3-v38-1",
+      "titulo": "Grupo 38.1",
+      "vocab": [
+        "w338-hitogomi",
+        "w338-hitoshii",
+        "w338-hitorihitori",
+        "w338-hihyou",
+        "w338-himitsu",
+        "w338-bimyou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v38-2",
+      "titulo": "Grupo 38.2",
+      "vocab": [
+        "w338-himo",
+        "w338-hyou",
+        "w338-byou",
+        "w338-hyouka",
+        "w338-byoudou",
+        "w338-hyouban"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v38-3",
+      "titulo": "Grupo 38.3",
+      "vocab": [
+        "w338-hyoumen",
+        "w338-hirogaru",
+        "w338-hirogeru",
+        "w338-hiromeru",
+        "w338-hin",
+        "w338-bin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v38-4",
+      "titulo": "Grupo 38.4",
+      "vocab": [
+        "w338-pin",
+        "w338-fu",
+        "w338-bu",
+        "w338-fuan",
+        "w338-fuukei",
+        "w338-fue"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v38-5",
+      "titulo": "Grupo 38.5",
+      "vocab": [
+        "w338-fuka",
+        "w338-fukamaru",
+        "w338-buki",
+        "w338-fukumeru",
+        "w338-fukou",
+        "w338-fushi"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w338-hitogomi",
+      "kanji": "人込み",
+      "kana": "ひとごみ",
+      "romaji": "hitogomi",
+      "pt": "Multidão de pessoas, Multidao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hitoshii",
+      "kanji": "等しい",
+      "kana": "ひとしい",
+      "romaji": "hitoshii",
+      "pt": "Igual",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hitorihitori",
+      "kanji": "一人一人",
+      "kana": "ひとりひとり",
+      "romaji": "hitorihitori",
+      "pt": "Um a um",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hihyou",
+      "kanji": "批評",
+      "kana": "ひひょう",
+      "romaji": "hihyou",
+      "pt": "Críticas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-himitsu",
+      "kanji": "秘密",
+      "kana": "ひみつ",
+      "romaji": "himitsu",
+      "pt": "Segredo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-bimyou",
+      "kanji": "微妙",
+      "kana": "びみょう",
+      "romaji": "bimyou",
+      "pt": "Delicado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-himo",
+      "kanji": "紐",
+      "kana": "ひも",
+      "romaji": "himo",
+      "pt": "Corda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hyou",
+      "kanji": "表",
+      "kana": "ひょう",
+      "romaji": "hyou",
+      "pt": "Tabela",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-byou",
+      "kanji": "秒",
+      "kana": "びょう",
+      "romaji": "byou",
+      "pt": "Segundo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hyouka",
+      "kanji": "評価",
+      "kana": "ひょうか",
+      "romaji": "hyouka",
+      "pt": "Avaliação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-byoudou",
+      "kanji": "平等",
+      "kana": "びょうどう",
+      "romaji": "byoudou",
+      "pt": "Igualdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hyouban",
+      "kanji": "評判",
+      "kana": "ひょうばん",
+      "romaji": "hyouban",
+      "pt": "Fama",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hyoumen",
+      "kanji": "表面",
+      "kana": "ひょうめん",
+      "romaji": "hyoumen",
+      "pt": "Superfície",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hirogaru",
+      "kanji": "広がる",
+      "kana": "ひろがる",
+      "romaji": "hirogaru",
+      "pt": "Para se espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hirogeru",
+      "kanji": "広げる",
+      "kana": "ひろげる",
+      "romaji": "hirogeru",
+      "pt": "Para divulgar, Para espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hiromeru",
+      "kanji": "広める",
+      "kana": "ひろめる",
+      "romaji": "hiromeru",
+      "pt": "Para divulgar, Para espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-hin",
+      "kanji": "品",
+      "kana": "ひん",
+      "romaji": "hin",
+      "pt": "Elegância",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-bin",
+      "kanji": "瓶",
+      "kana": "びん",
+      "romaji": "bin",
+      "pt": "Garrafa, Frasco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-pin",
+      "kana": "ピン",
+      "romaji": "pin",
+      "pt": "Edifício elevado sobre colunas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fu",
+      "kanji": "不",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "Un-",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-bu",
+      "kanji": "不",
+      "kana": "ぶ",
+      "romaji": "bu",
+      "pt": "Non, Un-",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fuan",
+      "kanji": "不安",
+      "kana": "ふあん",
+      "romaji": "fuan",
+      "pt": "Ansiedade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fuukei",
+      "kanji": "風景",
+      "kana": "ふうけい",
+      "romaji": "fuukei",
+      "pt": "Cenário",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fue",
+      "kanji": "笛",
+      "kana": "ふえ",
+      "romaji": "fue",
+      "pt": "Flauta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fuka",
+      "kanji": "不可",
+      "kana": "ふか",
+      "romaji": "fuka",
+      "pt": "Errado, Erradamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fukamaru",
+      "kanji": "深まる",
+      "kana": "ふかまる",
+      "romaji": "fukamaru",
+      "pt": "Para aprofundar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-buki",
+      "kanji": "武器",
+      "kana": "ぶき",
+      "romaji": "buki",
+      "pt": "Arma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fukumeru",
+      "kanji": "含める",
+      "kana": "ふくめる",
+      "romaji": "fukumeru",
+      "pt": "Para incluir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fukou",
+      "kanji": "不幸",
+      "kana": "ふこう",
+      "romaji": "fukou",
+      "pt": "Infelicidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    },
+    {
+      "id": "w338-fushi",
+      "kanji": "節",
+      "kana": "ふし",
+      "romaji": "fushi",
+      "pt": "Conjunto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v38"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 38)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "id": "n3-v21",
+  "licoes": [
+    {
+      "id": "n3-v21-1",
+      "titulo": "Grupo 21.1",
+      "vocab": [
+        "w321-sake",
+        "w321-sasaeru",
+        "w321-sasaru",
+        "w321-sasu",
+        "w321-zaseki",
+        "w321-satsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v21-2",
+      "titulo": "Grupo 21.2",
+      "vocab": [
+        "w321-sakka",
+        "w321-sakkyoku",
+        "w321-zatto",
+        "w321-sappari",
+        "w321-sabaku",
+        "w321-sabetsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v21-3",
+      "titulo": "Grupo 21.3",
+      "vocab": [
+        "w321-mama",
+        "w321-maru",
+        "w321-manichi",
+        "w321-mi",
+        "w321-miokuri",
+        "w321-mikata"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v21-4",
+      "titulo": "Grupo 21.4",
+      "vocab": [
+        "w321-migoto",
+        "w321-misu",
+        "w321-michiru",
+        "w321-mitsu",
+        "w321-mimai",
+        "w321-miyage"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v21-5",
+      "titulo": "Grupo 21.5",
+      "vocab": [
+        "w321-miyako",
+        "w321-myou",
+        "w321-myougonichi",
+        "w321-mirai",
+        "w321-miryoku",
+        "w321-miru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w321-sake",
+      "kanji": "酒",
+      "kana": "さけ",
+      "romaji": "sake",
+      "pt": "Álcool",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sasaeru",
+      "kanji": "支える",
+      "kana": "ささえる",
+      "romaji": "sasaeru",
+      "pt": "Para apoiar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sasaru",
+      "kanji": "刺さる",
+      "kana": "ささる",
+      "romaji": "sasaru",
+      "pt": "Para se colar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sasu",
+      "kanji": "刺す",
+      "kana": "さす",
+      "romaji": "sasu",
+      "pt": "Para trespassar, Para furar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-zaseki",
+      "kanji": "座席",
+      "kana": "ざせき",
+      "romaji": "zaseki",
+      "pt": "Assento, Sede, Cadeira",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-satsu",
+      "kanji": "札",
+      "kana": "さつ",
+      "romaji": "satsu",
+      "pt": "Nota",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sakka",
+      "kanji": "作家",
+      "kana": "さっか",
+      "romaji": "sakka",
+      "pt": "Autor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sakkyoku",
+      "kanji": "作曲",
+      "kana": "さっきょく",
+      "romaji": "sakkyoku",
+      "pt": "Composição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-zatto",
+      "kana": "ざっと",
+      "romaji": "zatto",
+      "pt": "Aproximadamente, Mais ou menos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sappari",
+      "kana": "さっぱり",
+      "romaji": "sappari",
+      "pt": "Sentindo-se refrescado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sabaku",
+      "kanji": "砂漠",
+      "kana": "さばく",
+      "romaji": "sabaku",
+      "pt": "Deserto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-sabetsu",
+      "kanji": "差別",
+      "kana": "さべつ",
+      "romaji": "sabetsu",
+      "pt": "Discriminação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mama",
+      "kana": "ママ",
+      "romaji": "mama",
+      "pt": "Mogno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-maru",
+      "kanji": "丸",
+      "kana": "まる",
+      "romaji": "maru",
+      "pt": "Círculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-manichi",
+      "kanji": "万一",
+      "kana": "まんいち",
+      "romaji": "manichi",
+      "pt": "Emergência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mi",
+      "kanji": "身",
+      "kana": "み",
+      "romaji": "mi",
+      "pt": "Corpo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-miokuri",
+      "kanji": "見送り",
+      "kana": "みおくり",
+      "romaji": "miokuri",
+      "pt": "Ver um fora",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mikata",
+      "kanji": "味方",
+      "kana": "みかた",
+      "romaji": "mikata",
+      "pt": "Amigo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-migoto",
+      "kanji": "見事",
+      "kana": "みごと",
+      "romaji": "migoto",
+      "pt": "Esplêndido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-misu",
+      "kana": "ミス",
+      "romaji": "misu",
+      "pt": "Máquina de costura",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-michiru",
+      "kanji": "満ちる",
+      "kana": "みちる",
+      "romaji": "michiru",
+      "pt": "Para estar cheio, Para ser plena",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mitsu",
+      "kanji": "密",
+      "kana": "みつ",
+      "romaji": "mitsu",
+      "pt": "Densidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mimai",
+      "kanji": "見舞い",
+      "kana": "みまい",
+      "romaji": "mimai",
+      "pt": "Visitando pessoas doentes ou angustiadas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-miyage",
+      "kanji": "土産",
+      "kana": "みやげ",
+      "romaji": "miyage",
+      "pt": "Presente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-miyako",
+      "kanji": "都",
+      "kana": "みやこ",
+      "romaji": "miyako",
+      "pt": "Miyabi, Capital",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-myou",
+      "kanji": "妙",
+      "kana": "みょう",
+      "romaji": "myou",
+      "pt": "Estranho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-myougonichi",
+      "kanji": "明後日",
+      "kana": "みょうごにち",
+      "romaji": "myougonichi",
+      "pt": "Depois de amanhã",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-mirai",
+      "kanji": "未来",
+      "kana": "みらい",
+      "romaji": "mirai",
+      "pt": "O futuro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-miryoku",
+      "kanji": "魅力",
+      "kana": "みりょく",
+      "romaji": "miryoku",
+      "pt": "Charme, Encanto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    },
+    {
+      "id": "w321-miru",
+      "kanji": "診る",
+      "kana": "みる",
+      "romaji": "miru",
+      "pt": "Para examinar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v21"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 21)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

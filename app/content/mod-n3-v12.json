@@ -1,0 +1,414 @@
+{
+  "id": "n3-v12",
+  "licoes": [
+    {
+      "id": "n3-v12-1",
+      "titulo": "Grupo 12.1",
+      "vocab": [
+        "w312-ofusu",
+        "w312-oboreru",
+        "w312-omae",
+        "w312-omenikakaru",
+        "w312-omoitsuku",
+        "w312-oyogi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v12-2",
+      "titulo": "Grupo 12.2",
+      "vocab": [
+        "w312-oyobosu",
+        "w312-orosu",
+        "w312-on",
+        "w312-ondan",
+        "w312-kaa",
+        "w312-kai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v12-3",
+      "titulo": "Grupo 12.3",
+      "vocab": [
+        "w312-gai",
+        "w312-kaiin",
+        "w312-kaiga",
+        "w312-kaigai",
+        "w312-kaikei",
+        "w312-kaigou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v12-4",
+      "titulo": "Grupo 12.4",
+      "vocab": [
+        "w312-gaikou",
+        "w312-kaishaku",
+        "w312-gaishutsu",
+        "w312-kaizen",
+        "w312-kaiteki",
+        "w312-kaifuku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v12-5",
+      "titulo": "Grupo 12.5",
+      "vocab": [
+        "w312-kau",
+        "w312-kaesu",
+        "w312-kaori",
+        "w312-gaka",
+        "w312-kakaeru",
+        "w312-kakaku"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w312-ofusu",
+      "kana": "オフィス",
+      "romaji": "ofuぃsu",
+      "pt": "Registro oficial",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-oboreru",
+      "kanji": "溺れる",
+      "kana": "おぼれる",
+      "romaji": "oboreru",
+      "pt": "Para se afogar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-omae",
+      "kanji": "お前",
+      "kana": "おまえ",
+      "romaji": "omae",
+      "pt": "Você",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-omenikakaru",
+      "kanji": "お目に掛かる",
+      "kana": "おめにかかる",
+      "romaji": "omenikakaru",
+      "pt": "A conhecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-omoitsuku",
+      "kanji": "思い付く",
+      "kana": "おもいつく",
+      "romaji": "omoitsuku",
+      "pt": "Para pensar em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-oyogi",
+      "kanji": "泳ぎ",
+      "kana": "およぎ",
+      "romaji": "oyogi",
+      "pt": "Natação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-oyobosu",
+      "kanji": "及ぼす",
+      "kana": "およぼす",
+      "romaji": "oyobosu",
+      "pt": "Para exercer, Exercer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-orosu",
+      "kanji": "下す",
+      "kana": "おろす",
+      "romaji": "orosu",
+      "pt": "Para derrubar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-on",
+      "kanji": "音",
+      "kana": "おん",
+      "romaji": "on",
+      "pt": "Som",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-ondan",
+      "kanji": "温暖",
+      "kana": "おんだん",
+      "romaji": "ondan",
+      "pt": "Quente, Calor, Caloroso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaa",
+      "kana": "カー",
+      "romaji": "kaa",
+      "pt": "Ovação, Aclamação, Ovacionismo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kai",
+      "kanji": "貝",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "Marisco, Moluscos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-gai",
+      "kanji": "害",
+      "kana": "がい",
+      "romaji": "gai",
+      "pt": "Lesões, Ferimentos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaiin",
+      "kanji": "会員",
+      "kana": "かいいん",
+      "romaji": "kaiin",
+      "pt": "Membro, Sócio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaiga",
+      "kanji": "絵画",
+      "kana": "かいが",
+      "romaji": "kaiga",
+      "pt": "Pintura, Quadro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaigai",
+      "kanji": "海外",
+      "kana": "かいがい",
+      "romaji": "kaigai",
+      "pt": "Estrangeiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaikei",
+      "kanji": "会計",
+      "kana": "かいけい",
+      "romaji": "kaikei",
+      "pt": "Conta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaigou",
+      "kanji": "会合",
+      "kana": "かいごう",
+      "romaji": "kaigou",
+      "pt": "Reunião, Encontro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-gaikou",
+      "kanji": "外交",
+      "kana": "がいこう",
+      "romaji": "gaikou",
+      "pt": "Diplomacia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaishaku",
+      "kanji": "解釈",
+      "kana": "かいしゃく",
+      "romaji": "kaishaku",
+      "pt": "Explicação, Esclarecimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-gaishutsu",
+      "kanji": "外出",
+      "kana": "がいしゅつ",
+      "romaji": "gaishutsu",
+      "pt": "Sair",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaizen",
+      "kanji": "改善",
+      "kana": "かいぜん",
+      "romaji": "kaizen",
+      "pt": "Melhoria, Melhoramento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaiteki",
+      "kanji": "快適",
+      "kana": "かいてき",
+      "romaji": "kaiteki",
+      "pt": "Agradável",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaifuku",
+      "kanji": "回復",
+      "kana": "かいふく",
+      "romaji": "kaifuku",
+      "pt": "Restauração",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kau",
+      "kanji": "飼う",
+      "kana": "かう",
+      "romaji": "kau",
+      "pt": "Para manter",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaesu",
+      "kanji": "帰す",
+      "kana": "かえす",
+      "romaji": "kaesu",
+      "pt": "Para enviar de volta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kaori",
+      "kanji": "香り",
+      "kana": "かおり",
+      "romaji": "kaori",
+      "pt": "Kaori , Aroma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-gaka",
+      "kanji": "画家",
+      "kana": "がか",
+      "romaji": "gaka",
+      "pt": "Pintor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kakaeru",
+      "kanji": "抱える",
+      "kana": "かかえる",
+      "romaji": "kakaeru",
+      "pt": "Para segurar ou carregar por baixo ou nos br",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    },
+    {
+      "id": "w312-kakaku",
+      "kanji": "価格",
+      "kana": "かかく",
+      "romaji": "kakaku",
+      "pt": "Preço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v12"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 12)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

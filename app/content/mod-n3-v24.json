@@ -1,0 +1,413 @@
+{
+  "id": "n3-v24",
+  "licoes": [
+    {
+      "id": "n3-v24-1",
+      "titulo": "Grupo 24.1",
+      "vocab": [
+        "w324-youjin",
+        "w324-yousuruni",
+        "w324-youso",
+        "w324-youten",
+        "w324-youbi",
+        "w324-yoki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v24-2",
+      "titulo": "Grupo 24.2",
+      "vocab": [
+        "w324-yokogiru",
+        "w324-yogosu",
+        "w324-yosu",
+        "w324-yoseru",
+        "w324-yotto",
+        "w324-yonaka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v24-3",
+      "titulo": "Grupo 24.3",
+      "vocab": [
+        "w324-yononaka",
+        "w324-yohou",
+        "w324-yobou",
+        "w324-yomi",
+        "w324-yome",
+        "w324-yoyuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v24-4",
+      "titulo": "Grupo 24.4",
+      "vocab": [
+        "w324-raitaa",
+        "w324-raku",
+        "w324-raketto",
+        "w324-rieki",
+        "w324-rikai",
+        "w324-riku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v24-5",
+      "titulo": "Grupo 24.5",
+      "vocab": [
+        "w324-rikou",
+        "w324-rikon",
+        "w324-ritsu",
+        "w324-ryuugaku",
+        "w324-ryuukou",
+        "w324-ryou"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w324-youjin",
+      "kanji": "用心",
+      "kana": "ようじん",
+      "romaji": "youjin",
+      "pt": "Cuidados, Atendimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yousuruni",
+      "kanji": "要するに",
+      "kana": "ようするに",
+      "romaji": "yousuruni",
+      "pt": "Em uma palavra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-youso",
+      "kanji": "要素",
+      "kana": "ようそ",
+      "romaji": "youso",
+      "pt": "Componente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-youten",
+      "kanji": "要点",
+      "kana": "ようてん",
+      "romaji": "youten",
+      "pt": "Resumo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-youbi",
+      "kanji": "曜日",
+      "kana": "ようび",
+      "romaji": "youbi",
+      "pt": "Dia da semana",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yoki",
+      "kanji": "予期",
+      "kana": "よき",
+      "romaji": "yoki",
+      "pt": "Expectativa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yokogiru",
+      "kanji": "横切る",
+      "kana": "よこぎる",
+      "romaji": "yokogiru",
+      "pt": "Para atravessar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yogosu",
+      "kanji": "汚す",
+      "kana": "よごす",
+      "romaji": "yogosu",
+      "pt": "Para poluir, Poluir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yosu",
+      "kanji": "止す",
+      "kana": "よす",
+      "romaji": "yosu",
+      "pt": "Para cessar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yoseru",
+      "kanji": "寄せる",
+      "kana": "よせる",
+      "romaji": "yoseru",
+      "pt": "Para se aproximar, Para chegar perto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yotto",
+      "kana": "ヨット",
+      "romaji": "yotto",
+      "pt": "Yachtel",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yonaka",
+      "kanji": "夜中",
+      "kana": "よなか",
+      "romaji": "yonaka",
+      "pt": "No meio da noite",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yononaka",
+      "kanji": "世の中",
+      "kana": "よのなか",
+      "romaji": "yononaka",
+      "pt": "Sociedade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yohou",
+      "kanji": "予報",
+      "kana": "よほう",
+      "romaji": "yohou",
+      "pt": "Previsão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yobou",
+      "kanji": "予防",
+      "kana": "よぼう",
+      "romaji": "yobou",
+      "pt": "Prevenção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yomi",
+      "kanji": "読み",
+      "kana": "よみ",
+      "romaji": "yomi",
+      "pt": "Lendo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yome",
+      "kanji": "嫁",
+      "kana": "よめ",
+      "romaji": "yome",
+      "pt": "Esposa, Mulher",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-yoyuu",
+      "kanji": "余裕",
+      "kana": "よゆう",
+      "romaji": "yoyuu",
+      "pt": "Excedente, Superavit",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-raitaa",
+      "kana": "ライター",
+      "romaji": "raitaa",
+      "pt": "Licença",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-raku",
+      "kanji": "楽",
+      "kana": "らく",
+      "romaji": "raku",
+      "pt": "Conforto, Comodidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-raketto",
+      "kana": "ラケット",
+      "romaji": "raketto",
+      "pt": "Raglan",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-rieki",
+      "kanji": "利益",
+      "kana": "りえき",
+      "romaji": "rieki",
+      "pt": "Lucro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-rikai",
+      "kanji": "理解",
+      "kana": "りかい",
+      "romaji": "rikai",
+      "pt": "Entendimento, Compreensao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-riku",
+      "kanji": "陸",
+      "kana": "りく",
+      "romaji": "riku",
+      "pt": "Terra, Terreno",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-rikou",
+      "kanji": "利口",
+      "kana": "りこう",
+      "romaji": "rikou",
+      "pt": "Esperto, Inteligente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-rikon",
+      "kanji": "離婚",
+      "kana": "りこん",
+      "romaji": "rikon",
+      "pt": "Divórcio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-ritsu",
+      "kanji": "率",
+      "kana": "りつ",
+      "romaji": "ritsu",
+      "pt": "Tarifa, Taxa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-ryuugaku",
+      "kanji": "留学",
+      "kana": "りゅうがく",
+      "romaji": "ryuugaku",
+      "pt": "Estudando no exterior",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-ryuukou",
+      "kanji": "流行",
+      "kana": "りゅうこう",
+      "romaji": "ryuukou",
+      "pt": "Moda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    },
+    {
+      "id": "w324-ryou",
+      "kanji": "量",
+      "kana": "りょう",
+      "romaji": "ryou",
+      "pt": "Quantidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v24"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 24)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

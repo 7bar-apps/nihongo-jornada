@@ -1,0 +1,49 @@
+id: n3-v19
+titulo: Vocabulário N3 · grupo 19
+tema: vocabulário N3
+cenario: cidade
+prefixo: w319
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 19) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 19.1
+高速|こうそく|Alta velocidade
+強盗|ごうとう|Ladrão, Assaltante
+幸福|こうふく|Felicidade, Alegria
+公平|こうへい|Justiça, Equidade
+候補|こうほ|Candidato
+考慮|こうりょ|Consideração
+
+## Grupo 19.2
+越える|こえる|Para atravessar, Para cruzar
+コーチ|コーチ|Treinador, Técnico
+コード|コード|Código
+凍る|こおる|Para congelar, Congelar
+ゴール|ゴール|Bode
+語学|ごがく|Estudo de idiomas
+
+## Grupo 19.3
+呼吸|こきゅう|Respiração
+故郷|こきょう|Cidade natal, Cidade de origem
+極|ごく|Bastante, Muito
+国語|こくご|Língua nacional
+国籍|こくせき|Nacionalidade
+克服|こくふく|Conquista
+
+## Grupo 19.4
+国民|こくみん|Nação
+穀物|こくもつ|Grãos
+腰|こし|Voltar
+個人|こじん|Indivíduo, Pessoa fisica, Pessoa
+越す|こす|Para atravessar
+国家|こっか|Estado
+
+## Grupo 19.5
+国会|こっかい|Dieta nacional
+国境|こっきょう|Fronteira nacional
+骨折|こっせつ|Fratura óssea
+小包|こづつみ|Pacote, Encomenda
+琴|こと|Koto
+異なる|ことなる|Um amigo estimado

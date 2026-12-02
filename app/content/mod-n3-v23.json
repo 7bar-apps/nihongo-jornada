@@ -1,0 +1,414 @@
+{
+  "id": "n3-v23",
+  "licoes": [
+    {
+      "id": "n3-v23-1",
+      "titulo": "Grupo 23.1",
+      "vocab": [
+        "w323-monogoto",
+        "w323-moyasu",
+        "w323-monku",
+        "w323-yaku",
+        "w323-yachin",
+        "w323-yakkai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v23-2",
+      "titulo": "Grupo 23.2",
+      "vocab": [
+        "w323-yado",
+        "w323-yatou",
+        "w323-yaburu",
+        "w323-yabureru",
+        "w323-yaya",
+        "w323-yuiitsu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v23-3",
+      "titulo": "Grupo 23.3",
+      "vocab": [
+        "w323-yuuki",
+        "w323-yuukou",
+        "w323-yuushuu",
+        "w323-yuujou",
+        "w323-yuunou",
+        "w323-yuubin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v23-4",
+      "titulo": "Grupo 23.4",
+      "vocab": [
+        "w323-yuumoa",
+        "w323-yuuri",
+        "w323-yuka",
+        "w323-yukai",
+        "w323-yuzuru",
+        "w323-yutaka"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v23-5",
+      "titulo": "Grupo 23.5",
+      "vocab": [
+        "w323-yuderu",
+        "w323-yoake",
+        "w323-you",
+        "w323-youi",
+        "w323-youki",
+        "w323-youkyuu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w323-monogoto",
+      "kanji": "物事",
+      "kana": "ものごと",
+      "romaji": "monogoto",
+      "pt": "Coisas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-moyasu",
+      "kanji": "燃やす",
+      "kana": "もやす",
+      "romaji": "moyasu",
+      "pt": "Para queimar, Queimar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-monku",
+      "kanji": "文句",
+      "kana": "もんく",
+      "romaji": "monku",
+      "pt": "Reclamação, Queixa, Denuncia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yaku",
+      "kanji": "役",
+      "kana": "やく",
+      "romaji": "yaku",
+      "pt": "Mamoru, Use",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yachin",
+      "kanji": "家賃",
+      "kana": "やちん",
+      "romaji": "yachin",
+      "pt": "Aluguel, Locação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yakkai",
+      "kanji": "厄介",
+      "kana": "やっかい",
+      "romaji": "yakkai",
+      "pt": "Problemas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yado",
+      "kanji": "宿",
+      "kana": "やど",
+      "romaji": "yado",
+      "pt": "Hospedagem, Alojamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yatou",
+      "kanji": "雇う",
+      "kana": "やとう",
+      "romaji": "yatou",
+      "pt": "Para empregar, Para contratar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yaburu",
+      "kanji": "破る",
+      "kana": "やぶる",
+      "romaji": "yaburu",
+      "pt": "Para rasgar, Rasgar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yabureru",
+      "kanji": "破れる",
+      "kana": "やぶれる",
+      "romaji": "yabureru",
+      "pt": "Para se rasgar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yaya",
+      "kana": "やや",
+      "romaji": "yaya",
+      "pt": "Yaya, Oh!",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuiitsu",
+      "kanji": "唯一",
+      "kana": "ゆいいつ",
+      "romaji": "yuiitsu",
+      "pt": "Somente, Apenas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuuki",
+      "kanji": "勇気",
+      "kana": "ゆうき",
+      "romaji": "yuuki",
+      "pt": "Coragem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuukou",
+      "kanji": "友好",
+      "kana": "ゆうこう",
+      "romaji": "yuukou",
+      "pt": "Amizade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuushuu",
+      "kanji": "優秀",
+      "kana": "ゆうしゅう",
+      "romaji": "yuushuu",
+      "pt": "Superioridade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuujou",
+      "kanji": "友情",
+      "kana": "ゆうじょう",
+      "romaji": "yuujou",
+      "pt": "Amizade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuunou",
+      "kanji": "有能",
+      "kana": "ゆうのう",
+      "romaji": "yuunou",
+      "pt": "Capaz, Disponivel em",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuubin",
+      "kanji": "郵便",
+      "kana": "ゆうびん",
+      "romaji": "yuubin",
+      "pt": "Serviço de correio, Serviço postal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuumoa",
+      "kana": "ユーモア",
+      "romaji": "yuumoa",
+      "pt": "Submarino",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuuri",
+      "kanji": "有利",
+      "kana": "ゆうり",
+      "romaji": "yuuri",
+      "pt": "Vantajoso, Vantagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuka",
+      "kanji": "床",
+      "kana": "ゆか",
+      "romaji": "yuka",
+      "pt": "Andar, Piso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yukai",
+      "kanji": "愉快",
+      "kana": "ゆかい",
+      "romaji": "yukai",
+      "pt": "Agradável",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuzuru",
+      "kanji": "譲る",
+      "kana": "ゆずる",
+      "romaji": "yuzuru",
+      "pt": "Para virar, Para entregar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yutaka",
+      "kanji": "豊か",
+      "kana": "ゆたか",
+      "romaji": "yutaka",
+      "pt": "Abundante, Em abundância",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yuderu",
+      "kanji": "茹でる",
+      "kana": "ゆでる",
+      "romaji": "yuderu",
+      "pt": "Para ferver",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-yoake",
+      "kanji": "夜明け",
+      "kana": "よあけ",
+      "romaji": "yoake",
+      "pt": "Madrugada, Amanhecer, Alvorada, Alvorecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-you",
+      "kanji": "酔う",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "Para ficar bêbado, Para se embebedar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-youi",
+      "kanji": "容易",
+      "kana": "ようい",
+      "romaji": "youi",
+      "pt": "Fácil",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-youki",
+      "kanji": "容器",
+      "kana": "ようき",
+      "romaji": "youki",
+      "pt": "Contêiner, Recipiente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    },
+    {
+      "id": "w323-youkyuu",
+      "kanji": "要求",
+      "kana": "ようきゅう",
+      "romaji": "youkyuu",
+      "pt": "Demanda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v23"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 23)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

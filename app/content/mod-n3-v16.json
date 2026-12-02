@@ -1,0 +1,415 @@
+{
+  "id": "n3-v16",
+  "licoes": [
+    {
+      "id": "n3-v16-1",
+      "titulo": "Grupo 16.1",
+      "vocab": [
+        "w316-kyoku",
+        "w316-kyodai",
+        "w316-kirau",
+        "w316-kiri",
+        "w316-kire",
+        "w316-kireru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v16-2",
+      "titulo": "Grupo 16.2",
+      "vocab": [
+        "w316-kin",
+        "w316-gin",
+        "w316-kinen",
+        "w316-kingaku",
+        "w316-kinko",
+        "w316-kinsen"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v16-3",
+      "titulo": "Grupo 16.3",
+      "vocab": [
+        "w316-kinzoku",
+        "w316-kindai",
+        "w316-kinniku",
+        "w316-kinyuu",
+        "w316-ku",
+        "w316-kuu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v16-4",
+      "titulo": "Grupo 16.4",
+      "vocab": [
+        "w316-kusai",
+        "w316-kusari",
+        "w316-kusaru",
+        "w316-kuda",
+        "w316-gutai",
+        "w316-kudari"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v16-5",
+      "titulo": "Grupo 16.5",
+      "vocab": [
+        "w316-kudaru",
+        "w316-kutsuu",
+        "w316-gussuri",
+        "w316-kubetsu",
+        "w316-kumi",
+        "w316-kumiai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w316-kyoku",
+      "kanji": "局",
+      "kana": "きょく",
+      "romaji": "kyoku",
+      "pt": "Tsubone, Bureau",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kyodai",
+      "kanji": "巨大",
+      "kana": "きょだい",
+      "romaji": "kyodai",
+      "pt": "Enorme, Imenso, Gigantesco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kirau",
+      "kanji": "嫌う",
+      "kana": "きらう",
+      "romaji": "kirau",
+      "pt": "Para odiar, Odiar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kiri",
+      "kanji": "霧",
+      "kana": "きり",
+      "romaji": "kiri",
+      "pt": "Nevoeiro, Neblina, Nevoa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kire",
+      "kanji": "切れ",
+      "kana": "きれ",
+      "romaji": "kire",
+      "pt": "Peça",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kireru",
+      "kanji": "切れる",
+      "kana": "きれる",
+      "romaji": "kireru",
+      "pt": "Para quebrar, Para romper",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kin",
+      "kanji": "金",
+      "kana": "きん",
+      "romaji": "kin",
+      "pt": "Ouro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-gin",
+      "kanji": "銀",
+      "kana": "ぎん",
+      "romaji": "gin",
+      "pt": "Prata",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinen",
+      "kanji": "禁煙",
+      "kana": "きんえん",
+      "romaji": "kinen",
+      "pt": "Abster-se de fumar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kingaku",
+      "kanji": "金額",
+      "kana": "きんがく",
+      "romaji": "kingaku",
+      "pt": "Quantia de dinheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinko",
+      "kanji": "金庫",
+      "kana": "きんこ",
+      "romaji": "kinko",
+      "pt": "Cofre, Seguro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinsen",
+      "kanji": "金銭",
+      "kana": "きんせん",
+      "romaji": "kinsen",
+      "pt": "Dinheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinzoku",
+      "kanji": "金属",
+      "kana": "きんぞく",
+      "romaji": "kinzoku",
+      "pt": "Kimu, Metal",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kindai",
+      "kanji": "近代",
+      "kana": "きんだい",
+      "romaji": "kindai",
+      "pt": "Dias de hoje, Dias atuais",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinniku",
+      "kanji": "筋肉",
+      "kana": "きんにく",
+      "romaji": "kinniku",
+      "pt": "Músculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kinyuu",
+      "kanji": "金融",
+      "kana": "きんゆう",
+      "romaji": "kinyuu",
+      "pt": "Financiamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-ku",
+      "kanji": "句",
+      "kana": "く",
+      "romaji": "ku",
+      "pt": "Seção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kuu",
+      "kanji": "食う",
+      "kana": "くう",
+      "romaji": "kuu",
+      "pt": "Para comer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kusai",
+      "kanji": "臭い",
+      "kana": "くさい",
+      "romaji": "kusai",
+      "pt": "Fedorento, Mal cheiroso",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kusari",
+      "kanji": "鎖",
+      "kana": "くさり",
+      "romaji": "kusari",
+      "pt": "Cadeia, Corrente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kusaru",
+      "kanji": "腐る",
+      "kana": "くさる",
+      "romaji": "kusaru",
+      "pt": "Para apodrecer, Apodrecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kuda",
+      "kanji": "管",
+      "kana": "くだ",
+      "romaji": "kuda",
+      "pt": "Tubo, Cachimbo, Tubulacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-gutai",
+      "kanji": "具体",
+      "kana": "ぐたい",
+      "romaji": "gutai",
+      "pt": "Concreto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kudari",
+      "kanji": "下り",
+      "kana": "くだり",
+      "romaji": "kudari",
+      "pt": "Down-train",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kudaru",
+      "kanji": "下る",
+      "kana": "くだる",
+      "romaji": "kudaru",
+      "pt": "Para descer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kutsuu",
+      "kanji": "苦痛",
+      "kana": "くつう",
+      "romaji": "kutsuu",
+      "pt": "Dor, Dores",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-gussuri",
+      "kana": "ぐっすり",
+      "romaji": "gussuri",
+      "pt": "Descuidado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kubetsu",
+      "kanji": "区別",
+      "kana": "くべつ",
+      "romaji": "kubetsu",
+      "pt": "Distinção, Destaque",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kumi",
+      "kanji": "組",
+      "kana": "くみ",
+      "romaji": "kumi",
+      "pt": "Conjunto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    },
+    {
+      "id": "w316-kumiai",
+      "kanji": "組合",
+      "kana": "くみあい",
+      "romaji": "kumiai",
+      "pt": "Associação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v16"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 16)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

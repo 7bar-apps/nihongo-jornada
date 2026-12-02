@@ -1,0 +1,49 @@
+id: n3-v36
+titulo: Vocabulário N3 · grupo 36
+tema: vocabulário N3
+cenario: vila
+prefixo: w336
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 36) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 36.1
+バイオリン|バイオリン|Violino
+配達|はいたつ|Entrega
+パイプ|パイプ|Tubo, Cachimbo, Tubulacao
+俳優|はいゆう|Ator
+パイロット|パイロット|Pyroceram
+生える|はえる|Para crescer, Crescer
+
+## Grupo 36.2
+墓|はか|Gravete, Tumulo
+馬鹿|ばか|Tolo, Idiota, Bobo
+博士|はかせ|Doutorado
+計る|はかる|Para medir, À medida
+掃く|はく|Para varrer, Varrer
+莫大|ばくだい|Enorme, Imenso
+
+## Grupo 36.3
+爆発|ばくはつ|Explosão
+博物館|はくぶつかん|Museu
+激しい|はげしい|Violento
+破産|はさん|Bancarrota, Falencia
+始まり|はじまり|Origem
+パス|パス|Caminho
+
+## Grupo 36.4
+外す|はずす|Para remover
+外れる|はずれる|A ser desconectado
+旗|はた|Bandeira
+裸|はだか|Pelado, Nu
+畑|はたけ|Campo
+働き|はたらき|Trabalho
+
+## Grupo 36.5
+バッグ|バッグ|Bolsa, Saco
+発見|はっけん|Descoberta
+発行|はっこう|Publicação
+発車|はっしゃ|Partida de um veículo
+罰する|ばっする|Para punir, Para castigar
+発達|はったつ|Desenvolvimento

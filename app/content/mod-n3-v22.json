@@ -1,0 +1,414 @@
+{
+  "id": "n3-v22",
+  "licoes": [
+    {
+      "id": "n3-v22-1",
+      "titulo": "Grupo 22.1",
+      "vocab": [
+        "w322-miruku",
+        "w322-mu",
+        "w322-mukae",
+        "w322-muku",
+        "w322-mukeru",
+        "w322-mushiatsui"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v22-2",
+      "titulo": "Grupo 22.2",
+      "vocab": [
+        "w322-mushiba",
+        "w322-musubu",
+        "w322-meikaku",
+        "w322-meijiru",
+        "w322-meijin",
+        "w322-meiwaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v22-3",
+      "titulo": "Grupo 22.3",
+      "vocab": [
+        "w322-meshi",
+        "w322-mettani",
+        "w322-men",
+        "w322-menkyo",
+        "w322-menbaa",
+        "w322-moushiwake"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v22-4",
+      "titulo": "Grupo 22.4",
+      "vocab": [
+        "w322-moufu",
+        "w322-moeru",
+        "w322-monji",
+        "w322-mochiageru",
+        "w322-mochiiru",
+        "w322-mottomo"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v22-5",
+      "titulo": "Grupo 22.5",
+      "vocab": [
+        "w322-moto",
+        "w322-modosu",
+        "w322-motomeru",
+        "w322-mono",
+        "w322-monooto",
+        "w322-monogatari"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w322-miruku",
+      "kana": "ミルク",
+      "romaji": "miruku",
+      "pt": "Milky hat",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mu",
+      "kanji": "無",
+      "kana": "む",
+      "romaji": "mu",
+      "pt": "Nada",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mukae",
+      "kanji": "迎え",
+      "kana": "むかえ",
+      "romaji": "mukae",
+      "pt": "Reunião, Encontro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-muku",
+      "kanji": "向く",
+      "kana": "むく",
+      "romaji": "muku",
+      "pt": "Para se voltar para, Para se virar em direçã",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mukeru",
+      "kanji": "向ける",
+      "kana": "むける",
+      "romaji": "mukeru",
+      "pt": "Para se voltar para",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mushiatsui",
+      "kanji": "蒸し暑い",
+      "kana": "むしあつい",
+      "romaji": "mushiatsui",
+      "pt": "Úmido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mushiba",
+      "kanji": "虫歯",
+      "kana": "むしば",
+      "romaji": "mushiba",
+      "pt": "Cavidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-musubu",
+      "kanji": "結ぶ",
+      "kana": "むすぶ",
+      "romaji": "musubu",
+      "pt": "Para amarrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-meikaku",
+      "kanji": "明確",
+      "kana": "めいかく",
+      "romaji": "meikaku",
+      "pt": "Claro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-meijiru",
+      "kanji": "命じる",
+      "kana": "めいじる",
+      "romaji": "meijiru",
+      "pt": "Para encomendar, Para pedir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-meijin",
+      "kanji": "名人",
+      "kana": "めいじん",
+      "romaji": "meijin",
+      "pt": "Mestre",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-meiwaku",
+      "kanji": "迷惑",
+      "kana": "めいわく",
+      "romaji": "meiwaku",
+      "pt": "Problemas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-meshi",
+      "kanji": "飯",
+      "kana": "めし",
+      "romaji": "meshi",
+      "pt": "Arroz cozido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mettani",
+      "kanji": "滅多に",
+      "kana": "めったに",
+      "romaji": "mettani",
+      "pt": "Raramente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-men",
+      "kanji": "面",
+      "kana": "めん",
+      "romaji": "men",
+      "pt": "Hootsuki, Face",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-menkyo",
+      "kanji": "免許",
+      "kana": "めんきょ",
+      "romaji": "menkyo",
+      "pt": "Licença",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-menbaa",
+      "kana": "メンバー",
+      "romaji": "menbaa",
+      "pt": "Mendelevium",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-moushiwake",
+      "kanji": "申し訳",
+      "kana": "もうしわけ",
+      "romaji": "moushiwake",
+      "pt": "Pedido de desculpas, Desculpas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-moufu",
+      "kanji": "毛布",
+      "kana": "もうふ",
+      "romaji": "moufu",
+      "pt": "Manta, Cobertor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-moeru",
+      "kanji": "燃える",
+      "kana": "もえる",
+      "romaji": "moeru",
+      "pt": "Para queimar, Queimar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-monji",
+      "kanji": "文字",
+      "kana": "もんじ",
+      "romaji": "monji",
+      "pt": "Letra",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mochiageru",
+      "kanji": "持ち上げる",
+      "kana": "もちあげる",
+      "romaji": "mochiageru",
+      "pt": "Para elevar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mochiiru",
+      "kanji": "用いる",
+      "kana": "もちいる",
+      "romaji": "mochiiru",
+      "pt": "Para usar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mottomo",
+      "kanji": "尤も",
+      "kana": "もっとも",
+      "romaji": "mottomo",
+      "pt": "Mais, Maioria",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-moto",
+      "kanji": "元",
+      "kana": "もと",
+      "romaji": "moto",
+      "pt": "Origem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-modosu",
+      "kanji": "戻す",
+      "kana": "もどす",
+      "romaji": "modosu",
+      "pt": "Para colocar de volta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-motomeru",
+      "kanji": "求める",
+      "kana": "もとめる",
+      "romaji": "motomeru",
+      "pt": "Querer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-mono",
+      "kanji": "者",
+      "kana": "もの",
+      "romaji": "mono",
+      "pt": "Pessoa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-monooto",
+      "kanji": "物音",
+      "kana": "ものおと",
+      "romaji": "monooto",
+      "pt": "Sons",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    },
+    {
+      "id": "w322-monogatari",
+      "kanji": "物語",
+      "kana": "ものがたり",
+      "romaji": "monogatari",
+      "pt": "Conto, Relato",
+      "nivel": "N3",
+      "tags": [
+        "n3-v22"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 22)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

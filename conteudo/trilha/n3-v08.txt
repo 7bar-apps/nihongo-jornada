@@ -1,0 +1,49 @@
+id: n3-v08
+titulo: Vocabulário N3 · grupo 8
+tema: vocabulário N3
+cenario: kyoto
+prefixo: w308
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 8) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 8.1
+慌てる|あわてる|Ficar confuso
+哀れ|あわれ|Adulação
+案|あん|Metáfora
+案外|あんがい|Palavra de respeito adicionada ao nome do de
+暗記|あんき|Memorização
+安定|あんてい|Chegada em segurança
+
+## Grupo 8.2
+あんなに|あんなに|Nessa medida
+胃|い|Estômago
+委員|いいん|Membro do comitê
+勢い|いきおい|Força
+生き物|いきもの|Ser vivo, Coisa viva
+医師|いし|Médico, Doutor
+
+## Grupo 8.3
+維持|いじ|Manutenção
+意識|いしき|Manifestação de intenção
+異常|いじょう|Fenômeno estranho
+意地悪|いじわる|Pessoa obstinada
+泉|いずみ|Primavera, Mola
+以前|いぜん|Atrás, Ha, Ha pouco
+
+## Grupo 8.4
+板|いた|Quadro, Conselho
+偉大|いだい|Viés
+抱く|いだく|Para abraçar
+至る|いたる|Para chegar a
+一時|いちじ|Uma hora, Uma hora da tarde
+一度に|いちどに|Tudo de uma vez
+
+## Grupo 8.5
+市場|いちば|mercado
+一家|いっか|Uma família
+一種|いっしゅ|Espécies
+一瞬|いっしゅん|Instantâneo, Imediato
+一生|いっしょう|Toda a vida, Vida inteira
+一層|いっそう|Copse, Copa

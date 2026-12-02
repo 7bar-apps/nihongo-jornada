@@ -1,0 +1,416 @@
+{
+  "id": "n3-v03",
+  "licoes": [
+    {
+      "id": "n3-v03-1",
+      "titulo": "Grupo 3.1",
+      "vocab": [
+        "w303-shuuri",
+        "w303-shugi",
+        "w303-shukuhaku",
+        "w303-shujutsu",
+        "w303-shushou",
+        "w303-shudan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v03-2",
+      "titulo": "Grupo 3.2",
+      "vocab": [
+        "w303-shuchou",
+        "w303-shutsujou",
+        "w303-shuppan",
+        "w303-shuto",
+        "w303-shufu",
+        "w303-shuyou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v03-3",
+      "titulo": "Grupo 3.3",
+      "vocab": [
+        "w303-juyou",
+        "w303-jun",
+        "w303-shiyou",
+        "w303-shou",
+        "w303-jou",
+        "w303-shougai"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v03-4",
+      "titulo": "Grupo 3.4",
+      "vocab": [
+        "w303-joukyaku",
+        "w303-joukyou",
+        "w303-shougo",
+        "w303-shoujo",
+        "w303-shoushou",
+        "w303-shoujou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v03-5",
+      "titulo": "Grupo 3.5",
+      "vocab": [
+        "w303-shoujiru",
+        "w303-joutou",
+        "w303-shoutotsu",
+        "w303-shounin",
+        "w303-shounen",
+        "w303-shoubai"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w303-shuuri",
+      "kanji": "修理",
+      "kana": "しゅうり",
+      "romaji": "shuuri",
+      "pt": "Consertando, Reparando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shugi",
+      "kanji": "主義",
+      "kana": "しゅぎ",
+      "romaji": "shugi",
+      "pt": "Doutrina",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shukuhaku",
+      "kanji": "宿泊",
+      "kana": "しゅくはく",
+      "romaji": "shukuhaku",
+      "pt": "Hospedagem, Alojamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shujutsu",
+      "kanji": "手術",
+      "kana": "しゅじゅつ",
+      "romaji": "shujutsu",
+      "pt": "Cirurgia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shushou",
+      "kanji": "首相",
+      "kana": "しゅしょう",
+      "romaji": "shushou",
+      "pt": "Primeiro-ministro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shudan",
+      "kanji": "手段",
+      "kana": "しゅだん",
+      "romaji": "shudan",
+      "pt": "Significa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shuchou",
+      "kanji": "主張",
+      "kana": "しゅちょう",
+      "romaji": "shuchou",
+      "pt": "Reivindicação, Reclamacao",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shutsujou",
+      "kanji": "出場",
+      "kana": "しゅつじょう",
+      "romaji": "shutsujou",
+      "pt": "aparência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shuppan",
+      "kanji": "出版",
+      "kana": "しゅっぱん",
+      "romaji": "shuppan",
+      "pt": "Publicação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shuto",
+      "kanji": "首都",
+      "kana": "しゅと",
+      "romaji": "shuto",
+      "pt": "Cidade capital, Capital",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shufu",
+      "kanji": "主婦",
+      "kana": "しゅふ",
+      "romaji": "shufu",
+      "pt": "Dona-de-casa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shuyou",
+      "kanji": "主要",
+      "kana": "しゅよう",
+      "romaji": "shuyou",
+      "pt": "Chefe",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-juyou",
+      "kanji": "需要",
+      "kana": "じゅよう",
+      "romaji": "juyou",
+      "pt": "Demanda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-jun",
+      "kanji": "順",
+      "kana": "じゅん",
+      "romaji": "jun",
+      "pt": "Encomenda",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shiyou",
+      "kanji": "使用",
+      "kana": "しよう",
+      "romaji": "shiyou",
+      "pt": "Use, Usar, Utilizar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shou",
+      "kanji": "小",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "Pequenez, Pequena dimensão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-jou",
+      "kanji": "上",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "Do ponto de vista de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shougai",
+      "kanji": "障害",
+      "kana": "しょうがい",
+      "romaji": "shougai",
+      "pt": "Obstáculo, Entrave",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-joukyaku",
+      "kanji": "乗客",
+      "kana": "じょうきゃく",
+      "romaji": "joukyaku",
+      "pt": "Passageiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-joukyou",
+      "kanji": "上京",
+      "kana": "じょうきょう",
+      "romaji": "joukyou",
+      "pt": "Procedendo para a capital",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shougo",
+      "kanji": "正午",
+      "kana": "しょうご",
+      "romaji": "shougo",
+      "pt": "Meio-dia",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoujo",
+      "kanji": "少女",
+      "kana": "しょうじょ",
+      "romaji": "shoujo",
+      "pt": "Garotinha, Menininha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoushou",
+      "kanji": "少々",
+      "kana": "しょうしょう",
+      "romaji": "shoushou",
+      "pt": "Apenas um minuto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoujou",
+      "kanji": "症状",
+      "kana": "しょうじょう",
+      "romaji": "shoujou",
+      "pt": "Sintomas",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoujiru",
+      "kanji": "生じる",
+      "kana": "しょうじる",
+      "romaji": "shoujiru",
+      "pt": "Para produzir, Produzir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-joutou",
+      "kanji": "上等",
+      "kana": "じょうとう",
+      "romaji": "joutou",
+      "pt": "Uera, Superior",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoutotsu",
+      "kanji": "衝突",
+      "kana": "しょうとつ",
+      "romaji": "shoutotsu",
+      "pt": "Colisão",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shounin",
+      "kanji": "商人",
+      "kana": "しょうにん",
+      "romaji": "shounin",
+      "pt": "Comerciante, Negociante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shounen",
+      "kanji": "少年",
+      "kana": "しょうねん",
+      "romaji": "shounen",
+      "pt": "Menino",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    },
+    {
+      "id": "w303-shoubai",
+      "kanji": "商売",
+      "kana": "しょうばい",
+      "romaji": "shoubai",
+      "pt": "Comércio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v03"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 3)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,49 @@
+id: n3-v07
+titulo: Vocabulário N3 · grupo 7
+tema: vocabulário N3
+cenario: cidade
+prefixo: w307
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 7) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 7.1
+愛する|あいする|Adorável, Amável
+アウト|アウト|Sair
+明かり|あかり|Luz
+明らか|あきらか|Óbvio
+飽きる|あきる|Para se cansar de
+握手|あくしゅ|Aperto de mão
+
+## Grupo 7.2
+悪魔|あくま|Diabo, Demônio
+揚げる|あげる|Para levantar, Para criar
+預かる|あずかる|Para cuidar
+預ける|あずける|Para ceder em custódia
+汗|あせ|Suor
+与える|あたえる|Para dar
+
+## Grupo 7.3
+暖まる|あたたまる|Para se aquecer
+暖める|あたためる|Para aquecer, Para esquentar
+辺り|あたり|No banco de, A beira de
+当たる|あたる|A ser atingido
+扱う|あつかう|Para lidar com
+集まり|あつまり|Encontro, Reunião
+
+## Grupo 7.4
+当てる|あてる|Para acertar
+穴|あな|Buraco, Furo
+誤り|あやまり|Erro
+粗|あら|Sobras
+嵐|あらし|Tempestade
+表す|あらわす|Para representar
+
+## Grupo 7.5
+現れ|あらわれ|Encarnação, Personificacao, Incorporacao
+現れる|あらわれる|Para aparecer, Aparecer
+或|ある|Um certo ...
+アルバム|アルバム|Álbum
+泡|あわ|Bolha
+合わせる|あわせる|Para combinar

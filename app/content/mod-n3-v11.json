@@ -1,0 +1,416 @@
+{
+  "id": "n3-v11",
+  "licoes": [
+    {
+      "id": "n3-v11-1",
+      "titulo": "Grupo 11.1",
+      "vocab": [
+        "w311-oitsuku",
+        "w311-ou",
+        "w311-ousama",
+        "w311-ouji",
+        "w311-oujiru",
+        "w311-oudan"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v11-2",
+      "titulo": "Grupo 11.2",
+      "vocab": [
+        "w311-oeru",
+        "w311-ooini",
+        "w311-oou",
+        "w311-ooya",
+        "w311-oka",
+        "w311-oki"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v11-3",
+      "titulo": "Grupo 11.3",
+      "vocab": [
+        "w311-oku",
+        "w311-okuru",
+        "w311-osaeru",
+        "w311-osanai",
+        "w311-osameru",
+        "w311-ojigi"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v11-4",
+      "titulo": "Grupo 11.4",
+      "vocab": [
+        "w311-oshare",
+        "w311-oshaberi",
+        "w311-osen",
+        "w311-osoreru",
+        "w311-osoroshii",
+        "w311-osowaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v11-5",
+      "titulo": "Grupo 11.5",
+      "vocab": [
+        "w311-odayaka",
+        "w311-otonashii",
+        "w311-otoru",
+        "w311-oni",
+        "w311-obi",
+        "w311-ohiru"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w311-oitsuku",
+      "kanji": "追い付く",
+      "kana": "おいつく",
+      "romaji": "oitsuku",
+      "pt": "Para alcançar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ou",
+      "kanji": "王",
+      "kana": "おう",
+      "romaji": "ou",
+      "pt": "Rei",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ousama",
+      "kanji": "王様",
+      "kana": "おうさま",
+      "romaji": "ousama",
+      "pt": "Rei",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ouji",
+      "kanji": "王子",
+      "kana": "おうじ",
+      "romaji": "ouji",
+      "pt": "Trono",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oujiru",
+      "kanji": "応じる",
+      "kana": "おうじる",
+      "romaji": "oujiru",
+      "pt": "Viagem de ida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oudan",
+      "kanji": "横断",
+      "kana": "おうだん",
+      "romaji": "oudan",
+      "pt": "Desfalque, Desvio de fundos, Desvio",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oeru",
+      "kanji": "終える",
+      "kana": "おえる",
+      "romaji": "oeru",
+      "pt": "Para terminar, Para finalizar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ooini",
+      "kanji": "大いに",
+      "kana": "おおいに",
+      "romaji": "ooini",
+      "pt": "Muito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oou",
+      "kanji": "覆う",
+      "kana": "おおう",
+      "romaji": "oou",
+      "pt": "Para cobrir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ooya",
+      "kanji": "大家",
+      "kana": "おおや",
+      "romaji": "ooya",
+      "pt": "Locador, Senhorio, Locatario, Proprietario",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oka",
+      "kanji": "丘",
+      "kana": "おか",
+      "romaji": "oka",
+      "pt": "Colina, Morro, Monte",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oki",
+      "kanji": "沖",
+      "kana": "おき",
+      "romaji": "oki",
+      "pt": "Mar aberto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oku",
+      "kanji": "奥",
+      "kana": "おく",
+      "romaji": "oku",
+      "pt": "Lagoa em um buraco",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-okuru",
+      "kanji": "贈る",
+      "kana": "おくる",
+      "romaji": "okuru",
+      "pt": "Para dar , Dar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osaeru",
+      "kanji": "押える",
+      "kana": "おさえる",
+      "romaji": "osaeru",
+      "pt": "Para prender algo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osanai",
+      "kanji": "幼い",
+      "kana": "おさない",
+      "romaji": "osanai",
+      "pt": "Muito jovens",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osameru",
+      "kanji": "収める",
+      "kana": "おさめる",
+      "romaji": "osameru",
+      "pt": "Para dedicar, Dedicar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ojigi",
+      "kanji": "お辞儀",
+      "kana": "おじぎ",
+      "romaji": "ojigi",
+      "pt": "Corante de escurecimento dos dentes, Tintura",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oshare",
+      "kanji": "お洒落",
+      "kana": "おしゃれ",
+      "romaji": "oshare",
+      "pt": "Tigela, Taça",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oshaberi",
+      "kanji": "お喋り",
+      "kana": "おしゃべり",
+      "romaji": "oshaberi",
+      "pt": "Em forma de copo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osen",
+      "kanji": "汚染",
+      "kana": "おせん",
+      "romaji": "osen",
+      "pt": "Poluição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osoreru",
+      "kanji": "恐れる",
+      "kana": "おそれる",
+      "romaji": "osoreru",
+      "pt": "A temer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osoroshii",
+      "kanji": "恐ろしい",
+      "kana": "おそろしい",
+      "romaji": "osoroshii",
+      "pt": "Terrível",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-osowaru",
+      "kanji": "教わる",
+      "kana": "おそわる",
+      "romaji": "osowaru",
+      "pt": "A ser ensinado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-odayaka",
+      "kanji": "穏やか",
+      "kana": "おだやか",
+      "romaji": "odayaka",
+      "pt": "Calma",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-otonashii",
+      "kanji": "大人しい",
+      "kana": "おとなしい",
+      "romaji": "otonashii",
+      "pt": "Obediente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-otoru",
+      "kanji": "劣る",
+      "kana": "おとる",
+      "romaji": "otoru",
+      "pt": "Ser inferior a",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-oni",
+      "kanji": "鬼",
+      "kana": "おに",
+      "romaji": "oni",
+      "pt": "Miniwa, Oni",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-obi",
+      "kanji": "帯",
+      "kana": "おび",
+      "romaji": "obi",
+      "pt": "Obi",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    },
+    {
+      "id": "w311-ohiru",
+      "kanji": "お昼",
+      "kana": "おひる",
+      "romaji": "ohiru",
+      "pt": "Almoço",
+      "nivel": "N3",
+      "tags": [
+        "n3-v11"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 11)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

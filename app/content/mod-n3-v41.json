@@ -1,0 +1,409 @@
+{
+  "id": "n3-v41",
+  "licoes": [
+    {
+      "id": "n3-v41-1",
+      "titulo": "Grupo 41.1",
+      "vocab": [
+        "w341-maigo",
+        "w341-mainasu",
+        "w341-makaseru",
+        "w341-maku",
+        "w341-make",
+        "w341-mazaru"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v41-2",
+      "titulo": "Grupo 41.2",
+      "vocab": [
+        "w341-majiru",
+        "w341-masu",
+        "w341-masutaa",
+        "w341-matsu",
+        "w341-makka",
+        "w341-mattaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v41-3",
+      "titulo": "Grupo 41.3",
+      "vocab": [
+        "w341-manabu",
+        "w341-mane",
+        "w341-maneku",
+        "w341-jitai",
+        "w341-joushi",
+        "w341-shokku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v41-4",
+      "titulo": "Grupo 41.4",
+      "vocab": [
+        "w341-sutoresu",
+        "w341-seisan",
+        "w341-senkyo",
+        "w341-sou",
+        "w341-soujuu",
+        "w341-taigaku"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v41-5",
+      "titulo": "Grupo 41.5",
+      "vocab": [
+        "w341-taitoru",
+        "w341-daun",
+        "w341-takamaru",
+        "w341-tate",
+        "w341-tatoe",
+        "w341-chaimu"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w341-maigo",
+      "kanji": "迷子",
+      "kana": "まいご",
+      "romaji": "maigo",
+      "pt": "Criança perdida, Filho perdido",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-mainasu",
+      "kana": "マイナス",
+      "romaji": "mainasu",
+      "pt": "Nível menor",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-makaseru",
+      "kanji": "任せる",
+      "kana": "まかせる",
+      "romaji": "makaseru",
+      "pt": "Para confiar a outro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-maku",
+      "kanji": "巻く",
+      "kana": "まく",
+      "romaji": "maku",
+      "pt": "Ao vento, Para serpentear",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-make",
+      "kanji": "負け",
+      "kana": "まけ",
+      "romaji": "make",
+      "pt": "Derrota",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-mazaru",
+      "kanji": "混ざる",
+      "kana": "まざる",
+      "romaji": "mazaru",
+      "pt": "A ser misturado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-majiru",
+      "kanji": "混じる",
+      "kana": "まじる",
+      "romaji": "majiru",
+      "pt": "A ser misturado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-masu",
+      "kanji": "増す",
+      "kana": "ます",
+      "romaji": "masu",
+      "pt": "Para aumentar, Aumentar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-masutaa",
+      "kana": "マスター",
+      "romaji": "masutaa",
+      "pt": "Vendas em massa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-matsu",
+      "kanji": "松",
+      "kana": "まつ",
+      "romaji": "matsu",
+      "pt": "Pinheiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-makka",
+      "kanji": "真っ赤",
+      "kana": "まっか",
+      "romaji": "makka",
+      "pt": "Vermelho vivo, Vermelho brilhante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-mattaku",
+      "kanji": "全く",
+      "kana": "まったく",
+      "romaji": "mattaku",
+      "pt": "Realmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-manabu",
+      "kanji": "学ぶ",
+      "kana": "まなぶ",
+      "romaji": "manabu",
+      "pt": "Para estudar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-mane",
+      "kanji": "真似",
+      "kana": "まね",
+      "romaji": "mane",
+      "pt": "Imitando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-maneku",
+      "kanji": "招く",
+      "kana": "まねく",
+      "romaji": "maneku",
+      "pt": "Para convidar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-jitai",
+      "kanji": "字体",
+      "kana": "じたい",
+      "romaji": "jitai",
+      "pt": "Tipo, Digite",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-joushi",
+      "kanji": "上司",
+      "kana": "じょうし",
+      "romaji": "joushi",
+      "pt": "Autoridades superiores",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-shokku",
+      "kana": "ショック",
+      "romaji": "shokku",
+      "pt": "Chocante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-sutoresu",
+      "kana": "ストレス",
+      "romaji": "sutoresu",
+      "pt": "Soco reto, Murro reto, Golpe reto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-seisan",
+      "kanji": "精算",
+      "kana": "せいさん",
+      "romaji": "seisan",
+      "pt": "Cálculo exato",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-senkyo",
+      "kanji": "選挙",
+      "kana": "せんきょ",
+      "romaji": "senkyo",
+      "pt": "Eleição",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-sou",
+      "kanji": "相",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "Aparição, Apresentacao, Comparecimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-soujuu",
+      "kanji": "操縦",
+      "kana": "そうじゅう",
+      "romaji": "soujuu",
+      "pt": "Direção",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-taigaku",
+      "kanji": "退学",
+      "kana": "たいがく",
+      "romaji": "taigaku",
+      "pt": "Abandono da escola",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-taitoru",
+      "kana": "タイトル",
+      "romaji": "taitoru",
+      "pt": "Título em vídeo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-daun",
+      "kana": "ダウン",
+      "romaji": "daun",
+      "pt": "Você está mentindo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-takamaru",
+      "kanji": "高まる",
+      "kana": "たかまる",
+      "romaji": "takamaru",
+      "pt": "Para subir, Para se levantar, Para se erguer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-tate",
+      "kanji": "盾",
+      "kana": "たて",
+      "romaji": "tate",
+      "pt": "Escudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-tatoe",
+      "kanji": "例え",
+      "kana": "たとえ",
+      "romaji": "tatoe",
+      "pt": "Exemplo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    },
+    {
+      "id": "w341-chaimu",
+      "kana": "チャイム",
+      "romaji": "chaimu",
+      "pt": "Chime",
+      "nivel": "N3",
+      "tags": [
+        "n3-v41"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 41)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

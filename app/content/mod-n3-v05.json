@@ -1,0 +1,408 @@
+{
+  "id": "n3-v05",
+  "licoes": [
+    {
+      "id": "n3-v05-1",
+      "titulo": "Grupo 5.1",
+      "vocab": [
+        "w305-shintai",
+        "w305-shinpan",
+        "w305-jinbutsu",
+        "w305-shinyuu",
+        "w305-shinrai",
+        "w305-shinri"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v05-2",
+      "titulo": "Grupo 5.2",
+      "vocab": [
+        "w305-jinrui",
+        "w305-zu",
+        "w305-suijun",
+        "w305-suisen",
+        "w305-suicchi",
+        "w305-suimin"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v05-3",
+      "titulo": "Grupo 5.3",
+      "vocab": [
+        "w305-suu",
+        "w305-suupu",
+        "w305-sue",
+        "w305-sukuu",
+        "w305-sugureru",
+        "w305-sukeeto"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v05-4",
+      "titulo": "Grupo 5.4",
+      "vocab": [
+        "w305-sukejuuru",
+        "w305-sukoshimo",
+        "w305-sugosu",
+        "w305-suji",
+        "w305-sutaa",
+        "w305-sutairu"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v05-5",
+      "titulo": "Grupo 5.5",
+      "vocab": [
+        "w305-sutando",
+        "w305-sudeni",
+        "w305-supiichi",
+        "w305-subete",
+        "w305-sumaseru",
+        "w305-sumi"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w305-shintai",
+      "kanji": "身体",
+      "kana": "しんたい",
+      "romaji": "shintai",
+      "pt": "Corpo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-shinpan",
+      "kanji": "審判",
+      "kana": "しんぱん",
+      "romaji": "shinpan",
+      "pt": "Arbitragem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-jinbutsu",
+      "kanji": "人物",
+      "kana": "じんぶつ",
+      "romaji": "jinbutsu",
+      "pt": "Pessoa",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-shinyuu",
+      "kanji": "親友",
+      "kana": "しんゆう",
+      "romaji": "shinyuu",
+      "pt": "Amigo íntimo, Amigo chegado",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-shinrai",
+      "kanji": "信頼",
+      "kana": "しんらい",
+      "romaji": "shinrai",
+      "pt": "Confiança, Dependência",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-shinri",
+      "kanji": "心理",
+      "kana": "しんり",
+      "romaji": "shinri",
+      "pt": "Estado de espírito",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-jinrui",
+      "kanji": "人類",
+      "kana": "じんるい",
+      "romaji": "jinrui",
+      "pt": "A humanidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-zu",
+      "kanji": "図",
+      "kana": "ず",
+      "romaji": "zu",
+      "pt": "Desenho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suijun",
+      "kanji": "水準",
+      "kana": "すいじゅん",
+      "romaji": "suijun",
+      "pt": "Nível",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suisen",
+      "kanji": "推薦",
+      "kana": "すいせん",
+      "romaji": "suisen",
+      "pt": "Recomendação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suicchi",
+      "kana": "スイッチ",
+      "romaji": "suicchi",
+      "pt": "Swissrama",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suimin",
+      "kanji": "睡眠",
+      "kana": "すいみん",
+      "romaji": "suimin",
+      "pt": "Dormir",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suu",
+      "kanji": "数",
+      "kana": "すう",
+      "romaji": "suu",
+      "pt": "Vários, Diversos",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suupu",
+      "kana": "スープ",
+      "romaji": "suupu",
+      "pt": "Souvenir, Lembrancinha",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sue",
+      "kanji": "末",
+      "kana": "すえ",
+      "romaji": "sue",
+      "pt": "Dica",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sukuu",
+      "kanji": "救う",
+      "kana": "すくう",
+      "romaji": "sukuu",
+      "pt": "Para resgatar de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sugureru",
+      "kanji": "優れる",
+      "kana": "すぐれる",
+      "romaji": "sugureru",
+      "pt": "Para superar, Para ultrapassar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sukeeto",
+      "kana": "スケート",
+      "romaji": "sukeeto",
+      "pt": "Patinação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sukejuuru",
+      "kana": "スケジュール",
+      "romaji": "sukejuuru",
+      "pt": "Agendamento, Programação",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sukoshimo",
+      "kanji": "少しも",
+      "kana": "すこしも",
+      "romaji": "sukoshimo",
+      "pt": "Qualquer coisa de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sugosu",
+      "kanji": "過ごす",
+      "kana": "すごす",
+      "romaji": "sugosu",
+      "pt": "Para passar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-suji",
+      "kanji": "筋",
+      "kana": "すじ",
+      "romaji": "suji",
+      "pt": "Músculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sutaa",
+      "kana": "スター",
+      "romaji": "sutaa",
+      "pt": "Skopolamin",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sutairu",
+      "kana": "スタイル",
+      "romaji": "sutairu",
+      "pt": "Estilo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sutando",
+      "kana": "スタンド",
+      "romaji": "sutando",
+      "pt": "Duplo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sudeni",
+      "kanji": "既に",
+      "kana": "すでに",
+      "romaji": "sudeni",
+      "pt": "Já",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-supiichi",
+      "kana": "スピーチ",
+      "romaji": "supiichi",
+      "pt": "Unidade de altifalante",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-subete",
+      "kanji": "全て",
+      "kana": "すべて",
+      "romaji": "subete",
+      "pt": "Tudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sumaseru",
+      "kanji": "済ませる",
+      "kana": "すませる",
+      "romaji": "sumaseru",
+      "pt": "Para terminar, Para finalizar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    },
+    {
+      "id": "w305-sumi",
+      "kanji": "角",
+      "kana": "すみ",
+      "romaji": "sumi",
+      "pt": "Canto",
+      "nivel": "N3",
+      "tags": [
+        "n3-v05"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 5)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

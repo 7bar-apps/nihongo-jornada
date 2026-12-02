@@ -1,0 +1,411 @@
+{
+  "id": "n3-v09",
+  "licoes": [
+    {
+      "id": "n3-v09-1",
+      "titulo": "Grupo 9.1",
+      "vocab": [
+        "w309-ittai",
+        "w309-icchi",
+        "w309-ippan",
+        "w309-idou",
+        "w309-ine",
+        "w309-inemuri"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v09-2",
+      "titulo": "Grupo 9.2",
+      "vocab": [
+        "w309-inochi",
+        "w309-ihan",
+        "w309-ifuku",
+        "w309-imani",
+        "w309-imeeji",
+        "w309-iya"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v09-3",
+      "titulo": "Grupo 9.3",
+      "vocab": [
+        "w309-irai",
+        "w309-irasshai",
+        "w309-iryou",
+        "w309-iwa",
+        "w309-iwai",
+        "w309-iwau"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v09-4",
+      "titulo": "Grupo 9.4",
+      "vocab": [
+        "w309-iwaba",
+        "w309-inku",
+        "w309-insatsu",
+        "w309-intai",
+        "w309-intabyuu",
+        "w309-inyou"
+      ],
+      "frases": [],
+      "kanji": []
+    },
+    {
+      "id": "n3-v09-5",
+      "titulo": "Grupo 9.5",
+      "vocab": [
+        "w309-uisukii",
+        "w309-uwa",
+        "w309-uo",
+        "w309-usagi",
+        "w309-ushinau",
+        "w309-utagau"
+      ],
+      "frases": [],
+      "kanji": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w309-ittai",
+      "kanji": "一体",
+      "kana": "いったい",
+      "romaji": "ittai",
+      "pt": "...o diabo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-icchi",
+      "kanji": "一致",
+      "kana": "いっち",
+      "romaji": "icchi",
+      "pt": "Meio conhecimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-ippan",
+      "kanji": "一般",
+      "kana": "いっぱん",
+      "romaji": "ippan",
+      "pt": "Geral",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-idou",
+      "kanji": "移動",
+      "kana": "いどう",
+      "romaji": "idou",
+      "pt": "Falecimento, Desaparicao, Fim",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-ine",
+      "kanji": "稲",
+      "kana": "いね",
+      "romaji": "ine",
+      "pt": "Planta do arroz",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-inemuri",
+      "kanji": "居眠り",
+      "kana": "いねむり",
+      "romaji": "inemuri",
+      "pt": "Cochilando",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-inochi",
+      "kanji": "命",
+      "kana": "いのち",
+      "romaji": "inochi",
+      "pt": "Vida",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-ihan",
+      "kanji": "違反",
+      "kana": "いはん",
+      "romaji": "ihan",
+      "pt": "Quebra de etiqueta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-ifuku",
+      "kanji": "衣服",
+      "kana": "いふく",
+      "romaji": "ifuku",
+      "pt": "Decadência, Decaimento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-imani",
+      "kanji": "今に",
+      "kana": "いまに",
+      "romaji": "imani",
+      "pt": "Em breve, Em pouco tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-imeeji",
+      "kana": "イメージ",
+      "romaji": "imeeji",
+      "pt": "imagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iya",
+      "kanji": "否",
+      "kana": "いや",
+      "romaji": "iya",
+      "pt": "Não",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-irai",
+      "kanji": "以来",
+      "kana": "いらい",
+      "romaji": "irai",
+      "pt": "A partir de",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-irasshai",
+      "kana": "いらっしゃい",
+      "romaji": "irasshai",
+      "pt": "Terrivelmente",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iryou",
+      "kanji": "医療",
+      "kana": "いりょう",
+      "romaji": "iryou",
+      "pt": "Uso médico",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iwa",
+      "kanji": "岩",
+      "kana": "いわ",
+      "romaji": "iwa",
+      "pt": "Yan, Rock",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iwai",
+      "kanji": "祝い",
+      "kana": "いわい",
+      "romaji": "iwai",
+      "pt": "Parabéns",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iwau",
+      "kanji": "祝う",
+      "kana": "いわう",
+      "romaji": "iwau",
+      "pt": "Para parabenizar, Para felicitar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-iwaba",
+      "kanji": "言わば",
+      "kana": "いわば",
+      "romaji": "iwaba",
+      "pt": "Por assim dizer",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-inku",
+      "kana": "インク",
+      "romaji": "inku",
+      "pt": "Tinta",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-insatsu",
+      "kanji": "印刷",
+      "kana": "いんさつ",
+      "romaji": "insatsu",
+      "pt": "Impressão, Estampagem",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-intai",
+      "kanji": "引退",
+      "kana": "いんたい",
+      "romaji": "intai",
+      "pt": "Assumir a responsabilidade sobre si mesmo",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-intabyuu",
+      "kana": "インタビュー",
+      "romaji": "intabyuu",
+      "pt": "Entrevista",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-inyou",
+      "kanji": "引用",
+      "kana": "いんよう",
+      "romaji": "inyou",
+      "pt": "Cotação, Orçamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-uisukii",
+      "kana": "ウイスキー",
+      "romaji": "uisukii",
+      "pt": "Uísque, Whisky",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-uwa",
+      "kanji": "上",
+      "kana": "うわ",
+      "romaji": "uwa",
+      "pt": "Superior",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-uo",
+      "kanji": "魚",
+      "kana": "うお",
+      "romaji": "uo",
+      "pt": "Peixes",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-usagi",
+      "kanji": "兎",
+      "kana": "うさぎ",
+      "romaji": "usagi",
+      "pt": "Coelho",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-ushinau",
+      "kanji": "失う",
+      "kana": "うしなう",
+      "romaji": "ushinau",
+      "pt": "A perder",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    },
+    {
+      "id": "w309-utagau",
+      "kanji": "疑う",
+      "kana": "うたがう",
+      "romaji": "utagau",
+      "pt": "Para duvidar, Duvidar",
+      "nivel": "N3",
+      "tags": [
+        "n3-v09"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.",
+  "gramatica": {
+    "titulo": "Palavras novas (grupo 9)",
+    "explicacao_pt": "Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

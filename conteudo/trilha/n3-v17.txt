@@ -1,0 +1,49 @@
+id: n3-v17
+titulo: Vocabulário N3 · grupo 17
+tema: vocabulário N3
+cenario: costa
+prefixo: w317
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você amplia o vocabulário do N3 com palavras do dia a dia e do exame.
+gramatica: Palavras novas (grupo 17) | Aqui você aprende palavras novas do N3. Reconheça a palavra, leia em hiragana, ouça e pratique digitando em japonês. Quanto mais vocabulário, mais perto de gabaritar o exame.
+
+## Grupo 17.1
+組む|くむ|Para cruzar
+悔しい|くやしい|Vexing, Vexando
+暮らし|くらし|Vida
+クラシック|クラシック|Classicismo
+暮らす|くらす|Para viver, Para morar, Viver
+グラス|グラス|Gladíolo
+
+## Grupo 17.2
+グランド|グランド|Grande
+クリーム|クリーム|Creap
+繰り返す|くりかえす|Para repetir, Repetir
+クリスマス|クリスマス|Nome de batismo, Nome cristão
+狂う|くるう|Para ficar louco, Para enlouquecer
+グループ|グループ|Efeito de grupo
+
+## Grupo 17.3
+苦しい|くるしい|Doloroso
+苦しむ|くるしむ|Sofrer
+暮れ|くれ|Pôr-do-sol
+詳しい|くわしい|Detalhado
+加わる|くわわる|A ser adicionado a
+訓|くん|Leitura nativa japonesa de um caracter chinê
+
+## Grupo 17.4
+軍|ぐん|Exército
+軍隊|ぐんたい|Forças armadas
+下|げ|Baixeza
+計|けい|Plano
+敬意|けいい|Respeito
+経営|けいえい|Gerência, Administração
+
+## Grupo 17.5
+景気|けいき|Condições comerciais
+警告|けいこく|Aviso, Advertencia, Alerta
+計算|けいさん|Cálculo
+掲示|けいじ|Aviso
+経由|けいゆ|Através de, Por, Ate
+ケース|ケース|Gaiola, Jaula
