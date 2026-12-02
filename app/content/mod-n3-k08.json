@@ -1,0 +1,335 @@
+{
+  "id": "n3-k08",
+  "licoes": [
+    {
+      "id": "n3-k08-1",
+      "titulo": "Grupo 8.1",
+      "vocab": [
+        "k308-nou",
+        "k308-i",
+        "k308-chi",
+        "k308-ryuu",
+        "k308-kaku"
+      ],
+      "frases": [],
+      "kanji": [
+        "能",
+        "位",
+        "置",
+        "流",
+        "格"
+      ]
+    },
+    {
+      "id": "n3-k08-2",
+      "titulo": "Grupo 8.2",
+      "vocab": [
+        "k308-gi",
+        "k308-ka",
+        "k308-kyoku",
+        "k308-hou",
+        "k308-jou"
+      ],
+      "frases": [],
+      "kanji": [
+        "疑",
+        "過",
+        "局",
+        "放",
+        "常"
+      ]
+    },
+    {
+      "id": "n3-k08-3",
+      "titulo": "Grupo 8.3",
+      "vocab": [
+        "k308-jou2",
+        "k308-kyuu",
+        "k308-shoku",
+        "k308-yo",
+        "k308-kyou"
+      ],
+      "frases": [],
+      "kanji": [
+        "状",
+        "球",
+        "職",
+        "与",
+        "供"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k308-nou",
+      "kanji": "能",
+      "kana": "のう",
+      "romaji": "nou",
+      "pt": "capacidade / talento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ノウ"
+      ],
+      "kunyomi": [
+        "よく",
+        "あたう"
+      ]
+    },
+    {
+      "id": "k308-i",
+      "kanji": "位",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "posição / grau",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "くらい",
+        "ぐらい"
+      ]
+    },
+    {
+      "id": "k308-chi",
+      "kanji": "置",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "colocação / por",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "おく",
+        "おき"
+      ]
+    },
+    {
+      "id": "k308-ryuu",
+      "kanji": "流",
+      "kana": "りゅう",
+      "romaji": "ryuu",
+      "pt": "corrente / afundar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "リュウ",
+        "ル"
+      ],
+      "kunyomi": [
+        "ながれる",
+        "ながれ"
+      ]
+    },
+    {
+      "id": "k308-kaku",
+      "kanji": "格",
+      "kana": "かく",
+      "romaji": "kaku",
+      "pt": "condição / posição",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "カク",
+        "コウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k308-gi",
+      "kanji": "疑",
+      "kana": "ぎ",
+      "romaji": "gi",
+      "pt": "dúvida / desconfiança",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ギ"
+      ],
+      "kunyomi": [
+        "うたがう"
+      ]
+    },
+    {
+      "id": "k308-ka",
+      "kanji": "過",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "sobrepujar / exceder",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "すぎる",
+        "すごす"
+      ]
+    },
+    {
+      "id": "k308-kyoku",
+      "kanji": "局",
+      "kana": "きょく",
+      "romaji": "kyoku",
+      "pt": "junta / escritório",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "キョク"
+      ],
+      "kunyomi": [
+        "つぼね"
+      ]
+    },
+    {
+      "id": "k308-hou",
+      "kanji": "放",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "libertar / liberação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "はなす",
+        "っぱなし"
+      ]
+    },
+    {
+      "id": "k308-jou",
+      "kanji": "常",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "regular / normal",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "つね",
+        "とこ"
+      ]
+    },
+    {
+      "id": "k308-jou2",
+      "kanji": "状",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "condicional / condições",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k308-kyuu",
+      "kanji": "球",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "bola / esfera",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "たま"
+      ]
+    },
+    {
+      "id": "k308-shoku",
+      "kanji": "職",
+      "kana": "しょく",
+      "romaji": "shoku",
+      "pt": "posto / emprego",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ショク",
+        "ソク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k308-yo",
+      "kanji": "与",
+      "kana": "よ",
+      "romaji": "yo",
+      "pt": "conferir / participar em",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "ヨ"
+      ],
+      "kunyomi": [
+        "あたえる",
+        "あずかる"
+      ]
+    },
+    {
+      "id": "k308-kyou",
+      "kanji": "供",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "pt": "submeter / oferecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k08"
+      ],
+      "onyomi": [
+        "キョウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "そなえる",
+        "とも"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 8)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

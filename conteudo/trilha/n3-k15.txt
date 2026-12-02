@@ -1,0 +1,30 @@
+id: n3-k15
+titulo: Kanji N3 · grupo 15
+tema: kanji N3 — leitura e sentido
+cenario: interior
+prefixo: k315
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 15) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 15.1
+登|とう|subir / escalar|トウ,ト|のぼる,あがる
+易|えき|Fácil / ler a sorte|エキ,イ|やさしい,やすい
+速|そく|rápido / apressar|ソク|はやい,はや
+存|そん|supor / estar atento|ソン,ゾン|ながらえる,ある
+飛|ひ|voar / pular (páginas)|ヒ|とぶ,とばす
+
+## Grupo 15.2
+殺|さつ|matar / assassinato|サツ,サイ|ころす,ごろし
+号|ごう|apelido / número|ゴウ|さけぶ,よびな
+単|たん|Simples / um|タン|ひとえ
+座|ざ|agachar / assento|ザ|すわる
+破|は|arrancar / rasgar|ハ|やぶる,やぶれる
+
+## Grupo 15.3
+除|じょ|excluir / divisão (mat.)|ジョ,ジ|のぞく,よけ
+完|かん|perfeito / acabamento|カン|
+降|こう|descer / precipitar|コウ,ゴ|おりる,おろす
+責|せき|culpa / condenar|セキ|せめる
+捕|ほ|pegar / capturar|ホ|とらえる,とらわれる

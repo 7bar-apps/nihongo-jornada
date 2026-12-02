@@ -1,0 +1,30 @@
+id: n3-k11
+titulo: Kanji N3 · grupo 11
+tema: kanji N3 — leitura e sentido
+cenario: costa
+prefixo: k311
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 11) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 11.1
+声|せい|Voz|セイ,ショウ|こえ,こわ
+念|ねん|desejo / sentido|ネン|
+助|じょ|ajuda / resgate|ジョ|たすける,たすかる
+労|ろう|trabalho / agradecer|ロウ|ろうする,いたわる
+例|れい|exemplo / costume|レイ|たとえる
+
+## Grupo 11.2
+然|ぜん|Tipos de objetos / assim|ゼン,ネン|しか,しかり
+限|げん|limite / restringir|ゲン|かぎる,かぎり
+追|つい|caçar / afastar|ツイ|おう
+商|しょう|Fazer um acordo / vender|ショウ|あきなう
+葉|よう|folha / avião|ヨウ|は
+
+## Grupo 11.3
+伝|でん|transmitir / progredir|デン,テン|つたわる,つたえる
+働|どう|trabalho|ドウ|はたらく
+形|けい|forma / formulário|ケイ,ギョウ|かた,がた
+景|けい|cenário / visão|ケイ|
+落|らく|cair / gotejar|ラク|おちる,おち

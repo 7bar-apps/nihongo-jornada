@@ -1,0 +1,341 @@
+{
+  "id": "n3-k03",
+  "licoes": [
+    {
+      "id": "n3-k03-1",
+      "titulo": "Grupo 3.1",
+      "vocab": [
+        "k303-you",
+        "k303-sei",
+        "k303-ji",
+        "k303-mu",
+        "k303-sei2"
+      ],
+      "frases": [],
+      "kanji": [
+        "要",
+        "制",
+        "治",
+        "務",
+        "成"
+      ]
+    },
+    {
+      "id": "n3-k03-2",
+      "titulo": "Grupo 3.2",
+      "vocab": [
+        "k303-ki",
+        "k303-shu",
+        "k303-to",
+        "k303-wa",
+        "k303-ki2"
+      ],
+      "frases": [],
+      "kanji": [
+        "期",
+        "取",
+        "都",
+        "和",
+        "機"
+      ]
+    },
+    {
+      "id": "n3-k03-3",
+      "titulo": "Grupo 3.3",
+      "vocab": [
+        "k303-hei",
+        "k303-ka",
+        "k303-ju",
+        "k303-zoku",
+        "k303-shin"
+      ],
+      "frases": [],
+      "kanji": [
+        "平",
+        "加",
+        "受",
+        "続",
+        "進"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k303-you",
+      "kanji": "要",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "necessidade / ponto principal",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "いる",
+        "かなめ"
+      ]
+    },
+    {
+      "id": "k303-sei",
+      "kanji": "制",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "sistema / lei",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k303-ji",
+      "kanji": "治",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "reino / estar em paz",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ジ",
+        "チ"
+      ],
+      "kunyomi": [
+        "おさめる",
+        "おさまる"
+      ]
+    },
+    {
+      "id": "k303-mu",
+      "kanji": "務",
+      "kana": "む",
+      "romaji": "mu",
+      "pt": "tarefa / deveres",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ム"
+      ],
+      "kunyomi": [
+        "つとめる"
+      ]
+    },
+    {
+      "id": "k303-sei2",
+      "kanji": "成",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "tornar-se / obter",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "セイ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "なる",
+        "なす"
+      ]
+    },
+    {
+      "id": "k303-ki",
+      "kanji": "期",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "período / tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "キ",
+        "ゴ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k303-shu",
+      "kanji": "取",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "tomar / trazer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "とる",
+        "とり"
+      ]
+    },
+    {
+      "id": "k303-to",
+      "kanji": "都",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "metropole / capital",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ト",
+        "ツ"
+      ],
+      "kunyomi": [
+        "みやこ"
+      ]
+    },
+    {
+      "id": "k303-wa",
+      "kanji": "和",
+      "kana": "わ",
+      "romaji": "wa",
+      "pt": "harmonia / estilo Japonês",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ワ",
+        "オ"
+      ],
+      "kunyomi": [
+        "やわらぐ",
+        "やわらげる"
+      ]
+    },
+    {
+      "id": "k303-ki2",
+      "kanji": "機",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "mecanismo / oportunidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "はた"
+      ]
+    },
+    {
+      "id": "k303-hei",
+      "kanji": "平",
+      "kana": "へい",
+      "romaji": "hei",
+      "pt": "até mesmo / apartamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ヘイ",
+        "ビョウ"
+      ],
+      "kunyomi": [
+        "たいら",
+        "たいらげる"
+      ]
+    },
+    {
+      "id": "k303-ka",
+      "kanji": "加",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "somar / adição",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "くわえる",
+        "くわわる"
+      ]
+    },
+    {
+      "id": "k303-ju",
+      "kanji": "受",
+      "kana": "じゅ",
+      "romaji": "ju",
+      "pt": "aceitar / sofrer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ジュ"
+      ],
+      "kunyomi": [
+        "うける",
+        "うけ"
+      ]
+    },
+    {
+      "id": "k303-zoku",
+      "kanji": "続",
+      "kana": "ぞく",
+      "romaji": "zoku",
+      "pt": "continuar / série",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "ゾク",
+        "ショク"
+      ],
+      "kunyomi": [
+        "つづく",
+        "つづける"
+      ]
+    },
+    {
+      "id": "k303-shin",
+      "kanji": "進",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "avanço / continuar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k03"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "すすむ",
+        "すすめる"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 3)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

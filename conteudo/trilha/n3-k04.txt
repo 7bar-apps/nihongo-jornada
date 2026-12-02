@@ -1,0 +1,30 @@
+id: n3-k04
+titulo: Kanji N3 · grupo 4
+tema: kanji N3 — leitura e sentido
+cenario: montanha
+prefixo: k304
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 4) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 4.1
+数|すう|número / vigor|スウ,ス|かず,かぞえる
+記|き|escriba / contar|キ|しるす
+初|しょ|primeiros tempos / começo|ショ|はじめ,はじめて
+指|し|dedo / apontar para|シ|ゆび,さす
+権|けん|autoridade / força|ケン,ゴン|おもり,かり
+
+## Grupo 4.2
+支|し|ramo / apoio|シ|ささえる,つかえる
+産|さん|produtos / dar a luz|サン|うむ,うまれる
+点|てん|ponto / marca|テン|つける,つく
+報|ほう|relatório / notícias|ホウ|むくいる
+済|さい|fim / terminar|サイ,セイ|すむ,ずみ
+
+## Grupo 4.3
+活|かつ|vivo / resuscitação|カツ|いきる,いかす
+原|げん|prado / original|ゲン|はら
+共|きょう|juntamente / ambos (em afirm.)|キョウ|とも,ともに
+得|とく|ganho / obtem|トク|える,うる
+解|かい|solucionar / notas|カイ,ゲ|とく,とかす

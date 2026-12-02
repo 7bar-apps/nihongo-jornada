@@ -1,0 +1,30 @@
+id: n3-k07
+titulo: Kanji N3 · grupo 7
+tema: kanji N3 — leitura e sentido
+cenario: cidade
+prefixo: k307
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 7) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 7.1
+投|とう|arremessar / descartar|トウ|なげる,なげ
+示|じ|espetáculo / indicar|ジ,シ|しめす
+変|へん|raro / mudança|ヘン|かわる,かわり
+打|だ|bater / acesso|ダ,ダース|うつ,うち
+直|ちょく|retidão / honestidade|チョク,ジキ|ただちに,なおす
+
+## Grupo 7.2
+両|りょう|ambos / moeda Japonesa antiga|リョウ|てる,ふたつ
+式|しき|estilo / cerimônia|シキ|
+確|かく|garantia / firme|カク,コウ|たしか,たしかめる
+果|か|fruta / recompensa|カ|はたす,はてる
+容|よう|conteúdo / forma|ヨウ|いれる
+
+## Grupo 7.3
+必|ひつ|invariavelmente / inevitável|ヒツ|かならず
+演|えん|performance / ato|エン|
+歳|さい|Fim de ano / idade|サイ,セイ|とし,とせ
+争|そう|lutar / disputar|ソウ|あらそう,いかでか
+談|だん|discutir / conversar|ダン|

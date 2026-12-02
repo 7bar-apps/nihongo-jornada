@@ -1,0 +1,344 @@
+{
+  "id": "n3-k01",
+  "licoes": [
+    {
+      "id": "n3-k01-1",
+      "titulo": "Grupo 1.1",
+      "vocab": [
+        "k301-sei",
+        "k301-gi",
+        "k301-min",
+        "k301-ren",
+        "k301-tai"
+      ],
+      "frases": [],
+      "kanji": [
+        "政",
+        "議",
+        "民",
+        "連",
+        "対"
+      ]
+    },
+    {
+      "id": "n3-k01-2",
+      "titulo": "Grupo 1.2",
+      "vocab": [
+        "k301-bu",
+        "k301-gou",
+        "k301-shi",
+        "k301-nai",
+        "k301-sou"
+      ],
+      "frases": [],
+      "kanji": [
+        "部",
+        "合",
+        "市",
+        "内",
+        "相"
+      ]
+    },
+    {
+      "id": "n3-k01-3",
+      "titulo": "Grupo 1.3",
+      "vocab": [
+        "k301-tei",
+        "k301-kai",
+        "k301-sen",
+        "k301-bei",
+        "k301-jitsu"
+      ],
+      "frases": [],
+      "kanji": [
+        "定",
+        "回",
+        "選",
+        "米",
+        "実"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k301-sei",
+      "kanji": "政",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "política / governo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "まつりごと",
+        "まん"
+      ]
+    },
+    {
+      "id": "k301-gi",
+      "kanji": "議",
+      "kana": "ぎ",
+      "romaji": "gi",
+      "pt": "deliberação / consulta",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ギ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k301-min",
+      "kanji": "民",
+      "kana": "みん",
+      "romaji": "min",
+      "pt": "pessoas / nação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ミン"
+      ],
+      "kunyomi": [
+        "たみ"
+      ]
+    },
+    {
+      "id": "k301-ren",
+      "kanji": "連",
+      "kana": "れん",
+      "romaji": "ren",
+      "pt": "Levar pelo caminho / primazia",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "レン"
+      ],
+      "kunyomi": [
+        "つらなる",
+        "つらねる"
+      ]
+    },
+    {
+      "id": "k301-tai",
+      "kanji": "対",
+      "kana": "たい",
+      "romaji": "tai",
+      "pt": "vis-um-vis / contrário",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "タイ",
+        "ツイ"
+      ],
+      "kunyomi": [
+        "あいて",
+        "こたえる"
+      ]
+    },
+    {
+      "id": "k301-bu",
+      "kanji": "部",
+      "kana": "ぶ",
+      "romaji": "bu",
+      "pt": "seção / biro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ブ"
+      ],
+      "kunyomi": [
+        "べ"
+      ]
+    },
+    {
+      "id": "k301-gou",
+      "kanji": "合",
+      "kana": "ごう",
+      "romaji": "gou",
+      "pt": "encaixe / unir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ゴウ",
+        "ガッ"
+      ],
+      "kunyomi": [
+        "あう",
+        "あい"
+      ]
+    },
+    {
+      "id": "k301-shi",
+      "kanji": "市",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "mercado / cidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いち"
+      ]
+    },
+    {
+      "id": "k301-nai",
+      "kanji": "内",
+      "kana": "ない",
+      "romaji": "nai",
+      "pt": "interior / dentro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ナイ",
+        "ダイ"
+      ],
+      "kunyomi": [
+        "うち"
+      ]
+    },
+    {
+      "id": "k301-sou",
+      "kanji": "相",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "inter- / mútuo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ソウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "あい"
+      ]
+    },
+    {
+      "id": "k301-tei",
+      "kanji": "定",
+      "kana": "てい",
+      "romaji": "tei",
+      "pt": "determinar / fixar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "テイ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "さだめる",
+        "さだまる"
+      ]
+    },
+    {
+      "id": "k301-kai",
+      "kanji": "回",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "-vêzes / redondo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "カイ",
+        "エ"
+      ],
+      "kunyomi": [
+        "まわる",
+        "まわり"
+      ]
+    },
+    {
+      "id": "k301-sen",
+      "kanji": "選",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "eleger / selecionar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "えらぶ",
+        "える"
+      ]
+    },
+    {
+      "id": "k301-bei",
+      "kanji": "米",
+      "kana": "べい",
+      "romaji": "bei",
+      "pt": "arroz / EUA",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ベイ",
+        "マイ"
+      ],
+      "kunyomi": [
+        "こめ",
+        "よね"
+      ]
+    },
+    {
+      "id": "k301-jitsu",
+      "kanji": "実",
+      "kana": "じつ",
+      "romaji": "jitsu",
+      "pt": "realidade / verdade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k01"
+      ],
+      "onyomi": [
+        "ジツ",
+        "シツ"
+      ],
+      "kunyomi": [
+        "み",
+        "みのる"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 1)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

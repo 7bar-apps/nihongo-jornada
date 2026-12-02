@@ -1,0 +1,345 @@
+{
+  "id": "n3-k16",
+  "licoes": [
+    {
+      "id": "n3-k16-1",
+      "titulo": "Grupo 16.1",
+      "vocab": [
+        "k316-ki",
+        "k316-kyuu",
+        "k316-ku",
+        "k316-gei",
+        "k316-en"
+      ],
+      "frases": [],
+      "kanji": [
+        "危",
+        "給",
+        "苦",
+        "迎",
+        "園"
+      ]
+    },
+    {
+      "id": "n3-k16-2",
+      "titulo": "Grupo 16.2",
+      "vocab": [
+        "k316-gu",
+        "k316-ji",
+        "k316-in",
+        "k316-ba",
+        "k316-ai"
+      ],
+      "frases": [],
+      "kanji": [
+        "具",
+        "辞",
+        "因",
+        "馬",
+        "愛"
+      ]
+    },
+    {
+      "id": "n3-k16-3",
+      "titulo": "Grupo 16.3",
+      "vocab": [
+        "k316-fu",
+        "k316-hi",
+        "k316-mi",
+        "k316-bu",
+        "k316-bou"
+      ],
+      "frases": [],
+      "kanji": [
+        "富",
+        "彼",
+        "未",
+        "舞",
+        "亡"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k316-ki",
+      "kanji": "危",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "perigoso / medo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "あぶない",
+        "あやうい"
+      ]
+    },
+    {
+      "id": "k316-kyuu",
+      "kanji": "給",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "salário / pagamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "たまう",
+        "たもう"
+      ]
+    },
+    {
+      "id": "k316-ku",
+      "kanji": "苦",
+      "kana": "く",
+      "romaji": "ku",
+      "pt": "sofrimento / experiência",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ク"
+      ],
+      "kunyomi": [
+        "くるしい",
+        "ぐるしい"
+      ]
+    },
+    {
+      "id": "k316-gei",
+      "kanji": "迎",
+      "kana": "げい",
+      "romaji": "gei",
+      "pt": "receber bem / reunião",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ゲイ"
+      ],
+      "kunyomi": [
+        "むかえる"
+      ]
+    },
+    {
+      "id": "k316-en",
+      "kanji": "園",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "parque / jardim",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "その"
+      ]
+    },
+    {
+      "id": "k316-gu",
+      "kanji": "具",
+      "kana": "ぐ",
+      "romaji": "gu",
+      "pt": "ferramenta / utensílio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "グ"
+      ],
+      "kunyomi": [
+        "そなえる",
+        "つぶさに"
+      ]
+    },
+    {
+      "id": "k316-ji",
+      "kanji": "辞",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "pedir demissão / palavra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "やめる",
+        "いなむ"
+      ]
+    },
+    {
+      "id": "k316-in",
+      "kanji": "因",
+      "kana": "いん",
+      "romaji": "in",
+      "pt": "causa / fator",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "よる",
+        "ちなむ"
+      ]
+    },
+    {
+      "id": "k316-ba",
+      "kanji": "馬",
+      "kana": "ば",
+      "romaji": "ba",
+      "pt": "Cavalo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "バ",
+        "メ"
+      ],
+      "kunyomi": [
+        "うま",
+        "ま"
+      ]
+    },
+    {
+      "id": "k316-ai",
+      "kanji": "愛",
+      "kana": "あい",
+      "romaji": "ai",
+      "pt": "amor / afeição",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "アイ"
+      ],
+      "kunyomi": [
+        "いとしい",
+        "かなしい"
+      ]
+    },
+    {
+      "id": "k316-fu",
+      "kanji": "富",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "riqueza / enriquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "フ",
+        "フウ"
+      ],
+      "kunyomi": [
+        "とむ",
+        "とみ"
+      ]
+    },
+    {
+      "id": "k316-hi",
+      "kanji": "彼",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "ele / que",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かれ",
+        "かの"
+      ]
+    },
+    {
+      "id": "k316-mi",
+      "kanji": "未",
+      "kana": "み",
+      "romaji": "mi",
+      "pt": "já- / não ainda",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ミ",
+        "ビ"
+      ],
+      "kunyomi": [
+        "いまだ",
+        "まだ"
+      ]
+    },
+    {
+      "id": "k316-bu",
+      "kanji": "舞",
+      "kana": "ぶ",
+      "romaji": "bu",
+      "pt": "dançar / fugir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ブ"
+      ],
+      "kunyomi": [
+        "まう",
+        "まい"
+      ]
+    },
+    {
+      "id": "k316-bou",
+      "kanji": "亡",
+      "kana": "ぼう",
+      "romaji": "bou",
+      "pt": "falecido / agonizante",
+      "nivel": "N3",
+      "tags": [
+        "n3-k16"
+      ],
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "ない",
+        "なき"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 16)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

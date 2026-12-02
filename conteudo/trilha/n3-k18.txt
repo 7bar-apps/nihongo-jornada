@@ -1,0 +1,30 @@
+id: n3-k18
+titulo: Kanji N3 · grupo 18
+tema: kanji N3 — leitura e sentido
+cenario: vila
+prefixo: k318
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 18) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 18.1
+険|けん|íngreme / lugar inacessível|ケン|けわしい
+頼|らい|confiança / solicitação|ライ|たのむ,たのもしい
+覚|かく|memorizar / aprender|カク|おぼえる,さます
+船|せん|barco|セン|ふね,ふな
+途|と|rota / caminho|ト|みち
+
+## Grupo 18.2
+許|きょ|permitir / aprovar|キョ|ゆるす,もと
+抜|ばつ|deslizar / extrato|バツ,ハツ|ぬく,ぬき
+便|べん|conveniência|ベン,ビン|たより
+留|りゅう|deter / segurar|リュウ,ル|とめる,とまる
+罪|ざい|culpa / pecado|ザイ|つみ
+
+## Grupo 18.3
+努|ど|Trabalho duro / diligente|ド|つとめる
+精|せい|refinado / fantasma|セイ,ショウ|しらげる,くわしい
+散|さん|dispersar / espalhar|サン|ちる,ちらす
+静|せい|calmo|セイ,ジョウ|しず,しずか
+婚|こん|casamento|コン|

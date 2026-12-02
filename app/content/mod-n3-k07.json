@@ -1,0 +1,336 @@
+{
+  "id": "n3-k07",
+  "licoes": [
+    {
+      "id": "n3-k07-1",
+      "titulo": "Grupo 7.1",
+      "vocab": [
+        "k307-tou",
+        "k307-ji",
+        "k307-hen",
+        "k307-da",
+        "k307-choku"
+      ],
+      "frases": [],
+      "kanji": [
+        "投",
+        "示",
+        "変",
+        "打",
+        "直"
+      ]
+    },
+    {
+      "id": "n3-k07-2",
+      "titulo": "Grupo 7.2",
+      "vocab": [
+        "k307-ryou",
+        "k307-shiki",
+        "k307-kaku",
+        "k307-ka",
+        "k307-you"
+      ],
+      "frases": [],
+      "kanji": [
+        "両",
+        "式",
+        "確",
+        "果",
+        "容"
+      ]
+    },
+    {
+      "id": "n3-k07-3",
+      "titulo": "Grupo 7.3",
+      "vocab": [
+        "k307-hitsu",
+        "k307-en",
+        "k307-sai",
+        "k307-sou",
+        "k307-dan"
+      ],
+      "frases": [],
+      "kanji": [
+        "必",
+        "演",
+        "歳",
+        "争",
+        "談"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k307-tou",
+      "kanji": "投",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "arremessar / descartar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "なげる",
+        "なげ"
+      ]
+    },
+    {
+      "id": "k307-ji",
+      "kanji": "示",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "espetáculo / indicar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "しめす"
+      ]
+    },
+    {
+      "id": "k307-hen",
+      "kanji": "変",
+      "kana": "へん",
+      "romaji": "hen",
+      "pt": "raro / mudança",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ヘン"
+      ],
+      "kunyomi": [
+        "かわる",
+        "かわり"
+      ]
+    },
+    {
+      "id": "k307-da",
+      "kanji": "打",
+      "kana": "だ",
+      "romaji": "da",
+      "pt": "bater / acesso",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ダ",
+        "ダース"
+      ],
+      "kunyomi": [
+        "うつ",
+        "うち"
+      ]
+    },
+    {
+      "id": "k307-choku",
+      "kanji": "直",
+      "kana": "ちょく",
+      "romaji": "choku",
+      "pt": "retidão / honestidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "チョク",
+        "ジキ"
+      ],
+      "kunyomi": [
+        "ただちに",
+        "なおす"
+      ]
+    },
+    {
+      "id": "k307-ryou",
+      "kanji": "両",
+      "kana": "りょう",
+      "romaji": "ryou",
+      "pt": "ambos / moeda Japonesa antiga",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [
+        "てる",
+        "ふたつ"
+      ]
+    },
+    {
+      "id": "k307-shiki",
+      "kanji": "式",
+      "kana": "しき",
+      "romaji": "shiki",
+      "pt": "estilo / cerimônia",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "シキ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k307-kaku",
+      "kanji": "確",
+      "kana": "かく",
+      "romaji": "kaku",
+      "pt": "garantia / firme",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "カク",
+        "コウ"
+      ],
+      "kunyomi": [
+        "たしか",
+        "たしかめる"
+      ]
+    },
+    {
+      "id": "k307-ka",
+      "kanji": "果",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "fruta / recompensa",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "はたす",
+        "はてる"
+      ]
+    },
+    {
+      "id": "k307-you",
+      "kanji": "容",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "conteúdo / forma",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "いれる"
+      ]
+    },
+    {
+      "id": "k307-hitsu",
+      "kanji": "必",
+      "kana": "ひつ",
+      "romaji": "hitsu",
+      "pt": "invariavelmente / inevitável",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ヒツ"
+      ],
+      "kunyomi": [
+        "かならず"
+      ]
+    },
+    {
+      "id": "k307-en",
+      "kanji": "演",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "performance / ato",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k307-sai",
+      "kanji": "歳",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "Fim de ano / idade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "サイ",
+        "セイ"
+      ],
+      "kunyomi": [
+        "とし",
+        "とせ"
+      ]
+    },
+    {
+      "id": "k307-sou",
+      "kanji": "争",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "lutar / disputar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "あらそう",
+        "いかでか"
+      ]
+    },
+    {
+      "id": "k307-dan",
+      "kanji": "談",
+      "kana": "だん",
+      "romaji": "dan",
+      "pt": "discutir / conversar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k07"
+      ],
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 7)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

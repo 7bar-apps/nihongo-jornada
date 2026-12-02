@@ -1,0 +1,343 @@
+{
+  "id": "n3-k21",
+  "licoes": [
+    {
+      "id": "n3-k21-1",
+      "titulo": "Grupo 21.1",
+      "vocab": [
+        "k321-etsu",
+        "k321-yoku",
+        "k321-tsuu",
+        "k321-shou",
+        "k321-go"
+      ],
+      "frases": [],
+      "kanji": [
+        "越",
+        "欲",
+        "痛",
+        "笑",
+        "互"
+      ]
+    },
+    {
+      "id": "n3-k21-2",
+      "titulo": "Grupo 21.2",
+      "vocab": [
+        "k321-soku",
+        "k321-ji",
+        "k321-retsu",
+        "k321-tan",
+        "k321-tou"
+      ],
+      "frases": [],
+      "kanji": [
+        "束",
+        "似",
+        "列",
+        "探",
+        "逃"
+      ]
+    },
+    {
+      "id": "n3-k21-3",
+      "titulo": "Grupo 21.3",
+      "vocab": [
+        "k321-yuu",
+        "k321-mei",
+        "k321-mu",
+        "k321-kun",
+        "k321-hei"
+      ],
+      "frases": [],
+      "kanji": [
+        "遊",
+        "迷",
+        "夢",
+        "君",
+        "閉"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k321-etsu",
+      "kanji": "越",
+      "kana": "えつ",
+      "romaji": "etsu",
+      "pt": "superar / exceder",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "エツ",
+        "オツ"
+      ],
+      "kunyomi": [
+        "こす",
+        "ごし"
+      ]
+    },
+    {
+      "id": "k321-yoku",
+      "kanji": "欲",
+      "kana": "よく",
+      "romaji": "yoku",
+      "pt": "ambicionar / cobiça",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ヨク"
+      ],
+      "kunyomi": [
+        "ほっする",
+        "ほしい"
+      ]
+    },
+    {
+      "id": "k321-tsuu",
+      "kanji": "痛",
+      "kana": "つう",
+      "romaji": "tsuu",
+      "pt": "dor / ferida",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ツウ"
+      ],
+      "kunyomi": [
+        "いたい",
+        "いたむ"
+      ]
+    },
+    {
+      "id": "k321-shou",
+      "kanji": "笑",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "risada",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "わらう",
+        "えむ"
+      ]
+    },
+    {
+      "id": "k321-go",
+      "kanji": "互",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "mutuamente / reciprocamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "たがい",
+        "かたみに"
+      ]
+    },
+    {
+      "id": "k321-soku",
+      "kanji": "束",
+      "kana": "そく",
+      "romaji": "soku",
+      "pt": "pacote / molho",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "たば",
+        "たばねる"
+      ]
+    },
+    {
+      "id": "k321-ji",
+      "kanji": "似",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "formação / lembra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "にる",
+        "ひる"
+      ]
+    },
+    {
+      "id": "k321-retsu",
+      "kanji": "列",
+      "kana": "れつ",
+      "romaji": "retsu",
+      "pt": "arquivo / fila",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "レツ",
+        "レ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k321-tan",
+      "kanji": "探",
+      "kana": "たん",
+      "romaji": "tan",
+      "pt": "tatear / pesquisar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [
+        "さぐる",
+        "さがす"
+      ]
+    },
+    {
+      "id": "k321-tou",
+      "kanji": "逃",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "escapar / fugir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "にげる",
+        "にがす"
+      ]
+    },
+    {
+      "id": "k321-yuu",
+      "kanji": "遊",
+      "kana": "ゆう",
+      "romaji": "yuu",
+      "pt": "Jogo / jogar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ユウ",
+        "ユ"
+      ],
+      "kunyomi": [
+        "あそぶ",
+        "あそばす"
+      ]
+    },
+    {
+      "id": "k321-mei",
+      "kanji": "迷",
+      "kana": "めい",
+      "romaji": "mei",
+      "pt": "desviado / estar perplexo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "まよう"
+      ]
+    },
+    {
+      "id": "k321-mu",
+      "kanji": "夢",
+      "kana": "む",
+      "romaji": "mu",
+      "pt": "sonho / visão",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ム",
+        "ボウ"
+      ],
+      "kunyomi": [
+        "ゆめ",
+        "ゆめみる"
+      ]
+    },
+    {
+      "id": "k321-kun",
+      "kanji": "君",
+      "kana": "くん",
+      "romaji": "kun",
+      "pt": "rapaz / sufixo p/ nome",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "クン"
+      ],
+      "kunyomi": [
+        "きみ",
+        "ぎみ"
+      ]
+    },
+    {
+      "id": "k321-hei",
+      "kanji": "閉",
+      "kana": "へい",
+      "romaji": "hei",
+      "pt": "fechado / fechar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k21"
+      ],
+      "onyomi": [
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "とじる",
+        "とざす"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 21)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "n3-k02",
+  "licoes": [
+    {
+      "id": "n3-k02-1",
+      "titulo": "Grupo 2.1",
+      "vocab": [
+        "k302-kan",
+        "k302-ketsu",
+        "k302-zen",
+        "k302-hyou",
+        "k302-sen"
+      ],
+      "frases": [],
+      "kanji": [
+        "関",
+        "決",
+        "全",
+        "表",
+        "戦"
+      ]
+    },
+    {
+      "id": "n3-k02-2",
+      "titulo": "Grupo 2.2",
+      "vocab": [
+        "k302-kei",
+        "k302-sai",
+        "k302-gen",
+        "k302-chou",
+        "k302-ka"
+      ],
+      "frases": [],
+      "kanji": [
+        "経",
+        "最",
+        "現",
+        "調",
+        "化"
+      ]
+    },
+    {
+      "id": "n3-k02-3",
+      "titulo": "Grupo 2.3",
+      "vocab": [
+        "k302-tou",
+        "k302-yaku",
+        "k302-shu",
+        "k302-hou",
+        "k302-sei"
+      ],
+      "frases": [],
+      "kanji": [
+        "当",
+        "約",
+        "首",
+        "法",
+        "性"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k302-kan",
+      "kanji": "関",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "conexão / obstáculo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "せき",
+        "ぜき"
+      ]
+    },
+    {
+      "id": "k302-ketsu",
+      "kanji": "決",
+      "kana": "けつ",
+      "romaji": "ketsu",
+      "pt": "decida / fixar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "きめる",
+        "ぎめ"
+      ]
+    },
+    {
+      "id": "k302-zen",
+      "kanji": "全",
+      "kana": "ぜん",
+      "romaji": "zen",
+      "pt": "inteiro / todo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まったく",
+        "すべて"
+      ]
+    },
+    {
+      "id": "k302-hyou",
+      "kanji": "表",
+      "kana": "ひょう",
+      "romaji": "hyou",
+      "pt": "superfície / tabela",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "おもて",
+        "あらわす"
+      ]
+    },
+    {
+      "id": "k302-sen",
+      "kanji": "戦",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "guerra / batalha",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "いくさ",
+        "たたかう"
+      ]
+    },
+    {
+      "id": "k302-kei",
+      "kanji": "経",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "sutra / longitude",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunyomi": [
+        "へる",
+        "たつ"
+      ]
+    },
+    {
+      "id": "k302-sai",
+      "kanji": "最",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "Capacidade máxima / maior",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "サイ",
+        "シュ"
+      ],
+      "kunyomi": [
+        "もっとも",
+        "つま"
+      ]
+    },
+    {
+      "id": "k302-gen",
+      "kanji": "現",
+      "kana": "げん",
+      "romaji": "gen",
+      "pt": "presente / exist6encia",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "あらわれる",
+        "あらわす"
+      ]
+    },
+    {
+      "id": "k302-chou",
+      "kanji": "調",
+      "kana": "ちょう",
+      "romaji": "chou",
+      "pt": "canção / tom",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "しらべる",
+        "しらべ"
+      ]
+    },
+    {
+      "id": "k302-ka",
+      "kanji": "化",
+      "kana": "か",
+      "romaji": "ka",
+      "pt": "mudança / tomar a forma de",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "ばける",
+        "ばかす"
+      ]
+    },
+    {
+      "id": "k302-tou",
+      "kanji": "当",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "golpear / direita",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "あたる",
+        "あたり"
+      ]
+    },
+    {
+      "id": "k302-yaku",
+      "kanji": "約",
+      "kana": "やく",
+      "romaji": "yaku",
+      "pt": "promessa / aproximadamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [
+        "つづまる",
+        "つづめる"
+      ]
+    },
+    {
+      "id": "k302-shu",
+      "kanji": "首",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "pescoço",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "くび"
+      ]
+    },
+    {
+      "id": "k302-hou",
+      "kanji": "法",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "método / lei",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "ホウ",
+        "ハッ"
+      ],
+      "kunyomi": [
+        "のり"
+      ]
+    },
+    {
+      "id": "k302-sei",
+      "kanji": "性",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "sexo / gênero",
+      "nivel": "N3",
+      "tags": [
+        "n3-k02"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "さが"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 2)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

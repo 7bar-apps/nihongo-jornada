@@ -1,0 +1,344 @@
+{
+  "id": "n3-k22",
+  "licoes": [
+    {
+      "id": "n3-k22-1",
+      "titulo": "Grupo 22.1",
+      "vocab": [
+        "k322-sho",
+        "k322-setsu",
+        "k322-sou",
+        "k322-bo",
+        "k322-shu"
+      ],
+      "frases": [],
+      "kanji": [
+        "緒",
+        "折",
+        "草",
+        "暮",
+        "酒"
+      ]
+    },
+    {
+      "id": "n3-k22-2",
+      "titulo": "Grupo 22.2",
+      "vocab": [
+        "k322-hi",
+        "k322-sei",
+        "k322-kai",
+        "k322-tou",
+        "k322-shin"
+      ],
+      "frases": [],
+      "kanji": [
+        "悲",
+        "晴",
+        "掛",
+        "到",
+        "寝"
+      ]
+    },
+    {
+      "id": "n3-k22-3",
+      "titulo": "Grupo 22.3",
+      "vocab": [
+        "k322-an",
+        "k322-tou2",
+        "k322-kyuu",
+        "k322-you",
+        "k322-gyo"
+      ],
+      "frases": [],
+      "kanji": [
+        "暗",
+        "盗",
+        "吸",
+        "陽",
+        "御"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k322-sho",
+      "kanji": "緒",
+      "kana": "しょ",
+      "romaji": "sho",
+      "pt": "faixa / começo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ショ",
+        "チョ"
+      ],
+      "kunyomi": [
+        "お",
+        "いとぐち"
+      ]
+    },
+    {
+      "id": "k322-setsu",
+      "kanji": "折",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "dobrar / quebrar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "セツ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "おる",
+        "おり"
+      ]
+    },
+    {
+      "id": "k322-sou",
+      "kanji": "草",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "grama / erva daninha",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "くさ",
+        "ぐさ"
+      ]
+    },
+    {
+      "id": "k322-bo",
+      "kanji": "暮",
+      "kana": "ぼ",
+      "romaji": "bo",
+      "pt": "meio de vida / ganhar a vida",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "くれる",
+        "くらす"
+      ]
+    },
+    {
+      "id": "k322-shu",
+      "kanji": "酒",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "sake / álcool",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "さけ",
+        "さか"
+      ]
+    },
+    {
+      "id": "k322-hi",
+      "kanji": "悲",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "célula de cadeia / enlutar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かなしい",
+        "かなしむ"
+      ]
+    },
+    {
+      "id": "k322-sei",
+      "kanji": "晴",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "Limpar o tempo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "はれる",
+        "はれ"
+      ]
+    },
+    {
+      "id": "k322-kai",
+      "kanji": "掛",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "pendurar / suspender",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "カイ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かける",
+        "かけ"
+      ]
+    },
+    {
+      "id": "k322-tou",
+      "kanji": "到",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "chegar / continuar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "いたる"
+      ]
+    },
+    {
+      "id": "k322-shin",
+      "kanji": "寝",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "sono / descanso",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ねる",
+        "ねかす"
+      ]
+    },
+    {
+      "id": "k322-an",
+      "kanji": "暗",
+      "kana": "あん",
+      "romaji": "an",
+      "pt": "escuridão / desaparecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "くらい",
+        "くらむ"
+      ]
+    },
+    {
+      "id": "k322-tou2",
+      "kanji": "盗",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "roubar / roubo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ぬすむ",
+        "ぬすみ"
+      ]
+    },
+    {
+      "id": "k322-kyuu",
+      "kanji": "吸",
+      "kana": "きゅう",
+      "romaji": "kyuu",
+      "pt": "chupar / inalar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "すう"
+      ]
+    },
+    {
+      "id": "k322-you",
+      "kanji": "陽",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "brilho do sol / princípio do yang",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "ひ"
+      ]
+    },
+    {
+      "id": "k322-gyo",
+      "kanji": "御",
+      "kana": "ぎょ",
+      "romaji": "gyo",
+      "pt": "honrado / manipular",
+      "nivel": "N3",
+      "tags": [
+        "n3-k22"
+      ],
+      "onyomi": [
+        "ギョ",
+        "ゴ"
+      ],
+      "kunyomi": [
+        "おん",
+        "お"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 22)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "n3-k12",
+  "licoes": [
+    {
+      "id": "n3-k12-1",
+      "titulo": "Grupo 12.1",
+      "vocab": [
+        "k312-kou",
+        "k312-tai",
+        "k312-tou",
+        "k312-fu",
+        "k312-to"
+      ],
+      "frases": [],
+      "kanji": [
+        "好",
+        "退",
+        "頭",
+        "負",
+        "渡"
+      ]
+    },
+    {
+      "id": "n3-k12-2",
+      "titulo": "Grupo 12.2",
+      "vocab": [
+        "k312-shitsu",
+        "k312-sa",
+        "k312-matsu",
+        "k312-shu",
+        "k312-jaku"
+      ],
+      "frases": [],
+      "kanji": [
+        "失",
+        "差",
+        "末",
+        "守",
+        "若"
+      ]
+    },
+    {
+      "id": "n3-k12-3",
+      "titulo": "Grupo 12.3",
+      "vocab": [
+        "k312-shu2",
+        "k312-bi",
+        "k312-mei",
+        "k312-fuku",
+        "k312-bou"
+      ],
+      "frases": [],
+      "kanji": [
+        "種",
+        "美",
+        "命",
+        "福",
+        "望"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k312-kou",
+      "kanji": "好",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "apaixonado / agradável",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "このむ",
+        "すく"
+      ]
+    },
+    {
+      "id": "k312-tai",
+      "kanji": "退",
+      "kana": "たい",
+      "romaji": "tai",
+      "pt": "retirada / sacar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "しりぞく",
+        "しりぞける"
+      ]
+    },
+    {
+      "id": "k312-tou",
+      "kanji": "頭",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "cabeça / sufixo para contagem de animais g",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "トウ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "あたま",
+        "かしら"
+      ]
+    },
+    {
+      "id": "k312-fu",
+      "kanji": "負",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "derrotar / negativa",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "まける",
+        "まかす"
+      ]
+    },
+    {
+      "id": "k312-to",
+      "kanji": "渡",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "transito / vau",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "わたる",
+        "わたす"
+      ]
+    },
+    {
+      "id": "k312-shitsu",
+      "kanji": "失",
+      "kana": "しつ",
+      "romaji": "shitsu",
+      "pt": "erro / falta",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": [
+        "うしなう",
+        "うせる"
+      ]
+    },
+    {
+      "id": "k312-sa",
+      "kanji": "差",
+      "kana": "さ",
+      "romaji": "sa",
+      "pt": "distinção / diferença",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "サ"
+      ],
+      "kunyomi": [
+        "さす",
+        "さし"
+      ]
+    },
+    {
+      "id": "k312-matsu",
+      "kanji": "末",
+      "kana": "まつ",
+      "romaji": "matsu",
+      "pt": "não ainda / fim",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "マツ",
+        "バツ"
+      ],
+      "kunyomi": [
+        "すえ",
+        "うら"
+      ]
+    },
+    {
+      "id": "k312-shu",
+      "kanji": "守",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "vigia / protege",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "シュ",
+        "ス"
+      ],
+      "kunyomi": [
+        "まもる",
+        "まもり"
+      ]
+    },
+    {
+      "id": "k312-jaku",
+      "kanji": "若",
+      "kana": "じゃく",
+      "romaji": "jaku",
+      "pt": "jovem / se",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "ジャク",
+        "ニャク"
+      ],
+      "kunyomi": [
+        "わかい",
+        "わか"
+      ]
+    },
+    {
+      "id": "k312-shu2",
+      "kanji": "種",
+      "kana": "しゅ",
+      "romaji": "shu",
+      "pt": "espécie / tipo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "たね",
+        "ぐさ"
+      ]
+    },
+    {
+      "id": "k312-bi",
+      "kanji": "美",
+      "kana": "び",
+      "romaji": "bi",
+      "pt": "beleza / bela",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "ビ",
+        "ミ"
+      ],
+      "kunyomi": [
+        "うつくしい"
+      ]
+    },
+    {
+      "id": "k312-mei",
+      "kanji": "命",
+      "kana": "めい",
+      "romaji": "mei",
+      "pt": "destino / comando",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunyomi": [
+        "いのち"
+      ]
+    },
+    {
+      "id": "k312-fuku",
+      "kanji": "福",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "benção / fortuna",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k312-bou",
+      "kanji": "望",
+      "kana": "ぼう",
+      "romaji": "bou",
+      "pt": "ambição / lua cheia",
+      "nivel": "N3",
+      "tags": [
+        "n3-k12"
+      ],
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "のぞむ",
+        "もち"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 12)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

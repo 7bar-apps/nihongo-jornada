@@ -1,0 +1,30 @@
+id: n3-k12
+titulo: Kanji N3 · grupo 12
+tema: kanji N3 — leitura e sentido
+cenario: vila
+prefixo: k312
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 12) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 12.1
+好|こう|apaixonado / agradável|コウ|このむ,すく
+退|たい|retirada / sacar|タイ|しりぞく,しりぞける
+頭|とう|cabeça / sufixo para contagem de animais g|トウ,ズ|あたま,かしら
+負|ふ|derrotar / negativa|フ|まける,まかす
+渡|と|transito / vau|ト|わたる,わたす
+
+## Grupo 12.2
+失|しつ|erro / falta|シツ|うしなう,うせる
+差|さ|distinção / diferença|サ|さす,さし
+末|まつ|não ainda / fim|マツ,バツ|すえ,うら
+守|しゅ|vigia / protege|シュ,ス|まもる,まもり
+若|じゃく|jovem / se|ジャク,ニャク|わかい,わか
+
+## Grupo 12.3
+種|しゅ|espécie / tipo|シュ|たね,ぐさ
+美|び|beleza / bela|ビ,ミ|うつくしい
+命|めい|destino / comando|メイ,ミョウ|いのち
+福|ふく|benção / fortuna|フク|
+望|ぼう|ambição / lua cheia|ボウ,モウ|のぞむ,もち

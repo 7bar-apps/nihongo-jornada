@@ -1,0 +1,332 @@
+{
+  "id": "n3-k10",
+  "licoes": [
+    {
+      "id": "n3-k10-1",
+      "titulo": "Grupo 10.1",
+      "vocab": [
+        "k310-shin",
+        "k310-ban",
+        "k310-ki",
+        "k310-jutsu",
+        "k310-bi"
+      ],
+      "frases": [],
+      "kanji": [
+        "神",
+        "番",
+        "規",
+        "術",
+        "備"
+      ]
+    },
+    {
+      "id": "n3-k10-2",
+      "titulo": "Grupo 10.2",
+      "vocab": [
+        "k310-taku",
+        "k310-gai",
+        "k310-hai",
+        "k310-kei",
+        "k310-iku"
+      ],
+      "frases": [],
+      "kanji": [
+        "宅",
+        "害",
+        "配",
+        "警",
+        "育"
+      ]
+    },
+    {
+      "id": "n3-k10-3",
+      "titulo": "Grupo 10.3",
+      "vocab": [
+        "k310-seki",
+        "k310-hou",
+        "k310-jou",
+        "k310-zan",
+        "k310-sou"
+      ],
+      "frases": [],
+      "kanji": [
+        "席",
+        "訪",
+        "乗",
+        "残",
+        "想"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k310-shin",
+      "kanji": "神",
+      "kana": "しん",
+      "romaji": "shin",
+      "pt": "Deus / mente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "シン",
+        "ジン"
+      ],
+      "kunyomi": [
+        "かみ",
+        "かん"
+      ]
+    },
+    {
+      "id": "k310-ban",
+      "kanji": "番",
+      "kana": "ばん",
+      "romaji": "ban",
+      "pt": "vez / número em uma série",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "バン"
+      ],
+      "kunyomi": [
+        "つがい"
+      ]
+    },
+    {
+      "id": "k310-ki",
+      "kanji": "規",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "padrão / medida",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k310-jutsu",
+      "kanji": "術",
+      "kana": "じゅつ",
+      "romaji": "jutsu",
+      "pt": "arte / técnica",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ジュツ"
+      ],
+      "kunyomi": [
+        "すべ"
+      ]
+    },
+    {
+      "id": "k310-bi",
+      "kanji": "備",
+      "kana": "び",
+      "romaji": "bi",
+      "pt": "equipe / provisão",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ビ"
+      ],
+      "kunyomi": [
+        "そなえる",
+        "そなわる"
+      ]
+    },
+    {
+      "id": "k310-taku",
+      "kanji": "宅",
+      "kana": "たく",
+      "romaji": "taku",
+      "pt": "casa / lar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "タク"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k310-gai",
+      "kanji": "害",
+      "kana": "がい",
+      "romaji": "gai",
+      "pt": "dano / injúria",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ガイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k310-hai",
+      "kanji": "配",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "distribuir / cônjuge",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "くばる"
+      ]
+    },
+    {
+      "id": "k310-kei",
+      "kanji": "警",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "advertir / mandamentos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "いましめる"
+      ]
+    },
+    {
+      "id": "k310-iku",
+      "kanji": "育",
+      "kana": "いく",
+      "romaji": "iku",
+      "pt": "educar / crescer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "イク"
+      ],
+      "kunyomi": [
+        "そだつ",
+        "そだち"
+      ]
+    },
+    {
+      "id": "k310-seki",
+      "kanji": "席",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "assento / esteira",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "むしろ"
+      ]
+    },
+    {
+      "id": "k310-hou",
+      "kanji": "訪",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "invocar / visitar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "おとずれる",
+        "たずねる"
+      ]
+    },
+    {
+      "id": "k310-jou",
+      "kanji": "乗",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "viagem / força",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ジョウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "のる",
+        "のり"
+      ]
+    },
+    {
+      "id": "k310-zan",
+      "kanji": "残",
+      "kana": "ざん",
+      "romaji": "zan",
+      "pt": "restante / restos",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ザン",
+        "サン"
+      ],
+      "kunyomi": [
+        "のこる",
+        "のこす"
+      ]
+    },
+    {
+      "id": "k310-sou",
+      "kanji": "想",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "conceito / pensar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k10"
+      ],
+      "onyomi": [
+        "ソウ",
+        "ソ"
+      ],
+      "kunyomi": [
+        "おもう"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 10)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

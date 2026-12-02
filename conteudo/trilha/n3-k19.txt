@@ -1,0 +1,30 @@
+id: n3-k19
+titulo: Kanji N3 · grupo 19
+tema: kanji N3 — leitura e sentido
+cenario: cidade
+prefixo: k319
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 19) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 19.1
+喜|き|Alegrar-se / ter prazer em|キ|よろこぶ,よろこばす
+浮|ふ|boiando / bóia|フ|うく,うかれる
+絶|ぜつ|descontinuar / além de|ゼツ|たえる,たやす
+幸|こう|felicidade / benção|コウ|さいわい,さち
+押|おう|empurrar / parada|オウ|おす,おし
+
+## Grupo 19.2
+倒|とう|Queda de regime / queda|トウ|たおれる,だおれ
+等|とう|etc. / e assim por diante|トウ|ひとしい,など
+老|ろう|velho / velhice|ロウ|おいる,ふける
+曲|きょく|tender / música|キョク|まがる,まげる
+払|ふつ|pagamento / limpar|フツ,ヒツ|はらう,はらい
+
+## Grupo 19.3
+庭|てい|jardim / quintal|テイ|にわ
+徒|と|júnior / vazio|ト|いたずら,あだ
+勤|きん|diligência / tornar-se empregado|キン,ゴン|つとめる,づとめ
+遅|ち|atrasado / lento|チ|おくれる,おくらす
+居|きょ|residir / existir|キョ,コ|いる,い

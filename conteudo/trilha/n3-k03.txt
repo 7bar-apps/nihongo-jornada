@@ -1,0 +1,30 @@
+id: n3-k03
+titulo: Kanji N3 · grupo 3
+tema: kanji N3 — leitura e sentido
+cenario: interior
+prefixo: k303
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 3) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 3.1
+要|よう|necessidade / ponto principal|ヨウ|いる,かなめ
+制|せい|sistema / lei|セイ|
+治|じ|reino / estar em paz|ジ,チ|おさめる,おさまる
+務|む|tarefa / deveres|ム|つとめる
+成|せい|tornar-se / obter|セイ,ジョウ|なる,なす
+
+## Grupo 3.2
+期|き|período / tempo|キ,ゴ|
+取|しゅ|tomar / trazer|シュ|とる,とり
+都|と|metropole / capital|ト,ツ|みやこ
+和|わ|harmonia / estilo Japonês|ワ,オ|やわらぐ,やわらげる
+機|き|mecanismo / oportunidade|キ|はた
+
+## Grupo 3.3
+平|へい|até mesmo / apartamento|ヘイ,ビョウ|たいら,たいらげる
+加|か|somar / adição|カ|くわえる,くわわる
+受|じゅ|aceitar / sofrer|ジュ|うける,うけ
+続|ぞく|continuar / série|ゾク,ショク|つづく,つづける
+進|しん|avanço / continuar|シン|すすむ,すすめる

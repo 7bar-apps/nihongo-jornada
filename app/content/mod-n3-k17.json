@@ -1,0 +1,333 @@
+{
+  "id": "n3-k17",
+  "licoes": [
+    {
+      "id": "n3-k17-1",
+      "titulo": "Grupo 17.1",
+      "vocab": [
+        "k317-rei",
+        "k317-teki",
+        "k317-fu",
+        "k317-ki",
+        "k317-komu"
+      ],
+      "frases": [],
+      "kanji": [
+        "冷",
+        "適",
+        "婦",
+        "寄",
+        "込"
+      ]
+    },
+    {
+      "id": "n3-k17-2",
+      "titulo": "Grupo 17.2",
+      "vocab": [
+        "k317-gan",
+        "k317-rui",
+        "k317-yo",
+        "k317-ou",
+        "k317-hen"
+      ],
+      "frases": [],
+      "kanji": [
+        "顔",
+        "類",
+        "余",
+        "王",
+        "返"
+      ]
+    },
+    {
+      "id": "n3-k17-3",
+      "titulo": "Grupo 17.3",
+      "vocab": [
+        "k317-sai",
+        "k317-hai",
+        "k317-netsu",
+        "k317-shuku",
+        "k317-yaku"
+      ],
+      "frases": [],
+      "kanji": [
+        "妻",
+        "背",
+        "熱",
+        "宿",
+        "薬"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k317-rei",
+      "kanji": "冷",
+      "kana": "れい",
+      "romaji": "rei",
+      "pt": "fresco / frio (cerveja",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "レイ"
+      ],
+      "kunyomi": [
+        "つめたい",
+        "ひえる"
+      ]
+    },
+    {
+      "id": "k317-teki",
+      "kanji": "適",
+      "kana": "てき",
+      "romaji": "teki",
+      "pt": "raro / ocasional",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "テキ"
+      ],
+      "kunyomi": [
+        "かなう"
+      ]
+    },
+    {
+      "id": "k317-fu",
+      "kanji": "婦",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "dama / mulher",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "よめ"
+      ]
+    },
+    {
+      "id": "k317-ki",
+      "kanji": "寄",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "aproximar / juntar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "よる",
+        "より"
+      ]
+    },
+    {
+      "id": "k317-komu",
+      "kanji": "込",
+      "kana": "こむ",
+      "romaji": "komu",
+      "pt": "apinhado / misturar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "コム"
+      ],
+      "kunyomi": [
+        "こむ",
+        "こみ"
+      ]
+    },
+    {
+      "id": "k317-gan",
+      "kanji": "顔",
+      "kana": "がん",
+      "romaji": "gan",
+      "pt": "rosto / expressão",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "かお"
+      ]
+    },
+    {
+      "id": "k317-rui",
+      "kanji": "類",
+      "kana": "るい",
+      "romaji": "rui",
+      "pt": "espécie / tipo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ルイ"
+      ],
+      "kunyomi": [
+        "たぐい"
+      ]
+    },
+    {
+      "id": "k317-yo",
+      "kanji": "余",
+      "kana": "よ",
+      "romaji": "yo",
+      "pt": "demais / eu mesmo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ヨ"
+      ],
+      "kunyomi": [
+        "あまる",
+        "あまり"
+      ]
+    },
+    {
+      "id": "k317-ou",
+      "kanji": "王",
+      "kana": "おう",
+      "romaji": "ou",
+      "pt": "rei / regra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k317-hen",
+      "kanji": "返",
+      "kana": "へん",
+      "romaji": "hen",
+      "pt": "retornar / responder",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ヘン"
+      ],
+      "kunyomi": [
+        "かえす",
+        "かえる"
+      ]
+    },
+    {
+      "id": "k317-sai",
+      "kanji": "妻",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "esposa / cônjuge",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "つま"
+      ]
+    },
+    {
+      "id": "k317-hai",
+      "kanji": "背",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "estatura / altura",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "せ",
+        "せい"
+      ]
+    },
+    {
+      "id": "k317-netsu",
+      "kanji": "熱",
+      "kana": "ねつ",
+      "romaji": "netsu",
+      "pt": "calor / temperatura",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ネツ"
+      ],
+      "kunyomi": [
+        "あつい"
+      ]
+    },
+    {
+      "id": "k317-shuku",
+      "kanji": "宿",
+      "kana": "しゅく",
+      "romaji": "shuku",
+      "pt": "pousada / alojamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "シュク"
+      ],
+      "kunyomi": [
+        "やど",
+        "やどる"
+      ]
+    },
+    {
+      "id": "k317-yaku",
+      "kanji": "薬",
+      "kana": "やく",
+      "romaji": "yaku",
+      "pt": "remédio / produto químico",
+      "nivel": "N3",
+      "tags": [
+        "n3-k17"
+      ],
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [
+        "くすり"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 17)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
