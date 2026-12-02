@@ -1,7 +1,7 @@
 # Currículo até N3 — Ler notícias e mangá (Especificação de Design)
 
 **Data:** 2026-11-12
-**Autor:** Eduardo (edu.franca13@gmail.com) + Claude
+**Autor:** 7bar + Claude
 **Status:** Em revisão
 **Depende de:** `2026-11-12-jornada-samurai-design.md` (motor da jornada, mapa, formato de módulo). Esta spec **estende** aquela: mantém o mapa, o samurai, as paradas, o SRS e o formato de conteúdo, e descreve como o currículo cresce do N5 atual até o N3.
 
@@ -113,7 +113,7 @@ Observação de projeto: mesmo no caminho A, **pegamos emprestada de C** a ideia
 
 ## 5. Estratégia de kanji (o gargalo de volume)
 
-**Decisão (Eduardo): módulos dedicados de kanji**, ao lado dos módulos temáticos.
+**Decisão (autor): módulos dedicados de kanji**, ao lado dos módulos temáticos.
 
 - **N5 (atual):** kanji segue embutido no vocabulário temático, como hoje (~100 kanji ao fim do bloco).
 - **A partir do N4:** entram **módulos de kanji dedicados**, intercalados no tronco (um por bloco), cada um apresentando ~25–30 kanji agrupados por frequência/forma, com suas leituras on/kun e significado, e praticados pelos tipos existentes (`reading` kanji→kana, `jp-pt`) + SRS. Os módulos temáticos continuam usando kanji nas palavras, mas é no módulo de kanji que eles são formalmente ensinados e consolidados.
@@ -185,7 +185,7 @@ Cada plano vira um documento próprio via `superpowers:writing-plans` e é imple
 
 - **Lógica pura (Node):** cada novo tipo de exercício, `reading.js`, regras de progressão estendidas, consolidação de kanji.
 - **Validador de conteúdo** roda contra todos os módulos e textos reais; falha o build se um item usar algo não ensinado, se `requer` apontar para id inexistente ou houver ciclo, ou se um kanji aparecer antes de constar em `kanji-ref`.
-- **Revisão de japonês (decisão de Eduardo):** o conteúdo é escrito por Claude e entra **sem trava de revisão humana obrigatória**; correções são feitas pontualmente quando um erro for notado (por você, pela professora ou em uso). O **validador automático** segue sendo a rede de segurança estrutural (progressão, referências, kanji fora de ordem) — mas ele não julga se o japonês está *correto*, só se está *consistente*. Isto troca velocidade por um risco maior de erro de japonês passar despercebido; aceito conscientemente (§11).
+- **Revisão de japonês (decisão do autor):** o conteúdo é escrito por Claude e entra **sem trava de revisão humana obrigatória**; correções são feitas pontualmente quando um erro for notado (por você, pela professora ou em uso). O **validador automático** segue sendo a rede de segurança estrutural (progressão, referências, kanji fora de ordem) — mas ele não julga se o japonês está *correto*, só se está *consistente*. Isto troca velocidade por um risco maior de erro de japonês passar despercebido; aceito conscientemente (§11).
 - **Visual/fluxo:** demonstração no navegador a cada bloco e no modo de leitura.
 
 ---
@@ -208,7 +208,7 @@ Cada plano vira um documento próprio via `superpowers:writing-plans` e é imple
 
 ---
 
-## 13. Decisões tomadas com Eduardo (2026-11-12)
+## 13. Decisões tomadas com o autor (2026-11-12)
 
 1. **Marco:** N3 (ler notícias fáceis e mangá com furigana), não N1 nesta rodada.
 2. **Caminho de construção:** A — currículo primeiro; modo de leitura por último.

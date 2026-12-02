@@ -1,7 +1,7 @@
 # Kana mais rico, leitura no hover e explicações melhores — Design
 
 **Data:** 2026-11-13
-**Autor:** Eduardo (edu.franca13@gmail.com) + Claude
+**Autor:** 7bar + Claude
 **Status:** Em revisão
 **Contexto:** Lote de melhorias pedidas após testar o app. Estende a jornada do samurai e as features recém-feitas (escrita de kanji, romaji no hover). São **três frentes** independentes; viram planos separados. Ordem sugerida: F2 (leitura) → F3 (explicações) → F1 (kana), por entregar valor visível mais rápido primeiro.
 
@@ -13,7 +13,7 @@
 Aprender hiragana/katakana só reconhecendo letras é árido. Desde as primeiras lições o aluno deve **desenhar** os kana e **ler palavras reais** formadas apenas pelas sílabas já aprendidas.
 
 ### Decisões
-- **Lições menores (de Eduardo):** o kana deixa de ter 3 blocos grandes e passa a ter **mais lições, ~uma linha de sílabas por lição** (vogais; K; S; T; …; depois dakuten e combinações). Assim as palavras surgem gradualmente.
+- **Lições menores (do autor):** o kana deixa de ter 3 blocos grandes e passa a ter **mais lições, ~uma linha de sílabas por lição** (vogais; K; S; T; …; depois dakuten e combinações). Assim as palavras surgem gradualmente.
 - **Escrita de kana:** reusa o motor de escrita (write-canvas + stroke.js). O KanjiVG **tem os traços dos kana** (confirmado: あ=3, き=4, ア=2). `fetch-strokes` passa a baixar também os kana; cada lição de kana inclui desafios de **escrever** o caractere.
 - **Palavras por lição:** cada lição ganha um punhado de **palavras** escritas só com os kana acumulados até ali (ex.: com あいうえお + か-linha → かお "rosto", あおい "azul"; mais adiante とうきょう "Tóquio"). As palavras entram no **ensino e nos testes** daquela lição em diante.
 - As palavras de kana são itens de vocabulário normais (kana + pt + romaji + emoji), marcadas para pertencer à lição certa.

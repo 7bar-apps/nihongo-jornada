@@ -1,6 +1,6 @@
 # Etapa 4 — Conteúdo N3–N1 (fundação + amostra) e teste de nivelamento — Design
 
-Data: 2026-11-25 · Pedido de: Eduardo · Parte da reformulação (ver `2026-11-25-reformulacao-nihongo-n5-n1-design.md` §6, §9, §13b)
+Data: 2026-11-25 · Pedido de: autor · Parte da reformulação (ver `2026-11-25-reformulacao-nihongo-n5-n1-design.md` §6, §9, §13b)
 
 ---
 
@@ -12,7 +12,7 @@ Preparar o curso para crescer até o **N1** sem comprometer a **qualidade do jap
 **fundação** para o conteúdo N3–N1 e uma **amostra validada**, e deixa o volume para
 um trabalho **incremental** (rascunhos gerados, revisados por amostragem).
 
-## 2. Decisões tomadas com o Eduardo
+## 2. Decisões tomadas com o autor
 
 - **Fonte:** partir de **listas JLPT abertas e curadas** (vocabulário e kanji por
   nível) e **gerar frases/textos passando pela validação** (trava de kanji, leituras).
@@ -61,7 +61,7 @@ um trabalho **incremental** (rascunhos gerados, revisados por amostragem).
   curadas num formato simples (um item por linha). Para a amostra, curo à mão uma
   unidade de N3 a partir de listas N3 conhecidas; o utilitário de scaffold aceita uma
   lista maior depois.
-- **Frases/textos:** rascunhos gerados (por mim, quando o Eduardo pedir mais
+- **Frases/textos:** rascunhos gerados (por mim, quando o autor pedir mais
   conteúdo), **sempre** passando pela validação automática + revisão por amostragem.
   Nada entra sem validar.
 - **Formato:** a fonte compacta (`conteudo/trilha/<id>.txt`) ganha blocos para kanji

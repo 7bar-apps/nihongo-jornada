@@ -1,6 +1,6 @@
 # Reformulação do Nihongo no tabi (N5 → N1) — Design
 
-Data: 2026-11-25 · Pedido de: Eduardo · Abordagem escolhida: **Caminho A — manter JS puro e repaginar**
+Data: 2026-11-25 · Pedido de: autor · Abordagem escolhida: **Caminho A — manter JS puro e repaginar**
 
 ---
 
@@ -10,7 +10,7 @@ O app hoje é um PWA em JavaScript puro, tema samurai, hospedado na Vercel,
 cobrindo só **N5 e N4**, com um visual pseudo-3D e um plano **Premium** que
 bloqueia simulados, estatísticas e treino de erros.
 
-Eduardo quer transformá-lo numa experiência de aprendizado **no estilo
+O autor quer transformá-lo numa experiência de aprendizado **no estilo
 Duolingo** (com identidade própria, sem usar marca/mascote/assets do Duolingo),
 **de estudo 100% gratuito**, que leve o aluno do **N5 ao N1** com o objetivo
 final de **ser aprovado no JLPT**. O estudo deve ser leve, divertido, mobile-first,
@@ -63,7 +63,7 @@ ao fim de cada etapa mostramos o que mudou e o que falta.
   natural). Qualidade do conteúdo é o maior risco — ver §9.
 - App que fica pesado/lento no celular ou quebra offline.
 
-## 5. Modelo de negócio (decidido com o Eduardo)
+## 5. Modelo de negócio (decidido com o autor)
 
 | O quê | Como fica |
 |---|---|
@@ -182,7 +182,7 @@ O conteúdo é o item mais longo e arriscado. Regras:
   servidor (como hoje).
 - **Progresso preservado:** cards de SRS (por id de item), moedas, inventário,
   personagem, hiragana/katakana. Ids de item e de parada **mantidos** sempre que
-  possível; qualquer reset de alguma lição é decisão explícita do Eduardo.
+  possível; qualquer reset de alguma lição é decisão explícita do autor.
 - **Economia de tokens** na autoria de conteúdo: fontes compactas.
 
 ## 12. Etapas de entrega
@@ -227,7 +227,7 @@ próprio plano (skill de planos) antes de codar.
 ## 13b. Resoluções da revisão (decisões do builder — conferir)
 
 Revisão do design (subagente) levantou 4 pontos; dois são minhas decisões, dois
-são do Eduardo (ver §14).
+são do autor (ver §14).
 
 - **Carregamento de conteúdo em escala (minha decisão).** Hoje `content.js`
   `loadBundle()` baixa **todos** os módulos no boot. Com dezenas de unidades por
@@ -246,7 +246,7 @@ são do Eduardo (ver §14).
 - **"Desafio do Dojo" já existe no motor** (`journey.js` gera um nó `-desafio` por
   módulo): formalizá-lo visualmente **não re-tranca** o progresso salvo de ninguém.
 
-## 14. Decisões tomadas com o Eduardo (revisão)
+## 14. Decisões tomadas com o autor (revisão)
 
 1. **Textos de leitura N3–N1 são japonês natural (estilo prova) com furigana**,
    desligável conforme o aluno avança, **isentos** da trava estrita de "sem kanji

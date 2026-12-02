@@ -7,7 +7,7 @@ import { personagemSvg, equipDe } from './samurai.js';
 import { escapeHtml } from './ruby.js';
 import { dataBR } from '../engine/premium.js';
 
-const CONTATO = 'edu.franca13@gmail.com';
+const CONTATO = '7bar.apps@gmail.com';
 
 // Nome para mostrar: o do Google (ou definido na conta); sem nome, o começo do e-mail.
 export function nomeDoUsuario(user) {

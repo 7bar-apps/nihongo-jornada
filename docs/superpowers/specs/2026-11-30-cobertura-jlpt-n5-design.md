@@ -1,7 +1,7 @@
 # Cobertura completa do JLPT N5 — Design
 
 **Data:** 2026-11-30
-**Autor:** Eduardo + Claude
+**Autor:** 7bar + Claude
 **Status:** aguardando aprovação
 
 ## Intenção (o porquê)
@@ -101,7 +101,7 @@ Legenda: ✅ já no app · ➕ a adicionar · ↩ hoje está em N4 do app, mas �
 2. Reescrever o N5 do zero alinhado ao Genki capítulo-a-capítulo. Mais coeso como
    livro, mas joga fora a estrutura de cenários/mapa e a curadoria já feita. Rejeitada.
 3. Só adicionar os ~60 pontos de gramática sem fechar vocab/kanji. Rejeitada pelo
-   próprio Eduardo (quer cobertura total).
+   próprio autor (quer cobertura total).
 
 ## Como fica estruturado (abordagem 1)
 

@@ -1,6 +1,6 @@
 # Etapa 2 — Novo design system, mascotes e trilha — Design
 
-Data: 2026-11-25 · Pedido de: Eduardo · Parte de: `2026-11-25-reformulacao-nihongo-n5-n1-design.md` (§8, §12 Etapa 2)
+Data: 2026-11-25 · Pedido de: autor · Parte de: `2026-11-25-reformulacao-nihongo-n5-n1-design.md` (§8, §12 Etapa 2)
 
 ---
 
@@ -56,7 +56,7 @@ sem quebrar progresso, loja ou testes.
 - App mais pesado/lento no celular, ou que quebra offline por causa das fontes.
 - Texto de incentivo repetitivo ou fora de tom.
 
-## 5. Decisões tomadas com o Eduardo
+## 5. Decisões tomadas com o autor
 
 - **Elenco de mascotes rotativo** (Neko, Shiba, Kaeru), grátis, com expressões e
   frases de incentivo; separado do avatar do jogador; pronto para crescer.
@@ -80,7 +80,7 @@ nível. Repaginar isso é a parte mais pesada da Etapa 2.
 - **C — Só trocar cores no mapa atual.** Barato, mas continua "pseudo-mapa", não
   entrega a sensação de trilha vertical limpa.
 
-**Recomendei A** (baixo risco), mas o **Eduardo escolheu B** (§8c): trilha vertical
+**Recomendei A** (baixo risco), mas o **autor escolheu B** (§8c): trilha vertical
 pura. O plano trata a reescrita do mapa como a parte mais pesada e a entrega por
 último, preservando o desbloqueio de `journey.js`.
 
@@ -133,7 +133,7 @@ novos **no lugar** (não reescrever do zero), removendo as regras órfãs da Eta
 
 ## 8b. Resoluções da revisão (decisões do builder — conferir)
 
-Revisão do design levantou 5 pontos; dois são do Eduardo (§8c), três decido aqui:
+Revisão do design levantou 5 pontos; dois são do autor (§8c), três decido aqui:
 
 - **Modo escuro não re-tematiza as ilustrações (escopo contido).** O tema escuro
   cobre **fundos, chrome, menus, Ajustes e a tela de lição** (tokens CSS). As
@@ -149,7 +149,7 @@ Revisão do design levantou 5 pontos; dois são do Eduardo (§8c), três decido 
   tema em `localStorage` (evita o "flash" claro↔escuro ao abrir), além de salvo em
   `progress.settings.tema`.
 
-## 8c. Decisões tomadas com o Eduardo (revisão)
+## 8c. Decisões tomadas com o autor (revisão)
 
 1. **Trilha vertical pura (abordagem B).** Reescrevemos a jornada como **coluna
    única** estilo Duolingo: nós empilhados verticalmente, agrupados por Nível →
@@ -173,7 +173,7 @@ dividi-la em partes testáveis e entregáveis (tokens+tema → componentes+fluxo
 lição → mascotes+frases → remoção do personagem → trilha vertical), mostrando o
 antes/depois ao fim de cada parte.
 
-## 8d. Refinamentos da trilha (Parte 5, decididos com o Eduardo)
+## 8d. Refinamentos da trilha (Parte 5, decididos com o autor)
 
 - **Trilha 100% limpa, sem cabeçalhos** de nível nem de unidade: coluna vertical
   em zig-zag, nós com estado (concluída / atual / bloqueada) e o **Desafio do Dojo**

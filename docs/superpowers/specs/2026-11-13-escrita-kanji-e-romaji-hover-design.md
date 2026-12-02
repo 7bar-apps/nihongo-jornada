@@ -1,7 +1,7 @@
 # Escrita de kanji (guiada) e Romaji no hover — Design
 
 **Data:** 2026-11-13
-**Autor:** Eduardo (edu.franca13@gmail.com) + Claude
+**Autor:** 7bar + Claude
 **Status:** Em revisão
 **Contexto:** Estende a jornada do samurai (ver `2026-11-12-jornada-samurai-design.md` e `2026-11-12-curriculo-ate-n3-design.md`). São **duas funcionalidades** pedidas juntas, independentes entre si; podem virar dois planos de implementação.
 
@@ -12,7 +12,7 @@
 ### Intenção
 Hoje o romaji só aparece quando o autor digita entre parênteses no texto (ex.: "です (desu)"), o que polui. O aluno quer ver o romaji **ao passar o mouse (PC) ou tocar (celular)** sobre uma palavra japonesa.
 
-### Decisões (de Eduardo)
+### Decisões (do autor)
 - **Onde:** só nos **itens que já têm romaji nos dados** — vocabulário (card de ensino e desafios) e as frases de exemplo. **Não** mexe no texto livre da explicação de gramática.
 - **Gesto:** hover no PC, toque no celular (mesma função, gesto certo em cada um). Minha proposta, aceita.
 - **Relação com o interruptor global de romaji:** quando o romaji está **ligado**, ele já aparece como hoje. Quando está **desligado**, o hover/toque **revela sob demanda** — a muleta opcional.

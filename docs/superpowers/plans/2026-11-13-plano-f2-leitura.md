@@ -63,7 +63,7 @@
 - [ ] **Step 2: Enunciado e opções da sessão** (`session.js`): no `promptHtmlDe`, o enunciado em kanji usa `leituraHint(prompt, { kana })` (furigana no hover) e ganha a classe de **kanji maior**; as opções em hiragana/katakana (lado `pt-jp`) usam `leituraHint(op, { })` (romaji no hover). O `reading` (leitura é a resposta) permanece sem dica para não entregar.
 - [ ] **Step 3: CSS** (`styles.css`): `.leitura-furi::after` com fonte maior que o romaji (legível); `.leitura-romaji::after` como o balão atual; classe de **enunciado de kanji maior**. Tema claro/escuro, reduced-motion. Reaproveita `.mostrar` (toque) já tratado em `main.js`.
 - [ ] **Step 4: Validar e testar** — `node --test test/` → `fail 0`; `node scripts/validate-content.mjs app/content` → `OK`.
-- [ ] **Step 5: Verificação no navegador** (se o painel permitir; senão, Eduardo confirma): no card de `pessoas`, a explicação mostra romaji ao passar sobre です/ではありません; os exemplos não mostram furigana de pronto, mas mostram ao passar sobre o kanji, legível; no desafio de leitura (音楽), o kanji está maior e o hover mostra a furigana; opções em hiragana mostram romaji no hover.
+- [ ] **Step 5: Verificação no navegador** (se o painel permitir; senão, o autor confirma): no card de `pessoas`, a explicação mostra romaji ao passar sobre です/ではありません; os exemplos não mostram furigana de pronto, mas mostram ao passar sobre o kanji, legível; no desafio de leitura (音楽), o kanji está maior e o hover mostra a furigana; opções em hiragana mostram romaji no hover.
 - [ ] **Step 6: Commit** — `git commit -m "feat(ui): furigana no hover, enunciado maior, romaji nas explicações"`.
 
 ## Task 4: Revelar tudo após responder
@@ -74,7 +74,7 @@
 - [ ] **Step 1:** Em `telaEscolha`, ao marcar `respondido`, revelar no enunciado a **leitura completa** (furigana + romaji) e a **tradução** do item (`byId(itemId)`), visíveis sem hover — para os lados em que fazem sentido (jp-pt, pt-jp, reading). Um pequeno bloco "revelado" abaixo do enunciado.
 - [ ] **Step 2: CSS** do bloco revelado (discreto, temas).
 - [ ] **Step 3: Validar e testar** — suíte `fail 0`, validador `OK`.
-- [ ] **Step 4: Verificação no navegador** (ou confirmação do Eduardo): após responder um desafio, aparecem furigana + romaji + tradução.
+- [ ] **Step 4: Verificação no navegador** (ou confirmação do autor): após responder um desafio, aparecem furigana + romaji + tradução.
 - [ ] **Step 5: Commit** — `git commit -m "feat(ui): revelar leitura e tradução após responder"`.
 
 ---

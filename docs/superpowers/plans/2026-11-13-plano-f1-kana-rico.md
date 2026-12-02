@@ -94,16 +94,16 @@
 **Interfaces:** —
 
 - [ ] **Step 1:** `node --test test/` → `fail 0`; `node scripts/validate-content.mjs app/content` → `OK`.
-- [ ] **Step 2: Verificação no navegador** (Eduardo, no terminal dele): após a 1ª lição de hiragana, já há desafios de **escrever** os kana daquela linha e **palavras** com elas; o mesmo após a 2ª, etc.; a escrita aceita o traço e não rola a página.
+- [ ] **Step 2: Verificação no navegador** (o autor, no terminal dele): após a 1ª lição de hiragana, já há desafios de **escrever** os kana daquela linha e **palavras** com elas; o mesmo após a 2ª, etc.; a escrita aceita o traço e não rola a página.
 - [ ] **Step 3:** Confirmar que `strokes.json` (agora com kana) está no cache do service worker (já incluído; só validar o tamanho/listagem).
 
 ---
 
-## Decisão do implementador (a confirmar com Eduardo)
+## Decisão do implementador (a confirmar com o autor)
 A **escrita e as palavras entram na própria parada** de cada lição de kana (prática mista), em vez de uma parada separada "de escrita" ao lado. Mais simples e já coloca a escrita logo após aprender a linha. Se preferir uma parada/ramo dedicado só à escrita por lição, é um ajuste posterior.
 
 ## Self-review (feito)
 - **Cobertura (F1):** traços de kana (T1) → escrever kana (T2) → palavras nas lições (T3) → validação da progressão (T4) → hiragana (T5) e katakana (T6) reestruturados → verificação (T7).
-- **Granularidade:** lógica pura (T2, T3, T4) com TDD; conteúdo (T5, T6) validado pelo validador; fluxo/visual (T7) por Eduardo.
+- **Granularidade:** lógica pura (T2, T3, T4) com TDD; conteúdo (T5, T6) validado pelo validador; fluxo/visual (T7) pelo autor.
 - **Consistência:** `glifo` (T2) e `palavras`/`vocab` do módulo (T3) alinhados com `content.js` e `session-builder`; strokes keyed pelo caractere em T1/T2.
 - **Proporção:** fixa formato de dados, regras e testes; deixa a curadoria das palavras ao implementador, com revisão sua por lição.

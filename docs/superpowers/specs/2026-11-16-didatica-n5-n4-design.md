@@ -1,6 +1,6 @@
 # Revisão didática do N5 e N4 — Design
 
-Data: 2026-11-16 · Pedido de: Eduardo · Abordagem escolhida: **A (kanji liberado aos poucos + reescrita)**
+Data: 2026-11-16 · Pedido de: autor · Abordagem escolhida: **A (kanji liberado aos poucos + reescrita)**
 
 ## 1. Intenção e porquê
 
@@ -139,17 +139,17 @@ redistribuídas pelos temas acima, mais palavras novas onde faltar.
   regenerado e aplicado no Supabase.
 - Progresso existente: o N5 temático e o N4 viram uma trilha nova, linear por
   gramática, com ids novos; **o progresso nessas lições zera** (decidido com o
-  Eduardo). Hiragana, katakana, moedas, itens e inventário permanecem.
+  o autor). Hiragana, katakana, moedas, itens e inventário permanecem.
 - Economia de tokens: fontes compactas; nada de JSON escrito à mão.
 
-## 7. Decisões tomadas com o Eduardo
+## 7. Decisões tomadas com o autor
 - Escopo N5 + N4; gramática do Tofugu nos dois.
 - Máx. 2 kanji/aula no N5; só as primeiras aulas sem kanji.
 - Dificuldade sobe só depois da 1ª conclusão.
 - Abordagem A.
 - Progresso nas lições temáticas antigas (N5 temático e N4) pode zerar.
 
-## 7b. Decisões do builder (Claude), para o Eduardo conferir
+## 7b. Decisões do builder (Claude), para o autor conferir
 - **Trilha linear, sem ramos**: o ramo Profissões é absorvido como tema de
   um módulo; cada módulo tem cena e cenário de mapa próprios.
 - **N4 = módulos nomeados pelo ponto gramatical** (como o N5), cada um com

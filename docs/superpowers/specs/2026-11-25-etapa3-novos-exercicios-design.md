@@ -1,6 +1,6 @@
 # Etapa 3 — Novos exercícios: montar a frase e leitura — Design
 
-Data: 2026-11-25 · Pedido de: Eduardo · Parte da reformulação (ver `2026-11-25-reformulacao-nihongo-n5-n1-design.md` §4, §7)
+Data: 2026-11-25 · Pedido de: autor · Parte da reformulação (ver `2026-11-25-reformulacao-nihongo-n5-n1-design.md` §4, §7)
 
 ---
 
@@ -17,7 +17,7 @@ os mascotes da Etapa 2:
 Esta etapa entrega o **motor + a tela** dos dois, com **conteúdo de amostra** para
 demonstrar; o conteúdo real (frases segmentadas e textos por nível) vem na Etapa 4.
 
-## 2. Decisões tomadas com o Eduardo
+## 2. Decisões tomadas com o autor
 
 - **Montar = tocar para montar** (sem arrastar): tocar num bloco do banco o move para a
   linha de resposta; tocar no bloco já colocado o devolve ao banco. Ótimo no celular.

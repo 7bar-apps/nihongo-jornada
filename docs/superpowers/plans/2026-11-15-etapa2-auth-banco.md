@@ -26,9 +26,9 @@
 
 ---
 
-## Tarefa 1: Projeto Supabase + Vercel (navegador, com Eduardo)
+## Tarefa 1: Projeto Supabase + Vercel (navegador, com o autor)
 **Files:** Create `app/src/config.js`.
-- [ ] **Passo 1:** No Chrome, criar o projeto no **Supabase** (nome, região, senha do banco — a senha fica com Eduardo). Anotar `Project URL` e `anon public key`.
+- [ ] **Passo 1:** No Chrome, criar o projeto no **Supabase** (nome, região, senha do banco — a senha fica com o autor). Anotar `Project URL` e `anon public key`.
 - [ ] **Passo 2:** Criar/ligar o projeto na **Vercel** ao repositório do app (ou preparar deploy manual do `app/`).
 - [ ] **Passo 3:** Gravar `app/src/config.js` com `export const SUPABASE_URL` e `SUPABASE_ANON_KEY` (públicos). Nada de chaves secretas aqui.
 - [ ] **Passo 4:** Commit — `chore(auth): config pública do Supabase`.
@@ -76,7 +76,7 @@
 
 ## Tarefa 7: Deploy e teste ponta a ponta
 **Files:** Create `vercel.json` (se necessário) e, se preciso, `app/_redirects`/config de SPA.
-- [ ] **Passo 1:** Configurar no Supabase o **provedor Google** (OAuth) e as **Redirect URLs** (local + domínio Vercel) — no navegador, com Eduardo; segredos ficam no painel.
+- [ ] **Passo 1:** Configurar no Supabase o **provedor Google** (OAuth) e as **Redirect URLs** (local + domínio Vercel) — no navegador, com o autor; segredos ficam no painel.
 - [ ] **Passo 2:** Deploy na Vercel (publica `app/`).
 - [ ] **Passo 3:** Teste ponta a ponta: cadastrar com e-mail, recuperar senha, login com Google, logar em outra aba/aparelho e **reencontrar o progresso**; visitante joga e, ao logar, o progresso local migra.
 - [ ] **Passo 4:** `node --test test/` → `fail 0`. Commit — `chore(auth): deploy e config de produção`.

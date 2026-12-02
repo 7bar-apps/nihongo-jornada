@@ -156,7 +156,7 @@ Módulo temático de kanji: vocab são **kanji isolados** com `{ "id": "kn5-<lei
 
 ## Fora deste plano (deferido)
 
-- **Ramos do N5** (`comidas`, `compras`, `esportes`, `viagens`, `clima`): embora a spec §9 cite "ramos previstos" no Plano B, eles são enriquecimento opcional e não fazem parte do tronco que "fecha o N5". Vão para um **Plano B-ramos** curto, mesmo formato (um módulo `ramo` por tarefa, com `requer` + `lado`). Confirmar com Eduardo se prefere incluí-los já aqui.
+- **Ramos do N5** (`comidas`, `compras`, `esportes`, `viagens`, `clima`): embora a spec §9 cite "ramos previstos" no Plano B, eles são enriquecimento opcional e não fazem parte do tronco que "fecha o N5". Vão para um **Plano B-ramos** curto, mesmo formato (um módulo `ramo` por tarefa, com `requer` + `lado`). Confirmar com o autor se prefere incluí-los já aqui.
 - Novos tipos de exercício, `kanji-ref.json` e modo de leitura: Planos N4-α em diante (spec §9).
 
 ## Self-review (feito)

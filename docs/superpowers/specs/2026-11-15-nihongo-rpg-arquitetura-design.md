@@ -1,7 +1,7 @@
 # Nihongo RPG — Arquitetura e Etapa 2 (Auth + Banco) — Design
 
 **Data:** 2026-11-15
-**Autor:** Eduardo (edu.franca13@gmail.com) + Claude
+**Autor:** 7bar + Claude
 **Status:** Em revisão
 
 ---
@@ -45,7 +45,7 @@ A base educacional atual é sólida e **não será reescrita** — ela ganha uma
 
 | Opção | Resumo | Decisão |
 |---|---|---|
-| **Supabase + Vercel** ✅ | Supabase = Auth (Google + e-mail/senha + recuperação) + Postgres + RLS + Edge Functions; Vercel hospeda o estático e roda o webhook. | **Escolhido por Eduardo.** Dados relacionais (inventário, transações, estatísticas) e anti-trapaça (RLS + funções no servidor) ficam diretos; tudo grátis. |
+| **Supabase + Vercel** ✅ | Supabase = Auth (Google + e-mail/senha + recuperação) + Postgres + RLS + Edge Functions; Vercel hospeda o estático e roda o webhook. | **Escolhido pelo autor.** Dados relacionais (inventário, transações, estatísticas) e anti-trapaça (RLS + funções no servidor) ficam diretos; tudo grátis. |
 | Firebase + Vercel | Auth + Firestore (NoSQL). | Descartado: funciona, mas o modelo relacional e o isolamento/anti-trapaça ficam menos naturais que Postgres+RLS. |
 | Backend próprio (Node) | Servidor dedicado. | Descartado: mais custo e manutenção; Supabase já entrega auth, DB e funções prontos. |
 

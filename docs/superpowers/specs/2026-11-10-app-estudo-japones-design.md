@@ -1,7 +1,7 @@
 # App de Estudo de Japonês — Especificação de Design
 
 **Data:** 2026-11-10
-**Autor:** Eduardo (edu.franca13@gmail.com) + Claude
+**Autor:** 7bar + Claude
 **Status:** Em revisão
 
 ---
@@ -9,7 +9,7 @@
 ## 1. Propósito e contexto
 
 App para estudar japonês a partir das aulas da professora Eto (江藤先生) e de
-material de apoio. Destinado ao **Eduardo e a amigos/alunos**: distribuído como
+material de apoio. Destinado ao **o autor e amigos/alunos**: distribuído como
 **APK** (empacotado a partir de um PWA), **sem servidor** e **sem login**. Cada
 pessoa que instalar tem o próprio progresso, salvo no aparelho.
 
