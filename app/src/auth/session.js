@@ -8,11 +8,29 @@ export async function currentUser() {
   return data.user || null;
 }
 
+// O login é compartilhado entre os apps do projeto 7bar.apps, então não há
+// gatilho no banco criando o perfil: na primeira sessão de cada usuário o app
+// pede ao servidor perfil, progresso e carteira (idempotente).
+const perfisGarantidos = new Map(); // uid -> Promise
+function garantirPerfil(user) {
+  if (!user) return Promise.resolve();
+  if (!perfisGarantidos.has(user.id)) {
+    perfisGarantidos.set(user.id, getSupabase().rpc('garantir_perfil').then(({ error }) => {
+      if (error) { console.warn('garantir perfil:', error.message); perfisGarantidos.delete(user.id); }
+    }));
+  }
+  return perfisGarantidos.get(user.id);
+}
+
 // Observa a sessão: chama cb(user|null) agora e a cada mudança. Devolve desinscrever.
 export function onSession(cb) {
   const sb = getSupabase();
-  sb.auth.getSession().then(({ data }) => cb(data.session ? data.session.user : null));
-  const { data } = sb.auth.onAuthStateChange((_evento, session) => cb(session ? session.user : null));
+  const avisar = async (user) => { await garantirPerfil(user); cb(user); };
+  sb.auth.getSession().then(({ data }) => avisar(data.session ? data.session.user : null));
+  const { data } = sb.auth.onAuthStateChange((_evento, session) => {
+    // Fora do callback: chamar o Supabase dentro dele pode travar o cliente.
+    setTimeout(() => avisar(session ? session.user : null), 0);
+  });
   return () => data.subscription.unsubscribe();
 }
 
