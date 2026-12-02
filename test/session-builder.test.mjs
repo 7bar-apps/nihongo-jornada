@@ -35,7 +35,8 @@ test('com "apenas", os novos ficam restritos aos ids informados', () => {
 
 test('todo desafio de múltipla escolha tem a resposta nas opções, sem repetidos nem vazios', () => {
   const s = buildStopSession({ novos, revisao, frases }, emptyProgress(), 0, { length: 30 });
-  for (const d of s.filter((x) => x.kind !== 'flash' && x.kind !== 'pares')) {
+  // Só mcq/fill têm opções; flash, pares, digitar, escrever, montar e leitura não.
+  for (const d of s.filter((x) => x.kind === 'mcq' || x.kind === 'fill')) {
     assert.ok(d.opcoes.includes(d.resposta));
     assert.equal(new Set(d.opcoes).size, d.opcoes.length);
     assert.ok(d.opcoes.every((o) => typeof o === 'string' && o.length > 0));

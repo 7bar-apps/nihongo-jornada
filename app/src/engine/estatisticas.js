@@ -6,10 +6,11 @@
 export const TIPOS_EXERCICIO = {
   traducao: 'Tradução', kana: 'Kana', leitura: 'Leitura de kanji', lacuna: 'Frases (lacuna)',
   escrita: 'Escrita', pares: 'Ligar pares', cartao: 'Cartões',
-  montar: 'Montar frase', compreensao: 'Leitura de texto',
+  montar: 'Montar frase', compreensao: 'Leitura de texto', digitacao: 'Digitar em japonês',
 };
 export function tipoExercicio(d) {
   if (!d) return 'outro';
+  if (d.kind === 'digitar') return 'digitacao';
   if (d.kind === 'fill') return 'lacuna';
   if (d.kind === 'montar') return 'montar';
   if (d.kind === 'leitura') return 'compreensao';
