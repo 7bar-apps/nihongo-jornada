@@ -1,0 +1,30 @@
+id: n3-k09
+titulo: Kanji N3 · grupo 9
+tema: kanji N3 — leitura e sentido
+cenario: interior
+prefixo: k309
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 9) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 9.1
+役|やく|dever / guerra|ヤク,エキ|
+構|こう|postura / construção|コウ|かまえる,かまう
+割|かつ|proporção / comparativamente|カツ|わる,わり
+費|ひ|despesa / custo|ヒ|ついやす,ついえる
+付|ふ|aderir / anexar|フ|つける,づける
+
+## Grupo 9.2
+由|ゆ|porquanto / por conseguinte|ユ,ユウ|よし,よる
+説|せつ|rumor / opinião|セツ,ゼイ|とく
+難|なん|impossível / difícil|ナン|かたい,がたい
+優|ゆう|ternura / superar|ユウ,ウ|やさしい,すぐれる
+夫|ふ|marido / homem|フ,フウ|おっと,それ
+
+## Grupo 9.3
+収|しゅう|renda / obter|シュウ|おさめる,おさまる
+断|だん|desligamento / decadência|ダン|たつ,ことわる
+石|せき|pedra|セキ,シャク|いし
+違|い|diferença / diferir|イ|ちがう,ちがい
+消|しょう|extinguir / apagar|ショウ|きえる,けす

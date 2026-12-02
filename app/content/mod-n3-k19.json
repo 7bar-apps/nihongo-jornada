@@ -1,0 +1,345 @@
+{
+  "id": "n3-k19",
+  "licoes": [
+    {
+      "id": "n3-k19-1",
+      "titulo": "Grupo 19.1",
+      "vocab": [
+        "k319-ki",
+        "k319-fu",
+        "k319-zetsu",
+        "k319-kou",
+        "k319-ou"
+      ],
+      "frases": [],
+      "kanji": [
+        "喜",
+        "浮",
+        "絶",
+        "幸",
+        "押"
+      ]
+    },
+    {
+      "id": "n3-k19-2",
+      "titulo": "Grupo 19.2",
+      "vocab": [
+        "k319-tou",
+        "k319-tou2",
+        "k319-rou",
+        "k319-kyoku",
+        "k319-futsu"
+      ],
+      "frases": [],
+      "kanji": [
+        "倒",
+        "等",
+        "老",
+        "曲",
+        "払"
+      ]
+    },
+    {
+      "id": "n3-k19-3",
+      "titulo": "Grupo 19.3",
+      "vocab": [
+        "k319-tei",
+        "k319-to",
+        "k319-kin",
+        "k319-chi",
+        "k319-kyo"
+      ],
+      "frases": [],
+      "kanji": [
+        "庭",
+        "徒",
+        "勤",
+        "遅",
+        "居"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k319-ki",
+      "kanji": "喜",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "Alegrar-se / ter prazer em",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "よろこぶ",
+        "よろこばす"
+      ]
+    },
+    {
+      "id": "k319-fu",
+      "kanji": "浮",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "boiando / bóia",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "うく",
+        "うかれる"
+      ]
+    },
+    {
+      "id": "k319-zetsu",
+      "kanji": "絶",
+      "kana": "ぜつ",
+      "romaji": "zetsu",
+      "pt": "descontinuar / além de",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "ゼツ"
+      ],
+      "kunyomi": [
+        "たえる",
+        "たやす"
+      ]
+    },
+    {
+      "id": "k319-kou",
+      "kanji": "幸",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "felicidade / benção",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "さいわい",
+        "さち"
+      ]
+    },
+    {
+      "id": "k319-ou",
+      "kanji": "押",
+      "kana": "おう",
+      "romaji": "ou",
+      "pt": "empurrar / parada",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "おす",
+        "おし"
+      ]
+    },
+    {
+      "id": "k319-tou",
+      "kanji": "倒",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "Queda de regime / queda",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "たおれる",
+        "だおれ"
+      ]
+    },
+    {
+      "id": "k319-tou2",
+      "kanji": "等",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "etc. / e assim por diante",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ひとしい",
+        "など"
+      ]
+    },
+    {
+      "id": "k319-rou",
+      "kanji": "老",
+      "kana": "ろう",
+      "romaji": "rou",
+      "pt": "velho / velhice",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "ロウ"
+      ],
+      "kunyomi": [
+        "おいる",
+        "ふける"
+      ]
+    },
+    {
+      "id": "k319-kyoku",
+      "kanji": "曲",
+      "kana": "きょく",
+      "romaji": "kyoku",
+      "pt": "tender / música",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "キョク"
+      ],
+      "kunyomi": [
+        "まがる",
+        "まげる"
+      ]
+    },
+    {
+      "id": "k319-futsu",
+      "kanji": "払",
+      "kana": "ふつ",
+      "romaji": "futsu",
+      "pt": "pagamento / limpar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "フツ",
+        "ヒツ"
+      ],
+      "kunyomi": [
+        "はらう",
+        "はらい"
+      ]
+    },
+    {
+      "id": "k319-tei",
+      "kanji": "庭",
+      "kana": "てい",
+      "romaji": "tei",
+      "pt": "jardim / quintal",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "にわ"
+      ]
+    },
+    {
+      "id": "k319-to",
+      "kanji": "徒",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "júnior / vazio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "いたずら",
+        "あだ"
+      ]
+    },
+    {
+      "id": "k319-kin",
+      "kanji": "勤",
+      "kana": "きん",
+      "romaji": "kin",
+      "pt": "diligência / tornar-se empregado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "キン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "つとめる",
+        "づとめ"
+      ]
+    },
+    {
+      "id": "k319-chi",
+      "kanji": "遅",
+      "kana": "ち",
+      "romaji": "chi",
+      "pt": "atrasado / lento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "おくれる",
+        "おくらす"
+      ]
+    },
+    {
+      "id": "k319-kyo",
+      "kanji": "居",
+      "kana": "きょ",
+      "romaji": "kyo",
+      "pt": "residir / existir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k19"
+      ],
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "いる",
+        "い"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 19)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

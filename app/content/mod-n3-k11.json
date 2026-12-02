@@ -1,0 +1,336 @@
+{
+  "id": "n3-k11",
+  "licoes": [
+    {
+      "id": "n3-k11-1",
+      "titulo": "Grupo 11.1",
+      "vocab": [
+        "k311-sei",
+        "k311-nen",
+        "k311-jo",
+        "k311-rou",
+        "k311-rei"
+      ],
+      "frases": [],
+      "kanji": [
+        "声",
+        "念",
+        "助",
+        "労",
+        "例"
+      ]
+    },
+    {
+      "id": "n3-k11-2",
+      "titulo": "Grupo 11.2",
+      "vocab": [
+        "k311-zen",
+        "k311-gen",
+        "k311-tsui",
+        "k311-shou",
+        "k311-you"
+      ],
+      "frases": [],
+      "kanji": [
+        "然",
+        "限",
+        "追",
+        "商",
+        "葉"
+      ]
+    },
+    {
+      "id": "n3-k11-3",
+      "titulo": "Grupo 11.3",
+      "vocab": [
+        "k311-den",
+        "k311-dou",
+        "k311-kei",
+        "k311-kei2",
+        "k311-raku"
+      ],
+      "frases": [],
+      "kanji": [
+        "伝",
+        "働",
+        "形",
+        "景",
+        "落"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k311-sei",
+      "kanji": "声",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "Voz",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "こえ",
+        "こわ"
+      ]
+    },
+    {
+      "id": "k311-nen",
+      "kanji": "念",
+      "kana": "ねん",
+      "romaji": "nen",
+      "pt": "desejo / sentido",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k311-jo",
+      "kanji": "助",
+      "kana": "じょ",
+      "romaji": "jo",
+      "pt": "ajuda / resgate",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ジョ"
+      ],
+      "kunyomi": [
+        "たすける",
+        "たすかる"
+      ]
+    },
+    {
+      "id": "k311-rou",
+      "kanji": "労",
+      "kana": "ろう",
+      "romaji": "rou",
+      "pt": "trabalho / agradecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ロウ"
+      ],
+      "kunyomi": [
+        "ろうする",
+        "いたわる"
+      ]
+    },
+    {
+      "id": "k311-rei",
+      "kanji": "例",
+      "kana": "れい",
+      "romaji": "rei",
+      "pt": "exemplo / costume",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "レイ"
+      ],
+      "kunyomi": [
+        "たとえる"
+      ]
+    },
+    {
+      "id": "k311-zen",
+      "kanji": "然",
+      "kana": "ぜん",
+      "romaji": "zen",
+      "pt": "Tipos de objetos / assim",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ゼン",
+        "ネン"
+      ],
+      "kunyomi": [
+        "しか",
+        "しかり"
+      ]
+    },
+    {
+      "id": "k311-gen",
+      "kanji": "限",
+      "kana": "げん",
+      "romaji": "gen",
+      "pt": "limite / restringir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "かぎる",
+        "かぎり"
+      ]
+    },
+    {
+      "id": "k311-tsui",
+      "kanji": "追",
+      "kana": "つい",
+      "romaji": "tsui",
+      "pt": "caçar / afastar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ツイ"
+      ],
+      "kunyomi": [
+        "おう"
+      ]
+    },
+    {
+      "id": "k311-shou",
+      "kanji": "商",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "Fazer um acordo / vender",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "あきなう"
+      ]
+    },
+    {
+      "id": "k311-you",
+      "kanji": "葉",
+      "kana": "よう",
+      "romaji": "you",
+      "pt": "folha / avião",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "は"
+      ]
+    },
+    {
+      "id": "k311-den",
+      "kanji": "伝",
+      "kana": "でん",
+      "romaji": "den",
+      "pt": "transmitir / progredir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "デン",
+        "テン"
+      ],
+      "kunyomi": [
+        "つたわる",
+        "つたえる"
+      ]
+    },
+    {
+      "id": "k311-dou",
+      "kanji": "働",
+      "kana": "どう",
+      "romaji": "dou",
+      "pt": "trabalho",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "はたらく"
+      ]
+    },
+    {
+      "id": "k311-kei",
+      "kanji": "形",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "forma / formulário",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ケイ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "かた",
+        "がた"
+      ]
+    },
+    {
+      "id": "k311-kei2",
+      "kanji": "景",
+      "kana": "けい",
+      "romaji": "kei",
+      "pt": "cenário / visão",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k311-raku",
+      "kanji": "落",
+      "kana": "らく",
+      "romaji": "raku",
+      "pt": "cair / gotejar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k11"
+      ],
+      "onyomi": [
+        "ラク"
+      ],
+      "kunyomi": [
+        "おちる",
+        "おち"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 11)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

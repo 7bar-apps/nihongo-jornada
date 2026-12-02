@@ -1,0 +1,344 @@
+{
+  "id": "n3-k09",
+  "licoes": [
+    {
+      "id": "n3-k09-1",
+      "titulo": "Grupo 9.1",
+      "vocab": [
+        "k309-yaku",
+        "k309-kou",
+        "k309-katsu",
+        "k309-hi",
+        "k309-fu"
+      ],
+      "frases": [],
+      "kanji": [
+        "役",
+        "構",
+        "割",
+        "費",
+        "付"
+      ]
+    },
+    {
+      "id": "n3-k09-2",
+      "titulo": "Grupo 9.2",
+      "vocab": [
+        "k309-yu",
+        "k309-setsu",
+        "k309-nan",
+        "k309-yuu",
+        "k309-fu2"
+      ],
+      "frases": [],
+      "kanji": [
+        "由",
+        "説",
+        "難",
+        "優",
+        "夫"
+      ]
+    },
+    {
+      "id": "n3-k09-3",
+      "titulo": "Grupo 9.3",
+      "vocab": [
+        "k309-shuu",
+        "k309-dan",
+        "k309-seki",
+        "k309-i",
+        "k309-shou"
+      ],
+      "frases": [],
+      "kanji": [
+        "収",
+        "断",
+        "石",
+        "違",
+        "消"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k309-yaku",
+      "kanji": "役",
+      "kana": "やく",
+      "romaji": "yaku",
+      "pt": "dever / guerra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ヤク",
+        "エキ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k309-kou",
+      "kanji": "構",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "postura / construção",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かまえる",
+        "かまう"
+      ]
+    },
+    {
+      "id": "k309-katsu",
+      "kanji": "割",
+      "kana": "かつ",
+      "romaji": "katsu",
+      "pt": "proporção / comparativamente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "カツ"
+      ],
+      "kunyomi": [
+        "わる",
+        "わり"
+      ]
+    },
+    {
+      "id": "k309-hi",
+      "kanji": "費",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "despesa / custo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "ついやす",
+        "ついえる"
+      ]
+    },
+    {
+      "id": "k309-fu",
+      "kanji": "付",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "aderir / anexar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "つける",
+        "づける"
+      ]
+    },
+    {
+      "id": "k309-yu",
+      "kanji": "由",
+      "kana": "ゆ",
+      "romaji": "yu",
+      "pt": "porquanto / por conseguinte",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ユ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "よし",
+        "よる"
+      ]
+    },
+    {
+      "id": "k309-setsu",
+      "kanji": "説",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "rumor / opinião",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "セツ",
+        "ゼイ"
+      ],
+      "kunyomi": [
+        "とく"
+      ]
+    },
+    {
+      "id": "k309-nan",
+      "kanji": "難",
+      "kana": "なん",
+      "romaji": "nan",
+      "pt": "impossível / difícil",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ナン"
+      ],
+      "kunyomi": [
+        "かたい",
+        "がたい"
+      ]
+    },
+    {
+      "id": "k309-yuu",
+      "kanji": "優",
+      "kana": "ゆう",
+      "romaji": "yuu",
+      "pt": "ternura / superar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ユウ",
+        "ウ"
+      ],
+      "kunyomi": [
+        "やさしい",
+        "すぐれる"
+      ]
+    },
+    {
+      "id": "k309-fu2",
+      "kanji": "夫",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "marido / homem",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "フ",
+        "フウ"
+      ],
+      "kunyomi": [
+        "おっと",
+        "それ"
+      ]
+    },
+    {
+      "id": "k309-shuu",
+      "kanji": "収",
+      "kana": "しゅう",
+      "romaji": "shuu",
+      "pt": "renda / obter",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "おさめる",
+        "おさまる"
+      ]
+    },
+    {
+      "id": "k309-dan",
+      "kanji": "断",
+      "kana": "だん",
+      "romaji": "dan",
+      "pt": "desligamento / decadência",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [
+        "たつ",
+        "ことわる"
+      ]
+    },
+    {
+      "id": "k309-seki",
+      "kanji": "石",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "pedra",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "セキ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "いし"
+      ]
+    },
+    {
+      "id": "k309-i",
+      "kanji": "違",
+      "kana": "い",
+      "romaji": "i",
+      "pt": "diferença / diferir",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "ちがう",
+        "ちがい"
+      ]
+    },
+    {
+      "id": "k309-shou",
+      "kanji": "消",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "extinguir / apagar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k09"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "きえる",
+        "けす"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 9)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

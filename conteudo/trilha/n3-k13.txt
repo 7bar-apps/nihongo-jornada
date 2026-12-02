@@ -1,0 +1,30 @@
+id: n3-k13
+titulo: Kanji N3 · grupo 13
+tema: kanji N3 — leitura e sentido
+cenario: cidade
+prefixo: k313
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 13) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 13.1
+非|ひ|Prefixo negativo in- / erro|ヒ|あらず
+観|かん|perspectiva / olhar|カン|みる,しめす
+察|さつ|convidado / presumir|サツ|
+段|だん|grau / passos|ダン,タン|
+横|おう|De lado / lado|オウ|よこ
+
+## Grupo 13.2
+深|しん|fundo / aumentar|シン|ふかい,ぶかい
+申|しん|tem a honra para|シン|もうす,もうし
+様|よう|Senhor / estilo|ヨウ,ショウ|さま,さん
+財|ざい|propriedade / dinheiro|ザイ,サイ|たから
+港|こう|Porto (navios)|コウ|みなと
+
+## Grupo 13.3
+識|しき|discriminação / saber|シキ|しる,しるす
+呼|こ|chamada / chamar para|コ|よぶ
+達|たつ|efetuar / alcançar|タツ,ダ|たち
+良|りょう|bom / agradável|リョウ|よい,いい
+候|こう|clima / estação|コウ|そうろう

@@ -1,0 +1,334 @@
+{
+  "id": "n3-k23",
+  "licoes": [
+    {
+      "id": "n3-k23-1",
+      "titulo": "Grupo 23.1",
+      "vocab": [
+        "k323-shi",
+        "k323-bou",
+        "k323-setsu",
+        "k323-sui",
+        "k323-jou"
+      ],
+      "frases": [],
+      "kanji": [
+        "歯",
+        "忘",
+        "雪",
+        "吹",
+        "娘"
+      ]
+    },
+    {
+      "id": "n3-k23-2",
+      "titulo": "Grupo 23.2",
+      "vocab": [
+        "k323-go",
+        "k323-sen",
+        "k323-kan",
+        "k323-rei",
+        "k323-sou"
+      ],
+      "frases": [],
+      "kanji": [
+        "誤",
+        "洗",
+        "慣",
+        "礼",
+        "窓"
+      ]
+    },
+    {
+      "id": "n3-k23-3",
+      "titulo": "Grupo 23.3",
+      "vocab": [
+        "k323-seki",
+        "k323-hin",
+        "k323-do",
+        "k323-ei",
+        "k323-so"
+      ],
+      "frases": [],
+      "kanji": [
+        "昔",
+        "貧",
+        "怒",
+        "泳",
+        "祖"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k323-shi",
+      "kanji": "歯",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "dentes / dentes de engrenagens",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "よわい",
+        "は"
+      ]
+    },
+    {
+      "id": "k323-bou",
+      "kanji": "忘",
+      "kana": "ぼう",
+      "romaji": "bou",
+      "pt": "Esquecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ボウ"
+      ],
+      "kunyomi": [
+        "わすれる"
+      ]
+    },
+    {
+      "id": "k323-setsu",
+      "kanji": "雪",
+      "kana": "せつ",
+      "romaji": "setsu",
+      "pt": "neve",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "ゆき"
+      ]
+    },
+    {
+      "id": "k323-sui",
+      "kanji": "吹",
+      "kana": "すい",
+      "romaji": "sui",
+      "pt": "sopro / respirar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "ふく"
+      ]
+    },
+    {
+      "id": "k323-jou",
+      "kanji": "娘",
+      "kana": "じょう",
+      "romaji": "jou",
+      "pt": "filha / moça",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "むすめ",
+        "こ"
+      ]
+    },
+    {
+      "id": "k323-go",
+      "kanji": "誤",
+      "kana": "ご",
+      "romaji": "go",
+      "pt": "erro / errar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "あやまる"
+      ]
+    },
+    {
+      "id": "k323-sen",
+      "kanji": "洗",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "lavar / indagar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あらう"
+      ]
+    },
+    {
+      "id": "k323-kan",
+      "kanji": "慣",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "acostumado / acostuma-se a",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "なれる",
+        "ならす"
+      ]
+    },
+    {
+      "id": "k323-rei",
+      "kanji": "礼",
+      "kana": "れい",
+      "romaji": "rei",
+      "pt": "saudação / reverência",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "レイ",
+        "ライ"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k323-sou",
+      "kanji": "窓",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "janela / vidraça",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ソウ",
+        "ス"
+      ],
+      "kunyomi": [
+        "まど",
+        "てんまど"
+      ]
+    },
+    {
+      "id": "k323-seki",
+      "kanji": "昔",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "Era uma vez / antiquidade",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "セキ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "むかし"
+      ]
+    },
+    {
+      "id": "k323-hin",
+      "kanji": "貧",
+      "kana": "ひん",
+      "romaji": "hin",
+      "pt": "pobreza / pobre",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ヒン",
+        "ビン"
+      ],
+      "kunyomi": [
+        "まずしい"
+      ]
+    },
+    {
+      "id": "k323-do",
+      "kanji": "怒",
+      "kana": "ど",
+      "romaji": "do",
+      "pt": "Zangado / ofender-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ド",
+        "ヌ"
+      ],
+      "kunyomi": [
+        "いかる",
+        "おこる"
+      ]
+    },
+    {
+      "id": "k323-ei",
+      "kanji": "泳",
+      "kana": "えい",
+      "romaji": "ei",
+      "pt": "nadar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "およぐ"
+      ]
+    },
+    {
+      "id": "k323-so",
+      "kanji": "祖",
+      "kana": "そ",
+      "romaji": "so",
+      "pt": "antecessor / pioneiro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k23"
+      ],
+      "onyomi": [
+        "ソ"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 23)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

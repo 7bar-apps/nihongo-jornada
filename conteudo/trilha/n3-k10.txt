@@ -1,0 +1,30 @@
+id: n3-k10
+titulo: Kanji N3 · grupo 10
+tema: kanji N3 — leitura e sentido
+cenario: montanha
+prefixo: k310
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 10) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 10.1
+神|しん|Deus / mente|シン,ジン|かみ,かん
+番|ばん|vez / número em uma série|バン|つがい
+規|き|padrão / medida|キ|
+術|じゅつ|arte / técnica|ジュツ|すべ
+備|び|equipe / provisão|ビ|そなえる,そなわる
+
+## Grupo 10.2
+宅|たく|casa / lar|タク|
+害|がい|dano / injúria|ガイ|
+配|はい|distribuir / cônjuge|ハイ|くばる
+警|けい|advertir / mandamentos|ケイ|いましめる
+育|いく|educar / crescer|イク|そだつ,そだち
+
+## Grupo 10.3
+席|せき|assento / esteira|セキ|むしろ
+訪|ほう|invocar / visitar|ホウ|おとずれる,たずねる
+乗|じょう|viagem / força|ジョウ,ショウ|のる,のり
+残|ざん|restante / restos|ザン,サン|のこる,のこす
+想|そう|conceito / pensar|ソウ,ソ|おもう

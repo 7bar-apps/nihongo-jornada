@@ -1,0 +1,336 @@
+{
+  "id": "n3-k24",
+  "licoes": [
+    {
+      "id": "n3-k24-1",
+      "titulo": "Grupo 24.1",
+      "vocab": [
+        "k324-hai",
+        "k324-hi",
+        "k324-kai",
+        "k324-mei",
+        "k324-fuku"
+      ],
+      "frases": [],
+      "kanji": [
+        "杯",
+        "疲",
+        "皆",
+        "鳴",
+        "腹"
+      ]
+    },
+    {
+      "id": "n3-k24-2",
+      "titulo": "Grupo 24.2",
+      "vocab": [
+        "k324-en",
+        "k324-min",
+        "k324-fu",
+        "k324-ji",
+        "k324-chou"
+      ],
+      "frases": [],
+      "kanji": [
+        "煙",
+        "眠",
+        "怖",
+        "耳",
+        "頂"
+      ]
+    },
+    {
+      "id": "n3-k24-3",
+      "titulo": "Grupo 24.3",
+      "vocab": [
+        "k324-sou",
+        "k324-ban",
+        "k324-kan",
+        "k324-hatsu",
+        "k324-bou"
+      ],
+      "frases": [],
+      "kanji": [
+        "箱",
+        "晩",
+        "寒",
+        "髪",
+        "忙"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k324-hai",
+      "kanji": "杯",
+      "kana": "はい",
+      "romaji": "hai",
+      "pt": "Copo cheio / garrafa de vinho",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "さかずき"
+      ]
+    },
+    {
+      "id": "k324-hi",
+      "kanji": "疲",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "exaurido / exausto",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "つかれる",
+        "づかれ"
+      ]
+    },
+    {
+      "id": "k324-kai",
+      "kanji": "皆",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "todo / tudo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "みな",
+        "みんな"
+      ]
+    },
+    {
+      "id": "k324-mei",
+      "kanji": "鳴",
+      "kana": "めい",
+      "romaji": "mei",
+      "pt": "gorjeio / choro",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "なく",
+        "なる"
+      ]
+    },
+    {
+      "id": "k324-fuku",
+      "kanji": "腹",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "pt": "abdômen / estômago",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [
+        "はら"
+      ]
+    },
+    {
+      "id": "k324-en",
+      "kanji": "煙",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "fumaça",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "けむる",
+        "けむり"
+      ]
+    },
+    {
+      "id": "k324-min",
+      "kanji": "眠",
+      "kana": "みん",
+      "romaji": "min",
+      "pt": "sono / morrer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ミン"
+      ],
+      "kunyomi": [
+        "ねむる",
+        "ねむい"
+      ]
+    },
+    {
+      "id": "k324-fu",
+      "kanji": "怖",
+      "kana": "ふ",
+      "romaji": "fu",
+      "pt": "terrível / assustar-se",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "フ",
+        "ホ"
+      ],
+      "kunyomi": [
+        "こわい",
+        "こわがる"
+      ]
+    },
+    {
+      "id": "k324-ji",
+      "kanji": "耳",
+      "kana": "じ",
+      "romaji": "ji",
+      "pt": "ouvido",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "みみ"
+      ]
+    },
+    {
+      "id": "k324-chou",
+      "kanji": "頂",
+      "kana": "ちょう",
+      "romaji": "chou",
+      "pt": "colocar na cabeça / receber",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "いただく",
+        "いただき"
+      ]
+    },
+    {
+      "id": "k324-sou",
+      "kanji": "箱",
+      "kana": "そう",
+      "romaji": "sou",
+      "pt": "caixa / tórax",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "はこ"
+      ]
+    },
+    {
+      "id": "k324-ban",
+      "kanji": "晩",
+      "kana": "ばん",
+      "romaji": "ban",
+      "pt": "Cair da noite / anoitecer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "バン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k324-kan",
+      "kanji": "寒",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "Frio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "さむい"
+      ]
+    },
+    {
+      "id": "k324-hatsu",
+      "kanji": "髪",
+      "kana": "はつ",
+      "romaji": "hatsu",
+      "pt": "cabelo da cabeça",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ハツ"
+      ],
+      "kunyomi": [
+        "かみ"
+      ]
+    },
+    {
+      "id": "k324-bou",
+      "kanji": "忙",
+      "kana": "ぼう",
+      "romaji": "bou",
+      "pt": "ocupado / incansável",
+      "nivel": "N3",
+      "tags": [
+        "n3-k24"
+      ],
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "いそがしい",
+        "せわしい"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 24)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

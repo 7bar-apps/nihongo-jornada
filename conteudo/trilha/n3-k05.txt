@@ -1,0 +1,30 @@
+id: n3-k05
+titulo: Kanji N3 · grupo 5
+tema: kanji N3 — leitura e sentido
+cenario: costa
+prefixo: k305
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 5) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 5.1
+交|こう|Misturar-se / misturando|コウ|まじわる,まじえる
+資|し|bens / recursos|シ|
+予|よ|de antemão / prévio|ヨ,シャ|あらかじめ
+向|こう|Aquele lá / em frente|コウ|むく,むい
+際|さい|ocasião / lado|サイ|きわ,ぎわ
+
+## Grupo 5.2
+勝|しょう|vitória / vencer|ショウ|かつ,がち
+面|めん|máscara / rosto|メン,ベン|おも,おもて
+告|こく|revelação / contar|コク|つげる
+反|はん|anti-|ハン,ホン|そる,そらす
+判|はん|julgamento / assinatura|ハン,バン|わかる
+
+## Grupo 5.3
+認|にん|reconhecer / testemunhar|ニン|みとめる,したためる
+参|さん|confuso / visitando|サン,シン|まいる,まい
+利|り|lucro / vantagem|リ|きく
+組|そ|associação / trança|ソ|くむ,くみ
+信|しん|fé / verdade|シン|

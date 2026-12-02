@@ -1,0 +1,30 @@
+id: n3-k02
+titulo: Kanji N3 · grupo 2
+tema: kanji N3 — leitura e sentido
+cenario: kyoto
+prefixo: k302
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 2) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 2.1
+関|かん|conexão / obstáculo|カン|せき,ぜき
+決|けつ|decida / fixar|ケツ|きめる,ぎめ
+全|ぜん|inteiro / todo|ゼン|まったく,すべて
+表|ひょう|superfície / tabela|ヒョウ|おもて,あらわす
+戦|せん|guerra / batalha|セン|いくさ,たたかう
+
+## Grupo 2.2
+経|けい|sutra / longitude|ケイ,キョウ|へる,たつ
+最|さい|Capacidade máxima / maior|サイ,シュ|もっとも,つま
+現|げん|presente / exist6encia|ゲン|あらわれる,あらわす
+調|ちょう|canção / tom|チョウ|しらべる,しらべ
+化|か|mudança / tomar a forma de|カ,ケ|ばける,ばかす
+
+## Grupo 2.3
+当|とう|golpear / direita|トウ|あたる,あたり
+約|やく|promessa / aproximadamente|ヤク|つづまる,つづめる
+首|しゅ|pescoço|シュ|くび
+法|ほう|método / lei|ホウ,ハッ|のり
+性|せい|sexo / gênero|セイ,ショウ|さが

@@ -1,0 +1,30 @@
+id: n3-k08
+titulo: Kanji N3 · grupo 8
+tema: kanji N3 — leitura e sentido
+cenario: kyoto
+prefixo: k308
+nivel: N3
+tofugu: https://www.tofugu.com/japanese-grammar/
+cena: Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.
+gramatica: Como ler os kanji (grupo 8) | Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.
+
+## Grupo 8.1
+能|のう|capacidade / talento|ノウ|よく,あたう
+位|い|posição / grau|イ|くらい,ぐらい
+置|ち|colocação / por|チ|おく,おき
+流|りゅう|corrente / afundar|リュウ,ル|ながれる,ながれ
+格|かく|condição / posição|カク,コウ|
+
+## Grupo 8.2
+疑|ぎ|dúvida / desconfiança|ギ|うたがう
+過|か|sobrepujar / exceder|カ|すぎる,すごす
+局|きょく|junta / escritório|キョク|つぼね
+放|ほう|libertar / liberação|ホウ|はなす,っぱなし
+常|じょう|regular / normal|ジョウ|つね,とこ
+
+## Grupo 8.3
+状|じょう|condicional / condições|ジョウ|
+球|きゅう|bola / esfera|キュウ|たま
+職|しょく|posto / emprego|ショク,ソク|
+与|よ|conferir / participar em|ヨ|あたえる,あずかる
+供|きょう|submeter / oferecer|キョウ,ク|そなえる,とも

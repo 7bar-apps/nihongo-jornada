@@ -1,0 +1,340 @@
+{
+  "id": "n3-k18",
+  "licoes": [
+    {
+      "id": "n3-k18-1",
+      "titulo": "Grupo 18.1",
+      "vocab": [
+        "k318-ken",
+        "k318-rai",
+        "k318-kaku",
+        "k318-sen",
+        "k318-to"
+      ],
+      "frases": [],
+      "kanji": [
+        "険",
+        "頼",
+        "覚",
+        "船",
+        "途"
+      ]
+    },
+    {
+      "id": "n3-k18-2",
+      "titulo": "Grupo 18.2",
+      "vocab": [
+        "k318-kyo",
+        "k318-batsu",
+        "k318-ben",
+        "k318-ryuu",
+        "k318-zai"
+      ],
+      "frases": [],
+      "kanji": [
+        "許",
+        "抜",
+        "便",
+        "留",
+        "罪"
+      ]
+    },
+    {
+      "id": "n3-k18-3",
+      "titulo": "Grupo 18.3",
+      "vocab": [
+        "k318-do",
+        "k318-sei",
+        "k318-san",
+        "k318-sei2",
+        "k318-kon"
+      ],
+      "frases": [],
+      "kanji": [
+        "努",
+        "精",
+        "散",
+        "静",
+        "婚"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k318-ken",
+      "kanji": "険",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "íngreme / lugar inacessível",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "けわしい"
+      ]
+    },
+    {
+      "id": "k318-rai",
+      "kanji": "頼",
+      "kana": "らい",
+      "romaji": "rai",
+      "pt": "confiança / solicitação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ライ"
+      ],
+      "kunyomi": [
+        "たのむ",
+        "たのもしい"
+      ]
+    },
+    {
+      "id": "k318-kaku",
+      "kanji": "覚",
+      "kana": "かく",
+      "romaji": "kaku",
+      "pt": "memorizar / aprender",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "おぼえる",
+        "さます"
+      ]
+    },
+    {
+      "id": "k318-sen",
+      "kanji": "船",
+      "kana": "せん",
+      "romaji": "sen",
+      "pt": "barco",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "ふね",
+        "ふな"
+      ]
+    },
+    {
+      "id": "k318-to",
+      "kanji": "途",
+      "kana": "と",
+      "romaji": "to",
+      "pt": "rota / caminho",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "みち"
+      ]
+    },
+    {
+      "id": "k318-kyo",
+      "kanji": "許",
+      "kana": "きょ",
+      "romaji": "kyo",
+      "pt": "permitir / aprovar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "キョ"
+      ],
+      "kunyomi": [
+        "ゆるす",
+        "もと"
+      ]
+    },
+    {
+      "id": "k318-batsu",
+      "kanji": "抜",
+      "kana": "ばつ",
+      "romaji": "batsu",
+      "pt": "deslizar / extrato",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "バツ",
+        "ハツ"
+      ],
+      "kunyomi": [
+        "ぬく",
+        "ぬき"
+      ]
+    },
+    {
+      "id": "k318-ben",
+      "kanji": "便",
+      "kana": "べん",
+      "romaji": "ben",
+      "pt": "conveniência",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ベン",
+        "ビン"
+      ],
+      "kunyomi": [
+        "たより"
+      ]
+    },
+    {
+      "id": "k318-ryuu",
+      "kanji": "留",
+      "kana": "りゅう",
+      "romaji": "ryuu",
+      "pt": "deter / segurar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "リュウ",
+        "ル"
+      ],
+      "kunyomi": [
+        "とめる",
+        "とまる"
+      ]
+    },
+    {
+      "id": "k318-zai",
+      "kanji": "罪",
+      "kana": "ざい",
+      "romaji": "zai",
+      "pt": "culpa / pecado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ザイ"
+      ],
+      "kunyomi": [
+        "つみ"
+      ]
+    },
+    {
+      "id": "k318-do",
+      "kanji": "努",
+      "kana": "ど",
+      "romaji": "do",
+      "pt": "Trabalho duro / diligente",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "ド"
+      ],
+      "kunyomi": [
+        "つとめる"
+      ]
+    },
+    {
+      "id": "k318-sei",
+      "kanji": "精",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "refinado / fantasma",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "しらげる",
+        "くわしい"
+      ]
+    },
+    {
+      "id": "k318-san",
+      "kanji": "散",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "dispersar / espalhar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "ちる",
+        "ちらす"
+      ]
+    },
+    {
+      "id": "k318-sei2",
+      "kanji": "静",
+      "kana": "せい",
+      "romaji": "sei",
+      "pt": "calmo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "セイ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "しず",
+        "しずか"
+      ]
+    },
+    {
+      "id": "k318-kon",
+      "kanji": "婚",
+      "kana": "こん",
+      "romaji": "kon",
+      "pt": "casamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k18"
+      ],
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 18)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

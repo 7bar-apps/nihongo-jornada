@@ -1,0 +1,340 @@
+{
+  "id": "n3-k20",
+  "licoes": [
+    {
+      "id": "n3-k20-1",
+      "titulo": "Grupo 20.1",
+      "vocab": [
+        "k320-zatsu",
+        "k320-shou",
+        "k320-kon",
+        "k320-ketsu",
+        "k320-kou"
+      ],
+      "frases": [],
+      "kanji": [
+        "雑",
+        "招",
+        "困",
+        "欠",
+        "更"
+      ]
+    },
+    {
+      "id": "n3-k20-2",
+      "titulo": "Grupo 20.2",
+      "vocab": [
+        "k320-koku",
+        "k320-san",
+        "k320-hou",
+        "k320-han",
+        "k320-kyou"
+      ],
+      "frases": [],
+      "kanji": [
+        "刻",
+        "賛",
+        "抱",
+        "犯",
+        "恐"
+      ]
+    },
+    {
+      "id": "n3-k20-3",
+      "titulo": "Grupo 20.3",
+      "vocab": [
+        "k320-soku",
+        "k320-en",
+        "k320-rei",
+        "k320-gan",
+        "k320-kai"
+      ],
+      "frases": [],
+      "kanji": [
+        "息",
+        "遠",
+        "戻",
+        "願",
+        "絵"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k320-zatsu",
+      "kanji": "雑",
+      "kana": "ざつ",
+      "romaji": "zatsu",
+      "pt": "misto",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ザツ",
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "まじえる",
+        "まじる"
+      ]
+    },
+    {
+      "id": "k320-shou",
+      "kanji": "招",
+      "kana": "しょう",
+      "romaji": "shou",
+      "pt": "aceno / convidar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "まねく"
+      ]
+    },
+    {
+      "id": "k320-kon",
+      "kanji": "困",
+      "kana": "こん",
+      "romaji": "kon",
+      "pt": "dúvida / torna-se angustiado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "こまる"
+      ]
+    },
+    {
+      "id": "k320-ketsu",
+      "kanji": "欠",
+      "kana": "けつ",
+      "romaji": "ketsu",
+      "pt": "falta / intervalo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ケツ",
+        "ケン"
+      ],
+      "kunyomi": [
+        "かける",
+        "かく"
+      ]
+    },
+    {
+      "id": "k320-kou",
+      "kanji": "更",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "ficar atrasado / horário noturno",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "さら",
+        "さらに"
+      ]
+    },
+    {
+      "id": "k320-koku",
+      "kanji": "刻",
+      "kana": "こく",
+      "romaji": "koku",
+      "pt": "escultura / picar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "きざむ",
+        "きざみ"
+      ]
+    },
+    {
+      "id": "k320-san",
+      "kanji": "賛",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "aprovar / elogiar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "たすける",
+        "たたえる"
+      ]
+    },
+    {
+      "id": "k320-hou",
+      "kanji": "抱",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "abraço / abraçar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "だく",
+        "いだく"
+      ]
+    },
+    {
+      "id": "k320-han",
+      "kanji": "犯",
+      "kana": "はん",
+      "romaji": "han",
+      "pt": "crime / pecado",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ハン",
+        "ボン"
+      ],
+      "kunyomi": [
+        "おかす"
+      ]
+    },
+    {
+      "id": "k320-kyou",
+      "kanji": "恐",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "pt": "medo / temer",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おそれる",
+        "おそる"
+      ]
+    },
+    {
+      "id": "k320-soku",
+      "kanji": "息",
+      "kana": "そく",
+      "romaji": "soku",
+      "pt": "hálito / respiração",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "いき"
+      ]
+    },
+    {
+      "id": "k320-en",
+      "kanji": "遠",
+      "kana": "えん",
+      "romaji": "en",
+      "pt": "distante / longe",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "エン",
+        "オン"
+      ],
+      "kunyomi": [
+        "とおい"
+      ]
+    },
+    {
+      "id": "k320-rei",
+      "kanji": "戻",
+      "kana": "れい",
+      "romaji": "rei",
+      "pt": "re- / volta",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "レイ"
+      ],
+      "kunyomi": [
+        "もどす",
+        "もどる"
+      ]
+    },
+    {
+      "id": "k320-gan",
+      "kanji": "願",
+      "kana": "がん",
+      "romaji": "gan",
+      "pt": "petição / solicitação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "ねがう",
+        "ねがい"
+      ]
+    },
+    {
+      "id": "k320-kai",
+      "kanji": "絵",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "gravura / desenho",
+      "nivel": "N3",
+      "tags": [
+        "n3-k20"
+      ],
+      "onyomi": [
+        "カイ",
+        "エ"
+      ],
+      "kunyomi": []
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 20)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "id": "n3-k15",
+  "licoes": [
+    {
+      "id": "n3-k15-1",
+      "titulo": "Grupo 15.1",
+      "vocab": [
+        "k315-tou",
+        "k315-eki",
+        "k315-soku",
+        "k315-son",
+        "k315-hi"
+      ],
+      "frases": [],
+      "kanji": [
+        "登",
+        "易",
+        "速",
+        "存",
+        "飛"
+      ]
+    },
+    {
+      "id": "n3-k15-2",
+      "titulo": "Grupo 15.2",
+      "vocab": [
+        "k315-satsu",
+        "k315-gou",
+        "k315-tan",
+        "k315-za",
+        "k315-ha"
+      ],
+      "frases": [],
+      "kanji": [
+        "殺",
+        "号",
+        "単",
+        "座",
+        "破"
+      ]
+    },
+    {
+      "id": "n3-k15-3",
+      "titulo": "Grupo 15.3",
+      "vocab": [
+        "k315-jo",
+        "k315-kan",
+        "k315-kou",
+        "k315-seki",
+        "k315-ho"
+      ],
+      "frases": [],
+      "kanji": [
+        "除",
+        "完",
+        "降",
+        "責",
+        "捕"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k315-tou",
+      "kanji": "登",
+      "kana": "とう",
+      "romaji": "tou",
+      "pt": "subir / escalar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "トウ",
+        "ト"
+      ],
+      "kunyomi": [
+        "のぼる",
+        "あがる"
+      ]
+    },
+    {
+      "id": "k315-eki",
+      "kanji": "易",
+      "kana": "えき",
+      "romaji": "eki",
+      "pt": "Fácil / ler a sorte",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "エキ",
+        "イ"
+      ],
+      "kunyomi": [
+        "やさしい",
+        "やすい"
+      ]
+    },
+    {
+      "id": "k315-soku",
+      "kanji": "速",
+      "kana": "そく",
+      "romaji": "soku",
+      "pt": "rápido / apressar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "はやい",
+        "はや"
+      ]
+    },
+    {
+      "id": "k315-son",
+      "kanji": "存",
+      "kana": "そん",
+      "romaji": "son",
+      "pt": "supor / estar atento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ソン",
+        "ゾン"
+      ],
+      "kunyomi": [
+        "ながらえる",
+        "ある"
+      ]
+    },
+    {
+      "id": "k315-hi",
+      "kanji": "飛",
+      "kana": "ひ",
+      "romaji": "hi",
+      "pt": "voar / pular (páginas)",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "とぶ",
+        "とばす"
+      ]
+    },
+    {
+      "id": "k315-satsu",
+      "kanji": "殺",
+      "kana": "さつ",
+      "romaji": "satsu",
+      "pt": "matar / assassinato",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "サツ",
+        "サイ"
+      ],
+      "kunyomi": [
+        "ころす",
+        "ごろし"
+      ]
+    },
+    {
+      "id": "k315-gou",
+      "kanji": "号",
+      "kana": "ごう",
+      "romaji": "gou",
+      "pt": "apelido / número",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ゴウ"
+      ],
+      "kunyomi": [
+        "さけぶ",
+        "よびな"
+      ]
+    },
+    {
+      "id": "k315-tan",
+      "kanji": "単",
+      "kana": "たん",
+      "romaji": "tan",
+      "pt": "Simples / um",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [
+        "ひとえ"
+      ]
+    },
+    {
+      "id": "k315-za",
+      "kanji": "座",
+      "kana": "ざ",
+      "romaji": "za",
+      "pt": "agachar / assento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ザ"
+      ],
+      "kunyomi": [
+        "すわる"
+      ]
+    },
+    {
+      "id": "k315-ha",
+      "kanji": "破",
+      "kana": "は",
+      "romaji": "ha",
+      "pt": "arrancar / rasgar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ハ"
+      ],
+      "kunyomi": [
+        "やぶる",
+        "やぶれる"
+      ]
+    },
+    {
+      "id": "k315-jo",
+      "kanji": "除",
+      "kana": "じょ",
+      "romaji": "jo",
+      "pt": "excluir / divisão (mat.)",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ジョ",
+        "ジ"
+      ],
+      "kunyomi": [
+        "のぞく",
+        "よけ"
+      ]
+    },
+    {
+      "id": "k315-kan",
+      "kanji": "完",
+      "kana": "かん",
+      "romaji": "kan",
+      "pt": "perfeito / acabamento",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": []
+    },
+    {
+      "id": "k315-kou",
+      "kanji": "降",
+      "kana": "こう",
+      "romaji": "kou",
+      "pt": "descer / precipitar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "コウ",
+        "ゴ"
+      ],
+      "kunyomi": [
+        "おりる",
+        "おろす"
+      ]
+    },
+    {
+      "id": "k315-seki",
+      "kanji": "責",
+      "kana": "せき",
+      "romaji": "seki",
+      "pt": "culpa / condenar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "せめる"
+      ]
+    },
+    {
+      "id": "k315-ho",
+      "kanji": "捕",
+      "kana": "ほ",
+      "romaji": "ho",
+      "pt": "pegar / capturar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k15"
+      ],
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "とらえる",
+        "とらわれる"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 15)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}

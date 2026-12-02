@@ -1,0 +1,344 @@
+{
+  "id": "n3-k04",
+  "licoes": [
+    {
+      "id": "n3-k04-1",
+      "titulo": "Grupo 4.1",
+      "vocab": [
+        "k304-suu",
+        "k304-ki",
+        "k304-sho",
+        "k304-shi",
+        "k304-ken"
+      ],
+      "frases": [],
+      "kanji": [
+        "数",
+        "記",
+        "初",
+        "指",
+        "権"
+      ]
+    },
+    {
+      "id": "n3-k04-2",
+      "titulo": "Grupo 4.2",
+      "vocab": [
+        "k304-shi2",
+        "k304-san",
+        "k304-ten",
+        "k304-hou",
+        "k304-sai"
+      ],
+      "frases": [],
+      "kanji": [
+        "支",
+        "産",
+        "点",
+        "報",
+        "済"
+      ]
+    },
+    {
+      "id": "n3-k04-3",
+      "titulo": "Grupo 4.3",
+      "vocab": [
+        "k304-katsu",
+        "k304-gen",
+        "k304-kyou",
+        "k304-toku",
+        "k304-kai"
+      ],
+      "frases": [],
+      "kanji": [
+        "活",
+        "原",
+        "共",
+        "得",
+        "解"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "k304-suu",
+      "kanji": "数",
+      "kana": "すう",
+      "romaji": "suu",
+      "pt": "número / vigor",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "スウ",
+        "ス"
+      ],
+      "kunyomi": [
+        "かず",
+        "かぞえる"
+      ]
+    },
+    {
+      "id": "k304-ki",
+      "kanji": "記",
+      "kana": "き",
+      "romaji": "ki",
+      "pt": "escriba / contar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "しるす"
+      ]
+    },
+    {
+      "id": "k304-sho",
+      "kanji": "初",
+      "kana": "しょ",
+      "romaji": "sho",
+      "pt": "primeiros tempos / começo",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "はじめ",
+        "はじめて"
+      ]
+    },
+    {
+      "id": "k304-shi",
+      "kanji": "指",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "dedo / apontar para",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ゆび",
+        "さす"
+      ]
+    },
+    {
+      "id": "k304-ken",
+      "kanji": "権",
+      "kana": "けん",
+      "romaji": "ken",
+      "pt": "autoridade / força",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "ケン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "おもり",
+        "かり"
+      ]
+    },
+    {
+      "id": "k304-shi2",
+      "kanji": "支",
+      "kana": "し",
+      "romaji": "shi",
+      "pt": "ramo / apoio",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ささえる",
+        "つかえる"
+      ]
+    },
+    {
+      "id": "k304-san",
+      "kanji": "産",
+      "kana": "さん",
+      "romaji": "san",
+      "pt": "produtos / dar a luz",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "うむ",
+        "うまれる"
+      ]
+    },
+    {
+      "id": "k304-ten",
+      "kanji": "点",
+      "kana": "てん",
+      "romaji": "ten",
+      "pt": "ponto / marca",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "つける",
+        "つく"
+      ]
+    },
+    {
+      "id": "k304-hou",
+      "kanji": "報",
+      "kana": "ほう",
+      "romaji": "hou",
+      "pt": "relatório / notícias",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "むくいる"
+      ]
+    },
+    {
+      "id": "k304-sai",
+      "kanji": "済",
+      "kana": "さい",
+      "romaji": "sai",
+      "pt": "fim / terminar",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "サイ",
+        "セイ"
+      ],
+      "kunyomi": [
+        "すむ",
+        "ずみ"
+      ]
+    },
+    {
+      "id": "k304-katsu",
+      "kanji": "活",
+      "kana": "かつ",
+      "romaji": "katsu",
+      "pt": "vivo / resuscitação",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "カツ"
+      ],
+      "kunyomi": [
+        "いきる",
+        "いかす"
+      ]
+    },
+    {
+      "id": "k304-gen",
+      "kanji": "原",
+      "kana": "げん",
+      "romaji": "gen",
+      "pt": "prado / original",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "はら"
+      ]
+    },
+    {
+      "id": "k304-kyou",
+      "kanji": "共",
+      "kana": "きょう",
+      "romaji": "kyou",
+      "pt": "juntamente / ambos (em afirm.)",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "とも",
+        "ともに"
+      ]
+    },
+    {
+      "id": "k304-toku",
+      "kanji": "得",
+      "kana": "とく",
+      "romaji": "toku",
+      "pt": "ganho / obtem",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [
+        "える",
+        "うる"
+      ]
+    },
+    {
+      "id": "k304-kai",
+      "kanji": "解",
+      "kana": "かい",
+      "romaji": "kai",
+      "pt": "solucionar / notas",
+      "nivel": "N3",
+      "tags": [
+        "n3-k04"
+      ],
+      "onyomi": [
+        "カイ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "とく",
+        "とかす"
+      ]
+    }
+  ],
+  "frases": [],
+  "nivel": "N3",
+  "cena": "Você treina o reconhecimento, a leitura e o sentido de mais kanji do N3.",
+  "gramatica": {
+    "titulo": "Como ler os kanji (grupo 4)",
+    "explicacao_pt": "Cada kanji tem leituras ON (usadas em palavras compostas) e KUN (quando aparece sozinho). Aqui você reconhece a forma, lê em hiragana e aprende o sentido. Pratique lendo, teclando e escrevendo.",
+    "exemplos": [],
+    "link": "https://www.tofugu.com/japanese-grammar/"
+  }
+}
