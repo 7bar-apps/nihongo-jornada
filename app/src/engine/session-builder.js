@@ -49,6 +49,19 @@ function mcqChallenge(item, pool, lado, rng, nOpcoes = 4) {
   return { kind: 'mcq', itemId: item.id, lado, enunciado: def.rotulo, prompt, resposta, opcoes };
 }
 
+// Digitar em japonês: mostra a tradução em português e o aluno TECLA a palavra
+// (romaji → hiragana ao vivo). A leitura em kana é a resposta; se a palavra tem
+// kanji próprio, ele é revelado ao acertar. Só para palavras (não kana solto).
+export function digitarChallenge(item) {
+  if (ehKana(item) || !item || !item.kana || !item.pt) return null;
+  return {
+    kind: 'digitar', itemId: item.id, lado: 'pt-digitar',
+    enunciado: 'Escreva em japonês', prompt: item.pt, resposta: item.kana,
+    kanji: item.kanji && item.kanji !== item.kana && /[一-鿿々]/.test(item.kanji) ? item.kanji : '',
+    aceita: [],
+  };
+}
+
 function flashChallenge(item) {
   const frente = palavra(item);
   const verso = [item.kana !== frente ? item.kana : null, item.pt].filter(Boolean).join(' · ');
@@ -148,7 +161,7 @@ function tiposTodos(item, strokes) {
   const glifo = glifoDe(item);
   const temTracos = !!(glifo && strokes && strokes[glifo] && (strokes[glifo].tracos || []).length);
   if (ehKana(item)) return temTracos ? ['kana-romaji', 'romaji-kana', 'escrever'] : ['kana-romaji', 'romaji-kana'];
-  const t = ['jp-pt', 'pt-jp', 'flash'];
+  const t = ['jp-pt', 'pt-jp', 'flash', 'digitar']; // 'digitar' = produção (teclar em japonês)
   if (item.kanji && item.kanji !== item.kana && /[一-鿿]/.test(item.kanji)) t.push('reading'); // só se houver kanji para ler
   if (temTracos) t.push('escrever');
   return t;
@@ -159,6 +172,7 @@ function desafioPara(item, pool, rng, strokes, perm, nOp = 4) {
   for (const t of shuffle(tiposPara(item, strokes, perm), rng)) {
     const d = t === 'flash' ? flashChallenge(item)
       : t === 'escrever' ? escreverChallenge(item, strokes, rng)
+      : t === 'digitar' ? digitarChallenge(item)
       : mcqChallenge(item, pool, t, rng, nOp);
     if (d) return d;
   }
@@ -199,7 +213,7 @@ export function sessionPct(acertos, total) {
 const TIPOS_NIVEL = [
   ['jp-pt', 'kana-romaji', 'flash'],
   ['pt-jp', 'romaji-kana'],
-  ['escrever'],
+  ['escrever', 'digitar'], // produção: escrever à mão e TECLAR a palavra em japonês
   ['reading'],
 ];
 export function configNivel(nivel) {

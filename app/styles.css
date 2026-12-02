@@ -793,6 +793,23 @@ body[data-tela="sessao"] .lateral { display: none; }
 .sim-revisao li.c-ruim { border-left: 3px solid var(--err); padding-left: 8px; }
 .sim-rev-prompt { font-size: 1.1rem; font-weight: 600; }
 
+/* Digitar em japonês (romaji → hiragana ao vivo) */
+.digitar-caixa { margin: 1.2rem auto 0; max-width: 460px; text-align: center; }
+.campo-digitar {
+  display: block; width: 100%; box-sizing: border-box; text-align: center;
+  font-family: inherit; font-size: 2rem; font-weight: 700; color: var(--fg);
+  padding: 14px 16px; background: var(--card); border: 2px solid var(--card-line);
+  border-radius: var(--radius); outline: none; caret-color: var(--brand);
+}
+.campo-digitar::placeholder { font-size: 1.1rem; font-weight: 500; color: var(--muted); }
+.campo-digitar:focus { border-color: var(--brand); }
+.campo-digitar.campo-ok { border-color: var(--ok); background: var(--brand-light); }
+.campo-digitar.campo-erro { border-color: var(--err); background: var(--err-light); }
+.campo-digitar:disabled { opacity: 1; }
+.digitar-kanji { margin-top: .5rem; font-size: 1.6rem; font-weight: 700; color: var(--brand-text); }
+.digitar-ajuda { margin-top: .6rem; font-size: .85rem; color: var(--muted); }
+.frase-digitar-pt { font-size: 1.4rem; font-style: normal; font-weight: 700; color: var(--fg); }
+
 /* Escrever palavra letra por letra */
 .escrita-palavra { text-align: center; font-size: 2rem; letter-spacing: .15em; margin: .3rem 0; font-weight: 700; }
 .escrita-palavra .ep-feita { color: var(--brand-text); }
