@@ -5,6 +5,7 @@ import { buildStopSession, selectNewItems, teachOptions, sessionPct, escondeLeit
 import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX, registrarSessao, segundosSessao } from '../progress.js';
 import { tipoExercicio } from '../engine/estatisticas.js';
 import { renderPrompt } from './fill-blank.js';
+import { toKana, respostaCerta, normalizarResposta } from '../engine/romaji-kana.js';
 import { escapeHtml, leituraHint, kanaToRomaji, rotuloOpcao } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
@@ -260,6 +261,7 @@ export function mountSession(container, { stopId }, deps) {
     if (d.kind === 'escrever') return telaEscrever(d);
     if (d.kind === 'escrever-palavra') return telaEscreverPalavra(d);
     if (d.kind === 'pares') return telaPares(d);
+    if (d.kind === 'digitar') return telaDigitar(d);
     if (d.kind === 'montar') return telaMontar(d);
     if (d.kind === 'leitura') return telaLeitura(d);
     return telaEscolha(d);
@@ -549,6 +551,68 @@ export function mountSession(container, { stopId }, deps) {
       const correto = montada.length === d.blocos.length && montada.every((t, i) => t === d.blocos[i]);
       registrarComposto(correto);
       mostrarFeedback(correto, d, `<span class="rev-resposta">${escapeHtml(d.blocos.join(sep))}</span>`);
+    });
+  }
+
+  // Digitar em japonês: o aluno TECLA no teclado comum; o romaji vira hiragana ao
+  // vivo (IME simples) e, quando a leitura bate com a palavra-alvo que tem kanji,
+  // o kanji aparece. A leitura em kana é a resposta. Produção = habilidade dura.
+  function telaDigitar(d) {
+    const it = byId(d.itemId);
+    container.innerHTML = `
+      ${cabecalho()}
+      <div class="enunciado">
+        <div class="pergunta">${escapeHtml(d.enunciado)}</div>
+        <div class="frase-pt frase-digitar-pt">${escapeHtml(d.prompt)}</div>
+      </div>
+      <div class="digitar-caixa">
+        <input id="campo" class="campo-digitar rotulo-jp" type="text"
+          inputmode="latin" autocapitalize="off" autocomplete="off" autocorrect="off"
+          spellcheck="false" aria-label="Escreva a palavra em japonês" placeholder="digite em romaji…" />
+        <div class="digitar-kanji oculto" id="dica-kanji" aria-live="polite"></div>
+        <p class="digitar-ajuda">Use o teclado normal: <b>romaji → hiragana</b> automático.</p>
+      </div>
+      <div class="rodape-fixo"><button class="btn-verificar" id="verificar" disabled>Verificar</button></div>`;
+
+    const campo = container.querySelector('#campo');
+    const verificar = container.querySelector('#verificar');
+    const dicaKanji = container.querySelector('#dica-kanji');
+
+    // Conversão ao vivo: troca o valor pelo kana, mantendo o cursor no fim.
+    const converter = () => {
+      const kana = toKana(campo.value);
+      if (kana !== campo.value) {
+        campo.value = kana;
+        campo.setSelectionRange(kana.length, kana.length);
+      }
+      verificar.disabled = normalizarResposta(campo.value).length === 0;
+      // Palavra-alvo com kanji: assim que a leitura bate, mostra o kanji (como num IME).
+      if (d.kanji && normalizarResposta(campo.value) === normalizarResposta(d.resposta)) {
+        dicaKanji.textContent = `→ ${d.kanji}`;
+        dicaKanji.classList.remove('oculto');
+      } else {
+        dicaKanji.classList.add('oculto');
+      }
+    };
+    campo.addEventListener('input', converter);
+    campo.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); if (!verificar.disabled) verificar.click(); }
+    });
+    setTimeout(() => campo.focus(), 0);
+
+    verificar.addEventListener('click', () => {
+      if (campo.dataset.respondido || verificar.disabled) return;
+      campo.dataset.respondido = '1';
+      verificar.disabled = true;
+      campo.disabled = true;
+      const correct = respostaCerta(campo.value, d.resposta, d.aceita);
+      registrar(d.itemId, correct);
+      campo.classList.add(correct ? 'campo-ok' : 'campo-erro');
+      if (correct && it) falarJa(it.kana);
+      // Revelação: a forma escrita (kanji se houver) com a leitura e a tradução.
+      const escrita = d.kanji ? `${d.kanji}（${d.resposta}）` : d.resposta;
+      const rev = `<span class="rev-resposta rotulo-jp">${escapeHtml(escrita)}</span> · <span class="rev-pt">${escapeHtml(d.prompt)}</span>`;
+      mostrarFeedback(correct, d, rev);
     });
   }
 

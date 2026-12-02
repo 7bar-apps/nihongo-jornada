@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v47';
+const CACHE = 'nihongo-v48';
 // IMPORTANTE: o CORE lista só o "shell" do app (código + JSON base). Os
 // módulos de conteúdo (content/mod-*.json) NÃO entram aqui de propósito:
 // eles são cacheados sob demanda pelo handler de fetch (network-first) na
@@ -25,6 +25,7 @@ const CORE = [
   './src/engine/map-layout.js',
   './src/engine/cenarios.js',
   './src/engine/session-builder.js',
+  './src/engine/romaji-kana.js',
   './src/engine/stroke.js',
   './src/ui/map.js',
   './src/ui/scenery.js',
