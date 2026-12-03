@@ -43,6 +43,28 @@ test('todo desafio de múltipla escolha tem a resposta nas opções, sem repetid
   }
 });
 
+test('mcq na prática completa 4 alternativas usando o fallback quando o pool é pequeno', () => {
+  // Lição pequena (2 palavras): sem fallback, o mcq sairia com só 2 alternativas.
+  const novos2 = [
+    { id: 'x', kana: 'ココア', pt: 'chocolate quente' },
+    { id: 'y', kana: 'ケーキ', pt: 'bolo' },
+  ];
+  const fallback = [
+    { id: 'p', kana: 'パン', pt: 'pão' },
+    { id: 'q', kana: 'ミルク', pt: 'leite' },
+    { id: 'r', kana: 'チーズ', pt: 'queijo' },
+  ];
+  let vistos = 0;
+  for (let i = 0; i < 80; i++) {
+    const s = buildStopSession({ novos: novos2, revisao: [], frases: [] }, emptyProgress(), 0, { length: 8, fallback });
+    for (const d of s.filter((x) => x.kind === 'mcq')) {
+      vistos += 1;
+      assert.equal(d.opcoes.length, 4, `opções: ${d.opcoes.join(', ')}`);
+    }
+  }
+  assert.ok(vistos > 0, 'nenhum mcq gerado para checar');
+});
+
 test('itens de kana geram só desafios kana↔romaji válidos', () => {
   const s = buildStopSession({ novos: kana, revisao: [], frases: [] }, emptyProgress(), 0, { length: 12 });
   assert.equal(s.length, kana.length);

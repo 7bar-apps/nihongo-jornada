@@ -200,7 +200,7 @@ export function mountSession(container, { stopId }, deps) {
   function praticar() {
     const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
     const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
-    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio', strokes: content.strokes };
+    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio', strokes: content.strokes, fallback: fallbackEnsino };
     if (ehKanaMod) {
       // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
       opts.kanaLicao = true;

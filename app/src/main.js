@@ -198,17 +198,38 @@ async function boot() {
       ctx.user = user || null;
       if (user) {
         try {
-          const { carregarNuvem, salvarNuvem } = await import('./auth/cloud-progress.js');
+          // Os módulos de nuvem são independentes: carrega os três em paralelo.
+          const [{ carregarNuvem, salvarNuvem }, { carregarCarteira, recompensar, carregarPremium }, { carregarCatalogo, carregarInventario }] =
+            await Promise.all([
+              import('./auth/cloud-progress.js'),
+              import('./auth/carteira.js'),
+              import('./auth/loja.js'),
+            ]);
+          // 1) Progresso primeiro — é o que define o mapa. Junta o local com a nuvem.
           const nuvem = await carregarNuvem(uid);
           ctx.progress = mergeProgress(ctx.progress, nuvem);
           aplicarTema(ctx.progress.settings.tema); // a conta pode ter outro tema
-          await salvarNuvem(uid, ctx.progress);
+          // Grava o merge no aparelho (imediato, backup) e na nuvem (sem travar a tela).
+          saveProgress(ctx.progress);
+          salvarNuvem(uid, ctx.progress);
+          // Logado: todo salvar grava JÁ no aparelho (não se perde se recarregar)
+          // e, com um respiro, na nuvem. Sem o backup local, uma conclusão feita
+          // segundos antes de fechar/recarregar sumia (lição não avançava).
           let t;
-          salvar = () => { clearTimeout(t); t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000); return Promise.resolve(); };
-          const { carregarCarteira, recompensar, carregarPremium } = await import('./auth/carteira.js');
-          [ctx.carteira, ctx.premium] = await Promise.all([carregarCarteira(uid), carregarPremium(uid)]);
-          const { carregarCatalogo, carregarInventario } = await import('./auth/loja.js');
-          [ctx.catalogo, ctx.inventario] = await Promise.all([carregarCatalogo(), carregarInventario(uid)]);
+          salvar = () => {
+            saveProgress(ctx.progress);
+            clearTimeout(t);
+            t = setTimeout(() => salvarNuvem(uid, ctx.progress), 1000);
+            return Promise.resolve();
+          };
+          // Já mostra o mapa com o progresso da conta, sem esperar carteira/itens.
+          if (atualUid === uid) router.start();
+          // Carteira, premium, catálogo e inventário: tudo de uma vez.
+          const [carteira, premium, catalogo, inventario] = await Promise.all([
+            carregarCarteira(uid), carregarPremium(uid), carregarCatalogo(), carregarInventario(uid),
+          ]);
+          ctx.carteira = carteira; ctx.premium = premium;
+          ctx.catalogo = catalogo; ctx.inventario = inventario;
           // Lição terminada como visitante logo antes de entrar: pede a recompensa agora.
           let pendente = null;
           try { pendente = JSON.parse(sessionStorage.getItem('recompensaPendente')); sessionStorage.removeItem('recompensaPendente'); } catch { /* sem storage */ }

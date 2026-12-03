@@ -31,20 +31,23 @@ const LADOS = {
   'romaji-kana': { prompt: (o) => o.romaji, resposta: (o) => o.char, rotulo: 'Qual é o caractere?' },
 };
 
-function mcqChallenge(item, pool, lado, rng, nOpcoes = 4) {
+function mcqChallenge(item, pool, lado, rng, nOpcoes = 4, fallback = []) {
   const def = LADOS[lado];
   const prompt = def.prompt(item);
   const resposta = def.resposta(item);
   if (!prompt || !resposta) return null;
   // Distratores vêm de itens do mesmo tipo (kana com kana, palavra com palavra).
-  const distratores = shuffle(
-    pool
-      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
-      .map(def.resposta)
-      .filter((v) => v && v !== resposta),
-    rng
-  );
-  const opcoes = shuffle([resposta, ...[...new Set(distratores)].slice(0, nOpcoes - 1)], rng);
+  const tira = (lista) => lista
+    .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+    .map(def.resposta)
+    .filter((v) => v && v !== resposta);
+  let distratores = [...new Set(shuffle(tira(pool), rng))];
+  // Pool pequeno (lição com poucos itens): completa com o fallback — todo o
+  // módulo + kana — para sempre oferecer 4 alternativas (nunca só 2).
+  if (distratores.length < nOpcoes - 1 && fallback.length) {
+    distratores = [...new Set([...distratores, ...shuffle(tira(fallback), rng)])];
+  }
+  const opcoes = shuffle([resposta, ...distratores.slice(0, nOpcoes - 1)], rng);
   if (opcoes.length < 2) return null;
   return { kind: 'mcq', itemId: item.id, lado, enunciado: def.rotulo, prompt, resposta, opcoes };
 }
@@ -168,12 +171,12 @@ function tiposTodos(item, strokes) {
 }
 
 // Um desafio para o item, tentando os tipos em ordem sorteada.
-function desafioPara(item, pool, rng, strokes, perm, nOp = 4) {
+function desafioPara(item, pool, rng, strokes, perm, nOp = 4, fallback = []) {
   for (const t of shuffle(tiposPara(item, strokes, perm), rng)) {
     const d = t === 'flash' ? flashChallenge(item)
       : t === 'escrever' ? escreverChallenge(item, strokes, rng)
       : t === 'digitar' ? digitarChallenge(item)
-      : mcqChallenge(item, pool, t, rng, nOp);
+      : mcqChallenge(item, pool, t, rng, nOp, fallback);
     if (d) return d;
   }
   return null;
@@ -261,7 +264,7 @@ function integrarMontarLeitura(principal, montarItens, leituraItens, rng) {
   return [...base, ...leit];
 }
 
-export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, kanaLicao = false, nivel, desafio = false } = {}) {
+export function buildStopSession({ novos, revisao, frases, palavras = [], montar: montarItens = [], leitura: leituraItens = [] }, state, now, { length: lengthOpt = 12, rng = Math.random, apenas, strokes = {}, kanaLicao = false, nivel, desafio = false, fallback = [] } = {}) {
   const cfg = configNivel(nivel);
   const length = cfg ? cfg.length : lengthOpt;
   const perm = cfg ? cfg.tipos : null;
@@ -288,16 +291,16 @@ export function buildStopSession({ novos, revisao, frases, palavras = [], montar
     const ws = palavras.filter(valido).filter((it) => state.cards[it.id]);
     if (ws.length) {
       const poolW = [...ws, ...pool.filter((o) => !ehKana(o))];
-      extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, pode('pt-jp') && rng() < 0.5 ? 'pt-jp' : 'jp-pt', rng, nOp)).filter(Boolean));
+      extras.push(...shuffle(ws, rng).slice(0, 3).map((it) => mcqChallenge(it, poolW, pode('pt-jp') && rng() < 0.5 ? 'pt-jp' : 'jp-pt', rng, nOp, fallback)).filter(Boolean));
       const parW = paresChallenge(ws, rng);
       if (parW) extras.push(parW);
     }
     const ambos = novosK.flatMap((it) => [
-      mcqChallenge(it, pool, 'kana-romaji', rng, nOp),
-      pode('romaji-kana') ? mcqChallenge(it, pool, 'romaji-kana', rng, nOp) : null,
+      mcqChallenge(it, pool, 'kana-romaji', rng, nOp, fallback),
+      pode('romaji-kana') ? mcqChallenge(it, pool, 'romaji-kana', rng, nOp, fallback) : null,
     ]).filter(Boolean);
     const rev = ordenarPorSrs(resto.filter(ehKana), state)
-      .map((it) => mcqChallenge(it, pool, pode('romaji-kana') && rng() < 0.5 ? 'romaji-kana' : 'kana-romaji', rng, nOp)).filter(Boolean);
+      .map((it) => mcqChallenge(it, pool, pode('romaji-kana') && rng() < 0.5 ? 'romaji-kana' : 'kana-romaji', rng, nOp, fallback)).filter(Boolean);
     const letras = [...ambos, ...rev].slice(0, Math.max(0, length - extras.length));
     return shuffle([...letras, ...extras], rng);
   }
@@ -316,7 +319,7 @@ export function buildStopSession({ novos, revisao, frases, palavras = [], montar
   const corta = (par ? 1 : 0) + (parKanji ? 1 : 0);
   const escolhidos = corta ? base.slice(0, Math.max(0, base.length - corta)) : base;
 
-  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp)).filter(Boolean);
+  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng, strokes, perm, nOp, fallback)).filter(Boolean);
   // Reforço: garante ESCRITA dentro da lição quando o nível permite (2+) e há
   // traços — a prática de escrita foi incorporada aqui (não há mais bolinha lateral).
   if (pode('escrever') && !desafios.some((d) => d.kind === 'escrever' || d.kind === 'escrever-palavra')) {
