@@ -477,7 +477,7 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 .par-item.par-jp { font-size: 1.6rem; font-weight: 500; }
 .par-item:hover:not(:disabled) { background: #F4F1EB; }
 .par-item.par-sel { border-color: var(--azul); border-bottom-color: var(--azul-dark); background: color-mix(in srgb, var(--azul) 10%, var(--card)); }
-.par-item.par-ok { border-color: var(--brand); border-bottom-color: var(--brand-dark); background: var(--brand-light); opacity: 0.55; cursor: default; }
+.par-item.par-ok { border-color: var(--brand); border-bottom-color: var(--brand-dark); background: var(--brand-light); color: var(--muted); cursor: default; }
 .par-item.par-erro { border-color: var(--err); border-bottom-color: var(--err-dark); background: var(--err-light); animation: par-tremer 0.35s; }
 @keyframes par-tremer { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (prefers-reduced-motion: reduce) { .par-item.par-erro { animation: none; } }
@@ -528,6 +528,7 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 
 /* Foco de teclado nas opções. */
 .opcao.focado { outline: 3px solid var(--brand); outline-offset: 2px; }
+.opcao.focado.sel { outline: none; }
 
 /* Escrita de kanji (traçar/completar). */
 .escrita { text-align: center; }

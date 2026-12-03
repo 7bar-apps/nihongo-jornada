@@ -439,8 +439,10 @@ export function mountSession(container, { stopId }, deps) {
       }
       b.addEventListener('click', () => {
         if (grade.dataset.respondido) return;
-        grade.querySelectorAll('.opcao.sel').forEach((x) => x.classList.remove('sel'));
-        b.classList.add('sel');
+        // Move o cursor do teclado (.focado) junto com a seleção, senão ele fica
+        // preso na opção antiga e o Enter volta a selecioná-la em vez de Verificar.
+        grade.querySelectorAll('.opcao').forEach((x) => x.classList.remove('sel', 'focado'));
+        b.classList.add('sel', 'focado');
         selecionada = b;
         verificar.disabled = false;
         if (d.kind === 'fill') {
