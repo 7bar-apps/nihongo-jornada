@@ -101,6 +101,17 @@ export function selectNewItems(items, state, cap) {
   return items.filter((it) => (it.pt || ehKana(it)) && !state.cards[it.id]).slice(0, cap);
 }
 
+// Treino paralelo SÓ de vocabulário de uma lição: um desafio por item de
+// vocabulário (jp-pt, pt-jp, reading ou flash), ordenado por SRS. Ignora kana
+// e itens sem tradução. length padrão = nº de itens válidos. Lógica pura.
+export function buildVocabDrill(itens, state, { length, rng = Math.random } = {}) {
+  const validos = itens.filter((it) => it.pt && !ehKana(it));
+  const desafios = ordenarPorSrs(validos, state)
+    .map((it) => desafioPara(it, validos, rng))
+    .filter(Boolean);
+  return desafios.slice(0, length ?? desafios.length);
+}
+
 // Percentual inteiro de acerto (0–100). Sem perguntas → 0.
 export function sessionPct(acertos, total) {
   return total > 0 ? Math.round((acertos / total) * 100) : 0;
