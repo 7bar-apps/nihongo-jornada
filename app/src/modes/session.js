@@ -3,7 +3,7 @@
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
 import { buildStopSession, selectNewItems, teachOptions, sessionPct } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT } from '../progress.js';
-import { renderPrompt } from './fill-blank.js';
+import { renderChallenge, makeOptionFiller } from './challenge-view.js';
 import { ruby, escapeHtml } from '../ui/ruby.js';
 import { speakSequence } from '../ui/speak.js';
 import { grammarCardHtml } from '../ui/grammar-card.js';
@@ -29,33 +29,8 @@ export function mountSession(container, { stopId }, deps) {
   const romajiOn = deps.ctx.progress.settings.romaji;
   const tituloParada = `${modulo.titulo} · ${stop.tipo === 'desafio' ? 'Desafio' : `Lição ${stop.indice + 1}`}`;
 
-  // Mapa palavra→leitura, para pôr furigana nas opções em japonês.
-  const readingMap = {};
-  for (const it of pool) {
-    if (!ehKana(it) && it.kana) readingMap[it.kanji || it.kana] = it.kana;
-  }
-  const rubyWord = (w) => ruby(w, readingMap[w]);
-
-  // Opções viram cartões com desenho quando correspondem a uma palavra com emoji.
-  // tipo: 'pt' (traduções), 'jp' (palavras em japonês) ou 'texto' (sem desenho).
-  const porPt = {};
-  const porPalavra = {};
-  for (const it of pool) {
-    if (ehKana(it)) continue;
-    porPt[it.pt] = it;
-    porPalavra[it.kanji || it.kana] = it;
-  }
-  function preencherOpcao(botao, op, tipo) {
-    const it = tipo === 'pt' ? porPt[op] : tipo === 'jp' ? porPalavra[op] : null;
-    const rotulo = tipo === 'jp' ? rubyWord(op) : escapeHtml(op);
-    botao.dataset.valor = op;
-    if (it && it.emoji) {
-      botao.classList.add('com-figura');
-      botao.innerHTML = `<span class="opcao-figura" aria-hidden="true">${it.emoji}</span><span class="opcao-rotulo">${rotulo}</span>`;
-    } else {
-      botao.innerHTML = `<span class="opcao-rotulo">${rotulo}</span>`;
-    }
-  }
+  // Preenche os botões de opção (cartões com emoji + furigana) a partir do pool.
+  const preencherOpcao = makeOptionFiller(pool);
 
   const salvar = (novoEstado) => {
     deps.ctx.progress = novoEstado;
@@ -183,86 +158,15 @@ export function mountSession(container, { stopId }, deps) {
 
   function tela() {
     const d = desafios[index];
-    if (d.kind === 'flash') return telaFlash(d);
-    return telaEscolha(d);
-  }
-
-  function promptHtmlDe(d) {
-    if (d.kind === 'fill') {
-      return `<div class="frase-jp" id="frase">${escapeHtml(renderPrompt(d.template))}</div>
-        ${d.furigana ? `<div class="frase-furi">${escapeHtml(renderPrompt(d.furigana))}</div>` : ''}
-        ${d.pt ? `<div class="frase-pt">${escapeHtml(d.pt)}</div>` : ''}`;
-    }
-    let promptHtml;
-    if (d.lado === 'jp-pt') {
-      const it = byId(d.itemId);
-      promptHtml = it ? ruby(d.prompt, d.prompt !== it.kana ? it.kana : null) : escapeHtml(d.prompt);
-    } else {
-      // reading (a leitura é a resposta), pt-jp e kana: sem furigana no enunciado
-      promptHtml = escapeHtml(d.prompt);
-    }
-    const grande = d.lado === 'kana-romaji' ? ' frase-kana' : '';
-    return `<div class="pergunta">${escapeHtml(d.enunciado)}</div><div class="frase-jp${grande}">${promptHtml}</div>`;
-  }
-
-  function telaEscolha(d) {
-    container.innerHTML = `
-      ${cabecalho()}
-      <div class="enunciado">${promptHtmlDe(d)}</div>
-      <div class="opcoes-grade duas${d.lado === 'romaji-kana' ? ' opcoes-kana' : ''}" id="opcoes"></div>`;
-
-    const grade = container.querySelector('#opcoes');
-    const tipoOpcao = d.kind !== 'mcq' ? 'texto' : d.lado === 'pt-jp' ? 'jp' : d.lado === 'jp-pt' ? 'pt' : 'texto';
-
-    d.opcoes.forEach((op) => {
-      const b = document.createElement('button');
-      b.className = 'opcao';
-      preencherOpcao(b, op, tipoOpcao);
-      b.addEventListener('click', () => {
-        if (grade.dataset.respondido) return;
-        grade.dataset.respondido = '1';
-        const correct = op === d.resposta;
+    renderChallenge(container, d, {
+      byId,
+      pool,
+      headerHtml: cabecalho(),
+      onDone: (correct) => {
         registrar(d.itemId, correct);
-        if (correct) {
-          b.classList.add('ok');
-          if (d.kind === 'fill') {
-            const fr = container.querySelector('#frase');
-            if (fr) fr.textContent = renderPrompt(d.template, d.resposta);
-          }
-        } else {
-          b.classList.add('erro');
-          [...grade.children].find((el) => el.dataset.valor === d.resposta)?.classList.add('ok');
-        }
-        setTimeout(proximo, correct ? 650 : 1100);
-      });
-      grade.appendChild(b);
+        proximo();
+      },
     });
-  }
-
-  function telaFlash(d) {
-    const it = byId(d.itemId);
-    const frenteHtml = it ? ruby(d.frente, d.frente !== it.kana ? it.kana : null) : escapeHtml(d.frente);
-    container.innerHTML = `
-      ${cabecalho()}
-      <div class="flash" id="flash">
-        <div class="flash-frente">${frenteHtml}</div>
-        <div class="flash-verso oculto">${escapeHtml(d.verso)}</div>
-        <p class="dica" id="dica">Você lembra o significado? Toque para conferir</p>
-      </div>
-      <div class="acoes oculto" id="acoes">
-        <button class="btn secundario" id="errei">Não lembrei</button>
-        <button class="btn" id="acertei">Lembrei</button>
-      </div>`;
-
-    container.querySelector('#flash').addEventListener('click', () => {
-      container.querySelector('.flash-verso').classList.remove('oculto');
-      container.querySelector('#dica').classList.add('oculto');
-      container.querySelector('#acoes').classList.remove('oculto');
-      if (it) falarJa(it.kana);
-    });
-    const responder = (correct) => { registrar(d.itemId, correct); proximo(); };
-    container.querySelector('#acertei').addEventListener('click', () => responder(true));
-    container.querySelector('#errei').addEventListener('click', () => responder(false));
   }
 
   // ---------- RESULTADO ----------
