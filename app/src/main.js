@@ -7,6 +7,7 @@ import { emptyProgress } from './progress.js';
 import { listStops } from './engine/journey.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
+import { mountVocabDrill } from './modes/vocab-drill.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 
@@ -30,7 +31,8 @@ function render(handler, params) {
   window.scrollTo(0, 0);
   // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
   const rota = location.hash.replace(/^#/, '');
-  document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
+  const ehSessao = rota.startsWith('/parada/') || rota.startsWith('/treino/');
+  document.body.dataset.tela = ehSessao ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
 }
 
@@ -45,6 +47,7 @@ async function boot() {
     [
       { pattern: '/', handler: mountMap },
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
+      { pattern: '/treino/vocab/:id', handler: (c, p, d) => mountVocabDrill(c, { stopId: p.id }, d) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
     ],

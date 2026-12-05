@@ -1,5 +1,5 @@
 // Service worker: cache-first para funcionamento offline.
-const CACHE = 'nihongo-v8';
+const CACHE = 'nihongo-v9';
 const CORE = [
   './',
   './index.html',
@@ -27,6 +27,8 @@ const CORE = [
   './src/ui/ruby.js',
   './src/ui/speak.js',
   './src/modes/session.js',
+  './src/modes/challenge-view.js',
+  './src/modes/vocab-drill.js',
   './src/modes/fill-blank.js',
   './content/curriculo.json',
   './content/kana.json',
