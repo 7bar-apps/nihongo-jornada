@@ -27,6 +27,17 @@ export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
   };
 }
 
+// Quais treinos paralelos oferecer no painel de uma parada. Puro.
+// Nunca em parada bloqueada nem no Desafio. Vocabulário só se houver palavra
+// (item com pt); Escrita só se houver forma escrevível (kanji, kana ou char).
+export function treinoOpcoes(stop, status, itens) {
+  if (status === 'bloqueada' || stop.tipo !== 'licao') return { vocab: false, escrita: false };
+  return {
+    vocab: itens.some((it) => it.pt),
+    escrita: itens.some((it) => it.kanji || it.kana || it.char),
+  };
+}
+
 const CADEADO = `<g class="no-cadeado"><rect x="-6" y="-2" width="12" height="10" rx="2"/><path d="M-4 -2 v-3 a4 4 0 0 1 8 0 v3" fill="none"/></g>`;
 
 function simbolo(stop, status) {
@@ -139,13 +150,22 @@ export function mountMap(container, _params, deps) {
     container.querySelectorAll('.no-sel').forEach((el) => el.classList.remove('no-sel'));
     container.querySelector(`[data-stop="${stopId}"]`)?.classList.add('no-sel');
 
+    const op = treinoOpcoes(s, st, itens.novos);
+    const treinos = op.vocab || op.escrita
+      ? `<div class="painel-treinos">
+          ${op.escrita ? `<a class="btn secundario treino" href="#/treino/escrita/${stopId}">✍️ Escrita</a>` : ''}
+          ${op.vocab ? `<a class="btn secundario treino" href="#/treino/vocab/${stopId}">📝 Vocabulário</a>` : ''}
+        </div>`
+      : '';
+
     painel.innerHTML = `
       <button class="painel-fechar" id="fechar" aria-label="Fechar">×</button>
       <h2>${escapeHtml(modelo.titulo)}</h2>
       <p class="painel-desc">${escapeHtml(modelo.descricao)}</p>
       <p class="sub">${escapeHtml(resumo)}${modelo.resultado ? ` · ${escapeHtml(modelo.resultado)}` : ''}</p>
       ${modelo.aviso ? `<p class="painel-aviso">🔒 ${escapeHtml(modelo.aviso)}</p>` : ''}
-      ${modelo.botao ? `<a class="btn painel-btn" href="#/parada/${stopId}">${modelo.botao}</a>` : ''}`;
+      ${modelo.botao ? `<a class="btn painel-btn" href="#/parada/${stopId}">${modelo.botao}</a>` : ''}
+      ${treinos}`;
     painel.classList.remove('oculto');
     painel.querySelector('#fechar').addEventListener('click', () => {
       painel.classList.add('oculto');

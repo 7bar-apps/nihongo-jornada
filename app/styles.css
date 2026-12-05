@@ -398,3 +398,7 @@ body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220
 }
 
 .escrita-barra { display: flex; gap: 12px; justify-content: center; margin-bottom: 16px; }
+
+/* Botões de treino paralelo no painel da parada */
+.painel-treinos { display: flex; gap: 10px; margin-top: 10px; }
+.painel-treinos .btn.treino { flex: 1; padding: 10px 8px; font-size: .95rem; }
