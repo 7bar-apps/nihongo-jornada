@@ -8,6 +8,7 @@ import { listStops } from './engine/journey.js';
 import { mountMap } from './ui/map.js';
 import { mountSession } from './modes/session.js';
 import { mountVocabDrill } from './modes/vocab-drill.js';
+import { mountEscritaDrill } from './modes/escrita-drill.js';
 import { mountSettings } from './ui/settings.js';
 import { mountStats } from './ui/stats.js';
 
@@ -48,6 +49,7 @@ async function boot() {
       { pattern: '/', handler: mountMap },
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
       { pattern: '/treino/vocab/:id', handler: (c, p, d) => mountVocabDrill(c, { stopId: p.id }, d) },
+      { pattern: '/treino/escrita/:id', handler: (c, p, d) => mountEscritaDrill(c, { stopId: p.id }, d) },
       { pattern: '/progresso', handler: mountStats },
       { pattern: '/ajustes', handler: mountSettings },
     ],
