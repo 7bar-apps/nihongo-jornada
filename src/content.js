@@ -1,0 +1,75 @@
+// Conteúdo do currículo: indexação (pura) + carregamento via fetch (navegador).
+
+// Indexa um bundle { curriculo, modulos, kana } já carregado.
+//   modulo(id)            -> módulo cru | undefined
+//   stopItems(stop)       -> { novos, revisao, frases } da parada
+//   moduleItems(moduloId) -> todos os itens estudáveis do módulo
+//   byId(id)              -> vocab, frase ou kana | undefined
+//   gramatica(moduloId)   -> gramática do módulo | undefined
+export function indexContent(bundle) {
+  const modulos = bundle.modulos || {};
+  const kana = bundle.kana || [];
+
+  const porId = {};
+  for (const k of kana) porId[k.id] = k;
+  for (const mod of Object.values(modulos)) {
+    for (const v of mod.vocab || []) porId[v.id] = v;
+    for (const f of mod.frases || []) porId[f.id] = f;
+  }
+
+  // Itens de uma lição (lista de vocabulário, ou kana filtrado por grupo).
+  function itensDaLicao(mod, licao) {
+    if (mod.fonte === 'kana') {
+      const grupos = licao.grupos || [];
+      return kana.filter((k) => k.tipo === mod.tipoKana && grupos.includes(k.grupo));
+    }
+    return (licao.vocab || []).map((id) => porId[id]).filter(Boolean);
+  }
+  const frasesDaLicao = (licao) => (licao.frases || []).map((id) => porId[id]).filter(Boolean);
+
+  function stopItems(stop) {
+    const mod = modulos[stop.moduloId];
+    if (!mod) return { novos: [], revisao: [], frases: [] };
+    const licoes = mod.licoes || [];
+
+    if (stop.tipo === 'desafio') {
+      return {
+        novos: [],
+        revisao: licoes.flatMap((l) => itensDaLicao(mod, l)),
+        frases: mod.frases || [],
+      };
+    }
+    const licao = licoes[stop.indice];
+    if (!licao) return { novos: [], revisao: [], frases: [] };
+    return {
+      novos: itensDaLicao(mod, licao),
+      revisao: licoes.slice(0, stop.indice).flatMap((l) => itensDaLicao(mod, l)),
+      frases: frasesDaLicao(licao),
+    };
+  }
+
+  function moduleItems(moduloId) {
+    const mod = modulos[moduloId];
+    if (!mod) return [];
+    return (mod.licoes || []).flatMap((l) => itensDaLicao(mod, l));
+  }
+
+  return {
+    curriculo: bundle.curriculo,
+    modulos,
+    modulo: (id) => modulos[id],
+    stopItems,
+    moduleItems,
+    byId: (id) => porId[id],
+    gramatica: (moduloId) => modulos[moduloId] && modulos[moduloId].gramatica,
+  };
+}
+
+// Carrega o currículo, os módulos e o kana a partir de /content. Só no navegador.
+export async function loadBundle(base = 'content') {
+  const ler = (nome) => fetch(`${base}/${nome}`).then((r) => r.json());
+  const curriculo = await ler('curriculo.json');
+  const arquivos = await Promise.all(curriculo.modulos.map((m) => ler(m.arquivo)));
+  const modulos = Object.fromEntries(curriculo.modulos.map((m, i) => [m.id, arquivos[i]]));
+  return { curriculo, modulos, kana: await ler('kana.json') };
+}

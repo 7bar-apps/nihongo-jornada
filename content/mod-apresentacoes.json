@@ -1,0 +1,479 @@
+{
+  "id": "apresentacoes",
+  "gramatica": {
+    "titulo": "は e です",
+    "explicacao_pt": "A partícula は (escrita \"ha\", lida \"wa\") marca o tema da frase: mostra sobre o que se está falando. です fecha a frase de forma educada, como o nosso \"ser\". Estrutura: A は B です. Para dizer do que você gosta: [coisa] が好きです.",
+    "exemplos": [
+      "a1-frase-nome",
+      "a1-frase-nacionalidade",
+      "a1-frase-gosto"
+    ]
+  },
+  "licoes": [
+    {
+      "id": "apresentacoes-1",
+      "titulo": "Quem sou eu",
+      "vocab": [
+        "a2-watashi",
+        "a2-namae",
+        "a2-gakusei",
+        "a2-nihonjin",
+        "a3-suki",
+        "a1-anime",
+        "a1-ongaku",
+        "a1-hon"
+      ],
+      "frases": [
+        "a1-frase-nome",
+        "a1-frase-nacionalidade"
+      ]
+    },
+    {
+      "id": "apresentacoes-2",
+      "titulo": "Do que eu gosto",
+      "vocab": [
+        "a1-tabemono",
+        "a1-ryokou",
+        "a1-game",
+        "a1-eiga",
+        "a1-supootsu",
+        "a1-ryouri",
+        "a1-koohii",
+        "a1-e",
+        "a1-uta",
+        "a1-dokusho"
+      ],
+      "frases": [
+        "a1-frase-gosto"
+      ]
+    },
+    {
+      "id": "apresentacoes-3",
+      "titulo": "Mais gostos",
+      "vocab": [
+        "a1-doubutsu",
+        "a1-manga",
+        "a1-sakkaa",
+        "a1-neko",
+        "a1-inu",
+        "a1-kamera",
+        "a1-shashin",
+        "a1-dansu",
+        "a1-okashi",
+        "a1-fasshon"
+      ],
+      "frases": []
+    }
+  ],
+  "vocab": [
+    {
+      "id": "a2-watashi",
+      "kanji": "私",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "pt": "eu",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたし",
+        "わたくし"
+      ],
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "id": "a2-namae",
+      "kanji": "名前",
+      "kana": "なまえ",
+      "romaji": "namae",
+      "pt": "nome",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "a2-gakusei",
+      "kanji": "学生",
+      "kana": "がくせい",
+      "romaji": "gakusei",
+      "pt": "estudante",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "🧑‍🎓"
+    },
+    {
+      "id": "a2-nihonjin",
+      "kanji": "日本人",
+      "kana": "にほんじん",
+      "romaji": "nihonjin",
+      "pt": "japonês (pessoa)",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "nacionalidade"
+      ],
+      "emoji": "🗾"
+    },
+    {
+      "id": "a3-suki",
+      "kanji": "好き",
+      "kana": "すき",
+      "romaji": "suki",
+      "pt": "gostar",
+      "nivel": "N5",
+      "aula": 3,
+      "tags": [
+        "adjetivos"
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "id": "a1-anime",
+      "kana": "アニメ",
+      "romaji": "anime",
+      "pt": "anime",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎞️"
+    },
+    {
+      "id": "a1-ongaku",
+      "kanji": "音楽",
+      "kana": "おんがく",
+      "romaji": "ongaku",
+      "pt": "música",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎵"
+    },
+    {
+      "id": "a1-hon",
+      "kanji": "本",
+      "kana": "ほん",
+      "romaji": "hon",
+      "pt": "livro",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "📖"
+    },
+    {
+      "id": "a1-tabemono",
+      "kanji": "食べ物",
+      "kana": "たべもの",
+      "romaji": "tabemono",
+      "pt": "comida",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "a1-ryokou",
+      "kanji": "旅行",
+      "kana": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "✈️"
+    },
+    {
+      "id": "a1-game",
+      "kana": "ゲーム",
+      "romaji": "geemu",
+      "pt": "jogo",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎮"
+    },
+    {
+      "id": "a1-eiga",
+      "kanji": "映画",
+      "kana": "えいが",
+      "romaji": "eiga",
+      "pt": "filme",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎬"
+    },
+    {
+      "id": "a1-supootsu",
+      "kana": "スポーツ",
+      "romaji": "supootsu",
+      "pt": "esporte",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🏅"
+    },
+    {
+      "id": "a1-ryouri",
+      "kanji": "料理",
+      "kana": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🍳"
+    },
+    {
+      "id": "a1-koohii",
+      "kana": "コーヒー",
+      "romaji": "koohii",
+      "pt": "café",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "☕"
+    },
+    {
+      "id": "a1-e",
+      "kanji": "絵",
+      "kana": "え",
+      "romaji": "e",
+      "pt": "desenho",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": "a1-uta",
+      "kanji": "歌",
+      "kana": "うた",
+      "romaji": "uta",
+      "pt": "canção",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🎤"
+    },
+    {
+      "id": "a1-dokusho",
+      "kanji": "読書",
+      "kana": "どくしょ",
+      "romaji": "dokusho",
+      "pt": "leitura",
+      "nivel": "N3",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "📚"
+    },
+    {
+      "id": "a1-doubutsu",
+      "kanji": "動物",
+      "kana": "どうぶつ",
+      "romaji": "doubutsu",
+      "pt": "animais",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🐾"
+    },
+    {
+      "id": "a1-manga",
+      "kana": "まんが",
+      "romaji": "manga",
+      "pt": "mangá",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "📙"
+    },
+    {
+      "id": "a1-sakkaa",
+      "kana": "サッカー",
+      "romaji": "sakkaa",
+      "pt": "futebol",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "⚽"
+    },
+    {
+      "id": "a1-neko",
+      "kanji": "猫",
+      "kana": "ねこ",
+      "romaji": "neko",
+      "pt": "gato",
+      "nivel": "N4",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🐱"
+    },
+    {
+      "id": "a1-inu",
+      "kanji": "犬",
+      "kana": "いぬ",
+      "romaji": "inu",
+      "pt": "cachorro",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🐶"
+    },
+    {
+      "id": "a1-kamera",
+      "kana": "カメラ",
+      "romaji": "kamera",
+      "pt": "câmera",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "📷"
+    },
+    {
+      "id": "a1-shashin",
+      "kanji": "写真",
+      "kana": "しゃしん",
+      "romaji": "shashin",
+      "pt": "fotografia",
+      "nivel": "N5",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "id": "a1-dansu",
+      "kana": "ダンス",
+      "romaji": "dansu",
+      "pt": "dança",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "💃"
+    },
+    {
+      "id": "a1-okashi",
+      "kana": "おかし",
+      "romaji": "okashi",
+      "pt": "doces",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "🍬"
+    },
+    {
+      "id": "a1-fasshon",
+      "kana": "ファッション",
+      "romaji": "fasshon",
+      "pt": "moda",
+      "aula": 1,
+      "tags": [
+        "hobbies"
+      ],
+      "emoji": "👗"
+    }
+  ],
+  "frases": [
+    {
+      "id": "a1-frase-nome",
+      "template": "私は{0}です。",
+      "furigana": "わたしは{0}です。",
+      "resposta": "マリア",
+      "opcoes": [
+        "マリア",
+        "本",
+        "猫",
+        "映画"
+      ],
+      "pt": "Eu sou Maria.",
+      "romaji": "Watashi wa Maria desu.",
+      "aula": 1,
+      "usa": [
+        "a2-watashi"
+      ]
+    },
+    {
+      "id": "a1-frase-nacionalidade",
+      "template": "私は{0}人です。",
+      "furigana": "わたしは{0}じんです。",
+      "resposta": "ブラジル",
+      "opcoes": [
+        "ブラジル",
+        "日本",
+        "アメリカ",
+        "中国"
+      ],
+      "pt": "Eu sou brasileiro(a).",
+      "romaji": "Watashi wa burajiru-jin desu.",
+      "aula": 1,
+      "usa": [
+        "a2-watashi"
+      ]
+    },
+    {
+      "id": "a1-frase-gosto",
+      "template": "私は{0}が好きです。",
+      "furigana": "わたしは{0}がすきです。",
+      "resposta": "アニメ",
+      "opcoes": [
+        "アニメ",
+        "私",
+        "名前",
+        "学生"
+      ],
+      "pt": "Eu gosto de anime.",
+      "romaji": "Watashi wa anime ga suki desu.",
+      "aula": 1,
+      "usa": [
+        "a2-watashi",
+        "a3-suki",
+        "a1-anime"
+      ]
+    }
+  ]
+}

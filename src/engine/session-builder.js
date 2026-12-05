@@ -1,0 +1,136 @@
+// Monta a sessão de prática MISTURADA de uma parada da jornada (pergunta a
+// pergunta), re-sorteada a cada chamada. Lógica pura, sem DOM.
+
+function shuffle(arr, rng = Math.random) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+const ehKana = (it) => typeof it.char === 'string';
+const palavra = (it) => it.kanji || it.kana;
+
+// Monta um desafio de múltipla escolha a partir de um item e de um "lado".
+// Vocabulário: jp-pt, pt-jp, reading (só com kanji). Kana: kana-romaji, romaji-kana.
+const LADOS = {
+  'jp-pt': { prompt: palavra, resposta: (o) => o.pt, rotulo: 'Qual a tradução?' },
+  'pt-jp': { prompt: (o) => o.pt, resposta: palavra, rotulo: 'Como se diz em japonês?' },
+  reading: { prompt: (o) => o.kanji, resposta: (o) => o.kana, rotulo: 'Qual a leitura (hiragana)?' },
+  'kana-romaji': { prompt: (o) => o.char, resposta: (o) => o.romaji, rotulo: 'Que som é este?' },
+  'romaji-kana': { prompt: (o) => o.romaji, resposta: (o) => o.char, rotulo: 'Qual é o caractere?' },
+};
+
+function mcqChallenge(item, pool, lado, rng) {
+  const def = LADOS[lado];
+  const prompt = def.prompt(item);
+  const resposta = def.resposta(item);
+  if (!prompt || !resposta) return null;
+  // Distratores vêm de itens do mesmo tipo (kana com kana, palavra com palavra).
+  const distratores = shuffle(
+    pool
+      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+      .map(def.resposta)
+      .filter((v) => v && v !== resposta),
+    rng
+  );
+  const opcoes = shuffle([resposta, ...[...new Set(distratores)].slice(0, 3)], rng);
+  if (opcoes.length < 2) return null;
+  return { kind: 'mcq', itemId: item.id, lado, enunciado: def.rotulo, prompt, resposta, opcoes };
+}
+
+function flashChallenge(item) {
+  const frente = palavra(item);
+  const verso = [item.kana !== frente ? item.kana : null, item.pt].filter(Boolean).join(' · ');
+  return { kind: 'flash', itemId: item.id, frente, verso };
+}
+
+function fillChallenge(f, rng) {
+  if (!Array.isArray(f.opcoes) || !f.opcoes.includes(f.resposta)) return null;
+  return {
+    kind: 'fill', itemId: f.id,
+    template: f.template, furigana: f.furigana, resposta: f.resposta,
+    opcoes: shuffle(f.opcoes, rng), pt: f.pt,
+  };
+}
+
+// Prioriza por SRS: caixa menor (menos sabido) e vencido primeiro.
+function ordenarPorSrs(items, state) {
+  return items
+    .map((it) => ({ it, card: state.cards[it.id] || { box: 0, dueAt: 0 } }))
+    .sort((a, b) => a.card.box - b.card.box || a.card.dueAt - b.card.dueAt)
+    .map((s) => s.it);
+}
+
+// Tipos de desafio possíveis para um item (um é sorteado).
+function tiposPara(item) {
+  if (ehKana(item)) return ['kana-romaji', 'romaji-kana'];
+  const t = ['jp-pt', 'pt-jp', 'flash'];
+  if (item.kanji) t.push('reading');
+  return t;
+}
+
+// Um desafio para o item, tentando os tipos em ordem sorteada.
+function desafioPara(item, pool, rng) {
+  for (const t of shuffle(tiposPara(item), rng)) {
+    const d = t === 'flash' ? flashChallenge(item) : mcqChallenge(item, pool, t, rng);
+    if (d) return d;
+  }
+  return null;
+}
+
+// Opções do card de ensino: a correta + até 3 distratores.
+// Vocabulário → traduções; kana → romaji.
+export function teachOptions(item, pool, rng = Math.random) {
+  const valor = ehKana(item) ? (o) => o.romaji : (o) => o.pt;
+  const correct = valor(item);
+  const distratores = shuffle(
+    pool
+      .filter((o) => o.id !== item.id && ehKana(o) === ehKana(item))
+      .map(valor)
+      .filter((x) => x && x !== correct),
+    rng
+  );
+  return shuffle([correct, ...[...new Set(distratores)].slice(0, 3)], rng);
+}
+
+// Itens nunca estudados (sem card no progresso), para a fase de ensino.
+export function selectNewItems(items, state, cap) {
+  return items.filter((it) => (it.pt || ehKana(it)) && !state.cards[it.id]).slice(0, cap);
+}
+
+// Treino paralelo SÓ de vocabulário de uma lição: um desafio por item de
+// vocabulário (jp-pt, pt-jp, reading ou flash), ordenado por SRS. Ignora kana
+// e itens sem tradução. length padrão = nº de itens válidos. Lógica pura.
+export function buildVocabDrill(itens, state, { length, rng = Math.random } = {}) {
+  const validos = itens.filter((it) => it.pt && !ehKana(it));
+  const desafios = ordenarPorSrs(validos, state)
+    .map((it) => desafioPara(it, validos, rng))
+    .filter(Boolean);
+  return desafios.slice(0, length ?? desafios.length);
+}
+
+// Percentual inteiro de acerto (0–100). Sem perguntas → 0.
+export function sessionPct(acertos, total) {
+  return total > 0 ? Math.round((acertos / total) * 100) : 0;
+}
+
+// Sessão de uma parada. Recebe { novos, revisao, frases } (de content.stopItems):
+// entram primeiro os itens novos da parada, depois a revisão por SRS, e algumas
+// frases (até 1/4). opts.apenas restringe os novos a certos ids — usado quando a
+// lição é grande e só parte dela foi ensinada nesta sessão.
+export function buildStopSession({ novos, revisao, frases }, state, now, { length = 12, rng = Math.random, apenas } = {}) {
+  const valido = (it) => ehKana(it) || (it.pt && palavra(it));
+  const foco = novos.filter(valido).filter((it) => !apenas || apenas.includes(it.id));
+  const resto = revisao.filter(valido);
+  const pool = [...novos, ...revisao].filter(valido);
+
+  const fills = shuffle(frases, rng).map((f) => fillChallenge(f, rng)).filter(Boolean);
+  const nFill = Math.min(fills.length, Math.max(1, Math.round(length / 4)));
+  const escolhidos = [...ordenarPorSrs(foco, state), ...ordenarPorSrs(resto, state)].slice(0, length - nFill);
+
+  const desafios = escolhidos.map((it) => desafioPara(it, pool, rng)).filter(Boolean);
+  return shuffle([...desafios, ...fills.slice(0, nFill)], rng);
+}

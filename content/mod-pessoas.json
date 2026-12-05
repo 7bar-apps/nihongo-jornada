@@ -1,0 +1,398 @@
+{
+  "id": "pessoas",
+  "gramatica": {
+    "titulo": "Pronomes, ではありません e か",
+    "explicacao_pt": "です (desu) liga o sujeito ao predicado (equivale a 'ser'). A negativa formal é ではありません; versões mais naturais: じゃありません, じゃないです; informal: じゃない. か no fim da frase a torna uma pergunta: A は B ですか。 Também indica dúvida, sugestão ('vamos?'), alternativa ('ou') e forma expressões indefinidas (何か = algo, 誰か = alguém).",
+    "exemplos": [
+      "a2-frase-01",
+      "a2-frase-neg",
+      "a2-frase-02"
+    ]
+  },
+  "licoes": [
+    {
+      "id": "pessoas-1",
+      "titulo": "Gente",
+      "vocab": [
+        "a2-hito",
+        "a2-otoko",
+        "a2-onna",
+        "a2-kodomo",
+        "a2-tomodachi",
+        "a2-otona"
+      ],
+      "frases": [
+        "a2-frase-01"
+      ]
+    },
+    {
+      "id": "pessoas-2",
+      "titulo": "Você, ele, ela",
+      "vocab": [
+        "a2-anata",
+        "a2-kare",
+        "a2-kanojo",
+        "a2-dare",
+        "a2-minna",
+        "a2-jibun"
+      ],
+      "frases": [
+        "a2-frase-02"
+      ]
+    },
+    {
+      "id": "pessoas-3",
+      "titulo": "Outros jeitos de dizer \"eu\"",
+      "vocab": [
+        "a2-boku",
+        "a2-ore",
+        "a2-kimi",
+        "a2-myouji",
+        "a2-yuumei",
+        "a2-kaishain"
+      ],
+      "frases": [
+        "a2-frase-neg"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "a2-hito",
+      "kanji": "人",
+      "kana": "ひと",
+      "romaji": "hito",
+      "pt": "pessoa",
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ],
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "👤"
+    },
+    {
+      "id": "a2-otoko",
+      "kanji": "男",
+      "kana": "おとこ",
+      "romaji": "otoko",
+      "pt": "homem",
+      "onyomi": [
+        "ダン",
+        "ナン"
+      ],
+      "kunyomi": [
+        "おとこ"
+      ],
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "a2-onna",
+      "kanji": "女",
+      "kana": "おんな",
+      "romaji": "onna",
+      "pt": "mulher",
+      "onyomi": [
+        "ジョ",
+        "ニョ"
+      ],
+      "kunyomi": [
+        "おんな",
+        "め"
+      ],
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "a2-kodomo",
+      "kanji": "子供",
+      "kana": "こども",
+      "romaji": "kodomo",
+      "pt": "criança",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "🧒"
+    },
+    {
+      "id": "a2-tomodachi",
+      "kanji": "友達",
+      "kana": "ともだち",
+      "romaji": "tomodachi",
+      "pt": "amigo(a)",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "👥"
+    },
+    {
+      "id": "a2-otona",
+      "kanji": "大人",
+      "kana": "おとな",
+      "romaji": "otona",
+      "pt": "adulto",
+      "nivel": "N4",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "🧑"
+    },
+    {
+      "id": "a2-anata",
+      "kana": "あなた",
+      "romaji": "anata",
+      "pt": "você",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "a2-kare",
+      "kanji": "彼",
+      "kana": "かれ",
+      "romaji": "kare",
+      "pt": "ele",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かれ"
+      ],
+      "nivel": "N4",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "👨"
+    },
+    {
+      "id": "a2-kanojo",
+      "kanji": "彼女",
+      "kana": "かのじょ",
+      "romaji": "kanojo",
+      "pt": "ela",
+      "nivel": "N4",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "👩"
+    },
+    {
+      "id": "a2-dare",
+      "kanji": "誰",
+      "kana": "だれ",
+      "romaji": "dare",
+      "pt": "quem",
+      "kunyomi": [
+        "だれ"
+      ],
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "❓"
+    },
+    {
+      "id": "a2-minna",
+      "kanji": "皆",
+      "kana": "みんな",
+      "romaji": "minna",
+      "pt": "todos",
+      "kunyomi": [
+        "みな",
+        "みんな"
+      ],
+      "nivel": "N4",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "👪"
+    },
+    {
+      "id": "a2-jibun",
+      "kanji": "自分",
+      "kana": "じぶん",
+      "romaji": "jibun",
+      "pt": "eu; si mesmo",
+      "nivel": "N3",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "🪞"
+    },
+    {
+      "id": "a2-boku",
+      "kanji": "僕",
+      "kana": "ぼく",
+      "romaji": "boku",
+      "pt": "eu (masc., informal)",
+      "onyomi": [
+        "ボク"
+      ],
+      "nivel": "N3",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "🙋‍♂️"
+    },
+    {
+      "id": "a2-ore",
+      "kanji": "俺",
+      "kana": "おれ",
+      "romaji": "ore",
+      "pt": "eu (masc., casual)",
+      "kunyomi": [
+        "おれ"
+      ],
+      "nivel": "N2",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "🙋‍♂️"
+    },
+    {
+      "id": "a2-kimi",
+      "kanji": "君",
+      "kana": "きみ",
+      "romaji": "kimi",
+      "pt": "você (próximo)",
+      "onyomi": [
+        "クン"
+      ],
+      "kunyomi": [
+        "きみ"
+      ],
+      "nivel": "N3",
+      "aula": 2,
+      "tags": [
+        "pronomes"
+      ],
+      "emoji": "👉"
+    },
+    {
+      "id": "a2-myouji",
+      "kanji": "名字",
+      "kana": "みょうじ",
+      "romaji": "myouji",
+      "pt": "sobrenome",
+      "nivel": "N3",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ]
+    },
+    {
+      "id": "a2-yuumei",
+      "kanji": "有名",
+      "kana": "ゆうめい",
+      "romaji": "yuumei",
+      "pt": "famoso",
+      "nivel": "N4",
+      "aula": 2,
+      "tags": [
+        "pessoas"
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "id": "a2-kaishain",
+      "kanji": "会社員",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "funcionário de empresa",
+      "nivel": "N5",
+      "aula": 2,
+      "tags": [
+        "profissoes"
+      ],
+      "emoji": "💼"
+    }
+  ],
+  "frases": [
+    {
+      "id": "a2-frase-01",
+      "template": "私は{0}です。",
+      "furigana": "わたしは{0}です。",
+      "resposta": "学生",
+      "opcoes": [
+        "学生",
+        "友達",
+        "子供",
+        "大人"
+      ],
+      "pt": "Eu sou estudante.",
+      "romaji": "Watashi wa gakusei desu.",
+      "aula": 2,
+      "usa": [
+        "a2-watashi",
+        "a2-gakusei"
+      ]
+    },
+    {
+      "id": "a2-frase-02",
+      "template": "彼女は{0}です。",
+      "furigana": "かのじょは{0}です。",
+      "resposta": "学生",
+      "opcoes": [
+        "学生",
+        "男",
+        "名前",
+        "子供"
+      ],
+      "pt": "Ela é estudante.",
+      "romaji": "Kanojo wa gakusei desu.",
+      "aula": 2,
+      "usa": [
+        "a2-kanojo",
+        "a2-gakusei"
+      ]
+    },
+    {
+      "id": "a2-frase-neg",
+      "template": "田中さんは学生{0}。",
+      "furigana": "たなかさんはがくせい{0}。",
+      "resposta": "ではありません",
+      "opcoes": [
+        "ではありません",
+        "ですか",
+        "が好き",
+        "は"
+      ],
+      "pt": "O Sr. Tanaka não é estudante.",
+      "romaji": "Tanaka-san wa gakusei dewa arimasen.",
+      "aula": 2,
+      "usa": [
+        "a2-gakusei"
+      ]
+    }
+  ]
+}

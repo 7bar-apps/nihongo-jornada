@@ -1,0 +1,404 @@
+/* Nihongo — estilo limpo e claro (inspirado em apps de estudo).
+   Tema claro/escuro via prefers-color-scheme. Base; a Tarefa 9 refina. */
+:root {
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --fg: #1a202c;
+  --muted: #718096;
+  --brand: #2b6cb0;
+  --brand-ink: #ffffff;
+  --ok: #38a169;
+  --err: #e53e3e;
+  --line: #e2e8f0;
+  --radius: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161d;
+    --card: #1c222c;
+    --fg: #edf2f7;
+    --muted: #a0aec0;
+    --brand: #4299e1;
+    --line: #2d3748;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-tap-highlight-color: transparent;
+}
+#app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+  min-height: 100dvh;
+}
+
+h1 { font-size: 1.5rem; margin: 8px 0; }
+.sub { color: var(--muted); margin: 0 0 16px; }
+.aviso { color: var(--muted); text-align: center; margin-top: 32px; }
+
+.topo { margin-bottom: 16px; }
+.topo-home { display: flex; align-items: flex-start; justify-content: space-between; }
+.topo-acoes { display: flex; gap: 4px; }
+.engrenagem { text-decoration: none; font-size: 1.4rem; color: var(--muted); padding: 4px 8px; }
+
+/* Painel de progresso */
+.stat-destaque { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px; text-align: center; margin-bottom: 20px; }
+.stat-numero { font-size: 2.6rem; font-weight: 800; color: var(--brand); }
+.stat-numero span { font-size: 1.4rem; color: var(--muted); font-weight: 600; }
+.barra-grande { height: 12px; margin-top: 12px; }
+.barra-sessao { height: 10px; margin: 8px 0; }
+.stat-sub { font-size: 1.05rem; margin: 20px 0 10px; }
+.stat-linha { display: grid; grid-template-columns: 90px 1fr auto; align-items: center; gap: 10px;
+  padding: 8px 0; }
+.stat-linha > span:first-child { font-weight: 600; font-size: .9rem; }
+
+/* Barra de progresso */
+.cartao-corpo { display: grid; gap: 6px; flex: 1; }
+.barra { height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.barra-fill { height: 100%; background: var(--ok); border-radius: 999px; transition: width .3s ease; }
+.cartao-pct { font-size: .8rem; color: var(--muted); font-weight: 500; }
+
+/* Ajustes */
+.ajuste-linha { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.ajuste-titulo { font-weight: 600; }
+.switch { width: 52px; height: 30px; border-radius: 999px; border: none; background: var(--line);
+  position: relative; cursor: pointer; flex: none; transition: background .15s ease; }
+.switch.on { background: var(--brand); }
+.switch-bola { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+  background: #fff; transition: transform .15s ease; }
+.switch.on .switch-bola { transform: translateX(22px); }
+.voltar, .btn, .cartao-aula, .cartao-tipo {
+  text-decoration: none; color: inherit;
+}
+.voltar { color: var(--brand); font-weight: 600; display: inline-block; margin-bottom: 8px; }
+
+.lista { display: grid; gap: 12px; }
+.cartao-aula, .cartao-tipo {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  font-size: 1.05rem; font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: transform .08s ease;
+}
+.cartao-aula:active, .cartao-tipo:active { transform: scale(0.98); }
+.cartao-seta { color: var(--muted); font-size: 1.4rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--brand); color: var(--brand-ink);
+  border: none; border-radius: 999px;
+  padding: 12px 24px; font-size: 1rem; font-weight: 700;
+  cursor: pointer;
+}
+.btn.secundario { background: transparent; color: var(--brand); border: 2px solid var(--brand); }
+
+/* Exercício de parear */
+.parear { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+.coluna { display: grid; gap: 12px; align-content: start; }
+.tile {
+  font-family: inherit; font-size: 1.2rem; font-weight: 600;
+  background: var(--card); color: var(--fg);
+  border: 2px solid var(--line); border-radius: 14px;
+  padding: 18px 10px; cursor: pointer; min-height: 60px;
+  transition: transform .06s ease, border-color .1s ease, background .1s ease;
+}
+.tile:active { transform: scale(0.97); }
+.tile.sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, var(--card)); }
+.tile.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 16%, var(--card)); opacity: .55; cursor: default; }
+.tile.erro { border-color: var(--err); background: color-mix(in srgb, var(--err) 16%, var(--card)); }
+
+.fim { text-align: center; margin-top: 40px; display: grid; gap: 12px; }
+.fim .btn { margin: 4px; }
+
+/* Furigana (ruby) */
+ruby rt { font-size: 0.5em; color: var(--muted); font-weight: 600; user-select: none; }
+
+/* Fase de ensino */
+.ensino {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 28px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 10px; justify-items: center;
+}
+.ensino-emoji { font-size: 4.5rem; line-height: 1; }
+.ensino-palavra {
+  font-family: inherit; color: var(--fg); background: none; border: none; cursor: pointer;
+  font-size: 3rem; font-weight: 800; line-height: 1.5; padding: 4px 8px; border-radius: 10px;
+}
+.ensino-palavra:hover { background: color-mix(in srgb, var(--brand) 10%, transparent); }
+.ensino-romaji { color: var(--muted); font-size: 1rem; }
+.ensino-pt { font-size: 1.4rem; font-weight: 600; color: var(--brand); }
+.ensino-instr { text-align: center; margin: 4px 0 12px; }
+.acoes-centro { display: flex; justify-content: center; }
+.acoes-centro .btn { min-width: 60%; }
+
+/* Completar frase / Quiz */
+.enunciado { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 20px; margin: 12px 0 20px; text-align: center; display: grid; gap: 8px; }
+.frase-jp { font-size: 1.8rem; font-weight: 700; line-height: 1.4; }
+.frase-furi { color: var(--muted); font-size: 1rem; }
+.frase-pt { color: var(--muted); font-size: 1rem; font-style: italic; }
+.enunciado .pergunta { font-size: 1.3rem; font-weight: 600; }
+.opcoes-grade { display: grid; gap: 12px; }
+.opcao {
+  font-family: inherit; font-size: 1.2rem; font-weight: 600;
+  background: var(--card); color: var(--fg);
+  border: 2px solid var(--line); border-radius: 14px; padding: 16px; cursor: pointer;
+  transition: transform .06s ease, border-color .1s ease, background .1s ease;
+}
+.opcao:active { transform: scale(0.98); }
+.opcao.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 16%, var(--card)); }
+.opcao.erro { border-color: var(--err); background: color-mix(in srgb, var(--err) 16%, var(--card)); opacity: .6; }
+
+/* Flashcards */
+.flash {
+  background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  min-height: 240px; margin: 12px 0 20px; padding: 24px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; cursor: pointer; text-align: center;
+}
+.flash-frente { font-size: 3.4rem; font-weight: 700; line-height: 1.1; }
+.flash-verso { font-size: 1.4rem; color: var(--fg); }
+.dica { color: var(--muted); font-size: .9rem; margin: 0; }
+.oculto { display: none !important; }
+.acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.acoes .btn { width: 100%; }
+
+/* ================= Jornada: mapa ================= */
+:root {
+  --cen-vila: #e9f0d6; --cen-arrozal: #d6ebcf; --cen-mercado: #f4e8cf;
+  --cen-estrada: #ece5d3; --cen-cidade: #e2e6ee; --cen-dojo: #f0e0db;
+  --trilha: #cdbb98; --trilha-feita: #e3a008; --no-bloq: #c3cad6; --no-andamento: #dd6b20;
+  --rotulo-contorno: rgba(255, 255, 255, 0.85);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cen-vila: #232b1c; --cen-arrozal: #1b2b20; --cen-mercado: #2d2618;
+    --cen-estrada: #29251c; --cen-cidade: #1f2430; --cen-dojo: #2c1f1d;
+    --trilha: #5b5038; --trilha-feita: #c58a06; --no-bloq: #3b4556; --no-andamento: #c05621;
+    --rotulo-contorno: rgba(0, 0, 0, 0.6);
+  }
+}
+#app.tela-mapa { padding: 0; max-width: 520px; }
+.mapa-topo {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 14px; background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.mapa-topo h1 { font-size: 1.05rem; margin: 0; }
+svg.mapa { display: block; width: 100%; height: auto; margin-bottom: 200px; }
+.faixa.cen-vila { fill: var(--cen-vila); } .faixa.cen-arrozal { fill: var(--cen-arrozal); }
+.faixa.cen-mercado { fill: var(--cen-mercado); } .faixa.cen-estrada { fill: var(--cen-estrada); }
+.faixa.cen-cidade { fill: var(--cen-cidade); } .faixa.cen-dojo { fill: var(--cen-dojo); }
+
+.trilha { stroke: var(--trilha); stroke-width: 12; stroke-linecap: round; }
+.trilha-ramo { stroke-width: 6; stroke-dasharray: 1 13; }
+.trilha-feita { stroke: var(--trilha-feita); }
+
+.no { cursor: pointer; outline: none; }
+.no-base { stroke: var(--card); stroke-width: 3; fill: var(--no-bloq); }
+.no.st-disponivel .no-base { fill: var(--brand); }
+.no.st-em-andamento .no-base { fill: var(--no-andamento); }
+.no.st-concluida .no-base { fill: var(--ok); }
+.no-halo { fill: none; stroke: transparent; stroke-width: 3; }
+.no.no-proxima .no-halo { stroke: var(--brand); animation: pulsar 1.6s ease-in-out infinite; }
+.no.no-sel .no-halo, .no:focus-visible .no-halo { stroke: var(--fg); animation: none; opacity: 1; }
+@keyframes pulsar { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.no-texto { fill: #fff; font-size: 18px; font-weight: 800; text-anchor: middle; pointer-events: none; }
+.no-cadeado rect { fill: #64748b; } .no-cadeado path { stroke: #64748b; stroke-width: 2.2; }
+.rotulo { font-size: 15px; font-weight: 800; fill: var(--fg); paint-order: stroke; stroke: var(--rotulo-contorno); stroke-width: 4px; }
+.rotulo-ramo { font-size: 13px; }
+
+.samurai { transition: transform 0.45s ease; pointer-events: none; }
+.sam-sombra { fill: rgba(0, 0, 0, 0.22); }
+.sam-corpo { fill: #2b3a67; } .sam-gola { fill: none; stroke: #e8e2d0; stroke-width: 2; }
+.sam-faixa { fill: #b3261e; } .sam-rosto { fill: #f2c9a0; } .sam-olho { fill: #2d2a26; }
+.sam-elmo { fill: #b3261e; } .sam-aba { fill: #7f1a14; } .sam-chifre { fill: #e3a008; }
+.sam-lamina { stroke: #9aa5b1; stroke-width: 2.4; stroke-linecap: round; }
+.sam-cabo { stroke: #3b2f2f; stroke-width: 3.2; stroke-linecap: round; }
+
+.dec { opacity: 0.85; }
+.dec-parede { fill: #f3ead7; } .dec-telhado { fill: #8b5a3c; } .dec-porta { fill: #6b4630; }
+.dec-tronco { fill: #7a5a3a; } .dec-copa { fill: #6fa35b; }
+.dec-agua { fill: #b9dcc9; } .dec-broto { stroke: #4f8a3c; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+.dec-torii-v { fill: #c0392b; }
+@media (prefers-color-scheme: dark) {
+  .dec { opacity: 0.6; }
+  .dec-agua { fill: #2f4a3f; }
+}
+
+.painel-parada {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 12px; z-index: 10;
+  width: min(480px, calc(100% - 24px)); background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px 18px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+}
+.painel-parada h2 { font-size: 1.1rem; margin: 0 28px 4px 0; }
+.painel-desc { margin: 0 0 4px; font-weight: 600; }
+.painel-parada .sub { margin: 0; font-size: 0.9rem; }
+.painel-aviso { margin: 10px 0 0; color: var(--muted); font-size: 0.95rem; }
+.painel-btn { display: block; text-align: center; margin-top: 12px; }
+.painel-fechar {
+  position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--muted);
+  font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 4px 8px;
+}
+
+/* ================= Jornada: sessão ================= */
+.centro { text-align: center; }
+.gram-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin: 8px 0 20px; }
+.gram-rotulo { margin: 0; color: var(--brand); font-size: 0.85rem; font-weight: 700; }
+.gram-titulo { margin: 4px 0 10px; font-size: 1.4rem; }
+.gram-texto { margin: 0 0 14px; line-height: 1.6; }
+.gram-exemplos { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.gram-exemplo { border-left: 3px solid var(--brand); padding: 4px 0 4px 12px; }
+.gram-jp { font-size: 1.25rem; font-weight: 700; }
+.gram-furi, .gram-pt { color: var(--muted); font-size: 0.95rem; }
+.ensino-kana { font-size: 5rem; line-height: 1.2; }
+.frase-kana { font-size: 4rem; }
+.opcoes-kana { grid-template-columns: 1fr 1fr; }
+.opcoes-kana .opcao { font-size: 2rem; }
+.fim-pct { font-size: 3rem; font-weight: 800; color: var(--brand); margin: 0; }
+.fim .btn { border: 2px solid var(--brand); }
+
+@media (prefers-reduced-motion: reduce) {
+  .samurai { transition: none; }
+  .no.no-proxima .no-halo { animation: none; opacity: 1; }
+}
+
+/* ================= Papéis de parede japoneses ================= */
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: url('assets/bg/sakura.svg') 0 0 / 160px 160px; opacity: 0.55;
+}
+body[data-tela="mapa"]::before { background: url('assets/bg/seigaiha.svg') 0 0 / 60px 30px; opacity: 0.5; }
+body[data-tela="info"]::before { background: url('assets/bg/kumo.svg') 0 0 / 220px 130px; opacity: 0.6; }
+@media (prefers-color-scheme: dark) {
+  body::before, body[data-tela="mapa"]::before, body[data-tela="info"]::before { opacity: 0.16; }
+}
+/* Fora do mapa, o conteúdo fica sobre uma folha levemente translúcida, para o texto continuar legível. */
+#app:not(.tela-mapa) { background: color-mix(in srgb, var(--bg) 80%, transparent); }
+
+/* ================= Sessão: compacta, com o botão sempre à vista ================= */
+#app:not(.tela-mapa) { padding-top: 10px; padding-bottom: 16px; }
+.topo { margin-bottom: 8px; }
+.topo .sub { margin-bottom: 6px; }
+.ensino { padding: 14px 16px; margin: 6px 0 10px; gap: 4px; }
+.ensino-rotulo { margin: 0; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; color: #9f5fd6; }
+.ensino-palavra { font-size: 2.6rem; line-height: 1.7; padding: 0 10px; }
+.ensino-palavra.ensino-kana { font-size: 4rem; line-height: 1.25; }
+.ensino .btn { padding: 8px 18px; font-size: 0.9rem; }
+.ensino-instr { margin: 2px 0 8px; font-size: 0.9rem; }
+.enunciado { padding: 16px; margin: 8px 0 12px; }
+.opcoes-grade.duas { grid-template-columns: 1fr 1fr; gap: 10px; }
+.opcao { padding: 12px 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; }
+.opcao.com-figura { padding: 10px 6px 12px; }
+.opcao-figura { font-size: 2.8rem; line-height: 1.15; }
+.opcao-rotulo { font-size: 1.05rem; line-height: 1.5; }
+.rodape-fixo {
+  position: sticky; bottom: 0; z-index: 4; display: flex; justify-content: center;
+  padding: 14px 0 10px; margin-top: 4px;
+  background: linear-gradient(to bottom, transparent, var(--bg) 40%);
+}
+.rodape-fixo .btn { min-width: 72%; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+
+/* ================= Mapa: caminho de terra e cenário japonês ================= */
+.trilha-borda { stroke: #a48d63; stroke-width: 19; stroke-linecap: round; }
+.trilha { stroke: #e2d2ad; }
+.trilha-feita { stroke: #f0b429; }
+.d-base { fill: #b9a888; } .d-parede { fill: #f6eedb; }
+.d-viga { fill: none; stroke: #7a5a3a; stroke-width: 1.5; }
+.d-shoji { fill: #fffaf0; stroke: #7a5a3a; stroke-width: 0.8; }
+.d-shoji-linha { fill: none; stroke: #b89c78; stroke-width: 0.8; }
+.d-telhado { fill: #4a5568; }
+.d-cumeeira { fill: none; stroke: #2d3748; stroke-width: 2.5; stroke-linecap: round; }
+.d-pagode, .d-vermelho { fill: #c0392b; } .d-ouro { fill: #e3a008; }
+.d-pedra { fill: #a7aeb8; } .d-pedra-escura { fill: #7d8693; } .d-luz { fill: #ffd66b; }
+.d-tronco { fill: #7a5a3a; } .d-galho { fill: none; stroke: #7a5a3a; stroke-width: 2.5; stroke-linecap: round; }
+.d-sakura { fill: #f4a9c0; } .d-sakura-clara { fill: #fbd0dd; }
+.d-sakura-ponto { fill: none; stroke: #d9638a; stroke-width: 2.6; stroke-linecap: round; }
+.d-pinho { fill: #2f6b3f; } .d-pinho-claro { fill: #3f8a52; }
+.d-bambu { fill: none; stroke: #6aa84f; stroke-width: 3; stroke-linecap: round; }
+.d-bambu-no { fill: none; stroke: #3f7d2c; stroke-width: 1.2; }
+.d-folha, .d-broto, .d-caule { fill: none; stroke: #4f8a3c; stroke-width: 1.6; stroke-linecap: round; }
+.d-caule { stroke-width: 1.2; }
+.d-agua { fill: #b9dcc9; }
+.d-flor-rosa { fill: #f28fb1; } .d-flor-amarela { fill: #f6c945; } .d-flor-branca { fill: #ffffff; stroke: #d5d9df; stroke-width: 0.6; }
+.d-miolo { fill: #e3a008; }
+@media (prefers-color-scheme: dark) {
+  .trilha-borda { stroke: #4a4030; } .trilha { stroke: #6b5d43; } .trilha-feita { stroke: #c58a06; }
+  .d-agua { fill: #2f4a3f; } .d-parede { fill: #d8cfba; }
+}
+
+/* Respostas sem desenho: letras maiores; caracteres de kana bem grandes. */
+.opcao:not(.com-figura) .opcao-rotulo { font-size: 1.35rem; font-weight: 700; }
+.opcoes-kana .opcao { min-height: 76px; }
+.opcoes-kana .opcao .opcao-rotulo { font-size: 2.4rem; font-weight: 500; line-height: 1.2; }
+
+/* ================= Treino de escrita (traçado) ================= */
+.escrita-instr { text-align: center; margin-bottom: 12px; }
+
+.escrita-area {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+/* Linhas-guia (cruz pontilhada) ajudam a centrar o traço. */
+.escrita-area::before,
+.escrita-area::after {
+  content: '';
+  position: absolute;
+  background: var(--line);
+}
+.escrita-area::before { left: 50%; top: 0; bottom: 0; width: 1px; }
+.escrita-area::after { top: 50%; left: 0; right: 0; height: 1px; }
+
+.escrita-guia {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15rem;
+  line-height: 1;
+  color: var(--fg);
+  opacity: 0.12;
+  user-select: none;
+  pointer-events: none;
+}
+/* Palavras com mais de um caractere cabem menores. */
+.escrita-guia { font-size: clamp(5rem, 40vw, 13rem); }
+
+.escrita-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none; /* o dedo desenha, não rola a página */
+  cursor: crosshair;
+}
+
+.escrita-legenda {
+  text-align: center;
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 0 0 16px;
+}
+
+.escrita-barra { display: flex; gap: 12px; justify-content: center; margin-bottom: 16px; }
+
+/* Botões de treino paralelo no painel da parada */
+.painel-treinos { display: flex; gap: 10px; margin-top: 10px; }
+.painel-treinos .btn.treino { flex: 1; padding: 10px 8px; font-size: .95rem; }
