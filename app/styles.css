@@ -816,3 +816,7 @@ body[data-tela="sessao"] .lateral { display: none; }
 .escrita-palavra .ep-atual { color: var(--brand-text); border-bottom: 3px solid var(--brand); }
 .escrita-palavra .ep-falta { color: var(--muted); }
 .escrita-palavra .ep-pronta { color: var(--fg); opacity: .7; }
+
+/* Treinos paralelos no painel da lição (só vocabulário / só escrita). */
+.painel-treinos { display: flex; gap: 8px; margin-top: 8px; }
+.painel-treinos .btn { flex: 1; }

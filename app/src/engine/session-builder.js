@@ -208,6 +208,41 @@ export function sessionPct(acertos, total) {
   return total > 0 ? Math.round((acertos / total) * 100) : 0;
 }
 
+// ---- Treinos paralelos (só vocabulário / só escrita) ----
+// Treinos avulsos e repetíveis de uma lição. Reaproveitam os MESMOS construtores
+// da sessão, restritos a um tipo. Não gravam progressão (quem chama cuida disso).
+
+// SÓ vocabulário: múltipla escolha / flash / digitar / pares de palavras (nunca
+// escrita). Junta novos + palavras (módulos de kana guardam as palavras aqui) +
+// revisão; só palavras (tem pt, não é kana); dedup por id; ordena por SRS.
+const TIPOS_VOCAB = new Set(['jp-pt', 'pt-jp', 'reading', 'flash', 'digitar']);
+export function buildVocabDrill(itens, state, { length = 12, rng = Math.random } = {}) {
+  const { novos = [], revisao = [], palavras = [] } = itens || {};
+  const vistos = new Set();
+  const pool = [...novos, ...palavras, ...revisao]
+    .filter((it) => it && it.pt && !ehKana(it))
+    .filter((it) => (vistos.has(it.id) ? false : (vistos.add(it.id), true)));
+  if (!pool.length) return [];
+  // strokes null em desafioPara já impede o tipo 'escrever'.
+  const desafios = ordenarPorSrs(pool, state)
+    .map((it) => desafioPara(it, pool, rng, null, TIPOS_VOCAB))
+    .filter(Boolean);
+  if (length >= 6) {
+    const par = paresChallenge(pool.slice(0, 5), rng);
+    if (par) desafios.push(par);
+  }
+  return desafios.slice(0, length);
+}
+
+// SÓ escrita: traçar cada caractere/palavra da lição que tenha dados de traço.
+// Kana → escreverChallenge; palavra → escreverPalavraChallenge. Sem traços → [].
+export function buildEscritaDrill(itens, strokes, { rng = Math.random } = {}) {
+  const { novos = [], palavras = [] } = itens || {};
+  return [...novos, ...palavras]
+    .map((it) => (ehKana(it) ? escreverChallenge(it, strokes, rng) : escreverPalavraChallenge(it, strokes, rng)))
+    .filter(Boolean);
+}
+
 // Dificuldade por nível de domínio da parada (0 = 1ª vez). Sem nível informado,
 // vale o comportamento completo (todos os tipos, 4 alternativas).
 const TIPOS_NIVEL = [
