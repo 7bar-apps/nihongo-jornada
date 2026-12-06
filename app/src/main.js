@@ -127,7 +127,7 @@ function render(handler, params) {
   app.innerHTML = '';
   window.scrollTo(0, 0);
   // Papel de parede por tipo de tela: mapa (ondas), sessão (sakura), demais (nuvens).
-  document.body.dataset.tela = rota.startsWith('/parada/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
+  document.body.dataset.tela = rota.startsWith('/parada/') || rota.startsWith('/treino/') ? 'sessao' : rota === '/' || rota === '' ? 'mapa' : 'info';
   handler(app, params, deps);
   montarLaterais(deps);
 }
@@ -152,6 +152,8 @@ async function boot() {
       { pattern: '/', handler: mountMap },
       { pattern: '/parada/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id }, d) },
       { pattern: '/treino', handler: (c, p, d) => mountSession(c, { stopId: 'treino' }, d) },
+      { pattern: '/treino/vocab/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id, treino: 'vocab' }, d) },
+      { pattern: '/treino/escrita/:id', handler: (c, p, d) => mountSession(c, { stopId: p.id, treino: 'escrita' }, d) },
       { pattern: '/simulados', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulados(c, p, d)).catch(() => d.go('/')) },
       { pattern: '/simulado/:nivel', handler: (c, p, d) => import('./modes/simulado.js').then((m) => m.mountSimulado(c, { nivel: p.nivel }, d)).catch(() => d.go('/')) },
       { pattern: '/nivelamento', handler: (c, p, d) => import('./modes/nivelamento.js').then((m) => m.mountNivelamento(c, p, d)).catch(() => d.go('/')) },

@@ -1,7 +1,7 @@
 // Sessão de uma PARADA da jornada. Fluxo: card de gramática (na 1ª lição do
 // módulo) → ensino dos itens novos → prática misturada → resultado gravado na
 // parada. Furigana aparece em cima do kanji, menos quando a leitura é a resposta.
-import { buildStopSession, selectNewItems, teachOptions, sessionPct, escondeLeituraOpcao } from '../engine/session-builder.js';
+import { buildStopSession, buildVocabDrill, buildEscritaDrill, selectNewItems, teachOptions, sessionPct, escondeLeituraOpcao } from '../engine/session-builder.js';
 import { recordResult, recordStop, stopInfo, PASS_PCT, nivelDe, NIVEL_MAX, registrarSessao, segundosSessao } from '../progress.js';
 import { tipoExercicio } from '../engine/estatisticas.js';
 import { renderPrompt } from './fill-blank.js';
@@ -23,10 +23,13 @@ const TEACH_CAP = 8;
 const falarJa = (texto) => speakSequence([{ text: texto, lang: 'ja-JP' }]);
 const ehKana = (it) => typeof it.char === 'string';
 
-export function mountSession(container, { stopId }, deps) {
+export function mountSession(container, { stopId, treino }, deps) {
   const { content, stops } = deps.ctx;
   // Treino dos erros (grátis): parada virtual com os itens que você mais erra.
   const ehTreino = stopId === 'treino';
+  // Treino paralelo de uma lição (só vocabulário / só escrita): usa a parada real
+  // (itens e título), mas sem gramática/ensino e sem gravar progressão.
+  const ehTreinoDrill = treino === 'vocab' || treino === 'escrita';
   const stop = ehTreino ? { id: 'treino', moduloId: null, tipo: 'treino', indice: -1, titulo: 'Treino dos erros' }
     : stops.find((s) => s.id === stopId);
   if (!stop) {
@@ -61,6 +64,7 @@ export function mountSession(container, { stopId }, deps) {
   const romajiOn = deps.ctx.progress.settings.romaji;
   const rotuloParada = stop.tipo === 'desafio' ? 'Desafio'
     : ehTreino ? 'os itens que você mais erra'
+    : ehTreinoDrill ? `Lição ${stop.indice + 1} · ${treino === 'escrita' ? 'Escrita' : 'Vocabulário'}`
     : `Lição ${stop.indice + 1}`;
   const tituloParada = `${modulo.titulo} · ${rotuloParada}`;
 
@@ -198,20 +202,57 @@ export function mountSession(container, { stopId }, deps) {
   let acertos = 0;
 
   function praticar() {
-    const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
-    const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
-    const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio', strokes: content.strokes };
-    if (ehKanaMod) {
-      // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
-      opts.kanaLicao = true;
-      opts.length = 16;
+    if (treino === 'vocab') {
+      desafios = buildVocabDrill(itens, deps.ctx.progress, { length: LENGTH });
+    } else if (treino === 'escrita') {
+      desafios = buildEscritaDrill(itens, content.strokes, {});
+    } else {
+      const vistos = itens.novos.filter((it) => deps.ctx.progress.cards[it.id]).map((it) => it.id);
+      const ehKanaMod = (content.modulo(stop.moduloId) || {}).fonte === 'kana';
+      const opts = { length: LENGTH, apenas: vistos, nivel: nivelSessao, desafio: stop.tipo === 'desafio', strokes: content.strokes };
+      if (ehKanaMod) {
+        // Lição de kana na trilha: teste de reconhecimento mais longo (2 sentidos + revisão).
+        opts.kanaLicao = true;
+        opts.length = 16;
+      }
+      // Módulos temáticos mantêm a escrita misturada (reforçada no construtor).
+      desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     }
-    // Módulos temáticos mantêm a escrita misturada (reforçada no construtor).
-    desafios = buildStopSession(itens, deps.ctx.progress, Date.now(), opts);
     index = 0;
     acertos = 0;
-    if (desafios.length === 0) return fim();
+    if (desafios.length === 0) return ehTreinoDrill ? vazioTreino() : fim();
     tela();
+  }
+
+  // Treino paralelo sem material (acesso por URL a uma lição sem palavras/traços).
+  function vazioTreino() {
+    container.innerHTML = `${topo('')}
+      <p class="aviso">Esta lição não tem material para este treino.</p>
+      <p class="centro"><a class="btn secundario" href="#/">Voltar ao mapa</a></p>`;
+  }
+
+  // Resultado de um treino paralelo: NUNCA grava progressão (recordStop), nível,
+  // moedas ou estatística de sessão. Só mostra o resultado e oferece repetir.
+  function fimTreino() {
+    const pct = sessionPct(acertos, desafios.length);
+    const bom = pct >= PASS_PCT;
+    const rotulo = treino === 'escrita' ? 'escrita' : 'vocabulário';
+    container.innerHTML = `
+      <div class="fim">
+        ${rostoFaixa(bom ? 'feliz' : 'triste', 'fim-mascote')}
+        <h1>Treino de ${rotulo}</h1>
+        <p class="fim-frase">${fraseIncentivo(bom ? 'fimBom' : 'fimFraco')}</p>
+        ${treino === 'vocab' ? `<p class="fim-pct">${pct}%</p>` : ''}
+        <p class="sub">Você fez ${acertos} de ${desafios.length}. Treino livre — não altera sua jornada.</p>
+        <p>
+          <a class="btn" href="#/">Voltar ao mapa</a>
+          <button class="btn secundario" id="denovo">Treinar de novo</button>
+        </p>
+      </div>`;
+    container.querySelector('#denovo')?.addEventListener('click', () => {
+      container.innerHTML = '';
+      mountSession(container, { stopId, treino }, deps);
+    });
   }
 
   function cabecalho() {
@@ -644,6 +685,7 @@ export function mountSession(container, { stopId }, deps) {
 
   // ---------- RESULTADO ----------
   function fim() {
+    if (ehTreinoDrill) return fimTreino();
     const pct = sessionPct(acertos, desafios.length);
     const faltam = itens.novos.filter((it) => !deps.ctx.progress.cards[it.id]).length;
     const jaConcluida = stopInfo(deps.ctx.progress, stop.id).concluida;
@@ -738,5 +780,6 @@ export function mountSession(container, { stopId }, deps) {
       .catch(() => {});
   }
 
-  gramatica();
+  if (ehTreinoDrill) praticar();
+  else gramatica();
 }
