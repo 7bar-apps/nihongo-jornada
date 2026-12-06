@@ -50,6 +50,24 @@ export function stopPanelModel(stop, modulo, status, info, requerTitulo) {
   };
 }
 
+// Quais treinos paralelos (só vocabulário / só escrita) oferecer no painel de uma
+// lição. Puro. Nunca em parada bloqueada nem fora de 'licao'. Vocabulário se houver
+// palavra (item com pt); Escrita se houver glifo com dados de traço em `strokes`.
+export function treinoOpcoes(stop, status, itens, strokes) {
+  if (status === 'bloqueada' || stop.tipo !== 'licao') return { vocab: false, escrita: false };
+  const palavras = [...(itens.novos || []), ...(itens.palavras || [])];
+  const ehKana = (it) => typeof it.char === 'string';
+  const glifo = (it) => (ehKana(it) ? it.char : it.kanji || it.kana);
+  const temTraco = (it) => {
+    const g = glifo(it);
+    return !!(g && strokes && strokes[g] && (strokes[g].tracos || []).length);
+  };
+  return {
+    vocab: palavras.some((it) => it.pt && !ehKana(it)),
+    escrita: palavras.some(temTraco),
+  };
+}
+
 const CADEADO = `<g class="no-cadeado"><rect x="-6" y="-2" width="12" height="10" rx="2"/><path d="M-4 -2 v-3 a4 4 0 0 1 8 0 v3" fill="none"/></g>`;
 
 function simbolo(stop, status, nivel = 0) {
@@ -234,13 +252,23 @@ export function mountMap(container, _params, deps) {
     container.querySelectorAll('.no-sel').forEach((el) => el.classList.remove('no-sel'));
     container.querySelector(`[data-stop="${stopId}"]`)?.classList.add('no-sel');
 
+    // Treinos paralelos (só vocabulário / só escrita) desta lição, quando houver material.
+    const op = treinoOpcoes(s, st, itens, content.strokes);
+    const treinos = op.vocab || op.escrita
+      ? `<div class="painel-treinos">
+          ${op.escrita ? `<a class="btn secundario" href="#/treino/escrita/${stopId}">✍️ Escrita</a>` : ''}
+          ${op.vocab ? `<a class="btn secundario" href="#/treino/vocab/${stopId}">📝 Vocabulário</a>` : ''}
+        </div>`
+      : '';
+
     painel.innerHTML = `
       <button class="painel-fechar" id="fechar" aria-label="Fechar">×</button>
       <h2>${escapeHtml(modelo.titulo)}</h2>
       <p class="painel-desc">${escapeHtml(modelo.descricao)}</p>
       <p class="sub">${escapeHtml(resumo)}${modelo.resultado ? ` · ${escapeHtml(modelo.resultado)}` : ''}</p>
       ${modelo.aviso ? `<p class="painel-aviso">🔒 ${escapeHtml(modelo.aviso)}</p>` : ''}
-      ${modelo.botao ? `<a class="btn painel-btn" href="#/parada/${stopId}">${modelo.botao}</a>` : ''}`;
+      ${modelo.botao ? `<a class="btn painel-btn" href="#/parada/${stopId}">${modelo.botao}</a>` : ''}
+      ${treinos}`;
     painel.classList.remove('oculto');
     painel.querySelector('#fechar').addEventListener('click', () => {
       painel.classList.add('oculto');
